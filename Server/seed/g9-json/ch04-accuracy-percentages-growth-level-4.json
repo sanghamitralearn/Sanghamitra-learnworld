@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Rounding and estimation"
+    },
+    {
+      "id": "C2",
+      "name": "Standard form"
+    },
+    {
+      "id": "C3",
+      "name": "Bounds and limits of accuracy"
+    },
+    {
+      "id": "C4",
+      "name": "Percentages and percentage change"
+    },
+    {
+      "id": "C5",
+      "name": "Reverse percentages and successive changes"
+    },
+    {
+      "id": "C6",
+      "name": "Interest, growth and decay"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The diagnostic is timed: you have 25 minutes for its 20 questions, about 75 seconds each, so strategy matters. The re-check questions after it are not timed. Move quickly on the one-step questions. Slow down on traps, which look easy but hide a common pitfall: a percentage taken from the wrong amount, which end of a bound is included, a power of 10 that is out by one, a percentage points question that asks about a change in a rate, a cut and a rise of the same percentage that do not cancel. The challenge questions come near the end, so keep about 8 minutes for them. If an earlier question is eating your time, make your best choice and move on. A wrong answer here shows which pitfalls still catch you, so it is useful information.</p><p>You will meet all six topics, mixed together. The clock starts when you continue.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "S",
+      "stem": "Round \\(3313\\) to the nearest \\(10\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(331\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3300\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3310\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3320\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(331\\). It drops the digits instead of keeping them as zeros. The place value must stay: \\(3310\\) not \\(331\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3300\\). It rounds to the nearest \\(100\\), which is one place too few."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Look at the digit after the tens place. It is less than \\(5\\), so round down: \\(3310\\). (bw: place value and rounding, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you round averages and other statistics to a sensible accuracy.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3320\\). It rounds up, but the last digit is \\(3\\), which is less than \\(5\\)."
+        }
+      ],
+      "retry_hint": "Name the place you are rounding to. Look at the digit just to its right. Then write zeros in every place after the rounded one."
+    },
+    {
+      "id": "W2",
+      "tier": "S",
+      "stem": "Increase \\(140\\) cm by \\(35\\%\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(49\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(189\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(175\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(91\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(49\\) cm. It is only the increase, \\(35\\%\\) of \\(140\\). The amount itself must be added."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(35\\%\\) of \\(140\\) is \\(49\\), and \\(140 + 49 = 189\\). (bw: finding the amount after an increase, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you work out percentages of a total from a table of data.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(175\\) cm. It adds \\(35\\) to the amount instead of \\(35\\%\\) of it."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(91\\) cm. It takes the percentage off. The question asks for an increase."
+        }
+      ],
+      "retry_hint": "Find that percentage of the original amount. Then add it on to the original."
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "Write \\(8 × 10^{4}\\) as an ordinary number.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(80\\,000\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(800\\,000\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.0008\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The power \\(4\\) means the point moves \\(4\\) places to the right, so \\(8 × 10^{4} = 80\\,000\\). (bw: powers of \\(10\\) as place value, from Stage 9 (S9-Ch1). fw: in a later chapter (Chapter 17) you work with very large and very small volumes and capacities in standard form.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(32\\). It multiplies the number in front by the power, \\(4\\), instead of moving the point."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(800\\,000\\). It has one zero too many. Move the point the number of places shown by the power."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.0008\\). It has the point moved the wrong way. A positive power makes the number larger."
+        }
+      ],
+      "retry_hint": "The power tells you how many places to move the decimal point. A positive power moves it right, so fill any gaps with zeros."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "The price of a ticket is increased by \\(50\\%\\) and then increased by a further \\(25\\%\\). What is the overall percentage increase?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(125\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(187.5\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(75\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(87.5\\%\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(125\\%\\). It multiplies the percentages and divides by \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(187.5\\%\\). It is the final amount as a percentage of the start, \\(187.5\\%\\). The increase is the part over \\(100\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(75\\%\\). It adds \\(50\\%\\) and \\(25\\%\\). The second increase is on the new, larger amount, so the total is more than \\(75\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The overall multiplier is \\(1.5 × 1.25 = 1.875\\), so the overall increase is \\(87.5\\%\\). (bw: successive increases, earlier in this chapter. fw: in a later chapter (Chapter 5) you scale quantities up and down with multipliers in proportion problems.)"
+        }
+      ],
+      "retry_hint": "Write each increase as a multiplier. Apply them one after the other, because the second change is taken on the new amount."
+    },
+    {
+      "id": "W5",
+      "tier": "S",
+      "stem": "The mass of a motorbike with its load is \\(210\\) kg, correct to the nearest \\(10\\) kilograms. What is the upper bound of this measurement?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(210\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(215\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(205\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(210.5\\) kg"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(210\\) kg. It is the measurement itself, not its upper bound."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The rounding unit is \\(10\\), so half of it is \\(5\\). The upper bound is \\(210 + 5 = 215\\) kg. (bw: rounding to the nearest \\(10\\) or \\(100\\), earlier in this chapter. fw: in a later chapter (Chapter 16) you find bounds of perimeters and areas of compound shapes.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(205\\) kg. It is the lower bound, not the upper bound."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(210.5\\) kg. It adds only \\(0.5\\). Half the rounding unit, \\(5\\), must be added."
+        }
+      ],
+      "retry_hint": "The rounding unit is the number after the word nearest. Halve it and add it to the rounded value."
+    },
+    {
+      "id": "W6",
+      "tier": "S",
+      "stem": "Asha puts ₹\\(6000\\) in an account that pays \\(2\\%\\) simple interest per year. How much is in the account after \\(2\\) years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(6242.40\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(6240\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(6120\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(8400\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(6242.40\\). It is the compound amount. Simple interest is the same amount each year."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The interest is ₹\\(6000 × 2 × 2 ÷ 100 =\\) ₹\\(240\\), so the total is ₹\\(6000 +\\) ₹\\(240 =\\) ₹\\(6240\\). (bw: adding interest to the principal, earlier in this chapter. fw: in a later chapter (Chapter 7) you meet sequences that grow by the same amount or by the same multiplier each step.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(6120\\). It adds the interest for one year only. There are \\(2\\) years of interest."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(8400\\). It divides by \\(10\\) instead of \\(100\\) when finding the interest."
+        }
+      ],
+      "retry_hint": "Find the interest for one year first. Multiply it by the number of years, then add it to the original sum."
+    },
+    {
+      "id": "W7",
+      "tier": "S",
+      "stem": "Which of these numbers is \\(8.0\\) when rounded to \\(1\\) decimal place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7.91\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7.93\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7.94\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8.02\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7.91\\). It rounds to \\(7.9\\) to \\(1\\) decimal place, not \\(8.0\\). The second decimal place is \\(1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7.93\\). It rounds to \\(7.9\\) to \\(1\\) decimal place, not \\(8.0\\). The second decimal place is \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7.94\\). It rounds to \\(7.9\\) to \\(1\\) decimal place, not \\(8.0\\). The second decimal place is \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(8.02\\) has second decimal place \\(2\\), so it rounds to \\(8.0\\). (bw: checking a rounded value, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 25) you estimate values read from graphs and round them sensibly.)"
+        }
+      ],
+      "retry_hint": "Round the number yourself first: look at the digit just after the place you keep. Then find the option that matches your answer digit by digit."
+    },
+    {
+      "id": "W8",
+      "tier": "S",
+      "stem": "Decrease ₹\\(140\\) by \\(10\\%\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(130\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(138.60\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(154\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(126\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(130\\). It takes \\(10\\) off the amount instead of \\(10\\%\\) of it."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(138.60\\). It takes off \\(1\\%\\) instead of \\(10\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(154\\). It adds the percentage on. The question asks for a decrease."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(10\\%\\) of \\(140\\) is \\(14\\), and \\(140 − 14 = 126\\). (bw: finding the amount after a decrease, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 23) you write probabilities as percentages and compare them.)"
+        }
+      ],
+      "retry_hint": "Find the decrease as a percentage of the original amount. Then subtract it from the original."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "T",
+      "stem": "Round \\(27.7973\\) to \\(2\\) decimal places.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27.70\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(27.79\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(27.80\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27.797\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27.70\\). It turns the \\(9\\) into \\(0\\) without carrying \\(1\\) into the tenths. Carrying gives \\(27.80\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27.79\\). It cuts the number off after \\(2\\) decimal places. The next digit is at least \\(5\\), so it must round up."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The digit after the second decimal place is \\(7\\), so round up. \\(9 + 1 = 10\\) carries into the tenths, and the answer is \\(27.80\\). (bw: keeping a zero as a placeholder when rounding, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you round averages and other statistics to a sensible accuracy.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27.797\\). It is correct to \\(3\\) decimal places. The question asks for \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "C",
+      "stem": "Nisha earns ₹\\(20\\,000\\) a month and Farhan earns ₹\\(16\\,000\\) a month. Farhan earns what percentage less than Nisha?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(80\\%\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\%\\). It is the difference as a percentage of Farhan, the smaller amount. When comparing with Nisha, the difference is divided by the amount that Nisha has."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\%\\). It has the decimal point one place out. Multiply the decimal by \\(100\\), not by \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The difference is \\(4000\\). Compared with Nisha, \\(4000 ÷ 20\\,000 × 100 = 20\\%\\). (bw: percentage comparison and the base, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you work out percentages of a total from a table of data.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(80\\%\\). It is the smaller amount as a percentage of the larger one. The percentage less is what is taken from \\(100\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Work out \\(5 × 10^{4} + 5.2 × 10^{4}\\). Give your answer in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.02 × 10^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.02 × 10^{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.02 × 10^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10.2 × 10^{4}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1.02 × 10^{3}\\). It moves the power the wrong way. Dividing the front by \\(10\\) means the power goes up by \\(1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5 + 5.2 = 10.2\\), which is \\(10\\) or more, so write \\(10.2 × 10^{4} = 1.02 × 10^{5}\\). (bw: adding numbers with the same power, from Stage 9 (S9-Ch1). fw: in a later chapter (Chapter 5) you divide quantities in standard form to find rates such as speed.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1.02 × 10^{4}\\). It changes the number in front but not the power. Dividing the front by \\(10\\) means the power must go up by \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10.2 × 10^{4}\\). It is not in standard form. The number in front is \\(10\\) or more, so divide it by \\(10\\) and add \\(1\\) to the power."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "T",
+      "stem": "The number of visitors to a museum is cut by \\(30\\%\\) and later increased by \\(30\\%\\). What is the overall change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A \\(9\\%\\) decrease"
+        },
+        {
+          "label": "B",
+          "text": "A \\(91\\%\\) decrease"
+        },
+        {
+          "label": "C",
+          "text": "A \\(9\\%\\) increase"
+        },
+        {
+          "label": "D",
+          "text": "No overall change"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Multiply the multipliers: \\(0.7 × 1.3 = 0.91\\). That is \\(91\\%\\) of the start, so a \\(9\\%\\) decrease. (bw: successive percentage changes, earlier in this chapter. fw: in a later chapter (Chapter 5) you work backwards from a scaled amount to the original by dividing by the multiplier.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose A \\(91\\%\\) decrease. It reads the multiplier \\(0.91\\) as the size of the decrease. \\(91\\%\\) is what is left; the decrease is \\(100\\% − 91\\% = 9\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose A \\(9\\%\\) increase. It has the right size but the wrong direction. The overall multiplier \\(0.7 × 1.3 = 0.91\\) is less than \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"No overall change\". It assumes the rise undoes the cut. The \\(30\\%\\) rise is taken from the smaller, cut amount, so it adds back less."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "T",
+      "stem": "The length of a river bank is \\(1.62\\) km, correct to \\(2\\) decimal places. Its lower bound is \\(1.615\\) km and its upper bound is \\(1.625\\) km. Pooja says: \"The upper bound is a possible exact value.\" Vikram says: \"The lower bound is a possible exact value.\" Who is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only Pooja"
+        },
+        {
+          "label": "B",
+          "text": "Only Vikram"
+        },
+        {
+          "label": "C",
+          "text": "Both are correct"
+        },
+        {
+          "label": "D",
+          "text": "Neither is correct"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Only Pooja\". It has the learners the wrong way round. Pooja says the upper bound is possible, but exactly \\(1.625\\) would round up to \\(1.63\\), not to \\(1.62\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1.615\\) rounds up to \\(1.62\\), so the lower bound is possible. \\(1.625\\) rounds up to \\(1.63\\), so the upper bound is not possible. Only Vikram is correct. (bw: the interval of values that round to a number, earlier in this chapter. fw: in a later chapter (Chapter 17) you find bounds of volumes worked out from rounded lengths.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Both are correct\". It accepts the upper bound as well. Exactly \\(1.625\\) would round up to \\(1.63\\), not to \\(1.62\\), so it is not possible."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Neither is correct\". It rejects the lower bound. Exactly \\(1.615\\) rounds up to \\(1.62\\), so the lower bound is possible."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "The price of a plot of land falls by \\(25\\%\\) each year for \\(2\\) years. What is the overall percentage decrease over the \\(2\\) years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(43.75\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(56.25\\%\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The overall multiplier is \\(0.75^{2} = 0.5625\\), so the overall decrease is \\(43.75\\%\\). (bw: overall percentage change after several years, earlier in this chapter. fw: in a later chapter (Chapter 9) you draw graphs of quantities that grow by the same multiplier each step.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\%\\). It is the change in one year only. The change happens \\(2\\) times, each on the new amount."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\%\\). It adds the \\(25\\%\\) \\(2\\) times. Each change is on the new amount, so the overall change is less than \\(50\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(56.25\\%\\). It is the final amount as a percentage of the start, \\(56.25\\%\\). The change is the difference from \\(100\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "C",
+      "stem": "Each table can seat \\(45\\) guests. How many tables are needed for \\(325\\) guests?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\) tables"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) tables"
+        },
+        {
+          "label": "C",
+          "text": "\\(7.22\\) tables"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) tables"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\) tables. It gives the remainder. \\(325 ÷ 45\\) is \\(7\\) remainder \\(10\\): \\(10\\) guests are left, and they need one more table."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(325 ÷ 45 = 7.22\\) to \\(2\\) decimal places. Even a little extra needs one more table, so round up to \\(8\\). (bw: rounding up when there is not enough, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 25) you estimate values read from graphs and round them sensibly.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7.22\\) tables. It gives a decimal. You cannot use part of a table."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) tables. It rounds down. \\(7\\) tables seat \\(315\\) guests, which is not enough for \\(325\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "S",
+      "stem": "A mixer costs ₹\\(4000\\) before tax. GST of \\(18\\%\\) is added. What is the total price?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(3280\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(720\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(4720\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(4072\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(3280\\). It takes the tax off. Tax is added to the price."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(720\\). It is only the tax, \\(18\\%\\) of ₹\\(4000\\). The question asks for the total."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The tax is \\(18\\%\\) of \\(4000 = 720\\), so the total is ₹\\(4000 +\\) ₹\\(720 =\\) ₹\\(4720\\). (bw: GST and a percentage increase, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 23) you write probabilities as percentages and compare them.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(4072\\). It adds \\(1.8\\%\\) instead of \\(18\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "C",
+      "stem": "How many times larger is \\(9.6 × 10^{8}\\) than \\(4 × 10^{3}\\)? Give your answer in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.4 × 10^{11}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(38.4 × 10^{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.4 × 10^{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2.4 × 10^{−5}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.4 × 10^{11}\\). It adds the powers. To find how many times larger, divide, and subtract the powers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(38.4 × 10^{5}\\). It multiplies the numbers in front. To find how many times larger, divide."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Divide: \\(9.6 ÷ 4 = 2.4\\) and \\(8 − 3 = 5\\), so it is \\(2.4 × 10^{5}\\) times larger. (bw: how many times larger, from Stage 9 (S9-Ch1). fw: in a later chapter (Chapter 17) you work with very large and very small volumes and capacities in standard form.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2.4 × 10^{−5}\\). It subtracts the powers the wrong way round. The larger number is \\(9.6 × 10^{8}\\), so the power is \\(8 − 3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "C",
+      "stem": "Which single multiplier gives an increase of \\(5\\%\\) followed by a decrease of \\(20\\%\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.84\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.26\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.85\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.14\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. An increase of \\(5\\%\\) is × \\(1.05\\) and a decrease of \\(20\\%\\) is × \\(0.8\\). \\(1.05 × 0.8 = 0.84\\). (bw: multipliers for percentage change, earlier in this chapter. fw: in a later chapter (Chapter 5) you scale quantities up and down with multipliers in proportion problems.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1.26\\). It uses \\(1.2\\) for the decrease. A \\(20\\%\\) decrease has multiplier \\(0.8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.85\\). It adds the percentages: +\\(5\\%\\) and \\(−20\\%\\) make \\(−15\\%\\). The decrease is taken from the increased amount, so multiply the multipliers."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.14\\). It swaps the changes: it decreases by \\(5\\%\\) and increases by \\(20\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "A square photo has sides of \\(14\\) cm, correct to the nearest centimetre. What is the lower bound of its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(169\\) cm²"
+        },
+        {
+          "label": "B",
+          "text": "\\(189\\) cm²"
+        },
+        {
+          "label": "C",
+          "text": "\\(195.5\\) cm²"
+        },
+        {
+          "label": "D",
+          "text": "\\(182.25\\) cm²"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(169\\) cm². It uses \\(13\\) cm as the lower bound of the side. A length correct to the nearest centimetre can be at most \\(0.5\\) cm less."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(189\\) cm². It uses the lower bound for only one side. Both sides are at their smallest for the lower bound."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(195.5\\) cm². It takes \\(0.5\\) away from the area \\(196\\) cm². Take \\(0.5\\) cm from the side, then square."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The lower bound of the side is \\(14 − 0.5 = 13.5\\) cm. Area: \\(13.5 × 13.5 = 182.25\\) cm². (bw: upper and lower bounds, earlier in this chapter. fw: in a later chapter (Chapter 16) you find bounds of perimeters and areas of compound shapes.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "C",
+      "stem": "The number of followers of a school page grows by \\(10\\%\\) each day. By what percentage has it grown altogether after \\(2\\) days?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(121\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\%\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\%\\). It is the growth in one day only."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiplier: \\(1.1^{2} = 1.21\\). That is \\(121\\%\\) of the start, so it has grown by \\(21\\%\\). (bw: compound growth multipliers, earlier in this chapter. fw: in a later chapter (Chapter 7) you meet sequences that grow by the same amount or by the same multiplier each step.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(121\\%\\). It is the new size as a percentage of the start. The growth is the part above \\(100\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\%\\). It adds \\(10\\%\\) for each day. Each day's growth is taken from the bigger amount, so multiply: \\(1.1^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "S",
+      "stem": "Estimate \\(28.2 ÷ 1.86\\) by rounding each number to \\(1\\) significant figure.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(150\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14.1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(150\\). It rounds \\(1.86\\) to \\(0.2\\) instead of \\(2\\). One significant figure keeps the place value of the first digit."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(28.2 ≈ 30\\) and \\(1.86 ≈ 2\\), so the estimate is \\(30 ÷ 2 = 15\\). (bw: rounding before dividing, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you round averages and other statistics to a sensible accuracy.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\). It subtracts the rounded numbers. The question is a division."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14.1\\). It rounds only the divisor. The dividend \\(28.2\\) must also be rounded to \\(1\\) significant figure."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "S",
+      "stem": "In a group of \\(800\\) visitors, \\(24\\%\\) arrive by train. How many visitors do not arrive by train?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(608\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(992\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1920\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(776\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(24\\%\\) of \\(800\\) is \\(192\\), so \\(800 − 192 = 608\\) do not arrive by train. (bw: percentage of an amount and what is left, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you work out percentages of a total from a table of data.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(992\\). It adds the \\(24\\%\\) instead of taking it away."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1920\\). It finds \\(24\\%\\) of \\(800\\) by dividing by \\(10\\) instead of \\(100\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(776\\). It takes \\(24\\) off \\(800\\) instead of \\(24\\%\\) of \\(800\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Light travels at \\(3 × 10^{5}\\) km per second. A star is about \\(9 × 10^{13}\\) km from Earth. How long does the light take to arrive? Give your answer in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 × 10^{18}\\) seconds"
+        },
+        {
+          "label": "B",
+          "text": "\\(2.7 × 10^{19}\\) seconds"
+        },
+        {
+          "label": "C",
+          "text": "\\(3 × 10^{8}\\) seconds"
+        },
+        {
+          "label": "D",
+          "text": "\\(3 × 10^{−8}\\) seconds"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3 × 10^{18}\\) seconds. It adds the powers. A time is a distance divided by a speed, so subtract the powers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2.7 × 10^{19}\\) seconds. It multiplies the distance and the speed. Time is distance divided by speed."
+        },
+        {
+          "label": "C",
+          "text": "Correct. time = distance ÷ speed = \\((9 × 10^{13}) ÷ (3 × 10^{5})\\), and \\(9 ÷ 3 = 3\\) with powers \\(13 − 5 = 8\\). The time is \\(3 × 10^{8}\\) seconds, which is about \\(9.5\\) years. (bw: dividing in standard form, from Chapter 1 (Ch1). fw: in a later chapter (Chapter 5) you divide quantities in standard form to find rates such as speed.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3 × 10^{−8}\\) seconds. It subtracts the powers the wrong way round. Take the power of the speed away from the power of the distance."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "H",
+      "stem": "A price is increased by \\(10\\%\\) and then increased by \\(20\\%\\). It is now ₹\\(2640\\). What was the original price?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(3484.80\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(2200\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(2400\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(2000\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(3484.80\\). It multiplies the final price by the overall multiplier. To go backwards, divide."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(2200\\). It undoes only the second change. The first change must be undone as well."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(2400\\). It undoes only the first change. The second change must be undone as well."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The overall multiplier is \\(1.1 × 1.2 = 1.32\\), so the original price is ₹\\(2640 ÷ 1.32 =\\) ₹\\(2000\\). (bw: reversing a repeated change, earlier in this chapter. fw: in a later chapter (Chapter 5) you work backwards from a scaled amount to the original by dividing by the multiplier.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A ferry travels \\(70\\) kilometres, correct to the nearest \\(10\\) kilometres, in \\(2\\) hours, correct to the nearest hour. Work out the greatest possible average speed in kilometres per hour.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(35\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\). It is the least possible speed, found with the smallest distance and the greatest time."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The greatest speed uses the greatest distance and the least time: \\(75 ÷ 1.5 = 50\\) kilometres per hour. (bw: speed as distance over time, with formulae (Ch3). fw: in a later chapter (Chapter 17) you find bounds of volumes worked out from rounded lengths.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). It uses the greatest time. A speed is largest when the time is as small as possible."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(35\\). It divides the numbers as given, with no bounds."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Meera invests some money at \\(15\\%\\) compound interest per year. After \\(2\\) years it is worth ₹\\(52\\,900\\). How much was invested at the start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(40\\,000\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(37\\,030\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(38\\,220.25\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(46\\,000\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each year the amount is multiplied by \\(1.15\\), so working back means dividing by \\(1.15\\) once for each of the \\(2\\) years. That takes ₹\\(52\\,900\\) back to ₹\\(40\\,000\\). (bw: the multiplier and reverse percentages, earlier in this chapter. fw: in a later chapter (Chapter 9) you draw graphs of quantities that grow by the same multiplier each step.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(37\\,030\\). It takes \\(2\\) lots of \\(15\\%\\) of the final amount off. The interest was earned on the smaller earlier amounts."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(38\\,220.25\\). It takes \\(15\\%\\) off in each of the \\(2\\) years. Each year the interest was \\(15\\%\\) of the smaller earlier amount, so taking \\(15\\%\\) of the larger amount takes off too much."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(46\\,000\\). It divides by \\(1.15\\) once. The amount was multiplied by \\(1.15\\) in each of the \\(2\\) years, so it must be divided \\(2\\) times."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "To estimate \\(8.9 ÷ 67\\), Sana works out \\(9 ÷ 70\\). Both numbers were rounded up. Using the actual values, is this estimate an overestimate or an underestimate of the true value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It could be either; there is no way to tell"
+        },
+        {
+          "label": "B",
+          "text": "Exactly equal to the true value"
+        },
+        {
+          "label": "C",
+          "text": "An overestimate"
+        },
+        {
+          "label": "D",
+          "text": "An underestimate"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"It could be either; there is no way to tell\". Comparing how much each number changed does decide it here."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Exactly equal to the true value\". Rounding changes the numbers, so the estimate is not exact here."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"An overestimate\". Rounding both numbers the same way pulls the quotient in opposite directions, so the larger fraction change decides: the bottom number changed more."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The estimate is an underestimate: the bottom number changed by the larger fraction of its size, and that change decides the direction. (bw: rounding each number and seeing the effect on a calculation, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 25) you estimate values read from graphs and round them sensibly.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "T",
+      "stem": "A savings rate rises from \\(8\\%\\) to \\(10\\%\\). Which statement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It rose by \\(10\\) percentage points, which is a \\(25\\%\\) increase"
+        },
+        {
+          "label": "B",
+          "text": "It rose by \\(2\\) percentage points, which is a \\(20\\%\\) increase"
+        },
+        {
+          "label": "C",
+          "text": "It rose by \\(25\\) percentage points, which is a \\(2\\%\\) increase"
+        },
+        {
+          "label": "D",
+          "text": "It rose by \\(2\\) percentage points, which is a \\(25\\%\\) increase"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"It rose by \\(10\\) percentage points, which is a \\(25\\%\\) increase\". It uses the new rate, \\(10\\%\\), as the rise. The rise is the difference between the two rates."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"It rose by \\(2\\) percentage points, which is a \\(20\\%\\) increase\". It divides by the new rate. A percentage increase compares the change with the old rate."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"It rose by \\(25\\) percentage points, which is a \\(2\\%\\) increase\". It has the two ideas swapped. The simple difference is in percentage points; the percentage increase compares with the old rate."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The rise is \\(10 − 8 = 2\\) percentage points. Compared with the old rate, \\(2 ÷ 8 × 100 = 25\\%\\). (bw: percentages and the difference of two percentages, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 23) you write probabilities as percentages and compare them.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Round \\(21.5977\\) to \\(2\\) decimal places.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21.60\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21.598\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21.50\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(21.59\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The digit after the second decimal place is \\(7\\), so round up. \\(9 + 1 = 10\\) carries into the tenths, and the answer is \\(21.60\\). (bw: writing a decimal to a given number of places, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you round averages and other statistics to a sensible accuracy.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21.598\\). It is correct to \\(3\\) decimal places. The question asks for \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21.50\\). It turns the \\(9\\) into \\(0\\) without carrying \\(1\\) into the tenths. Carrying gives \\(21.60\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(21.59\\). It cuts the number off after \\(2\\) decimal places. The next digit is at least \\(5\\), so it must round up."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Work out \\(7.7 × 10^{−4} + 5.1 × 10^{−4}\\). Give your answer in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.28 × 10^{−5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.28 × 10^{−4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.28 × 10^{−3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12.8 × 10^{−4}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1.28 × 10^{−5}\\). It moves the power the wrong way. Dividing the front by \\(10\\) means the power goes up by \\(1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1.28 × 10^{−4}\\). It changes the number in front but not the power. Dividing the front by \\(10\\) means the power must go up by \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(7.7 + 5.1 = 12.8\\), which is \\(10\\) or more, so write \\(12.8 × 10^{−4} = 1.28 × 10^{−3}\\). (bw: adding numbers with the same power, from Stage 9 (S9-Ch1). fw: in a later chapter (Chapter 17) you work with very large and very small volumes and capacities in standard form.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12.8 × 10^{−4}\\). It is not in standard form. The number in front is \\(10\\) or more, so divide it by \\(10\\) and add \\(1\\) to the power."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A space probe travels at \\(2 × 10^{4}\\) km per hour. How long does it take to travel \\(7 × 10^{8}\\) km? Give your answer in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.5 × 10^{4}\\) hours"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.5 × 10^{12}\\) hours"
+        },
+        {
+          "label": "C",
+          "text": "\\(14 × 10^{12}\\) hours"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.5 × 10^{−4}\\) hours"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. time = distance ÷ speed = \\((7 × 10^{8}) ÷ (2 × 10^{4})\\), and \\(7 ÷ 2 = 3.5\\) with powers \\(8 − 4 = 4\\). The time is \\(3.5 × 10^{4}\\) hours. (bw: dividing in standard form, from Chapter 1 (Ch1). fw: in a later chapter (Chapter 5) you divide quantities in standard form to find rates such as speed.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.5 × 10^{12}\\) hours. It adds the powers. A time is the distance divided by the speed, so subtract the powers."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14 × 10^{12}\\) hours. It multiplies the distance and the speed. The time is the distance divided by the speed."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3.5 × 10^{−4}\\) hours. It subtracts the powers the wrong way round. Take the power of the speed away from the power of the distance."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "The length of a cycle route is \\(27\\) km, correct to the nearest kilometre. Its lower bound is \\(26.5\\) km and its upper bound is \\(27.5\\) km. Lakshmi says: \"The upper bound is a possible exact value.\" Divya says: \"The lower bound is a possible exact value.\" Who is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither is correct"
+        },
+        {
+          "label": "B",
+          "text": "Both are correct"
+        },
+        {
+          "label": "C",
+          "text": "Only Divya"
+        },
+        {
+          "label": "D",
+          "text": "Only Lakshmi"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Neither is correct\". It rejects the lower bound. Exactly \\(26.5\\) rounds up to \\(27\\), so the lower bound is possible."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Both are correct\". It accepts the upper bound as well. Exactly \\(27.5\\) would round up to \\(28\\), not to \\(27\\), so it is not possible."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(26.5\\) rounds up to \\(27\\), so the lower bound is possible. \\(27.5\\) rounds up to \\(28\\), so the upper bound is not possible. Only Divya is correct. (bw: the meaning of less than and less than or equal to, from Stage 9 (S9-Ch4). fw: in a later chapter (Chapter 16) you find bounds of perimeters and areas of compound shapes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Only Lakshmi\". It has the learners the wrong way round. Lakshmi says the upper bound is possible, but exactly \\(27.5\\) would round up to \\(28\\), not to \\(27\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A square tile has sides of \\(8\\) cm, correct to the nearest centimetre. What is the lower bound of its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\) cm²"
+        },
+        {
+          "label": "B",
+          "text": "\\(56.25\\) cm²"
+        },
+        {
+          "label": "C",
+          "text": "\\(49\\) cm²"
+        },
+        {
+          "label": "D",
+          "text": "\\(63.5\\) cm²"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(60\\) cm². It uses the lower bound for only one side. Both sides are at their smallest for the lower bound."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The lower bound of the side is \\(8 − 0.5 = 7.5\\) cm. Area: \\(7.5 × 7.5 = 56.25\\) cm². (bw: upper and lower bounds, earlier in this chapter. fw: in a later chapter (Chapter 17) you find bounds of volumes worked out from rounded lengths.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(49\\) cm². It uses \\(7\\) cm as the lower bound of the side. A length correct to the nearest centimetre can be at most \\(0.5\\) cm less."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(63.5\\) cm². It takes \\(0.5\\) away from the area \\(64\\) cm². Take \\(0.5\\) cm from the side, then square."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A savings rate rises from \\(10\\%\\) to \\(20\\%\\). Which statement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It rose by \\(10\\) percentage points, which is a \\(100\\%\\) increase"
+        },
+        {
+          "label": "B",
+          "text": "It rose by \\(10\\) percentage points, which is a \\(50\\%\\) increase"
+        },
+        {
+          "label": "C",
+          "text": "It rose by \\(100\\) percentage points, which is a \\(10\\%\\) increase"
+        },
+        {
+          "label": "D",
+          "text": "It rose by \\(20\\) percentage points, which is a \\(100\\%\\) increase"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The rise is \\(20 − 10 = 10\\) percentage points. Compared with the old rate, \\(10 ÷ 10 × 100 = 100\\%\\). (bw: percentages and the difference of two percentages, from Stage 9 (S9-Ch3). fw: in a later chapter (Chapter 24) you work out percentages of a total from a table of data.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"It rose by \\(10\\) percentage points, which is a \\(50\\%\\) increase\". It divides by the new rate. A percentage increase compares the change with the old rate."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"It rose by \\(100\\) percentage points, which is a \\(10\\%\\) increase\". It has the two ideas swapped. The simple difference is in percentage points; the percentage increase compares with the old rate."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"It rose by \\(20\\) percentage points, which is a \\(100\\%\\) increase\". It uses the new rate, \\(20\\%\\), as the rise. The rise is the difference between the two rates."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "The rent of a flat is cut by \\(40\\%\\) and later increased by \\(40\\%\\). What is the overall change?",
+      "options": [
+        {
+          "label": "A",
+          "text": "An \\(84\\%\\) decrease"
+        },
+        {
+          "label": "B",
+          "text": "No overall change"
+        },
+        {
+          "label": "C",
+          "text": "A \\(16\\%\\) increase"
+        },
+        {
+          "label": "D",
+          "text": "A \\(16\\%\\) decrease"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"An \\(84\\%\\) decrease\". It reads the multiplier \\(0.84\\) as the size of the decrease. \\(84\\%\\) is what is left; the decrease is \\(100\\% − 84\\% = 16\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"No overall change\". It assumes the rise undoes the cut. The \\(40\\%\\) rise is taken from the smaller, cut amount, so it adds back less."
+        },
+        {
+          "label": "C",
+          "text": "Chose A \\(16\\%\\) increase. It has the right size but the wrong direction. The overall multiplier \\(0.6 × 1.4 = 0.84\\) is less than \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Multiply the multipliers: \\(0.6 × 1.4 = 0.84\\). That is \\(84\\%\\) of the start, so a \\(16\\%\\) decrease. (bw: successive percentage changes, earlier in this chapter. fw: in a later chapter (Chapter 5) you scale quantities up and down with multipliers in proportion problems.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A price is increased by \\(50\\%\\) and then decreased by \\(25\\%\\). It is now ₹\\(900\\). What was the original price?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(800\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(600\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(400\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(720\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The overall multiplier is \\(1.5 × 0.75 = 1.125\\), so the original price is ₹\\(900 ÷ 1.125 =\\) ₹\\(800\\). (bw: reversing a repeated change, earlier in this chapter. fw: in a later chapter (Chapter 5) you work backwards from a scaled amount to the original by dividing by the multiplier.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(600\\). It undoes only the first change. The second change must be undone as well."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(400\\). It divides by the first multiplier twice. The second change has its own multiplier."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(720\\). It adds the two percentages to make one change. The multipliers must be multiplied."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Vikram invests some money at \\(10\\%\\) compound interest per year. After \\(2\\) years it is worth ₹\\(4840\\). How much was invested at the start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(4400\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(3920.40\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(3872\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(4000\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(4400\\). It divides by \\(1.1\\) once. The amount was multiplied by \\(1.1\\) in each of the \\(2\\) years, so it must be divided \\(2\\) times."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(3920.40\\). It takes \\(10\\%\\) off in each of the \\(2\\) years. Each year the interest was \\(10\\%\\) of the smaller earlier amount, so taking \\(10\\%\\) of the larger amount takes off too much."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(3872\\). It takes \\(2\\) lots of \\(10\\%\\) of the final amount off. The interest was earned on the smaller earlier amounts."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each year the amount is multiplied by \\(1.1\\), so working back means dividing by \\(1.1\\) once for each of the \\(2\\) years. That takes ₹\\(4840\\) back to ₹\\(4000\\). (bw: repeated multiplication, from Chapter 1 (Ch1). fw: in a later chapter (Chapter 7) you meet sequences that grow by the same amount or by the same multiplier each step.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The number of fish in a lake falls by \\(10\\%\\) each year for \\(2\\) years. What is the overall percentage decrease over the \\(2\\) years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(81\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(190\\%\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(81\\%\\). It is the final amount as a percentage of the start, \\(81\\%\\). The change is the difference from \\(100\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\%\\). It adds the \\(10\\%\\) \\(2\\) times. Each change is on the new amount, so the overall change is less than \\(20\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The overall multiplier is \\(0.9^{2} = 0.81\\), so the overall decrease is \\(19\\%\\). (bw: compound growth as one multiplier, earlier in this chapter. fw: in a later chapter (Chapter 9) you draw graphs of quantities that grow by the same multiplier each step.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(190\\%\\). It has the decimal point one place out. Multiply the decimal by \\(100\\), not by \\(1000\\)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Linear equations in one unknown"
+    },
+    {
+      "id": "C2",
+      "name": "Fractional equations"
+    },
+    {
+      "id": "C3",
+      "name": "Two unknowns and simultaneous linear equations"
+    },
+    {
+      "id": "C4",
+      "name": "Quadratic equations by factorising"
+    },
+    {
+      "id": "C5",
+      "name": "Completing the square, the formula and non-linear simultaneous equations"
+    },
+    {
+      "id": "C6",
+      "name": "Inequalities"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The diagnostic that follows is not timed, but most questions now take two steps: for example, remove a bracket and then collect, or rewrite an equation and then factorise. Write each step on paper before you choose. Some questions ask you to check a value by substituting it back into the equation. Most wrong options come from a common slip, so reading the feedback after each question is part of the work.</p><p>You will meet all six topics, mixed together.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "The total bill for Lakshmi is ₹\\(106\\): \\(5\\) notebooks costing ₹\\(x\\) each and one pen costing ₹\\(6\\). Which equation, when solved, gives \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5x + 6 = 106\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6x + 5 = 106\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5x = 112\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5x − 6 = 106\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(5\\) notebooks cost \\(5x\\) rupees and the pen costs \\(6\\), so \\(5x + 6 = 106\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: in a later chapter a fixed charge plus a rate per unit is written as a linear function and drawn as a line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6x + 5 = 106\\). It swaps the \\(5\\) and the \\(6\\), so the pen costs \\(5\\) and each notebook costs \\(6\\) in the equation."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5x = 112\\). It puts the pen on the bill instead of taking it away from the bill."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5x − 6 = 106\\). It takes the pen away instead of adding it, so the equation does not match the bill."
+        }
+      ],
+      "retry_hint": "Write down what each part of the situation costs or adds, in terms of the unknown, then match the total to the equation."
+    },
+    {
+      "id": "W2",
+      "stem": "Which equation has the solutions \\(x = −8\\) and \\(x = −1\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 8x + 9 = 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 9x + 8 = 0\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 9x − 8 = 0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 9x − 8 = 0\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 8x + 9 = 0\\). It swaps the sum and the product of the solutions: the \\(x\\)-term has \\(8\\) and the last number has \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((x + 8)(x + 1) = 0\\). Expanding: \\(x^{2} + 9x + 8 = 0\\). (bw: adding, subtracting and multiplying negative numbers, from Stage 9 (S9-Ch1). fw: in a later chapter an equation such as \\(x^{2} = x + 6\\) is solved by finding where a curve and a line meet.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} − 9x − 8 = 0\\). It has the wrong sign on both the \\(x\\)-term and the last number: roots \\(−8\\) and \\(−1\\) have sum \\(−9\\) and product \\(8\\), so the equation needs +\\(9x\\) and +\\(8\\), not \\(−9x\\) and \\(−8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} + 9x − 8 = 0\\). It gets the last number wrong: \\(−8 × −1 = 8\\), not \\(−8\\)."
+        }
+      ],
+      "retry_hint": "Write each solution as a bracket that equals zero, then multiply the two brackets out."
+    },
+    {
+      "id": "W3",
+      "stem": "Solve \\(\\frac{(x − 7)}{6} = −6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −43\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −29\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 6\\). It puts \\(−6\\) over \\(6\\) instead of times \\(6\\): \\(x − 7 = −1\\), so \\(x = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −43\\). It moves \\(−7\\) across without changing its sign: \\(x = −36 − 7 = −43\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(\\frac{(x − 7)}{6} = −6\\). Multiply both sides by \\(6\\): \\(x − 7 = −36\\). Then \\(x = −29\\). (bw: multiplying a fraction by a whole number, from Stage 9 (S9-Ch8). fw: in a later chapter a function such as \\(f(x) = 3x − 5\\) is set equal to a number and solved for \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −36\\). It times \\(−6\\) by \\(6\\) but forgets the \\(−7\\): \\(x = −36\\)."
+        }
+      ],
+      "retry_hint": "Multiply both sides by the denominator to clear the fraction, then solve the equation that is left."
+    },
+    {
+      "id": "W4",
+      "stem": "Simplify \\(x = \\frac{(−8 \\pm \\sqrt{12})}{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −4 \\pm \\sqrt{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −4 \\pm 2\\sqrt{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 4 \\pm \\sqrt{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −8 \\pm 2\\sqrt{3}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\sqrt{12} = 2\\sqrt{3}\\), so \\(x = \\frac{(−8 \\pm 2\\sqrt{3})}{2} = −4 \\pm \\sqrt{3}\\). (bw: simplifying a square root such as \\(\\sqrt{20}\\), from Chapter 1 (Ch1). fw: in a later chapter completing the square gives the turning point of a quadratic graph.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −4 \\pm 2\\sqrt{3}\\). It divides only the first term by \\(2\\): \\(x = −4 \\pm 2\\sqrt{3}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 4 \\pm \\sqrt{3}\\). It drops the sign of \\(−8\\) when dividing: \\(x = 4 \\pm \\sqrt{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −8 \\pm 2\\sqrt{3}\\). It simplifies \\(\\sqrt{12}\\) but forgets to divide by \\(2\\)."
+        }
+      ],
+      "retry_hint": "Simplify the square root by taking out its largest square factor, then divide every term on top by the same number if you can."
+    },
+    {
+      "id": "W5",
+      "stem": "\\(5x + ky = 32\\) is true for the pair \\(x = 5\\), \\(y = 1\\). What is the value of \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27\\). It puts in \\(x\\) without multiplying by \\(5\\): \\(ky = 27\\), so \\(k = 27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Put in \\(x = 5\\), \\(y = 1\\): \\(5 × 5 + k × 1 = 32\\), so \\(25 + k = 32\\), \\(k = 7\\). (bw: the meaning of \\(x\\) and \\(y\\) in a pair of values, from earlier years. fw: in a later chapter the equation of a line through two points is found by solving two equations for the gradient and the intercept.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(57\\). It moves \\(25\\) across without changing its sign: \\(ky = 57\\), so \\(k = 57\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(32\\). It forgets the \\(5x\\) term: \\(k = 32\\)."
+        }
+      ],
+      "retry_hint": "Put both given values into the equation. This leaves an equation with only the missing constant."
+    },
+    {
+      "id": "W6",
+      "stem": "Which inequality is shown by a closed circle at \\(12\\) with the arrow pointing right on a number line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x ≥ 12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x ≤ 12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x &gt; 12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x &lt; 12\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A closed circle means \\(≤\\) or \\(≥\\); the arrow pointing right means \\(x\\) is greater. So \\(x ≥ 12\\). (bw: showing a number on a number line, from earlier years. fw: in a later chapter an inequality is used to describe the values of \\(x\\) for which a graph is above or below a given line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x ≤ 12\\). It reads the arrow direction the wrong way."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x &gt; 12\\). It reads the circle wrongly: an open circle means the end value is not included, a closed circle means it is."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x &lt; 12\\). It gets both the circle and the arrow direction wrong."
+        }
+      ],
+      "retry_hint": "An open circle means the value is not included, and a closed circle means it is. The arrow points towards the values that fit."
+    },
+    {
+      "id": "W7",
+      "stem": "Find all the solutions of \\(n^{2} − 7n − 8 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = −2\\) or \\(n = 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = −1\\) or \\(n = 8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = −8\\) or \\(n = −1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = −1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = −2\\) or \\(n = 4\\). It picks the pair \\(−4\\) and \\(2\\), which multiply to \\(−8\\) but add to \\(−2\\), not \\(−7\\): \\(n = 4\\) or \\(n = −2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(n^{2} − 7n − 8 = 0\\). Factorise: \\((n + 1)(n − 8) = 0\\), because \\(1\\) and \\(−8\\) multiply to \\(−8\\) and add to \\(−7\\). So \\(n = −1\\) or \\(n = 8\\). (bw: adding, subtracting and multiplying negative numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same skill again for solving a quadratic that factorises with \\(1\\) in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n = −8\\) or \\(n = −1\\). It changes the sign of the number in only one bracket: \\(n = −1\\) or \\(n = −8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = −1\\). It finds only the solution from the first bracket and forgets the second: \\(n = −1\\)."
+        }
+      ],
+      "retry_hint": "Move every term to one side so that the other side is zero. Find two numbers that multiply to the last number and add to the middle number. Put each factor equal to zero."
+    },
+    {
+      "id": "W8",
+      "stem": "Write \\(x^{2} − 10x + 15\\) in the form \\((x + p)^{2} + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 5)^{2} + 40\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 5)^{2} + 15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 5)^{2} + 20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 5)^{2} − 10\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 5)^{2} + 40\\). It adds \\(25\\) to \\(15\\) instead of taking it away: \\(q = 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 5)^{2} + 15\\). It leaves \\(q\\) as \\(15\\) and forgets to take away \\(25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 5)^{2} + 20\\). It takes \\(−5\\) from \\(15\\) instead of \\(25\\): \\(q = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Half of \\(−10\\) is \\(−5\\), so \\((x − 5)^{2} = x^{2} − 10x + 25\\). To get \\(x^{2} − 10x + 15\\), take away \\(25\\) and add \\(15\\): \\(q = −10\\). (bw: completing the square, from Chapter 3 (Ch3). fw: in a later chapter the \\(x\\)-values where a curve crosses the \\(x\\)-axis are found by solving a quadratic equation.)"
+        }
+      ],
+      "retry_hint": "Halve the number in front of the unknown. Write it inside a bracket squared, then correct for the extra square by taking it away."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Solve \\(x^{2} − 14x + 49 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x\\) = ±\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 0\\) or \\(x = 14\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x^{2} − 14x + 49 = 0\\). Factorise: \\((x − 7)^{2} = 0\\), so there is one solution, \\(x = 7\\). (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: later in this chapter the same skill returns in solving a quadratic that factorises with \\(1\\) in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x\\) = ±\\(7\\). It takes the square root of \\(49\\) and keeps ±, but \\((x − 7)^{2} = 0\\) has only the one solution \\(x = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −7\\). It reads the bracket \\((x − 7)\\) without changing the sign: \\(x = −7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 0\\) or \\(x = 14\\). It leaves out the \\(49\\) and solves \\(x^{2} − 14x = 0\\) instead."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Suresh is \\(x\\) years old. Sana is \\(2\\) times as old as Suresh, plus \\(6\\) years. Together they are \\(42\\) years old. How old is Suresh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) years"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\) years"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) years"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) years"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) years. It moves the \\(6\\) across without changing its sign: \\(3x = 48\\), so \\(x = 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\) years. It forgets the extra \\(6\\) years: \\(3x = 42\\), so \\(x = 14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Suresh is \\(x\\) and Sana is \\(2x + 6\\). So \\(x + 2x + 6 = 42\\), \\(3x + 6 = 42\\), \\(3x = 36\\), \\(x = 12\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in writing an age or cost situation as an equation and solving it.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) years. It forgets to count Suresh: \\(2x = 36\\), so \\(x = 18\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "How many integers \\(x\\) satisfy \\(−10 &lt; 2x − 2 ≤ −4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\). It moves the \\(2\\) across on the right-hand side only \\((−10 &lt; 2x ≤ −2)\\) and forgets to divide by \\(2\\): the integers \\(−9\\) to \\(−2\\) give \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Add \\(2\\) and divide by \\(2\\): \\(−4 &lt; x ≤ −1\\). The integers are \\(−3\\), \\(−2\\), \\(−1\\): \\(3\\) of them. (bw: solving a simple inequality, from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in finding whole numbers that satisfy an inequality.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). It treats both ends as strict, \\(−4 &lt; x &lt; −1\\), which leaves only the integers \\(−3\\) and \\(−2\\): \\(2\\) of them."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\). It gets \\(−4 &lt; x ≤ −1\\) but counts \\(−4\\) as well, although the strict \\(&lt;\\) leaves it out."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Write \\(3x^{2} − 18x + 2\\) in the form \\(a(x + p)^{2} + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3(x − 3)^{2} − 25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3(x − 9)^{2} − 79\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3(x − 3)^{2} − 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3(x − 3)^{2} + 2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Take \\(3\\) out of the \\(x\\)-terms: \\(3(x^{2} − 6x) + 2 = 3\\)[\\((x − 3)^{2} − 9\\)] + \\(2 = 3(x − 3)^{2} − 25\\). (bw: taking out a common factor, from Chapter 2 (Ch2). fw: in a later chapter completing the square gives the turning point of a quadratic graph.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3(x − 9)^{2} − 79\\). It halves \\(−18\\) without first taking out the \\(3\\), so \\(p = −9\\), and then takes \\(9^{2} = 81\\) from \\(2\\): \\(q = −79\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3(x − 3)^{2} − 7\\). It takes away \\(9\\) instead of \\(3 × 9\\): \\(q = −7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3(x − 3)^{2} + 2\\). It leaves \\(q\\) as \\(2\\) and forgets to take away \\(27\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Solve \\(\\frac{2}{x} − \\frac{8}{x} = 2\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −12\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\frac{2}{x} − \\frac{8}{x} = 2\\). The fractions share the denominator \\(x\\), so \\(\\frac{(2 − 8)}{x} = 2\\), which is \\(\\frac{−6}{x} = 2\\). Multiply by \\(x\\) and divide by \\(2\\): \\(x = −3\\). (bw: equivalent fractions, from Stage 9 (S9-Ch8). fw: later in this chapter you use the same skill again for solving an equation with \\(x\\) in the denominator.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 3\\). It works out \\(2 − 8\\) as \\(6\\) instead of \\(−6\\), so \\(\\frac{6}{x} = 2\\). The top is \\(2 − 8 = −6\\), so \\(\\frac{−6}{x} = 2\\) and \\(x = −3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −8\\). It times the numerators \\(2\\) and \\(−8\\) instead of adding: \\(x = −8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −12\\). It times by \\(2\\) instead of dividing: \\(x = −12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "The perimeter of a rectangle is \\(52\\) cm and its length is \\(8\\) cm more than its width. What is the width?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) cm. It treats the rectangle as a square: \\(52 ÷ 4 = 13\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\) cm. It uses the whole perimeter without halving first: \\((52 − 8) ÷ 4 = 11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Let the width be w: the length is \\(w + 8\\). The perimeter is \\(2(w + w + 8) = 4w + 16 = 52\\), so \\(4w = 36\\) and \\(w = 9\\). (bw: the perimeter of a rectangle, from earlier years. fw: later in this chapter you use the same skill again for writing a situation with two related quantities as an equation and solving it.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) cm. It finds half the perimeter and takes the \\(8\\) away without sharing: \\(18\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Solve the equation \\(\\frac{x}{5} − \\frac{x}{2} = −12\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −40\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −120\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 40\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −40\\). It takes the multipliers the wrong way round: \\(3x = −120\\), so \\(x = −40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −120\\). It finds a common denominator of \\(10\\) but forgets the numerator: \\(x = −120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −36\\). It puts the \\(x\\) terms over \\(3\\): \\(x = −36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\frac{x}{5} − \\frac{x}{2} = −12\\). Multiply every term by \\(10\\): \\(2x − 5x = −120\\). So \\(−3x = −120\\) and \\(x = 40\\). (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: later in this chapter you use the same skill again for clearing two fractions that share an unknown.)"
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Which of these values of \\(x\\) satisfies \\(x^{2} − 4x − 12 = 0\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). It takes the sum of the two roots, \\(4\\), as a solution; putting \\(4\\) in gives \\(16 − 16 − 12 = −12\\), not \\(0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\). It moves the \\(12\\) across, \\(x^{2} − 4x = 12\\), and then reads \\(x = 12\\) off the right-hand side."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−4\\). It takes the middle number \\(−4\\) as a solution; it gives \\(20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Put \\(x = 6\\): \\(36 − 24 − 12 = 0\\). Factorising gives \\(x = 6\\) or \\(x = −2\\). (bw: adding, subtracting and multiplying negative numbers, from Stage 9 (S9-Ch1). fw: in a later chapter a pair of values is tested in the equation of a line to see whether the point lies on the line.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Find the values of \\(x\\) for which −\\(\\frac{x}{2} &gt; 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x &gt; −6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x\\) \\(&lt;\\) −\\(\\frac{3}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x &lt; −6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x &lt; 6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x &gt; −6\\). It multiplies both sides by \\(−2\\) but leaves the sign as \\(&gt;\\); multiplying by a negative number reverses it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x\\) \\(&lt;\\) −\\(\\frac{3}{2}\\). It divides \\(3\\) by \\(−2\\) instead of multiplying by \\(−2\\), though it reverses the sign correctly."
+        },
+        {
+          "label": "C",
+          "text": "Correct. −\\(\\frac{x}{2} &gt; 3\\). Multiply both sides by \\(−2\\) and reverse the sign: \\(x &lt; −6\\). (bw: the meaning of the symbols \\(&lt;\\), \\(&gt;\\), \\(≤\\) and \\(≥\\), from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in solving an inequality with a negative coefficient of \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x &lt; 6\\). It multiplies by \\(2\\) and not by \\(−2\\), so the boundary has the wrong sign."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Find the values of \\(x\\) and \\(y\\) that satisfy both \\(x + y = 9\\) and \\(3x − y = 19\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 7\\), \\(y = 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 7\\), \\(y = 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 2\\), \\(y = 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 14\\), \\(y = −5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 7\\), \\(y = 16\\). It finds \\(x = 7\\) and then uses \\(y = x + 9\\) instead of \\(y = 9 − x\\): \\(y = 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. From \\(x + y = 9\\), \\(y = 9 − x\\). Put into \\(3x − y = 19\\): \\(3x − (9 − x) = 19\\), so \\(4x − 9 = 19\\), \\(x = 7\\). Then \\(y = 2\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2). fw: later in this chapter the same skill returns in solving simultaneous equations when one needs rewriting or multiplying first.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 2\\), \\(y = 7\\). It finds both values but swaps them: \\(x\\) and \\(y\\) are the wrong way round."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 14\\), \\(y = −5\\). It expands \\(−(9 − x)\\) as \\(−9 − x\\), with the wrong sign on the second term: \\(2x = 28\\), so \\(x = 14\\), \\(y = −5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Find the values of \\(x\\) and \\(y\\) that satisfy both \\(x + y = −5\\) and \\(xy = −6\\). Give every pair of values.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −1\\), \\(y = 6\\) or \\(x = 6\\), \\(y = −1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −6\\), \\(y = −6\\) or \\(x = 1\\), \\(y = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −6\\), \\(y = 1\\) or \\(x = 1\\), \\(y = −6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −6\\), \\(y = 1\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −1\\), \\(y = 6\\) or \\(x = 6\\), \\(y = −1\\). It writes \\(y = 5 − x\\) instead of \\(−5 − x\\), which gives \\(x^{2} − 5x − 6 = 0\\) and the values \\(6\\) and \\(−1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −6\\), \\(y = −6\\) or \\(x = 1\\), \\(y = 1\\). It uses each value for both \\(x\\) and \\(y\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(y = −5 − x\\), so \\(x(−5 − x) = −6\\), which is \\(x^{2} + 5x − 6 = 0\\). So \\(x = −6\\) or \\(x = 1\\), and \\(y = 1\\) or \\(y = −6\\). (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: in a later chapter the points where a line meets a curve are found by solving a linear and a quadratic equation together.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −6\\), \\(y = 1\\). It finds one pair and forgets that \\(x\\) and \\(y\\) can be swapped."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Work out \\(x\\) when \\(5x + 6 = 3x − 4\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −2\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 5\\). It takes \\(−4\\) from \\(6\\) the wrong way round: \\(2x = 10\\), so \\(x = 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 1\\). It moves \\(6\\) across without changing its sign: \\(2x = 2\\), so \\(x = 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(5x + 6 = 3x − 4\\). Take away \\(3x\\) from both sides: \\(2x + 6 = −4\\). Take away \\(6\\) on both sides: \\(2x = −10\\). Divide by \\(2\\): \\(x = −5\\). (bw: solving a two-step equation, from Stage 9 (S9-Ch4). fw: in a later chapter the point where two straight lines cross is found by solving their equations together.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −2\\). It collects the numbers but leaves \\(3x\\) on the right: \\(5x = −10\\), so \\(x = −2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Find the values of \\(x\\) and \\(y\\) that satisfy both \\(3x − 2y = −5\\) and \\(3x + 3y = −15\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −3\\), \\(y = −2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 5\\), \\(y = 10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 1\\), \\(y = 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −2\\), \\(y = −3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The \\(x\\) terms are both \\(3x\\), so subtract: \\(−5y = 10\\), \\(y = −2\\). Put \\(y = −2\\) in \\(3x − 2y = −5\\) to get \\(x = −3\\). (bw: adding two equations term by term, from Stage 9 (S9-Ch2). fw: in a later chapter the break-even point of two cost lines is found by setting their equations equal.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 5\\), \\(y = 10\\). It adds the \\(y\\) terms but subtracts the right-hand sides: \\(y = 10\\). Then \\(x = 5\\) from the first equation."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 1\\), \\(y = 4\\). It takes the \\(y\\) terms away correctly but puts the right-hand sides together: \\(−5y = −5 − 15 = −20\\), so \\(y = 4\\). Then \\(x = 1\\) from the first equation."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −2\\), \\(y = −3\\). It finds the right values but writes them the wrong way round: \\(x\\) and \\(y\\) are swapped."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Solve \\(5x^{2} + 16x + 3 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −3\\) or \\(x = −1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −3\\) or \\(x\\) = −\\(\\frac{1}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −3\\) or \\(x = \\frac{1}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −3\\) or \\(x = −1\\). It forgets to divide by \\(5\\) in the bracket \\((5x + 1)\\): \\(x = −1\\) instead of \\(x\\) = −\\(\\frac{1}{5}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5x^{2} + 16x + 3 = 0\\). Factorise: \\((x + 3)(5x + 1) = 0\\). So \\(x = −3\\) or \\(5x + 1 = 0\\), which gives \\(x\\) = −\\(\\frac{1}{5}\\). (bw: adding, subtracting and multiplying negative numbers, from Stage 9 (S9-Ch1). fw: in a later chapter the factorised form of a quadratic shows where its graph crosses the \\(x\\)-axis.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −3\\) or \\(x = \\frac{1}{5}\\). It does not change the sign when solving \\(5x + 1 = 0\\): \\(x = \\frac{1}{5}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −3\\). It finds only the solution from the first bracket: \\(x = −3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Find the values of \\(x\\) for which \\(5x + 4 &gt; 6x + 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x &gt; −3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x &lt; 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x ≤ −3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x &lt; −3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x &gt; −3\\). It divides by \\(−1\\) but leaves the sign as \\(&gt;\\); dividing by a negative number reverses it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x &lt; 3\\). It takes \\(4\\) and \\(7\\) the wrong way round: −\\(x &gt; −3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x ≤ −3\\). It gets the right boundary \\(−3\\) but treats \\(&gt;\\) as \\(≥\\), so the boundary value is included."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5x + 4 &gt; 6x + 7\\). Collect the \\(x\\) terms on the left: −\\(x &gt; 3\\). Divide by \\(−1\\) and reverse the sign: \\(x &lt; −3\\). (bw: multiplying and dividing by a negative number, from Stage 9 (S9-Ch1). fw: in a later chapter a solid or a dashed boundary line shows whether the points on the line are included in a region.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Half of a number added to a third of the same number gives \\(10\\). Find the number.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The equation is \\(\\frac{x}{2} + \\frac{x}{3} = 10\\). Multiply by \\(6\\): \\(3x + 2x = 60\\), so \\(5x = 60\\) and \\(x = 12\\). (bw: finding the lowest common multiple of two numbers, from Stage 9 (S9-Ch1). fw: in a later chapter a fixed charge plus a rate per unit is written as a linear function and drawn as a line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\). It uses only \\(\\frac{x}{3} = 10\\) and leaves out the half: \\(x = 30\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\). It times \\(10\\) by \\(5\\), the sum of the denominators: \\(x = 50\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\). It times \\(10\\) by \\(6\\) but forgets to add the two fractions: \\(x = 60\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Complete the square on \\(x^{2} + 4x − 8 = 0\\) and hence find both solutions, each with its surd simplified.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −2 \\pm \\sqrt{10}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 2 \\pm 2\\sqrt{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −2 \\pm 2\\sqrt{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −2 \\pm 2\\sqrt{2}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −2 \\pm \\sqrt{10}\\). It uses \\(2\\) instead of \\(4\\) on the right: \\((x + 2)^{2} = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 2 \\pm 2\\sqrt{3}\\). It does not change the sign of \\(2\\): \\(x = 2 \\pm \\sqrt{12}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((x + 2)^{2} = 4 + 8 = 12\\), so \\(x + 2\\) = ±\\(\\sqrt{12}\\) and \\(x = −2 \\pm 2\\sqrt{3}\\). (bw: simplifying a square root such as \\(\\sqrt{20}\\), from Chapter 1 (Ch1). fw: later in this chapter you use the same skill again for solving a quadratic by completing the square.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −2 \\pm 2\\sqrt{2}\\). It forgets the \\(4\\) that completing the square adds: \\((x + 2)^{2} = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "When five consecutive whole numbers are added, the total is \\(95\\). What is the smallest of the numbers?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\). It finds the middle value \\(19\\) by sharing \\(95\\) equally and reports it as the smallest."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Call the numbers \\(x\\), \\(x + 1\\), \\(x + 2\\), \\(x + 3\\), \\(x + 4\\). Their sum is \\(x + (x + 1) + (x + 2) + (x + 3) + (x + 4) = 5x + 10 = 95\\). So \\(5x = 85\\), \\(x = 17\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in writing a geometric or number situation as an equation and solving it.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\). It takes \\(5\\) from the mean instead of using \\(10\\) over \\(5\\): \\(x = 14\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(21\\). It moves \\(10\\) across without changing its sign: \\(5x = 105\\), so \\(x = 21\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Two numbers have a sum of \\(28\\) and a difference of \\(22\\). What is the larger number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(22\\). It gives the difference, \\(22\\), instead of the larger number."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\). It divides the sum by \\(2\\), \\(28 ÷ 2 = 14\\), as if the two numbers were equal."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\). It gives the sum, \\(28\\), instead of the larger number."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Adding the equations \\(x + y = 28\\) and \\(x − y = 22\\) gives \\(2x = 50\\), so \\(x = 25\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: in a later chapter the equation of a line through two points is found by solving two equations for the gradient and the intercept.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Solve the equation \\(2(n + 4) + 10 = 16\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = −1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2(n + 4) + 10 = 16\\). Expand the bracket: \\(2n + 8 + 10 = 16\\). Collect the numbers: \\(2n = −2\\). Divide by \\(2\\): \\(n = −1\\). (bw: adding, subtracting and multiplying negative numbers, from Stage 9 (S9-Ch1). fw: in a later chapter the point where a straight line crosses an axis is found by putting \\(y = 0\\) or \\(x = 0\\) in its equation.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 1\\). It expands to \\(2n + 4 + 10\\), multiplying only the \\(n\\) by \\(2\\): \\(n = 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n = 4\\). It forgets the \\(10\\) on the left: \\(2n = 8\\), so \\(n = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 9\\). It moves \\(10\\) across without changing its sign: \\(2n + 8 = 26\\), so \\(n = 9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Solve \\(6 &lt; 4x + 6 ≤ 18\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0 &lt; x ≤ 12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0 ≤ x &lt; 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0 &lt; x ≤ 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3 &lt; x ≤ 6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0 &lt; x ≤ 12\\). It takes \\(6\\) from both ends but forgets to divide by \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0 ≤ x &lt; 3\\). It finds the right ends but changes the signs: \\(&lt;\\) and \\(≤\\) become \\(≤\\) and \\(&lt;\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(6 &lt; 4x + 6 ≤ 18\\). Take away \\(6\\) from all three parts: \\(0 &lt; 4x ≤ 12\\). Divide all three by \\(4\\): \\(0 &lt; x ≤ 3\\). (bw: solving a two-step equation, from Stage 9 (S9-Ch4). fw: in a later chapter the whole-number points inside a shaded region are found using inequalities.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3 &lt; x ≤ 6\\). It adds \\(6\\) to both ends instead of taking it away."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Use the quadratic formula on \\(2x^{2} + 7x − 7 = 0\\). Each answer must be exact, so write any surd in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{(−7 \\pm \\sqrt{105})}{4}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{(−7 \\pm \\sqrt{77})}{4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{(−7 \\pm \\sqrt{105})}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\frac{(7 \\pm \\sqrt{105})}{4}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(a = 2\\), \\(b = 7\\), \\(c = −7\\): \\(x = \\frac{(−7 \\pm \\sqrt{49 + 56})}{4} = \\frac{(−7 \\pm \\sqrt{105})}{4} = \\frac{(−7 \\pm \\sqrt{105})}{4}\\). (bw: squares and square roots, from earlier years. fw: later in this chapter you use the same skill again for solving a quadratic with the formula.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\frac{(−7 \\pm \\sqrt{77})}{4}\\). It uses \\(2ac\\) instead of \\(4ac\\): the number under the root is \\(77\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\frac{(−7 \\pm \\sqrt{105})}{2}\\). It divides by \\(2\\) instead of \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\frac{(7 \\pm \\sqrt{105})}{4}\\). It uses \\(b = 7\\) instead of −b at the start: \\(x = \\frac{(7 \\pm \\sqrt{105})}{4}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Both sides of \\(\\frac{x}{5} + \\frac{(x − 5)}{6} = 9\\) are multiplied by one number to clear the fractions. What is the smallest whole number that works?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(11\\). It puts the denominators together, \\(5 + 6 = 11\\), which is not a common multiple."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\). It uses the smaller denominator, \\(5\\), which does not clear the other fraction."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). It uses the larger denominator, \\(6\\), which does not clear the other fraction."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The smallest number that both \\(5\\) and \\(6\\) divide into is \\(30\\), so multiply every term by \\(30\\). (bw: finding the lowest common multiple of two numbers, from Stage 9 (S9-Ch1). fw: in a later chapter the equation of a straight line is rearranged into \\(y\\) = mx + c to read its gradient.)"
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Solve the equation \\(25x^{2} − 9 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x\\) = −\\(\\frac{9}{25}\\) or \\(x = \\frac{9}{25}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{3}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x\\) = −\\(\\frac{3}{5}\\) or \\(x = \\frac{3}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x\\) = −\\(\\frac{3}{25}\\) or \\(x = \\frac{3}{25}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x\\) = −\\(\\frac{9}{25}\\) or \\(x = \\frac{9}{25}\\). It divides \\(9\\) by \\(25\\) but forgets the square root: \\(x\\) = ±\\(\\frac{9}{25}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\frac{3}{5}\\). It takes only the positive root: \\(x = \\frac{3}{5}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(25x^{2} − 9 = 0\\). \\(25x^{2} = 9\\), so \\(x^{2} = \\frac{9}{25}\\) and \\(x\\) = ±\\(\\frac{3}{5}\\). (bw: the difference of two squares, from Chapter 2 (Ch2). fw: later in this chapter the same skill returns in solving a difference of two squares with a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x\\) = −\\(\\frac{3}{25}\\) or \\(x = \\frac{3}{25}\\). It divides the root \\(3\\) by \\(25\\) instead of by \\(5\\): \\(x\\) = ±\\(\\frac{3}{25}\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Find the value of \\(x\\): \\(\\frac{x}{5} − \\frac{x}{2} = −9\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −30\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −90\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −27\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 30\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −30\\). It takes the multipliers the wrong way round: \\(3x = −90\\), so \\(x = −30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −90\\). It finds a common denominator of \\(10\\) but forgets the numerator: \\(x = −90\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −27\\). It puts the \\(x\\) terms over \\(3\\): \\(x = −27\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\frac{x}{5} − \\frac{x}{2} = −9\\). Multiply every term by \\(10\\): \\(2x − 5x = −90\\). So \\(−3x = −90\\) and \\(x = 30\\). (bw: earlier in this chapter the same skill was used for clearing two fractions that share an unknown. fw: in a later chapter a function such as \\(f(x) = 3x − 5\\) is set equal to a number and solved for \\(x\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Solve \\(x + y = −2\\) and \\(4x − 3y = 20\\) together to find \\(x\\) and \\(y\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 2\\), \\(y = 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −4\\), \\(y = 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 26\\), \\(y = 28\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 2\\), \\(y = −4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 2\\), \\(y = 0\\). It finds \\(x = 2\\) and then uses \\(y = x − 2\\) instead of \\(y = −2 − x\\): \\(y = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −4\\), \\(y = 2\\). It finds both values but swaps them: \\(x\\) and \\(y\\) are the wrong way round."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 26\\), \\(y = 28\\). It rearranges the first equation as \\(y = x + 2\\), with the wrong sign, and gets \\(x = 26\\), \\(y = 28\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. From \\(x + y = −2\\), \\(y = −2 − x\\). Put into \\(4x − 3y = 20\\): \\(4x − 3(−2 − x) = 20\\), so \\(7x + 6 = 20\\), \\(x = 2\\). Then \\(y = −4\\). (bw: earlier in this chapter the same skill was used for solving simultaneous equations when one needs rewriting or multiplying first. fw: in a later chapter the break-even point of two cost lines is found by setting their equations equal.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Add five consecutive whole numbers and the result is \\(140\\). Which is the smallest of them?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(23\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\). It finds the middle value \\(28\\) by sharing \\(140\\) equally and reports it as the smallest."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Call the numbers \\(x\\), \\(x + 1\\), \\(x + 2\\), \\(x + 3\\), \\(x + 4\\). Their sum is \\(x + (x + 1) + (x + 2) + (x + 3) + (x + 4) = 5x + 10 = 140\\). So \\(5x = 130\\), \\(x = 26\\). (bw: earlier in this chapter the same skill was used for writing a geometric or number situation as an equation and solving it. fw: in a later chapter the term number of a linear sequence is found by setting the nth term equal to a value and solving.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). It moves \\(10\\) across without changing its sign: \\(5x = 150\\), so \\(x = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(23\\). It takes \\(5\\) from the mean instead of using \\(10\\) over \\(5\\): \\(x = 23\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "How many integers \\(x\\) satisfy \\(−2 ≤ 3x − 8 ≤ 10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\). It subtracts \\(−2\\) from \\(10\\) without solving for \\(x\\): \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Add \\(8\\) to each part and divide by \\(3\\): \\(2 ≤ x ≤ 6\\). The integers are \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(6\\): \\(5\\) of them. (bw: earlier in this chapter the same skill was used for finding whole numbers that satisfy an inequality. fw: in a later chapter a region on a graph is described by an inequality and shaded on one side of a boundary line.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\). It counts the whole numbers from \\(6\\) to \\(18\\), which are the values of \\(3x\\), instead of the values of \\(x\\). Divide by \\(3\\) first: \\(2 ≤ x ≤ 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\). It leaves out both end values: \\(3\\) to \\(5\\) gives \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Solve \\(x^{2} + 6x − 6 = 0\\) using the quadratic formula. Give the exact answers, with the square root in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −3 \\pm \\sqrt{15}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 3 \\pm \\sqrt{15}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −3 \\pm \\sqrt{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −6 \\pm 2\\sqrt{15}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(a = 1\\), \\(b = 6\\), \\(c = −6\\): \\(x = \\frac{(−6 \\pm \\sqrt{36 + 24})}{2} = \\frac{(−6 \\pm \\sqrt{60})}{2} = −3 \\pm \\sqrt{15}\\). (bw: earlier in this chapter the same skill was used for solving a quadratic with the formula. fw: in a later chapter the quadratic formula finds where a curve crosses the \\(x\\)-axis when the answers are not whole numbers.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 3 \\pm \\sqrt{15}\\). It uses \\(b = 6\\) instead of −b at the start: \\(x = \\frac{(6 \\pm \\sqrt{60})}{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −3 \\pm \\sqrt{3}\\). It puts + \\(4ac\\) instead of − \\(4ac\\): the number under the root is \\(12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −6 \\pm 2\\sqrt{15}\\). It divides by \\(1\\) instead of \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Solve \\(\\frac{2}{x} + \\frac{8}{x} = 2\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 8\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −3\\). It takes \\(8\\) from \\(2\\) instead of adding: \\(x = −3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 9\\). It puts only the first numerator over \\(2\\) and leaves the second numerator \\(8\\) as it is: \\(x = 9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(\\frac{2}{x} + \\frac{8}{x} = 2\\). The fractions share the denominator \\(x\\), so \\(\\frac{(2 + 8)}{x} = 2\\), which is \\(\\frac{10}{x} = 2\\). Multiply by \\(x\\) and divide by \\(2\\): \\(x = 5\\). (bw: earlier in this chapter the same skill was used for solving an equation with \\(x\\) in the denominator. fw: in a later chapter the inverse of a function is found by solving \\(y\\) = ax + b for \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 8\\). It times the numerators \\(2\\) and \\(8\\) instead of adding: \\(x = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Solve −\\(\\frac{x}{6} &lt; 2\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x &gt; 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x &lt; −12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x &gt; 12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x &gt; −12\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x &gt; 8\\). It adds \\(6\\) to \\(2\\) instead of multiplying: \\(x &gt; 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x &lt; −12\\). It divides by \\(−1\\) but leaves the sign as \\(&lt;\\); dividing by a negative number reverses it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x &gt; 12\\). It multiplies by \\(6\\) and not by \\(−6\\), so the boundary has the wrong sign."
+        },
+        {
+          "label": "D",
+          "text": "Correct. −\\(\\frac{x}{6} &lt; 2\\). Multiply both sides by \\(−6\\) and reverse the sign: \\(x &gt; −12\\). (bw: earlier in this chapter the same skill was used for solving an inequality with a negative coefficient of \\(x\\). fw: in a later chapter a region on a graph is described by an inequality and shaded on one side of a boundary line.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A rectangle has perimeter \\(76\\) cm. Its length is \\(8\\) cm more than its width. What is the width?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(23\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) cm. It treats the rectangle as a square: \\(76 ÷ 4 = 19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(23\\) cm. It finds the length instead of the width: \\(23\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Let the width be w: the length is \\(w + 8\\). The perimeter is \\(2(w + w + 8) = 4w + 16 = 76\\), so \\(4w = 60\\) and \\(w = 15\\). (bw: earlier in this chapter the same skill was used for writing a situation with two related quantities as an equation and solving it. fw: in a later chapter the point where two straight lines cross is found by solving their equations together.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\) cm. It uses the whole perimeter without halving first: \\((76 − 8) ÷ 4 = 17\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Chetan is \\(x\\) years old. Nisha is \\(2\\) times as old as Chetan, plus \\(6\\) years. Their ages add up to \\(33\\) years. How old is Chetan?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) years"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) years"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\) years"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) years"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) years. It moves the \\(6\\) across without changing its sign: \\(3x = 39\\), so \\(x = 13\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Chetan is \\(x\\) and Nisha is \\(2x + 6\\). So \\(x + 2x + 6 = 33\\), \\(3x + 6 = 33\\), \\(3x = 27\\), \\(x = 9\\). (bw: earlier in this chapter the same skill was used for writing an age or cost situation as an equation and solving it. fw: in a later chapter a fixed charge plus a rate per unit is written as a linear function and drawn as a line.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11\\) years. It forgets the extra \\(6\\) years: \\(3x = 33\\), so \\(x = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\) years. It finds \\(9\\) and then wrongly puts the \\(6\\) back on: \\(x = 15\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Solve the equation \\(x^{2} − 2x + 1 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −1\\) or \\(x = 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −1\\). It reads the bracket \\((x − 1)\\) without changing the sign: \\(x = −1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(x^{2} − 2x + 1 = 0\\). Factorise: \\((x − 1)^{2} = 0\\), so there is one solution, \\(x = 1\\). (bw: earlier in this chapter the same skill was used for solving a quadratic that factorises with \\(1\\) in front of \\(x^{2}\\). fw: in a later chapter the \\(x\\)-values where a curve crosses the \\(x\\)-axis are found by solving a quadratic equation.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −1\\) or \\(x = 1\\). It writes the solutions as ±\\(1\\) because the last number is \\(1\\): \\(x = 1\\) or \\(x = −1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −2\\). It takes the middle number as the solution: \\(x = −2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Solve \\(x^{2} − 2x − 7 = 0\\) by completing the square. Leave the answer with a square root in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −1 \\pm 2\\sqrt{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 1 \\pm \\sqrt{7}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 1 \\pm \\sqrt{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 1 \\pm 2\\sqrt{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = −1 \\pm 2\\sqrt{2}\\). It does not change the sign of \\(−1\\): \\(x = −1 \\pm \\sqrt{8}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 1 \\pm \\sqrt{7}\\). It forgets the \\(1\\) that completing the square adds: \\((x − 1)^{2} = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 1 \\pm \\sqrt{6}\\). It uses \\(−1\\) instead of \\(1\\) on the right: \\((x − 1)^{2} = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((x − 1)^{2} = 1 + 7 = 8\\), so \\(x − 1\\) = ±\\(\\sqrt{8}\\) and \\(x = 1 \\pm 2\\sqrt{2}\\). (bw: earlier in this chapter the same skill was used for solving a quadratic by completing the square. fw: in a later chapter the quadratic formula finds where a curve crosses the \\(x\\)-axis when the answers are not whole numbers.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Find all the solutions of \\(9x^{2} − 16 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x\\) = −\\(\\frac{16}{9}\\) or \\(x = \\frac{16}{9}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −12\\) or \\(x = 12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x\\) = −\\(\\frac{4}{9}\\) or \\(x = \\frac{4}{9}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x\\) = −\\(\\frac{4}{3}\\) or \\(x = \\frac{4}{3}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x\\) = −\\(\\frac{16}{9}\\) or \\(x = \\frac{16}{9}\\). It divides \\(16\\) by \\(9\\) but forgets the square root: \\(x\\) = ±\\(\\frac{16}{9}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −12\\) or \\(x = 12\\). It times by \\(3\\) instead of dividing: \\(x\\) = ±\\(12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x\\) = −\\(\\frac{4}{9}\\) or \\(x = \\frac{4}{9}\\). It divides the root \\(4\\) by \\(9\\) instead of by \\(3\\): \\(x\\) = ±\\(\\frac{4}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(9x^{2} − 16 = 0\\). \\(9x^{2} = 16\\), so \\(x^{2} = \\frac{16}{9}\\) and \\(x\\) = ±\\(\\frac{4}{3}\\). (bw: earlier in this chapter the same skill was used for solving a difference of two squares with a number in front of \\(x^{2}\\). fw: in a later chapter a circle and a line are drawn together to see how many times they meet.)"
+        }
+      ]
+    }
+  ]
+}

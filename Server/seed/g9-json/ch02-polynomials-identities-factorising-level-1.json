@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Polynomial basics and substitution"
+    },
+    {
+      "id": "C2",
+      "name": "Collecting and expanding"
+    },
+    {
+      "id": "C3",
+      "name": "Factorising I: common factors, grouping, squares"
+    },
+    {
+      "id": "C4",
+      "name": "Factorising quadratics"
+    },
+    {
+      "id": "C5",
+      "name": "Identities"
+    },
+    {
+      "id": "C6",
+      "name": "Remainder and factor theorems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It is a check on how secure your skills already are with: polynomial terms and degree, substituting values, collecting and expanding, factorising, the standard identities, and the remainder and factor theorems. No calculator is needed. For each question, ask yourself first what kind of expression you are looking at, then work it out on paper before you choose. If a question feels awkward, that tells us exactly where to look next, so it is useful, not a failure.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "What is the degree of \\(−2x^{3} − 3x^{2} + 4x − 2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\), counting the powers from \\(0\\) up to \\(3\\). The degree is the highest power itself, \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\), adding all the powers: \\(3 + 2 + 1 + 0\\). The degree is only the largest power, \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The degree is the highest power of \\(x\\). The highest power here is \\(x^{3}\\), so the degree is \\(3\\). (bw: powers of a letter, from Stage 9 (S9-Ch2). fw: later in this chapter the degree tells you how high the power of an expansion or a quotient will be.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\), which is the power in the second term. The degree is the highest power, and that is \\(3\\)."
+        }
+      ],
+      "retry_hint": "Ignore the numbers in front and compare the powers of \\(x\\). The degree is the largest power, wherever that term is written."
+    },
+    {
+      "id": "W2",
+      "stem": "Factorise \\(x^{2} + 8x + 12\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 3)(x + 5)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 6)(x − 2)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 2)(x + 6)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 2)(x + 6)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + 3)(x + 5)\\), using \\(3\\) and \\(5\\), which add to \\(8\\) but multiply to \\(15\\), not \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 6)(x − 2)\\), the signs the wrong way round. Expanding gives \\(x^{2} − 8x + 12\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 2)(x + 6)\\), changing the sign of one number. Expanding gives \\(x^{2} + 4x − 12\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Find two numbers that multiply to \\(12\\) and add to \\(8\\): \\(2\\) and \\(6\\). So \\(x^{2} + 8x + 12 = (x + 2)(x + 6)\\). (bw: factor pairs of whole numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise quadratics with a number in front of \\(x^{2}\\) using the same idea.)"
+        }
+      ],
+      "retry_hint": "Both numbers are positive here. List the factor pairs of the last term and pick the pair that adds to the number in front of \\(x\\)."
+    },
+    {
+      "id": "W3",
+      "stem": "Simplify \\((−x^{2} − 6x − 2) + (6x^{2} − 5x + 3)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5x^{2} − 11x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6x^{2} + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5x^{4} − 11x + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5x^{2} − 11x + 1\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5x^{2} − 11x\\), by leaving out the constants. They are added as well: \\(−2 + 3 = 1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−6x^{2} + 1\\), by adding the \\(x^{2}\\) terms and the \\(x\\) terms together as if they were like terms. Only terms with the same power of \\(x\\) can be combined."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5x^{4} − 11x + 1\\), by adding the powers as well, which turns \\(x^{2}\\) into \\(x^{4}\\). Adding like terms changes the coefficient, not the power, so the \\(x^{2}\\) terms give \\(5x^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Collect like terms: the \\(x^{2}\\) terms give \\(−1 + 6 = 5\\), the \\(x\\) terms give \\(−6 + (−5) = −11\\) and the constants give \\(−2 + 3 = 1\\). (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: later in this chapter you collect like terms after every expansion.)"
+        }
+      ],
+      "retry_hint": "Put the terms with the same power of \\(x\\) together and add their coefficients, keeping every sign."
+    },
+    {
+      "id": "W4",
+      "stem": "Expand \\((x + 2)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 2x + 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 4x + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 4x + 4\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 2x + 4\\), using \\(2x\\) for the middle term. The middle term is twice the product, \\(4x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 4\\), squaring each term and leaving out the middle term. \\((x + 2)^{2}\\) means \\((x + 2)(x + 2)\\), so there is a middle term \\(4x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Using \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\) with \\(a = x\\) and \\(b = 2\\) gives \\(x^{2} + 4x + 4\\). (bw: multiplying a bracket by itself, from Stage 9 (S9-Ch2). fw: later in this chapter you reverse this identity to factorise perfect squares.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} − 4x + 4\\), getting the sign of the middle term wrong. It has the same sign as the term \\(2\\) in the bracket."
+        }
+      ],
+      "retry_hint": "Write the bracket twice and multiply term by term, or use the pattern for \\((a + b)^{2}\\). The middle term is twice the product of the two terms."
+    },
+    {
+      "id": "W5",
+      "stem": "What is the highest common factor of \\(20x^{3}\\) and \\(15x^{4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20x^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5x^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5x^{3}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20x^{3}\\), by using the larger coefficient, \\(20\\). It does not divide the other term; the highest common factor of the numbers is \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\), by finding the common number but leaving out \\(x^{3}\\). Both terms contain \\(x^{3}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5x^{4}\\), by taking the larger power. The highest common factor uses the smaller power of \\(x\\), which is \\(x^{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The highest common factor of the numbers \\(20\\) and \\(15\\) is \\(5\\). The highest power of \\(x\\) that divides both terms is \\(x^{3}\\). So the highest common factor is \\(5x^{3}\\). (bw: highest common factor of two numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you take this factor out of a whole expression.)"
+        }
+      ],
+      "retry_hint": "Find the highest common factor of the two numbers, then the smaller of the two powers of \\(x\\)."
+    },
+    {
+      "id": "W6",
+      "stem": "In \\(−5x^{4} − 2x^{3} − 5x^{2} − 5x − 1\\), what is the coefficient of \\(x^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−1\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The term in \\(x^{2}\\) is \\(−5x^{2}\\), so the coefficient is \\(−5\\), sign included. (bw: reading the terms of an expression, from Stage 9 (S9-Ch2). fw: later in this chapter you read one coefficient from an expansion to check your working.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\), which is the power of \\(x\\), not the number in front. The coefficient is the number multiplying \\(x^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\), dropping the minus sign. The sign belongs to the term, so the coefficient is \\(−5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−1\\), which is the constant term, a number on its own. The coefficient of \\(x^{2}\\) is the number multiplying it."
+        }
+      ],
+      "retry_hint": "Find the term with exactly that power of \\(x\\) and read the number in front of it, keeping its sign."
+    },
+    {
+      "id": "W7",
+      "stem": "Which pair of numbers has product \\(−6\\) and sum \\(1\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) and \\(−3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) and \\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−2\\) and \\(−3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) and \\(−2\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) and \\(−3\\), which add to \\(1\\) but multiply to \\(−12\\), not \\(−6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) and \\(−6\\), which multiply to \\(−6\\) but add to \\(−5\\), not \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−2\\) and \\(−3\\), which multiply to \\(6\\) and add to \\(−5\\). Neither matches."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(3 × (−2) = −6\\) and \\(3 + (−2) = 1\\), so the pair is \\(3\\) and \\(−2\\). (bw: calculating with negative numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use this pair to split the middle term of harder quadratics.)"
+        }
+      ],
+      "retry_hint": "Check each pair twice: multiply the two numbers, then add them. Both results must match."
+    },
+    {
+      "id": "W8",
+      "stem": "Expand and simplify \\((x − 9)(x + 9)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} − 9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 81\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 18x + 81\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 81\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} − 9\\), not squaring the second term. \\(9^{2} = 81\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 81\\), adding the squares. The last term is \\(−9 × 9\\), which is negative: \\(−81\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} − 18x + 81\\), treating it as a square. There are two different brackets, so the middle terms cancel."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Using \\((a − b)(a + b) = a^{2} − b^{2}\\) with \\(a = x\\) and \\(b = 9\\) gives \\(x^{2} − 81\\). The middle terms cancel. (bw: multiplying brackets that differ only in sign, from Stage 9 (S9-Ch2). fw: later in this chapter you use the same pattern to work out products such as \\(97 × 103\\) without a calculator.)"
+        }
+      ],
+      "retry_hint": "Multiply out and watch the two middle terms cancel. What is left is the first term squared minus the last term squared."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "One of these expressions is a binomial. Which is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−x^{2} − 6x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5x^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5x^{2} + \\frac{5}{x}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6x^{4} − 2x^{3} + 3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A binomial is a polynomial with exactly \\(2\\) terms. This expression has \\(2\\). (bw: counting the terms of an expression, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch3) you factorise binomials and trinomials in the top and bottom of algebraic fractions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5x^{2}\\), but it has \\(1\\) term, so it is a monomial. A binomial has exactly \\(2\\) terms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5x^{2} + \\frac{5}{x}\\), but it has \\(x\\) in a denominator, which is a power of \\(x\\) below zero, so it is not a polynomial and cannot be called a binomial, even though it has two terms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6x^{4} − 2x^{3} + 3\\), but it has \\(3\\) terms, so it is a trinomial. A binomial has exactly \\(2\\) terms."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Factorise \\(x^{2} + 7x − 18\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 1)(x + 8)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 2)(x + 9)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 2)(x + 9)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 18)(x + 1)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 1)(x + 8)\\), using \\(−1\\) and \\(8\\), which add to \\(7\\) but multiply to \\(−8\\), not \\(−18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 2)(x + 9)\\), changing the sign of one number. Expanding gives \\(x^{2} + 11x + 18\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Find two numbers that multiply to \\(−18\\) and add to \\(7\\): \\(−2\\) and \\(9\\). So \\(x^{2} + 7x − 18 = (x − 2)(x + 9)\\). (bw: adding numbers with different signs, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise mixed-sign quadratics that have a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 18)(x + 1)\\), using \\(−18\\) and \\(1\\), which multiply to \\(−18\\) but add to \\(−17\\), not \\(7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Expand \\(5x^{2}(−3x + 1)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2x^{3} + 6x^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−15x^{3} + 5x^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−15x^{3} + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−15x^{2} + 5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2x^{3} + 6x^{2}\\), by adding the coefficients instead of multiplying them. Multiply every term inside the bracket by \\(5x^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply every term in the bracket by \\(5x^{2}\\): \\(5x^{2} × (−3x) = −15x^{3}\\); \\(5x^{2} × (1) = 5x^{2}\\). The result is \\(−15x^{3} + 5x^{2}\\). (bw: multiplying a term over a bracket, from Stage 9 (S9-Ch2). fw: later in this chapter you factorise by taking out a common factor, which is this step run backwards.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−15x^{3} + 1\\), by forgetting to multiply the last term. Every term inside the bracket is multiplied, including the last."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−15x^{2} + 5\\), by writing the new powers as the product of the old ones. When you multiply by \\(x^{2}\\) you add \\(2\\) to each power."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Expand \\((x − 8)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} − 16x + 64\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 16x + 64\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 8x + 64\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 64\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Using \\((a − b)^{2} = a^{2} − 2ab + b^{2}\\) with \\(a = x\\) and \\(b = 8\\) gives \\(x^{2} − 16x + 64\\). (bw: multiplying brackets that contain a minus, from Stage 9 (S9-Ch2). fw: later in this chapter you meet the matching factorisation of a perfect square with a minus.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 16x + 64\\), getting the sign of the middle term wrong. It has the same sign as the term \\(−8\\) in the bracket."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} − 8x + 64\\), using \\(−8x\\) for the middle term. The middle term is twice the product, \\(−16x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} + 64\\), squaring each term and leaving out the middle term. \\((x − 8)^{2}\\) means \\((x − 8)(x − 8)\\), so there is a middle term \\(−16x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Factorise completely \\(6x^{3} + 12x^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6x^{2}(x + 12)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6x^{2}(x − 2)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6(x^{3} + 2x^{2})\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6x^{2}(x + 2)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6x^{2}(x + 12)\\), dividing the last term by \\(x^{2}\\) but not by \\(6\\). Every term must be divided by the whole common factor \\(6x^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6x^{2}(x − 2)\\), getting a sign wrong inside the bracket. Expanding gives \\(6x^{3} − 12x^{2}\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6(x^{3} + 2x^{2})\\), taking out only the number \\(6\\). The bracket still has the common factor \\(x^{2}\\), so it is not fully factorised."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The highest common factor is \\(6x^{2}\\). Dividing each term by \\(6x^{2}\\) leaves \\(x + 2\\), so \\(6x^{3} + 12x^{2} = 6x^{2}(x + 2)\\). (bw: taking out a common factor, from Stage 9 (S9-Ch2). fw: later in this chapter you take out common factors before you use other methods.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Find the remainder when \\(f(x) = x^{4} − 2x^{2} − 5x + 3\\) is divided by \\((x − 2)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\), by substituting \\(x = −2\\) instead of \\(x = 2\\). The divisor is \\((x − 2)\\), which is zero when \\(x = 2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The divisor \\((x − 2)\\) is zero when \\(x = 2\\). By the remainder theorem the remainder is \\(f(2) = 1\\). (bw: substituting into expressions, from Stage 9 (S9-Ch2). fw: later in this chapter you use a zero remainder to prove that a bracket is a factor.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(19\\), by substituting into the quotient instead. The remainder is the value of the original polynomial at \\(x = 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\), by adding the number from the divisor to the value. The remainder is \\(f(2)\\) exactly."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Find the value of \\(3x^{2} + 3x + 5\\) when \\(x = 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(95\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Substitute \\(x = 3\\) into every term: \\(3(3)^{2} + 3(3) + 5 = 41\\). (bw: substituting into expressions, from Stage 9 (S9-Ch2). fw: later in this chapter the remainder theorem turns division by \\((x − a)\\) into this kind of substitution.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\), by leaving out the constant term \\(5\\). Every term counts, including the number on its own."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(32\\), by reading each power as a multiplication by its index, so \\((3)^{2}\\) became \\(2 × (3) = 6\\), and the lower powers changed in the same way. A power means repeated multiplication: \\((3)^{2} = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(95\\), by applying the power \\(2\\) to the coefficient as well, as if the term were \\((3x)^{2}\\). The power applies to \\(x\\) only: \\(3 × (3)^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Factorise \\(x^{2} − 9x + 20\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 5)(x − 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 4)(x + 5)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 20)(x − 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 5)(x − 4)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Find two numbers that multiply to \\(20\\) and add to \\(−9\\): \\(−5\\) and \\(−4\\). So \\(x^{2} − 9x + 20 = (x − 5)(x − 4)\\). (bw: adding negative numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you meet the same sign pattern in quadratics with a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 4)(x + 5)\\), the signs the wrong way round. Expanding gives \\(x^{2} + 9x + 20\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 20)(x − 1)\\), using \\(−20\\) and \\(−1\\), which multiply to \\(20\\) but add to \\(−21\\), not \\(−9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 5)(x − 4)\\), changing the sign of one number. Expanding gives \\(x^{2} + x − 20\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Multiply out and simplify \\((x − 3)(x + 2)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 2x − 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − x − 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 5x − 6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 2x − 6\\), by including only one of the two cross products. Both must be added: \\(2x\\) and \\(−3x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply each term in the first bracket by each term in the second: \\(x^{2} + 2x − 3x − 6\\). Collecting the \\(x\\) terms gives \\(x^{2} − x − 6\\). (bw: multiplying two brackets, from Stage 9 (S9-Ch2). fw: later in this chapter you run this backwards to factorise quadratics.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + 5x − 6\\), by ignoring the minus signs when adding the cross products. Keep the signs: \\(2x\\) and \\(−3x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} − 6\\), by multiplying only the first terms and the last terms. The two cross products \\(2x\\) and \\(−3x\\) are missing."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Without a calculator, work out \\(52^{2}\\) using an identity.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(104\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2304\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2504\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2704\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(104\\), by doubling \\(52\\) instead of squaring it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2304\\), by getting the sign of the middle term wrong. For \\(52 = 50 + 2\\) the middle term is + \\(200\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2504\\), by squaring each part and leaving out the middle term: \\(50^{2} + 2 × 50 × 2 + 2^{2}\\) has a middle term \\(200\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Write \\(52 = 50 + 2\\). Then \\(52^{2} = 50^{2} + 2 × 50 × 2 + 2^{2} = 2500 + 200 + 4 = 2704\\). (bw: square numbers and mental calculation, from Stage 9 (S9-Ch1). fw: later in this chapter you use these identities to work out products like \\(99 × 101\\) without a calculator.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Factorise \\(x^{2} − 9\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 3)(x + 3)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 3)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x + 3)^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 9)(x + 9)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x^{2} − 9 = x^{2} − 3^{2}\\), a difference of two squares, so it equals \\((x − 3)(x + 3)\\). (bw: square numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use this pattern to do arithmetic quickly, as in \\(97 × 103\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 3)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{2} − 6x + 9\\), which has a middle term the original does not have."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x + 3)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{2} + 6x + 9\\), which has a middle term the original does not have."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 9)(x + 9)\\), using \\(9\\) instead of its square root \\(3\\). Expanding gives \\(x^{2} − 81\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Exactly one of these brackets is a factor of \\(x^{3} + 5x^{2} − 16\\). Which one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x − 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x − 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + 2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The bracket \\((x + 4)\\) is zero when \\(x = −4\\). Substituting gives \\(0\\), so by the factor theorem \\((x + 4)\\) is a factor. (bw: trying values in turn, from Stage 9 (S9-Ch2). fw: later in this chapter you use one known factor to factorise a cubic completely.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x − 4\\), but substituting: \\(f(4) = 128\\), which is not \\(0\\), so \\((x − 4)\\) is not a factor."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x − 2\\), but substituting: \\(f(2) = 12\\), which is not \\(0\\), so \\((x − 2)\\) is not a factor."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x + 2\\), but substituting: \\(f(−2) = −4\\), which is not \\(0\\), so \\((x + 2)\\) is not a factor."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "What is the constant term of \\(−4x − 6 + 2x^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−4\\), which is the coefficient of the first term written. The constant term is the number on its own, with no \\(x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The constant term is the term with no \\(x\\). Here it is \\(−6\\), even though it is not written last. (bw: terms and their signs, from Stage 9 (S9-Ch2). fw: later in this chapter the constant term helps you guess factors when you factorise a quadratic.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\), which is the leading coefficient. The constant term is the number on its own, with no \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\), dropping the minus sign. The constant term keeps its sign: \\(−6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "\\(x^{2} + kx − 28 = (x − 7)(x + 4)\\). Find the value of \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−28\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\), by getting the sign wrong. The brackets give \\(−7x + 4x = −3x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\), by ignoring the minus signs. Add the numbers with their signs."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Expanding gives \\(x^{2} + (−7 + 4)x + (−7) × 4\\). The coefficient of \\(x\\) is \\(−7 + 4 = −3\\), so \\(k = −3\\). (bw: expanding two brackets, from Stage 9 (S9-Ch2). fw: in a later chapter you compare coefficients to solve problems about quadratics.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−28\\), by multiplying \\(−7\\) and \\(4\\). The coefficient of \\(x\\) comes from adding the numbers."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Simplify \\((−3x^{3})^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−9x^{6}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9x^{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−6x^{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9x^{5}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−9x^{6}\\), by getting the sign wrong: \\((−3)^{2} = 9\\). An even power of a negative number is positive."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Raise every part of the bracket to the power \\(2\\): \\((−3)^{2} = 9\\) and \\((x^{3})^{2} = x^{6}\\), so the answer is \\(9x^{6}\\). (bw: the power of a power, from the laws of indices (Ch1). fw: later in this chapter you meet cubes of brackets, such as \\((x + 2)^{3}\\), which need these index laws.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−6x^{6}\\), by multiplying the coefficient by \\(2\\). Raise it to the power instead: \\((−3)^{2} = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9x^{5}\\), by adding the powers \\(3\\) and \\(2\\). A power of a power multiplies them: \\(3 × 2 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Expand \\((3x − 3)(3x + 3)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9x^{2} − 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9x^{2} − 18x + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9x^{2} − 9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9x^{2} + 9\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9x^{2} − 3\\), not squaring the second term. \\(3^{2} = 9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9x^{2} − 18x + 9\\), treating it as a square. There are two different brackets, so the middle terms cancel."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Using \\((a − b)(a + b) = a^{2} − b^{2}\\) with \\(a = 3x\\) and \\(b = 3\\) gives \\(9x^{2} − 9\\). The middle terms cancel. (bw: squaring terms with a number in front, from the laws of indices (Ch1). fw: later in this chapter you reverse this pattern to factorise a difference of two squares with a number in front.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9x^{2} + 9\\), adding the squares. The last term is \\(−3 × 3\\), which is negative: \\(−9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Factorise \\(x^{2} + 4x + 4\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 2)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 2)(x − 2)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 2)^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 4)(x + 1)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The first and last terms are squares, \\(x^{2}\\) and \\(4 = 2^{2}\\), and the middle term \\(4x\\) is twice the product of \\(x\\) and \\(2\\). So \\(x^{2} + 4x + 4 = (x + 2)^{2}\\). (bw: squares and square roots, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise perfect squares with a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 2)(x − 2)\\), using the difference-of-squares pattern. Expanding gives \\(x^{2} − 4\\), which has no middle term."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 2)^{2}\\), getting the sign wrong. Expanding gives \\(x^{2} − 4x + 4\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 4)(x + 1)\\), using the factor pair \\(4\\) and \\(1\\) of the last term. They add to \\(5\\), not \\(4\\), so the middle term is wrong."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "When \\(f(x)\\) is divided by \\((x − 4)\\) the remainder is \\(0\\). Which statement must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(f(4) = 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(f(0) = 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(f(x) = 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(f(−4) = 0\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The remainder when dividing by \\((x − 4)\\) is \\(f(4)\\), so \\(f(4) = 0\\). This also means \\((x − 4)\\) is a factor of \\(f(x)\\). (bw: what a zero remainder means in a division, from Stage 9 (S9-Ch1). fw: later in this chapter you use statements like this to find unknown coefficients.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(f(0) = 4\\), but it mixes up the divisor with the value of the polynomial. The remainder theorem is about \\(f\\) at the number that makes the divisor zero."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(f(x) = 4\\), but it confuses the number in the divisor with the value of the polynomial."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(f(−4) = 0\\), but it uses \\(x = −4\\). The divisor \\((x − 4)\\) is zero when \\(x = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "For \\(p(x) = 2x^{3} − x^{2} − 6x − 3\\), which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p(1) = −7\\)"
+        },
+        {
+          "label": "B",
+          "text": "The leading coefficient of \\(p(x)\\) is \\(−2\\)"
+        },
+        {
+          "label": "C",
+          "text": "The degree of \\(p(x)\\) is \\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "The constant term of \\(p(x)\\) is \\(−4\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"\\(p(1) = −7\\)\", which is false. In fact \\(p(1)\\) is the sum of the coefficients: \\(2 − 1 − 6 − 3 = −8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"The leading coefficient of \\(p(x)\\) is \\(−2\\)\", which is false. In fact the leading coefficient is \\(2\\), the number multiplying \\(x^{3}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. This statement is true: its degree is \\(3\\), the highest power of \\(x\\). (bw: checking a claim by substitution, from Stage 9 (S9-Ch2). fw: later in this chapter you use \\(p(1)\\), \\(p(0)\\) and the constant term to test possible factors quickly.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"The constant term of \\(p(x)\\) is \\(−4\\)\", which is false. In fact the constant term is \\(−3\\), the number with no \\(x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Factorise completely \\(4x^{2} − 4x − 8\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4(x + 2)(x − 1)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4(x − 2)(x + 1)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((4x − 8)(x + 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4(x^{2} − x − 2)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4(x + 2)(x − 1)\\), the signs the wrong way round. Expanding gives \\(4x^{2} + 4x − 8\\), not the original."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Take out the common factor \\(4\\): \\(4(x^{2} − x − 2)\\). Then find two numbers that multiply to \\(−2\\) and add to \\(−1\\): \\(−2\\) and \\(1\\). The answer is \\(4(x − 2)(x + 1)\\). (bw: taking out a common factor, from Stage 9 (S9-Ch2). fw: later in this chapter you combine a common factor with a difference of two squares or a perfect square.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((4x − 8)(x + 1)\\), multiplying the \\(4\\) into one bracket only. This equals the expression but is not fully factorised, because \\(4x − 8\\) still has the common factor \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4(x^{2} − x − 2)\\), taking out the \\(4\\) but stopping there. The bracket is a quadratic that factorises again."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "How many terms does \\((x − 3)(x − 1)(x + 3)\\) have after it is expanded and like terms are collected?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\), by adding \\(2 + 2 + 2\\) for the terms in the three brackets. Expanding multiplies the brackets; it does not add their terms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\), by counting the \\(2 × 2 × 2 = 8\\) products before collecting like terms. After collecting, fewer terms remain."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The expansion collects to \\(x^{3} − x^{2} − 9x + 9\\), which has \\(4\\) terms. (bw: collecting like terms after expanding, from Stage 9 (S9-Ch2). fw: later in this chapter you use the shape of an expansion to check a factorisation.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\), by counting the brackets. The number of terms comes from the expanded and collected answer."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Exactly one of these equations is true for every value of \\(x\\). Which one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 6)^{2} = x^{2} + 36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 6)^{2} = x^{2} − 12x + 36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x + 6)^{3} = x^{3} + 216\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 6)(x + 6) = x^{2} − 12x + 36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + 6)^{2} = x^{2} + 36\\), but it is not an identity: the middle term \\(2 × 6 × x = 12x\\) is missing."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((x − 6)^{2} = x^{2} − 12x + 36\\) is true for every value of \\(x\\) because the right side is the full expansion of the left side. Each of the other three has a term missing, an extra term or a wrong sign. (bw: testing an equation with a value, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch1\\(1\\)) you decide whether a statement is always, sometimes or never true.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x + 6)^{3} = x^{3} + 216\\), but it is not an identity: cubing a bracket gives two extra middle terms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 6)(x + 6) = x^{2} − 12x + 36\\), but it is not an identity: the middle terms cancel, so there is no \\(x\\) term."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Which expression below is a difference of two squares?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} − 20\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25x^{2} + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25x^{2} − 20x + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25x^{2} − 4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} − 20\\), but \\(20\\) is not a perfect square, so this is not a difference of two squares."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25x^{2} + 4\\), but it is a sum of two squares, not a difference. A difference of two squares has a minus sign between the squares."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25x^{2} − 20x + 4\\), but it has three terms. A difference of two squares has exactly two terms."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(25x^{2} − 4 = (5x)^{2} − 2^{2}\\), one square minus another square, so it is a difference of two squares. (bw: recognising square numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise any difference of two squares as \\((a − b)(a + b)\\).)"
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Divide \\(x^{3} + x^{2} − 15x − 12\\) by \\((x + 4)\\). What is the quotient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} − 3x + 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − 3x − 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 5x + 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 3x − 3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} − 3x + 3\\), by changing the sign of the constant term in the quotient. Multiplying back: \\((x + 4) × (x^{2} − 3x + 3) = x^{3} + x^{2} − 9x + 12\\), not \\(x^{3} + x^{2} − 15x − 12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − 3x − 2\\), by a slip in the second subtraction of the long division, which gives the wrong \\(x\\) term to divide and so the wrong constant term. Multiplying back: \\((x + 4) × (x^{2} − 3x − 2) = x^{3} + x^{2} − 14x − 8\\), not \\(x^{3} + x^{2} − 15x − 12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + 5x + 5\\), by dividing by \\((x − 4)\\) instead of \\((x + 4)\\). Check by multiplying back: \\((x + 4) × (x^{2} + 5x + 5)\\) does not give \\(x^{3} + x^{2} − 15x − 12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(x^{3} + x^{2} − 15x − 12 = (x + 4)(x^{2} − 3x − 3)\\), so the quotient is \\(x^{2} − 3x − 3\\). Check: expanding \\((x + 4)(x^{2} − 3x − 3)\\) gives \\(x^{3} + x^{2} − 15x − 12\\). (bw: long division of numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use division to factorise a cubic once one factor is known.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "For \\(p(x) = 2x^{4} − 3x^{2} + 1\\), which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The degree of \\(p(x)\\) is \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(p(0) = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p(1) = 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(p(x)\\) has \\(4\\) terms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"The degree of \\(p(x)\\) is \\(3\\)\", which is false. In fact its degree is \\(4\\), the highest power of \\(x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. This statement is true: \\(p(0)\\) is the constant term, \\(1\\), because every term with \\(x\\) becomes \\(0\\). (bw: checking a claim by substitution, from Stage 9 (S9-Ch2). fw: later in this chapter you use \\(p(1)\\), \\(p(0)\\) and the constant term to test possible factors quickly.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"\\(p(1) = 2\\)\", which is false. In fact \\(p(1)\\) is the sum of the coefficients: \\(2 − 3 + 1 = 0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"\\(p(x)\\) has \\(4\\) terms\", which is false. In fact it has \\(3\\) terms."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "If \\(p(x) = −2x^{2} + 3x − 2\\), find \\(p(3)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(43\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−9\\), by leaving out the constant term \\(−2\\). Every term counts, including the number on its own."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Substitute \\(x = 3\\) into every term: \\(−2(3)^{2} + 3(3) − 2 = −11\\). (bw: substituting into expressions, from Stage 9 (S9-Ch2). fw: later in this chapter the remainder theorem turns division by \\((x − a)\\) into this kind of substitution.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(43\\), by applying the power \\(2\\) to the coefficient as well, as if the term were \\((−2x)^{2}\\). The power applies to \\(x\\) only: \\(−2 × (3)^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−5\\), by reading each power as a multiplication by its index, so \\((3)^{2}\\) became \\(2 × (3) = 6\\), and the lower powers changed in the same way. A power means repeated multiplication: \\((3)^{2} = 9\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Simplify \\((2x^{3})^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4x^{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x^{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4x^{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4x^{6}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4x^{5}\\), by adding the powers \\(3\\) and \\(2\\). A power of a power multiplies them: \\(3 × 2 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x^{6}\\), by raising only \\(x^{3}\\) to the power \\(2\\) and leaving the coefficient \\(2\\) alone. The power \\(2\\) applies to the whole bracket, including \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4x^{3}\\), by leaving the power of \\(x\\) as \\(3\\). The power \\(2\\) also applies to \\(x^{3}\\), so the powers multiply: \\(3 × 2 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Raise every part of the bracket to the power \\(2\\): \\(2^{2} = 4\\) and \\((x^{3})^{2} = x^{6}\\), so the answer is \\(4x^{6}\\). (bw: the power of a power, from the laws of indices (Ch1). fw: later in this chapter you meet cubes of brackets, such as \\((x + 2)^{3}\\), which need these index laws.)"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "How many terms does \\((x − 2)(x − 1)(x + 1)\\) have after it is expanded and like terms are collected?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\), by adding \\(2 + 2 + 2\\) for the terms in the three brackets. Expanding multiplies the brackets; it does not add their terms."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The expansion collects to \\(x^{3} − 2x^{2} − x + 2\\), which has \\(4\\) terms. (bw: collecting like terms after expanding, from Stage 9 (S9-Ch2). fw: later in this chapter you use the shape of an expansion to check a factorisation.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\), by counting the brackets. The number of terms comes from the expanded and collected answer."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\), by giving one term too many. The collected answer has the powers \\(x^{3}\\), \\(x^{2}\\), \\(x\\) and a constant: four terms."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Which of these is a difference of two squares?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{3} − 49\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x^{2} − 49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 28\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{3} − 49\\), but \\(x^{3}\\) is not a square term: its power is odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x^{2} − 49\\), but the coefficient \\(2\\) is not a perfect square, so \\(2x^{2}\\) is not a square term."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(x^{2} − 49 = x^{2} − 7^{2}\\), one square minus another square, so it is a difference of two squares. (bw: recognising square numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise any difference of two squares as \\((a − b)(a + b)\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} − 28\\), but \\(28\\) is not a perfect square, so this is not a difference of two squares."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Factorise completely \\(x^{2} − 49\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 7)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 7)(x + 7)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 49)(x + 49)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 7)^{2}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 7)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{2} − 14x + 49\\), which has a middle term the original does not have."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(x^{2} − 49 = x^{2} − 7^{2}\\), a difference of two squares, so it equals \\((x − 7)(x + 7)\\). (bw: square numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use this pattern to do arithmetic quickly, as in \\(98 × 102\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 49)(x + 49)\\), using \\(49\\) instead of its square root \\(7\\). Expanding gives \\(x^{2} − 2401\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 7)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{2} + 14x + 49\\), which has a middle term the original does not have."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Factorise completely \\(4x^{2} − 8x − 96\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4(x − 6)(x + 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((4x − 24)(x + 4)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4(x + 6)(x − 4)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4(x^{2} − 2x − 24)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Take out the common factor \\(4\\): \\(4(x^{2} − 2x − 24)\\). Then find two numbers that multiply to \\(−24\\) and add to \\(−2\\): \\(−6\\) and \\(4\\). The answer is \\(4(x − 6)(x + 4)\\). (bw: taking out a common factor, from Stage 9 (S9-Ch2). fw: later in this chapter you combine a common factor with a difference of two squares or a perfect square.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((4x − 24)(x + 4)\\), multiplying the \\(4\\) into one bracket only. This equals the expression but is not fully factorised, because \\(4x − 24\\) still has the common factor \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4(x + 6)(x − 4)\\), the signs the wrong way round. Expanding gives \\(4x^{2} + 8x − 96\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4(x^{2} − 2x − 24)\\), taking out the \\(4\\) but stopping there. The bracket is a quadratic that factorises again."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Factorise \\(x^{2} − 4x + 3\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 2)(x − 2)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 1)(x + 3)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 3)(x − 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 3)(x − 1)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 2)(x − 2)\\), using \\(−2\\) and \\(−2\\), which add to \\(−4\\) but multiply to \\(4\\), not \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 1)(x + 3)\\), using \\(1\\) and \\(3\\), which multiply to \\(3\\) but add to \\(4\\), not \\(−4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Find two numbers that multiply to \\(3\\) and add to \\(−4\\): \\(−3\\) and \\(−1\\). So \\(x^{2} − 4x + 3 = (x − 3)(x − 1)\\). (bw: adding negative numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you meet the same sign pattern in quadratics with a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 3)(x − 1)\\), changing the sign of one number. Expanding gives \\(x^{2} + 2x − 3\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Expand \\((5x − 3)(5x + 3)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25x^{2} − 9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25x^{2} + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25x^{2} − 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25x^{2} − 30x + 9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Using \\((a − b)(a + b) = a^{2} − b^{2}\\) with \\(a = 5x\\) and \\(b = 3\\) gives \\(25x^{2} − 9\\). The middle terms cancel. (bw: squaring terms with a number in front, from the laws of indices (Ch1). fw: later in this chapter you reverse this pattern to factorise a difference of two squares with a number in front.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25x^{2} + 9\\), adding the squares. The last term is \\(−3 × 3\\), which is negative: \\(−9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25x^{2} − 3\\), not squaring the second term. \\(3^{2} = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(25x^{2} − 30x + 9\\), treating it as a square. There are two different brackets, so the middle terms cancel."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which statement is an identity?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 3)^{3} = x^{3} − 9x^{2} + 27x + 27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 3)(x + 3) = x^{2} − 6x + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 3)^{2} = x^{2} − 9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 3)^{2} = x^{2} + 6x + 9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 3)^{3} = x^{3} − 9x^{2} + 27x + 27\\), but it is not an identity: the last term should be \\(−27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 3)(x + 3) = x^{2} − 6x + 9\\), but it is not an identity: the middle terms cancel, so there is no \\(x\\) term."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 3)^{2} = x^{2} − 9\\), but it is not an identity: it is \\((x − 3)^{2} = x^{2} − 6x + 9\\), not a difference of squares."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((x + 3)^{2} = x^{2} + 6x + 9\\) is true for every value of \\(x\\) because the right side is the full expansion of the left side. Each of the other three has a term missing, an extra term or a wrong sign. (bw: testing an equation with a value, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch1\\(1\\)) you decide whether a statement is always, sometimes or never true.)"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Divide \\(x^{3} + 4x^{2} + x + 4\\) by \\((x + 4)\\). What is the quotient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 8x + 33\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 1\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 3\\), by a slip in the second subtraction of the long division, which gives the wrong \\(x\\) term to divide and so the wrong constant term. Multiplying back: \\((x + 4) × (x^{2} + 3) = x^{3} + 4x^{2} + 3x + 12\\), not \\(x^{3} + 4x^{2} + x + 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 8x + 33\\), by dividing by \\((x − 4)\\) instead of \\((x + 4)\\). Check by multiplying back: \\((x + 4) × (x^{2} + 8x + 33)\\) does not give \\(x^{3} + 4x^{2} + x + 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(x^{3} + 4x^{2} + x + 4 = (x + 4)(x^{2} + 1)\\), so the quotient is \\(x^{2} + 1\\). Check: expanding \\((x + 4)(x^{2} + 1)\\) gives \\(x^{3} + 4x^{2} + x + 4\\). (bw: long division of numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use division to factorise a cubic once one factor is known.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} − 1\\), by changing the sign of the constant term in the quotient. Multiplying back: \\((x + 4) × (x^{2} − 1) = x^{3} + 4x^{2} − x − 4\\), not \\(x^{3} + 4x^{2} + x + 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "When \\(f(x)\\) is divided by \\((x + 1)\\) the remainder is \\(0\\). Which statement must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(f(1) = 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(f(x) = −1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(f(−1) = 0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(f(0) = −1\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(f(1) = 0\\), but it uses \\(x = 1\\). The divisor \\((x + 1)\\) is zero when \\(x = −1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(f(x) = −1\\), but it confuses the number in the divisor with the value of the polynomial."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The remainder when dividing by \\((x + 1)\\) is \\(f(−1)\\), so \\(f(−1) = 0\\). This also means \\((x + 1)\\) is a factor of \\(f(x)\\). (bw: what a zero remainder means in a division, from Stage 9 (S9-Ch1). fw: later in this chapter you use statements like this to find unknown coefficients.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(f(0) = −1\\), but it mixes up the divisor with the value of the polynomial. The remainder theorem is about \\(f\\) at the number that makes the divisor zero."
+        }
+      ]
+    }
+  ]
+}

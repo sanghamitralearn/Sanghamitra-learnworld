@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Polynomial basics and substitution"
+    },
+    {
+      "id": "C2",
+      "name": "Collecting and expanding"
+    },
+    {
+      "id": "C3",
+      "name": "Factorising I: common factors, grouping, squares"
+    },
+    {
+      "id": "C4",
+      "name": "Factorising quadratics"
+    },
+    {
+      "id": "C5",
+      "name": "Identities"
+    },
+    {
+      "id": "C6",
+      "name": "Remainder and factor theorems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This diagnostic mixes the ideas. Some questions describe a situation, such as a card, a box or a ball, and you write the expression yourself. Some ask you to choose the quickest method, and some give you a result and ask you to work backwards. Before you calculate, decide what the question is really asking and which topics it needs, then plan the order of your steps. There is no calculator and no time limit: the thinking is the point. If you get stuck, look for the common factor or the pattern you can see first.</p><p>A question may show a learner's working: look for the first line that is not equal to the line before it. You will meet all six topics, mixed together, and some items need two of them at once.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "What is the degree of the term \\(7x^{3}y^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\), which is the power of \\(x\\) only. Both letters count: \\(3 + 2 = 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), which is the number of terms. The degree is found from the powers."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\), multiplying the powers \\(3 × 2\\). The powers in a term are added, not multiplied: \\(3 + 2 = 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In a term with two letters, add the powers. The only term is \\(7x^{3}y^{2}\\), with \\(3 + 2 = 5\\), so the degree is \\(5\\). (bw: adding powers when you multiply, from the laws of indices (Ch1). fw: later in this chapter you add powers in the same way when you expand products with two letters.)"
+        }
+      ],
+      "retry_hint": "Add the power of \\(x\\) to the power of \\(y\\) in each term. If there is more than one term, the degree is the largest of these totals."
+    },
+    {
+      "id": "W2",
+      "stem": "Factorise \\(x^{2} + x − 30\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 4)(x + 5)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 5)(x + 6)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 6)(x + 5)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 5)(x + 6)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 4)(x + 5)\\), using \\(−4\\) and \\(5\\), which add to \\(1\\) but multiply to \\(−20\\), not \\(−30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Find two numbers that multiply to \\(−30\\) and add to \\(1\\): \\(−5\\) and \\(6\\). So \\(x^{2} + x − 30 = (x − 5)(x + 6)\\). (bw: adding numbers with different signs, from Stage 9 (S9-Ch1). fw: later in this chapter you factorise mixed-sign quadratics that have a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 6)(x + 5)\\), the signs the wrong way round. Expanding gives \\(x^{2} − x − 30\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 5)(x + 6)\\), changing the sign of one number. Expanding gives \\(x^{2} + 11x + 30\\), not the original."
+        }
+      ],
+      "retry_hint": "The last term is negative, so the two numbers have different signs. The one with the larger size takes the sign of the middle term; test factor pairs of the last term."
+    },
+    {
+      "id": "W3",
+      "stem": "Simplify \\((3x^{2} + 4x − 4) + (−2x^{2} − 3x + 5) − (−2x^{2} + x − 1)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3x^{2} + 2x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3x^{2} + 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−x^{2} + 2x\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3x^{2} + 2x\\), by changing the sign of the first term of the third bracket only. All three terms change."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Remove the brackets, changing every sign in the third one, then collect like terms. The \\(x^{2}\\) terms give \\(3 + (−2) − (−2) = 3\\), the \\(x\\) terms give \\(0\\) and the constants give \\(2\\). (bw: collecting like terms across three brackets, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch3) you collect like terms in the same way when you add algebraic fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3x^{2}\\), by changing the signs of the first two terms of the third bracket but not its constant. All three terms change."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−x^{2} + 2x\\), by leaving the sign of the third bracket unchanged. The minus in front of it changes every term inside."
+        }
+      ],
+      "retry_hint": "Deal with the bracket that follows a minus first by changing every sign inside it. Then collect like terms power by power."
+    },
+    {
+      "id": "W4",
+      "stem": "Expand and simplify \\((3x + 4)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9x^{2} + 24x + 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3x^{2} + 24x + 16\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9x^{2} + 12x + 16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9x^{2} − 24x + 16\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Using \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\) with \\(a = 3x\\) and \\(b = 4\\) gives \\(9x^{2} + 24x + 16\\). (bw: squaring a product such as \\(3x\\), from the laws of indices (Ch1). fw: later in this chapter you factorise perfect squares that have a number in front of \\(x^{2}\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3x^{2} + 24x + 16\\), not squaring the \\(3\\) in the first term. \\((3x)^{2} = 9x^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9x^{2} + 12x + 16\\), using \\(12x\\) for the middle term. The middle term is twice the product, \\(24x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9x^{2} − 24x + 16\\), getting the sign of the middle term wrong. It has the same sign as the term \\(4\\) in the bracket."
+        }
+      ],
+      "retry_hint": "The first term of the answer is the square of the first term in the bracket. The middle term is twice the product of the two terms."
+    },
+    {
+      "id": "W5",
+      "stem": "Factorise completely \\(6x^{3} + 24x^{2} − 6x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6(x^{3} + 4x^{2} − x)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6x(x^{2} + 4x − 6)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6x(x^{2} + 4x − 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x(6x^{2} + 24x − 6)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6(x^{3} + 4x^{2} − x)\\), taking out only the number \\(6\\). The bracket still has the common factor \\(x\\), so it is not fully factorised."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6x(x^{2} + 4x − 6)\\), dividing the last term by \\(x\\) but not by \\(6\\). Every term must be divided by the whole common factor \\(6x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The highest common factor is \\(6x\\). Dividing each term by \\(6x\\) leaves \\(x^{2} + 4x − 1\\), so \\(6x^{3} + 24x^{2} − 6x = 6x(x^{2} + 4x − 1)\\). (bw: common factors of three terms, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch3) you take out a common factor before you cancel an algebraic fraction.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x(6x^{2} + 24x − 6)\\), taking out only \\(x\\). The bracket still has the common factor \\(6\\), so it is not fully factorised."
+        }
+      ],
+      "retry_hint": "The common factor must divide all three terms, so use the smallest power of \\(x\\) that appears in every term. The bracket should still have three terms."
+    },
+    {
+      "id": "W6",
+      "stem": "Find the remainder when \\(f(x) = x^{4} + 7x^{3} + 8x^{2} − 3x − 6\\) is divided by \\((x + 2)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(92\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−6\\), by giving the constant term, which is the value at \\(x = 0\\). Substitute the number that makes the divisor zero."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The divisor \\((x + 2)\\) is zero when \\(x = −2\\). By the remainder theorem the remainder is \\(f(−2) = −8\\). (bw: substituting into expressions, from Stage 9 (S9-Ch2). fw: later in this chapter you use a zero remainder to prove that a bracket is a factor.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(17\\), by substituting into the quotient instead. The remainder is the value of the original polynomial at \\(x = −2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(92\\), by substituting \\(x = 2\\) instead of \\(x = −2\\). The divisor is \\((x + 2)\\), which is zero when \\(x = −2\\)."
+        }
+      ],
+      "retry_hint": "Find the value of \\(x\\) that makes the divisor zero, then substitute it into the polynomial."
+    },
+    {
+      "id": "W7",
+      "stem": "What is the coefficient of \\(x^{3}\\) in \\(4x^{4} − x^{3} + 6\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\), which is the power of \\(x\\). The coefficient is the number multiplying \\(x^{3}\\), here \\(−1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), taking the opposite sign. The term is \\(−x^{3}\\), so the coefficient is \\(−1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The term in \\(x^{3}\\) is \\(−x^{3}\\). A term with no number written has coefficient \\(1\\), and the sign is part of it, so the coefficient is \\(−1\\). (bw: terms with no number written in front, from Stage 9 (S9-Ch2). fw: later in this chapter you meet unwritten coefficients again when you collect like terms after an expansion.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0\\), thinking no number is written, so there is none. A term such as \\(−x^{3}\\) has an unwritten coefficient of \\(−1\\)."
+        }
+      ],
+      "retry_hint": "When no number is written in front of a power, the coefficient is \\(1\\) or minus \\(1\\). Look at the sign in front of the term."
+    },
+    {
+      "id": "W8",
+      "stem": "Factorise \\(2x^{2} + 11x + 12\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((2x + 3)(x + 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((2x + 4)(x + 3)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((2x − 3)(x − 4)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((2x + 3)(x − 4)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Look for two numbers that multiply to \\(2 × 12 = 24\\) and add to \\(11\\): \\(8\\) and \\(3\\). Splitting the middle term and grouping gives \\(2x^{2} + 11x + 12 = (2x + 3)(x + 4)\\). Check by expanding. (bw: factor pairs of larger numbers, from Stage 9 (S9-Ch1). fw: in a later chapter you solve quadratic equations by factorising them like this.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((2x + 4)(x + 3)\\), putting the numbers \\(3\\) and \\(4\\) in the wrong brackets. Expanding gives \\(2x^{2} + 10x + 12\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((2x − 3)(x − 4)\\), the signs the wrong way round. Expanding gives \\(2x^{2} − 11x + 12\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((2x + 3)(x − 4)\\), changing the sign of one number. Expanding gives \\(2x^{2} − 5x − 12\\), not the original."
+        }
+      ],
+      "retry_hint": "Multiply the number in front of \\(x^{2}\\) by the last term. Find two numbers with that product that add to the middle number, split the middle term, then group."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "The polynomial \\(p(x) = x^{2} + kx + 4\\) satisfies \\(p(−2) = 18\\). Find the value of \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−13\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\), by using \\(p(−2) = 0\\) instead of \\(p(−2) = 18\\). The right-hand side is \\(18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\), by substituting \\(x = 2\\) instead of \\(x = −2\\). The condition \\(p(−2) = 18\\) says to use \\(x = −2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Substitute \\(x = −2\\) into \\(p(x)\\): \\(−2k + 8 = 18\\). So \\(−2k = 10\\) and \\(k = −5\\). (bw: solving a one-step equation after substituting, from Stage 9 (S9-Ch4). fw: in a later chapter you solve equations for unknown constants in exactly this way.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−13\\), by moving \\(8\\) across the equals sign without changing its sign, so \\(−2k = 26\\) instead of \\(−2k = 10\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Factorise \\(6x^{2} − 19x − 7\\) completely.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((3x + 1)(2x − 7)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((3x − 1)(2x + 7)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((3x − 7)(2x + 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((3x + 1)(2x + 7)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Look for two numbers that multiply to \\(6 × (−7) = −42\\) and add to \\(−19\\): \\(−21\\) and \\(2\\). Splitting the middle term and grouping gives \\(6x^{2} − 19x − 7 = (3x + 1)(2x − 7)\\). Check by expanding. (bw: factor pairs of larger numbers, from Stage 9 (S9-Ch1). fw: in a later chapter you solve harder quadratic equations by factorising them.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((3x − 1)(2x + 7)\\), the signs the wrong way round. Expanding gives \\(6x^{2} + 19x − 7\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((3x − 7)(2x + 1)\\), putting the numbers \\(1\\) and \\(−7\\) in the wrong brackets. Expanding gives \\(6x^{2} − 11x − 7\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((3x + 1)(2x + 7)\\), changing the sign of one number. Expanding gives \\(6x^{2} + 23x + 7\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "An open box is made from a square sheet of side \\(10\\) cm by cutting a square of side \\(x\\) cm from each corner and folding up the sides \\((0 &lt; x &lt; 5)\\). Which expression gives its volume in cm³?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4x^{3} − 20x^{2} + 100x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4x^{3} − 40x^{2} + 100x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4x^{2} − 40x + 100\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{3} − 20x^{2} + 100x\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4x^{3} − 20x^{2} + 100x\\), by using \\(2 × 10 × x\\) for the middle term of \\((10 − 2x)^{2}\\). The middle term is \\(2 × 10 × 2x = 40x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The base is \\((10 − 2x)\\) by \\((10 − 2x)\\) and the height is \\(x\\), so \\(V = x(10 − 2x)^{2} = x(100 − 40x + 4x^{2}) = 4x^{3} − 40x^{2} + 100x\\). (bw: volume of a cuboid, from earlier years. fw: in a later chapter you find the size of cut that gives the largest box.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4x^{2} − 40x + 100\\), which is the area of the base. The volume is the base times the height \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{3} − 20x^{2} + 100x\\), by cutting \\(x\\) from one side only. A square of side \\(x\\) is cut from every corner, so each side loses \\(2x\\): the base is \\((10 − 2x)\\) by \\((10 − 2x)\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Which working gives \\(64 × 76\\) correctly, using an identity instead of long multiplication?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(70^{2} + 6^{2} = 4900 + 36 = 4936\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(70^{2} − 6 = 4894\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(70^{2} − 6^{2} = 4900 − 36 = 4864\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(70^{2} − 2 × 6 = 4888\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(70^{2} + 6^{2} = 4900 + 36 = 4936\\). The identity is \\((a − b)(a + b) = a^{2} − b^{2}\\), with a minus sign: the middle terms cancel and \\(−6^{2}\\) is left."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(70^{2} − 6 = 4894\\). It takes away \\(6\\), not \\(6^{2} = 36\\). The identity gives \\(a^{2} − b^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(64 = 70 − 6\\) and \\(76 = 70 + 6\\), so \\(64 × 76 = (70 − 6)(70 + 6) = 70^{2} − 6^{2} = 4864\\). (bw: multiplying whole numbers without a calculator, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same identity to factorise expressions such as \\(4x^{2} − 9\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(70^{2} − 2 × 6 = 4888\\). It adds the two gaps of \\(6\\) instead of squaring one of them. The product is \\(70^{2} − 6^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "A square card has side \\((x + 8)\\) cm. A square of side \\(5\\) cm is cut from one corner. Which expression gives the area of card that is left, fully factorised?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 3)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 3)(x + 13)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 5)(x + 5)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 16x + 59\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + 3)^{2}\\), by taking \\(5\\) off the side before squaring. The cut-out is a whole square of area \\(5^{2} = 25\\) cm², taken off the big square."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The area left is \\((x + 8)^{2} − 5^{2}\\), a difference of two squares: \\((x + 8 − 5)(x + 8 + 5) = (x + 3)(x + 13)\\). (bw: the difference of two squares (earlier in this chapter). fw: in a later chapter you factorise like this to simplify algebraic fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 5)(x + 5)\\), by using \\(x\\) as the side of the card. The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 5^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} + 16x + 59\\), by taking away \\(5\\) instead of \\(5^{2} = 25\\). The cut-out square has side \\(5\\) cm, so its area is \\(25\\) cm²."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "\\(f(x) = (x + 5)^{2} − (x − 5)^{2}\\) is divided by \\((x − 7)\\). What is the remainder?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(148\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−140\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(140\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(190\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(148\\), by adding the two squares. \\(f(7) = (7 + 5)^{2} − (7 − 5)^{2}\\): the second square is taken away."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−140\\), by working out \\(f(−7)\\). Dividing by \\((x − 7)\\) gives the remainder \\(f(7)\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Simplify first: \\(f(x) = 20x\\). By the remainder theorem the remainder is \\(f(7) = 20 × 7 = 140\\). (bw: the remainder theorem (earlier in this chapter). fw: in a later chapter you use the factor theorem to find where a cubic graph meets the \\(x\\)-axis.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(190\\), by keeping the \\(25s\\). In \\((x + 5)^{2} − (x − 5)^{2}\\) the \\(5^{2}\\) terms cancel, leaving \\(20x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A ball is thrown straight up from the ground. Its height after \\(t\\) seconds is \\(h = 20t − 5t^{2}\\) metres. By factorising, find when it lands.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0\\) seconds"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\) seconds"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) seconds"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) seconds"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0\\) seconds, which is when the ball is thrown. \\(h = 5t(4 − t)\\) is also \\(0\\) at \\(t = 4\\), when it lands."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\) seconds, which is when the ball is highest, halfway through the flight. It lands when \\(h = 0\\) again, at \\(t = 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) seconds, which is the coefficient of \\(t\\). Factorise first: \\(20t − 5t^{2} = 5t(4 − t)\\), so \\(h = 0\\) when \\(t = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(20t − 5t^{2} = 5t(4 − t)\\). This is \\(0\\) when \\(t = 0\\) (the throw) or \\(t = 4\\), so it lands after \\(4\\) seconds. (bw: zeroes of a polynomial (earlier in this chapter). fw: in a later chapter you solve quadratic equations by factorising in the same way.)"
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "A rectangle has area \\(x^{2} + 8x + 7\\) cm² and length \\((x + 7)\\) cm. Which expression gives its perimeter in cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4x + 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2x + 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4x + 28\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x^{2} + 8x + 7 = (x + 7)(x + 1)\\), so the width is \\((x + 1)\\). Perimeter = \\(2(x + 7) + 2(x + 1) = 4x + 16\\). (bw: factorising quadratics (earlier in this chapter). fw: in a later chapter (Ch3) you simplify algebraic fractions by factorising and cancelling in the same way.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x + 1\\), which is the width. The question asks for the perimeter, \\(2(x + 7) + 2(x + 1)\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2x + 8\\), by adding the length and the width once. The perimeter goes all the way round: twice the length plus twice the width."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4x + 28\\), by using the length \\((x + 7)\\) for all four sides. The other side is \\((x + 1)\\), because \\(7 × 1 = 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "A wooden cube has side \\(x\\) cm. More of the same material is added to it so that it becomes a cube of side \\((x + 3)\\) cm. Which expression gives the volume added, in cm³?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9x^{2} + 27x + 27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{3} + 9x^{2} + 27x + 27\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3x^{2} + 9x + 27\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\((x + 3)^{2} = x^{2} + 6x + 9\\), so \\((x + 3)^{3} = (x^{2} + 6x + 9)(x + 3) = x^{3} + 9x^{2} + 27x + 27\\). Taking away \\(x^{3}\\) leaves \\(9x^{2} + 27x + 27\\). (bw: expanding the product of two brackets (earlier in this chapter). fw: in a later chapter (Ch1\\(8\\)) you find volumes of compound solids by adding and subtracting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\), by cubing each term: \\((x + 3)^{3}\\) is not \\(x^{3} + 27\\). Expand \\((x + 3)^{2}\\) first, then multiply by \\((x + 3)\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{3} + 9x^{2} + 27x + 27\\), which is the whole volume of the new cube. The question asks for the volume added, so take away \\(x^{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3x^{2} + 9x + 27\\), by squaring each term to get \\(x^{2} + 9\\) before multiplying by \\((x + 3)\\). That drops the middle term: \\((x + 3)^{2} = x^{2} + 6x + 9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "The identity \\(a^{3} + b^{3} + c^{3} − 3abc = (a + b + c)(a^{2} + b^{2} + c^{2} − ab − bc − ca)\\) holds for all numbers \\(a\\), \\(b\\) and \\(c\\). Use it to find \\(12^{3} + (−20)^{3} + 8^{3}\\) without working out any of the cubes.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5760\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−1920\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−5760\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0\\), using \\(a + b + c = 0\\) to say that the cubes also add to \\(0\\). The identity gives \\(a^{3} + b^{3} + c^{3} − 3abc = 0\\), so the cubes add to \\(3abc\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5760\\), which has the wrong sign. One of the three numbers is negative, so the product \\(3abc\\) is negative."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−1920\\), which is \\(abc\\). When \\(a + b + c = 0\\), \\(a^{3} + b^{3} + c^{3} = 3abc\\), three times this product."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The numbers add to \\(0\\): \\(12 + (−20) + 8 = 0\\). Since \\(a^{3} + b^{3} + c^{3} − 3abc = (a + b + c)(a^{2} + b^{2} + c^{2} − ab − bc − ca)\\), when \\(a + b + c = 0\\) the cubes add to \\(3abc\\): \\(3 × 12 × (−20) × 8 = −5760\\). (bw: multiplying numbers with signs, from Stage 9 (S9-Ch1). fw: in a later chapter (Ch1\\(1\\)) you check short proofs and decide whether a statement is always true.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Factorise completely \\(x^{2} + xy + 3x + 3y\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − y)(x + 3)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + y)(x + 3)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x(x + y) + 3(x + y)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 3)(y + 1)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − y)(x + 3)\\), getting the sign of \\(y\\) wrong in the first bracket. Expanding gives \\(x^{2} − xy + 3x − 3y\\), not the original."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Group in pairs: \\(x(x + y) + 3(x + y)\\). The bracket \\((x + y)\\) is common, so \\(x^{2} + xy + 3x + 3y = (x + y)(x + 3)\\). (bw: common factors with two letters, from Stage 9 (S9-Ch2). fw: in a later chapter you factorise like this to simplify algebraic fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x(x + y) + 3(x + y)\\), stopping half-way. The expression is a sum of two products, not yet one product."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 3)(y + 1)\\), pairing the wrong terms. Expanding gives \\(xy + x + 3y + 3\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "The remainder when \\(x^{3} + 3x^{2} + kx + 5\\) is divided by \\((x + 2)\\) is \\(15\\). Find the value of \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−\\frac{11}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{9}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−5\\), by substituting \\(x = 2\\). The divisor \\((x + 2)\\) is zero when \\(x = −2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−\\frac{11}{2}\\), by leaving out the constant \\(5\\) when forming the equation. The whole polynomial is evaluated."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{9}{2}\\), by setting the value at \\(x = −2\\) equal to \\(0\\) instead of to the remainder \\(15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The remainder is \\(f(−2) = 15\\). Substituting \\(x = −2\\) gives \\(−2k + 9 = 15\\), so \\(k = −3\\). (bw: the remainder theorem (earlier in this chapter). fw: in a later chapter (Ch6) you solve a pair of simultaneous equations, which lets you find two unknown coefficients from two remainders.)"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Three of these values are zeroes of \\(p(x) = x^{3} + 2x^{2} − x − 2\\). Which one is not a zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(p(−3) = −8\\), which is not \\(0\\), so \\(−3\\) is not a zero. The other three each give \\(p = 0\\). (bw: trying several values in turn, from Stage 9 (S9-Ch2). fw: later in this chapter you use zeroes like these to build the factors of a cubic.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), but \\(p(1) = 1 + 2 − 1 − 2 = 0\\), so \\(1\\) is a zero. The question asks for the value that is not a zero."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−1\\), but \\(p(−1) = −1 + 2 + 1 − 2 = 0\\), so \\(−1\\) is a zero. The question asks for the value that is not a zero."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−2\\), but \\(p(−2) = −8 + 8 + 2 − 2 = 0\\), so \\(−2\\) is a zero. The question asks for the value that is not a zero."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Exactly one of these quadratics cannot be factorised using whole numbers. Which one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 3x − 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − x − 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 2x − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} − 5x + 6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 3x − 4\\), but it does factorise: \\(x^{2} + 3x − 4 = (x − 1)(x + 4)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − x − 2\\), but it does factorise: \\(x^{2} − x − 2 = (x − 2)(x + 1)\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. For \\(x^{2} + 2x − 5\\) you need two whole numbers that multiply to \\(−5\\) and add to \\(2\\), and there are none, so it does not factorise with whole numbers. (bw: factor pairs of whole numbers, from Stage 9 (S9-Ch1). fw: in a later chapter (Ch6) you solve quadratics like this with the quadratic formula.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} − 5x + 6\\), but it does factorise: \\(x^{2} − 5x + 6 = (x − 3)(x − 2)\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Three consecutive whole numbers are \\(x − 1\\), \\(x\\) and \\(x + 1\\). Multiply the three numbers together, then subtract \\(5x\\). Simplify the result.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{3} + 4x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − 5x − 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{3} − 6x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{3} − 4x\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{3} + 4x\\), by adding \\(5x\\) instead of taking it away."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − 5x − 1\\), by leaving out the middle number \\(x\\). The product is \\((x − 1) × x × (x + 1)\\), three factors."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((x − 1)(x + 1) = x^{2} − 1\\), so the product is \\(x(x^{2} − 1) = x^{3} − x\\). Taking away \\(5x\\) gives \\(x^{3} − 6x\\). (bw: the difference of two squares (earlier in this chapter). fw: in a later chapter you use expressions like this to prove facts about consecutive numbers.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{3} − 4x\\), by expanding \\((x − 1)(x + 1)\\) as \\(x^{2} + 1\\). It is \\(x^{2} − 1\\), because +\\(x − x = 0\\) and \\(1 × (−1) = −1\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Two numbers \\(a\\) and \\(b\\), where \\(a\\) is the larger, have \\(a + b = 16\\) and \\(ab = 60\\). Without finding \\(a\\) and \\(b\\), work out \\(a − b\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(136\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\((a − b)^{2} = (a + b)^{2} − 4ab = 256 − 240 = 16\\). As \\(a\\) is the larger number, \\(a − b = 4\\). (bw: the identity \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\) (earlier in this chapter). fw: in a later chapter (Ch6) you solve a pair of equations like these to find the two numbers themselves.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(136\\), which is \\(a^{2} + b^{2} = (a + b)^{2} − 2ab\\). For \\(a − b\\) use \\((a − b)^{2} = (a + b)^{2} − 4ab\\), then take the square root."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−4\\), which is the negative square root. \\(a\\) is the larger number, so \\(a − b\\) is positive."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\), which is \\((a − b)^{2} = 16^{2} − 4 × 60\\). Take the square root: \\(a − b = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Factorise completely \\(x^{4} − 81\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x^{2} − 9)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x^{2} + 9)(x − 3)(x + 3)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 3)^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x^{2} − 3)(x^{2} + 3)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x^{2} − 9)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{4} − 18x^{2} + 81\\), not the original."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(x^{4} = (x^{2})^{2}\\) and \\(81 = 9^{2}\\), so \\(x^{4} − 81 = (x^{2} − 9)(x^{2} + 9)\\). Then \\(x^{2} − 9 = (x − 3)(x + 3)\\), which gives \\((x^{2} + 9)(x − 3)(x + 3)\\). The factor \\(x^{2} + 9\\) cannot be factorised. (bw: the power of a power, from the laws of indices (Ch1). fw: later in this chapter you use repeated differences of squares to factorise higher powers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 3)^{4}\\), treating it as a fourth power of one bracket. Expanding gives \\(x^{4} − 12x^{3} + 54x^{2} − 108x + 81\\), which has extra terms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x^{2} − 3)(x^{2} + 3)\\), using \\(3\\) where the square root of \\(81\\) is needed, which is \\(9\\). Expanding gives \\(x^{4} − 9\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Show that \\((x + 2)\\) is a factor of \\(x^{3} − 3x^{2} − 6x + 8\\), then factorise it completely. Which is the complete factorisation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 2)(x^{2} − 5x + 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 2)(x − 5)(x)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x + 2)(x − 4)(x − 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 2)(x − 4)(x − 1)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + 2)(x^{2} − 5x + 4)\\), stopping after one division. The quadratic factor can be factorised again."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 2)(x − 5)(x)\\), a slip when finding the factors of the quadratic. Expanding gives \\(x^{3} − 3x^{2} − 10x\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(f(−2) = 0\\), so \\((x + 2)\\) is a factor. Dividing gives \\(x^{2} − 5x + 4 = (x − 4)(x − 1)\\). So \\(x^{3} − 3x^{2} − 6x + 8 = (x + 2)(x − 4)(x − 1)\\). (bw: testing a factor and then dividing (earlier in this chapter). fw: in a later chapter you solve cubic equations by factorising them in this way.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 2)(x − 4)(x − 1)\\), changing the sign of the first factor. Expanding gives \\(x^{3} − 7x^{2} + 14x − 8\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A car brakes. The distance \\(d\\) metres it has travelled after \\(t\\) seconds is \\(d = 24t − 3t^{2}\\). Find \\(d\\) when \\(t = 4\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(336\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(72\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(144\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(48\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(336\\), by subtracting \\(3\\) from \\(24\\) first and then squaring \\(t\\). Square \\(t\\) first, then subtract: \\(24t − 3t^{2} = 96 − 48\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(72\\), by reading \\(3t^{2}\\) as \\(3 × 2t = 24\\). The power means \\(t × t\\): \\(3 × 4^{2} = 48\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(144\\), by adding the terms. The formula has a minus sign: \\(96 − 48\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(d = 24 × 4 − 3 × 4^{2} = 96 − 48 = 48\\). (bw: substituting into a formula, from Stage 9 (S9-Ch2). fw: in a later chapter you use formulae like this when you draw graphs of curves.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A learner factorises \\(2x^{2} − 9x − 5\\) and checks the answer by expanding. Step 1: \\(2x^{2} − 9x − 5 = (2x + 1)(x − 5)\\); Step 2: \\((2x + 1)(x − 5) = 2x^{2} − 10x + x + 5\\); Step 3: \\(2x^{2} − 10x + x + 5 = 2x^{2} − 9x + 5\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "B",
+          "text": "Step 3"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"There is no mistake\". Step 2 is wrong: \\(1 × (−5) = −5\\), but the last term was written as \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 3\". Step 3 is correct: it collects the like terms correctly. The first line that does not follow is Step 2."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Step 1\". Step 1 is correct: it gives two brackets that multiply to the right quadratic. The first line that does not follow is Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Step 2 is where the working goes wrong: \\(1 × (−5) = −5\\), but the last term was written as \\(5\\). This is the first line that does not follow from the line before it. (bw: checking a factorisation by expanding, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch3) you factorise first and then cancel when you simplify algebraic fractions.)"
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "A square of side \\((2x + 3)\\) cm has a square of side \\((x − 3)\\) cm cut from one corner (\\(x\\) is large enough for the cut-out to fit). Which expression gives the area that is left, in cm²?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3x^{2} + 18x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 12x + 36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3x^{2} + 6x + 18\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Area left = \\((2x + 3)^{2} − (x − 3)^{2} = 4x^{2} + 12x + 9 − (x^{2} − 6x + 9) = 3x^{2} + 18x\\) cm². (bw: subtracting one algebraic area from another, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch1\\(6\\)) you find areas of compound shapes by subtracting one area from another.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 12x + 36\\), by subtracting the side lengths first and squaring that. The areas are subtracted, not the sides."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3x^{2}\\), by squaring each bracket as if it were \\((2x)^{2} + 3^{2}\\) and \\(x^{2} + 3^{2}\\). Squaring a bracket also gives a middle term."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3x^{2} + 6x + 18\\), by changing the sign of the first term of the expanded second square only. The minus sign changes every term of it."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Let \\(x\\) be any whole number. Simplify \\((2x + 5)^{2} − (2x − 5)^{2}\\). What is the result?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(40x + 50\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(40x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(100\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(40x + 50\\), by adding the \\(25s\\). The \\(5^{2} = 25\\) in each square cancels: \\(25 − 25 = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20x\\), by using \\(2 × 2x × 5\\) once. Each square has a middle term of ±\\(20x\\), and subtracting them gives \\(20x − (−20x) = 40x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((2x + 5)^{2} = 4x^{2} + 20x + 25\\) and \\((2x − 5)^{2} = 4x^{2} − 20x + 25\\). Subtracting leaves \\(40x\\), so the difference is always a multiple of \\(40\\). (bw: the identity \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\) (earlier in this chapter). fw: in a later chapter you use algebra like this to prove that a statement is always true.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(100\\), by subtracting inside the brackets first and then squaring: \\((2x + 5 − 2x + 5)^{2}\\). Square each bracket first, then subtract."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Factorise completely \\(2x^{2} + 24x + 72\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((2x + 12)(x + 6)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2(x + 6)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2(x − 6)^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((2x + 6)^{2}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((2x + 12)(x + 6)\\), multiplying the \\(2\\) into one bracket only. This equals the expression but is not fully factorised, because \\(2x + 12\\) still has the common factor \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Take out the common factor \\(2\\): \\(2(x^{2} + 12x + 36)\\). The bracket is a perfect square, \\((x + 6)^{2}\\), so the answer is \\(2(x + 6)^{2}\\). (bw: taking out a common factor first (earlier in this chapter). fw: later in this chapter you combine a common factor with another method in this way.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2(x − 6)^{2}\\), getting the sign wrong. Expanding gives \\(2x^{2} − 24x + 72\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((2x + 6)^{2}\\), squaring the \\(2\\) into the bracket. Expanding gives \\(4x^{2} + 24x + 36\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Find the remainder when \\((x + 3)^{2}(x − 4)\\) is divided by \\((x − 1)\\). You do not need to expand the brackets.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−48\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−12\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−36\\), by substituting \\(x = 0\\), which gives the constant term."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−20\\), by substituting \\(x = −1\\) instead of \\(x = 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The remainder is the value at \\(x = 1\\): \\((1 + 3)^{2} × (1 − 4) = 4^{2} × (−3) = −48\\). (bw: products of brackets (earlier in this chapter). fw: in a later chapter you use the same substitution to test roots of polynomial equations.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−12\\), by forgetting to square \\((x + 3)\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A ball is thrown upwards. Its height \\(h\\) metres after \\(t\\) seconds is \\(h = 15t − 5t^{2}\\). Find \\(h\\) when \\(t = 2\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−70\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50\\), by adding the terms. The formula has a minus sign: \\(30 − 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(h = 15 × 2 − 5 × 2^{2} = 30 − 20 = 10\\). (bw: substituting into a formula, from Stage 9 (S9-Ch2). fw: in a later chapter you use formulae like this when you draw graphs of curves.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−70\\), by squaring the whole of \\(5t\\), as in \\((5t)^{2} = 100\\). Only \\(t\\) is squared: \\(5 × 2^{2} = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\), by subtracting \\(5\\) from \\(15\\) first and then squaring \\(t\\). Square \\(t\\) first, then subtract: \\(15t − 5t^{2} = 30 − 20\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Three of these values are zeroes of \\(p(x) = x^{3} − 4x^{2} + 3x\\). Which one is not a zero?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\), but \\(p(3) = 27 − 36 + 9 = 0\\), so \\(3\\) is a zero. The question asks for the value that is not a zero."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), but \\(p(1) = 1 − 4 + 3 = 0\\), so \\(1\\) is a zero. The question asks for the value that is not a zero."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0\\), but every term of \\(p(x)\\) contains \\(x\\), so \\(p(0) = 0\\) and \\(0\\) is a zero. The question asks for the value that is not a zero."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(p(−4) = −140\\), which is not \\(0\\), so \\(−4\\) is not a zero. The other three each give \\(p = 0\\). (bw: trying several values in turn, from Stage 9 (S9-Ch2). fw: later in this chapter you use zeroes like these to build the factors of a cubic.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A wooden cube has side \\(x\\) cm. More of the same material is added to it so that it becomes a cube of side \\((x + 1)\\) cm. Which expression gives the volume added, in cm³?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3x^{2} + 3x + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + x + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{3} + 3x^{2} + 3x + 1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\), by cubing each term: \\((x + 1)^{3}\\) is not \\(x^{3} + 1\\). Expand \\((x + 1)^{2}\\) first, then multiply by \\((x + 1)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((x + 1)^{2} = x^{2} + 2x + 1\\), so \\((x + 1)^{3} = (x^{2} + 2x + 1)(x + 1) = x^{3} + 3x^{2} + 3x + 1\\). Taking away \\(x^{3}\\) leaves \\(3x^{2} + 3x + 1\\). (bw: expanding the product of two brackets (earlier in this chapter). fw: in a later chapter (Ch1\\(8\\)) you find volumes of compound solids by adding and subtracting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + x + 1\\), by squaring each term to get \\(x^{2} + 1\\) before multiplying by \\((x + 1)\\). That drops the middle term: \\((x + 1)^{2} = x^{2} + 2x + 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{3} + 3x^{2} + 3x + 1\\), which is the whole volume of the new cube. The question asks for the volume added, so take away \\(x^{3}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Three consecutive whole numbers are \\(x − 1\\), \\(x\\) and \\(x + 1\\). Multiply the three numbers together, then subtract \\(2x\\). Simplify the result.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{3} + x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − 2x − 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{3} − x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{3} − 3x\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{3} + x\\), by adding \\(2x\\) instead of taking it away."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − 2x − 1\\), by leaving out the middle number \\(x\\). The product is \\((x − 1) × x × (x + 1)\\), three factors."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{3} − x\\), by expanding \\((x − 1)(x + 1)\\) as \\(x^{2} + 1\\). It is \\(x^{2} − 1\\), because +\\(x − x = 0\\) and \\(1 × (−1) = −1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((x − 1)(x + 1) = x^{2} − 1\\), so the product is \\(x(x^{2} − 1) = x^{3} − x\\). Taking away \\(2x\\) gives \\(x^{3} − 3x\\). (bw: the difference of two squares (earlier in this chapter). fw: in a later chapter you use expressions like this to prove facts about consecutive numbers.)"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Factorise completely \\(x^{4} − 16\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x^{2} + 4)(x − 2)(x + 2)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x^{2} − 4)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x^{2} − 2)(x^{2} + 2)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 2)^{4}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x^{4} = (x^{2})^{2}\\) and \\(16 = 4^{2}\\), so \\(x^{4} − 16 = (x^{2} − 4)(x^{2} + 4)\\). Then \\(x^{2} − 4 = (x − 2)(x + 2)\\), which gives \\((x^{2} + 4)(x − 2)(x + 2)\\). The factor \\(x^{2} + 4\\) cannot be factorised. (bw: the power of a power, from the laws of indices (Ch1). fw: later in this chapter you use repeated differences of squares to factorise higher powers.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x^{2} − 4)^{2}\\), treating it as a perfect square. Expanding gives \\(x^{4} − 8x^{2} + 16\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x^{2} − 2)(x^{2} + 2)\\), using \\(2\\) where the square root of \\(16\\) is needed, which is \\(4\\). Expanding gives \\(x^{4} − 4\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 2)^{4}\\), treating it as a fourth power of one bracket. Expanding gives \\(x^{4} − 8x^{3} + 24x^{2} − 32x + 16\\), which has extra terms."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A square card has side \\((x + 8)\\) cm. A square of side \\(2\\) cm is cut from one corner. Which expression gives the area of card that is left, fully factorised?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 2)(x + 2)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 6)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 16x + 62\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 6)(x + 10)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 2)(x + 2)\\), by using \\(x\\) as the side of the card. The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 2^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 6)^{2}\\), by taking \\(2\\) off the side before squaring. The cut-out is a whole square of area \\(2^{2} = 4\\) cm², taken off the big square."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + 16x + 62\\), by taking away \\(2\\) instead of \\(2^{2} = 4\\). The cut-out square has side \\(2\\) cm, so its area is \\(4\\) cm²."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The area left is \\((x + 8)^{2} − 2^{2}\\), a difference of two squares: \\((x + 8 − 2)(x + 8 + 2) = (x + 6)(x + 10)\\). (bw: the difference of two squares (earlier in this chapter). fw: in a later chapter you factorise like this to simplify algebraic fractions.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A rectangle has area \\(x^{2} + 6x + 5\\) cm² and width \\((x + 1)\\) cm. Which expression gives its perimeter in cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2x + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4x + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x + 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4x + 12\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2x + 6\\), by adding the length and the width once. The perimeter goes all the way round: twice the length plus twice the width."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4x + 4\\), by using the width \\((x + 1)\\) for all four sides. The other side is \\((x + 5)\\), because \\(1 × 5 = 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x + 5\\), which is the length. The question asks for the perimeter, \\(2(x + 1) + 2(x + 5)\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(x^{2} + 6x + 5 = (x + 1)(x + 5)\\), so the length is \\((x + 5)\\). Perimeter = \\(2(x + 1) + 2(x + 5) = 4x + 12\\). (bw: factorising quadratics (earlier in this chapter). fw: in a later chapter (Ch3) you simplify algebraic fractions by factorising and cancelling in the same way.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A learner factorises \\(2x^{2} + 5x + 2\\) and checks the answer by expanding. Step 1: \\(2x^{2} + 5x + 2 = (2x + 1)(x + 2)\\); Step 2: \\((2x + 1)(x + 2) = 2x^{2} + 4x + x + 2\\); Step 3: \\(2x^{2} + 4x + x + 2 = 2x^{2} + 3x + 2\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 3 is where the working goes wrong: the \\(x\\) terms \\(4x\\) and \\(x\\) add to \\(5x\\), not \\(3x\\). The mistake is the first line that does not follow from the line before it. (bw: checking a factorisation by expanding, from Stage 9 (S9-Ch2). fw: in a later chapter (Ch3) you factorise first and then cancel when you simplify algebraic fractions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 1\". Step 1 is correct: it gives two brackets that multiply to the right quadratic. The first line that does not follow is Step 3."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: the \\(x\\) terms \\(4x\\) and \\(x\\) add to \\(5x\\), not \\(3x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Step 2\". Step 2 is correct: it multiplies out the two brackets correctly. The first line that does not follow is Step 3."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Let \\(x\\) be any whole number. Simplify \\((2x + 1)^{2} − (2x − 1)^{2}\\). What is the result?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8x + 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8x\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8x + 2\\), by adding the \\(1s\\). The \\(1^{2} = 1\\) in each square cancels: \\(1 − 1 = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4x\\), by using \\(2 × 2x × 1\\) once. Each square has a middle term of ±\\(4x\\), and subtracting them gives \\(4x − (−4x) = 8x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\), by subtracting inside the brackets first and then squaring: \\((2x + 1 − 2x + 1)^{2}\\). Square each bracket first, then subtract."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((2x + 1)^{2} = 4x^{2} + 4x + 1\\) and \\((2x − 1)^{2} = 4x^{2} − 4x + 1\\). Subtracting leaves \\(8x\\), so the difference is always a multiple of \\(8\\). (bw: the identity \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\) (earlier in this chapter). fw: in a later chapter you use algebra like this to prove that a statement is always true.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The identity \\(a^{3} + b^{3} + c^{3} − 3abc = (a + b + c)(a^{2} + b^{2} + c^{2} − ab − bc − ca)\\) holds for all numbers \\(a\\), \\(b\\) and \\(c\\). Use it to find \\((−16)^{3} + 9^{3} + 7^{3}\\) without working out any of the cubes.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−1008\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3024\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−3024\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−1008\\), which is \\(abc\\). When \\(a + b + c = 0\\), \\(a^{3} + b^{3} + c^{3} = 3abc\\), three times this product."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3024\\), which has the wrong sign. One of the three numbers is negative, so the product \\(3abc\\) is negative."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The numbers add to \\(0\\): \\((−16) + 9 + 7 = 0\\). Since \\(a^{3} + b^{3} + c^{3} − 3abc = (a + b + c)(a^{2} + b^{2} + c^{2} − ab − bc − ca)\\), when \\(a + b + c = 0\\) the cubes add to \\(3abc\\): \\(3 × (−16) × 9 × 7 = −3024\\). (bw: multiplying numbers with signs, from Stage 9 (S9-Ch1). fw: in a later chapter (Ch1\\(1\\)) you check short proofs and decide whether a statement is always true.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0\\), using \\(a + b + c = 0\\) to say that the cubes also add to \\(0\\). The identity gives \\(a^{3} + b^{3} + c^{3} − 3abc = 0\\), so the cubes add to \\(3abc\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "\\(f(x) = (x + 2)^{2} − (x − 2)^{2}\\) is divided by \\((x − 7)\\). What is the remainder?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−56\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(106\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(64\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−56\\), by working out \\(f(−7)\\). Dividing by \\((x − 7)\\) gives the remainder \\(f(7)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Simplify first: \\(f(x) = 8x\\). By the remainder theorem the remainder is \\(f(7) = 8 × 7 = 56\\). (bw: the remainder theorem (earlier in this chapter). fw: in a later chapter you use the factor theorem to find where a cubic graph meets the \\(x\\)-axis.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(106\\), by adding the two squares. \\(f(7) = (7 + 2)^{2} − (7 − 2)^{2}\\): the second square is taken away."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(64\\), by keeping the \\(4s\\). In \\((x + 2)^{2} − (x − 2)^{2}\\) the \\(2^{2}\\) terms cancel, leaving \\(8x\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "The remainder when \\(x^{3} − 3x^{2} + kx − 4\\) is divided by \\((x + 3)\\) is \\(−40\\). Find the value of \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−\\frac{58}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−12\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The remainder is \\(f(−3) = −40\\). Substituting \\(x = −3\\) gives \\(−3k − 58 = −40\\), so \\(k = −6\\). (bw: the remainder theorem (earlier in this chapter). fw: in a later chapter (Ch6) you solve a pair of simultaneous equations, which lets you find two unknown coefficients from two remainders.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\), by solving \\(−3k − 58 = −40\\) with a sign slip, so \\(k = 6\\). Move the number term to the other side and change its sign before dividing."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−\\frac{58}{3}\\), by setting the value at \\(x = −3\\) equal to \\(0\\) instead of to the remainder \\(−40\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−12\\), by substituting \\(x = 3\\). The divisor \\((x + 3)\\) is zero when \\(x = −3\\)."
+        }
+      ]
+    }
+  ]
+}

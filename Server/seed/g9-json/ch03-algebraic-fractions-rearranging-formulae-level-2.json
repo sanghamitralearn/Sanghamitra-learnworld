@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Simplifying algebraic fractions"
+    },
+    {
+      "id": "C2",
+      "name": "Multiplying and dividing algebraic fractions"
+    },
+    {
+      "id": "C3",
+      "name": "Adding and subtracting algebraic fractions"
+    },
+    {
+      "id": "C4",
+      "name": "Completing the square"
+    },
+    {
+      "id": "C5",
+      "name": "Changing the subject I"
+    },
+    {
+      "id": "C6",
+      "name": "Changing the subject II"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The diagnostic that follows is not timed, but most questions now take two steps: for example, factorise and then cancel, or multiply out and then collect. Write each step on paper before you choose. Some options are a half-finished step, so check that a fraction is fully simplified. Some questions show a learner's working and ask for the first step that goes wrong. Every wrong option describes a common route, so reading the feedback after each question is part of the work.</p><p>You will meet all six topics, mixed together.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Simplify fully \\(\\frac{9x}{18x^{3}}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{1}{2x^{2}}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{9}{18x^{2}}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{1}{2x^{4}}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{1}{2x^{3}}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Divide the top and the bottom by their highest common factor \\(9x\\): the numbers become \\(1\\) and \\(2\\), and \\(x ÷ x^{3}\\) leaves \\(x^{2}\\) on the bottom. The answer is \\(\\frac{1}{2x^{2}}\\). (bw: the laws of indices for dividing powers (Ch1). fw: later in this chapter you meet fractions where the bracket left over sits on the bottom after cancelling.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{9}{18x^{2}}\\), cancelling the powers of \\(x\\) but not the numbers \\(9\\) and \\(18\\), which have the common factor \\(9\\). The fraction is not fully simplified."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{1}{2x^{4}}\\), adding the powers, \\(1 + 3 = 4\\), instead of subtracting them. Dividing \\(x\\) by \\(x^{3}\\) subtracts the powers."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{1}{2x^{3}}\\), keeping \\(x^{3}\\) as it was, as if the single \\(x\\) did not cancel. One \\(x\\) cancels, so the power is \\(2\\)."
+        }
+      ],
+      "retry_hint": "Divide the numbers first. Then subtract the powers of \\(x\\): the bottom has more \\(x\\), so some \\(x\\) stays on the bottom."
+    },
+    {
+      "id": "W2",
+      "stem": "Simplify fully \\((\\frac{x − 4}{x − 6}) × (\\frac{x − 6}{x − 3})\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{(x − 4)(x − 6)}{(x − 6)(x − 3)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{x − 4}{x − 3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{4}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{x + 4}{x − 3}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{(x − 4)(x − 6)}{(x − 6)(x − 3)}\\), multiplying correctly but not cancelling the factors that appear on both the top and the bottom. The answer is not fully simplified."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply across: \\(\\frac{(x − 4)(x − 6)}{(x − 6)(x − 3)}\\). Then cancel the common factors to get \\(\\frac{x − 4}{x − 3}\\). (bw: fractions, from Stage 9 (S9-Ch8). fw: later in this chapter you do the same with quadratics that have to be factorised first.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{4}{3}\\), cancelling the \\(x\\) terms. They are parts of brackets, so only whole brackets can be cancelled."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{x + 4}{x − 3}\\), getting a sign wrong in the bracket that is left on the top. The bracket left is \\((x − 4)\\)."
+        }
+      ],
+      "retry_hint": "Look for a bracket on a top that matches a bracket on the bottom of the other fraction, and cancel it before you multiply."
+    },
+    {
+      "id": "W3",
+      "stem": "Write \\(x^{2} − 2x − 4\\) in the form \\((x + p)^{2} + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 2)^{2} − 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 1)^{2} + 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 1)^{2} − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 1)^{2} − 5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 2)^{2} − 8\\), using \\(−2\\) in the bracket instead of half of it. The number in the bracket is half the number in front of \\(x\\), which is \\(−1\\). Expanding gives \\(x^{2} − 4x − 4\\), not the original."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 1)^{2} + 5\\), getting the sign of the last number wrong. \\(−4 − 1 = −5\\), so the constant after the bracket is \\(−5\\). Expanding gives \\(x^{2} − 2x + 6\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Half of \\(−2\\) is \\(−1\\), so write \\((x − 1)^{2}\\). This equals \\(x^{2} − 2x + 1\\), which has an extra \\(1\\). Take it away: \\(x^{2} − 2x − 4 = (x − 1)^{2} − 5\\). (bw: squaring a bracket (Ch2). fw: later in this chapter you complete the square when the number in front of \\(x\\) is odd.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + 1)^{2} − 5\\), getting the sign of the number in the bracket wrong. The bracket is \\((x − 1)\\), because \\(−2\\) is the number in front of \\(x\\) and half of it is \\(−1\\). Expanding gives \\(x^{2} + 2x − 4\\), not the original."
+        }
+      ],
+      "retry_hint": "Halve the number in front of \\(x\\). Put it in the bracket. Take its square away from the constant term."
+    },
+    {
+      "id": "W4",
+      "stem": "Make \\(x\\) the subject of \\(y = 1 − 2x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{1 − y}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 1 − \\frac{y}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{y − 1}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 1 − y\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Add \\(2x\\) to both sides: \\(2x + y = 1\\). Subtract \\(y\\) from both sides: \\(2x = 1 − y\\). Divide by \\(2\\): \\(x = \\frac{1 − y}{2}\\). (bw: solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch6) you solve equations where the unknown has a negative coefficient.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 1 − \\frac{y}{2}\\), dividing only \\(y\\) by \\(2\\). The whole of \\(1 − y\\) must be divided by \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\frac{y − 1}{2}\\), writing \\(y − 1\\) instead of \\(1 − y\\). From \\(y = 1 − 2x\\), the equation \\(2x = 1 − y\\) is the result, so the top is \\(1 − y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 1 − y\\), forgetting to divide by \\(2\\). The equation \\(2x = 1 − y\\) must be divided by \\(2\\)."
+        }
+      ],
+      "retry_hint": "Subtract the constant from both sides first. Then divide both sides by the number in front of \\(x\\), keeping the minus sign."
+    },
+    {
+      "id": "W5",
+      "stem": "Write \\(\\frac{4}{x − 7} − \\frac{1}{x − 2}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{3x − 15}{(x − 7)(x − 2)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3x − 1}{(x − 7)(x − 2)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{4x − 9}{(x − 7)(x − 2)}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{3}{(x − 7)(x − 2)}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{3x − 15}{(x − 7)(x − 2)}\\), subtracting only the first term of \\(x − 7\\). The minus must apply to every term of the second top, so the signs of all its terms change."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The common denominator is \\((x − 7)(x − 2)\\). Rewrite both fractions over it: the first top is multiplied by \\((x − 2)\\) and the second top is multiplied by \\((x − 7)\\). Then subtract the tops, taking care with every sign: \\(\\frac{3x − 1}{(x − 7)(x − 2)}\\). (bw: common denominators, from Stage 9 (S9-Ch8). fw: in a later chapter (Ch6) you use a common denominator to clear the fractions in an equation before you solve it.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{4x − 9}{(x − 7)(x − 2)}\\), multiplying the first top by \\((x − 2)\\) but not the second top by what its bottom needed. Both tops must be scaled."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{3}{(x − 7)(x − 2)}\\), using the common denominator but not multiplying the tops by the factors that were missing. Each top must be multiplied by the same thing as its bottom."
+        }
+      ],
+      "retry_hint": "Multiply the two bottoms together to make the common denominator. Multiply each top by the bracket it was missing, then combine."
+    },
+    {
+      "id": "W6",
+      "stem": "Simplify fully \\(\\frac{6x^{2} + 8x}{6x}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{3x + 4}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3}{3x + 4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2x(3x + 4)}{6x}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{6x^{2} + 4}{3}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The top factorises: \\(6x^{2} + 8x = 2x(3x + 4)\\). The common factor \\(2x\\) cancels from the top and the bottom, leaving \\(\\frac{3x + 4}{3}\\). (bw: taking out a common factor (Ch2). fw: later in this chapter you factorise tops and bottoms that are quadratics and cancel whole brackets.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{3}{3x + 4}\\), writing the answer upside down. The top of the answer is what is left of the numerator, not of the denominator."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2x(3x + 4)}{6x}\\), factorising correctly but not cancelling the common factor \\(2x\\). The fraction is not fully simplified."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{6x^{2} + 4}{3}\\), dividing only the last term of the top by \\(2x\\). Every term on the top must be divided by \\(2x\\)."
+        }
+      ],
+      "retry_hint": "Take the common factor out of the top, then cancel it with the same factor on the bottom."
+    },
+    {
+      "id": "W7",
+      "stem": "Make \\(x\\) the subject of \\(y = 4(x + 2)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{y}{4} − 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{y}{4} − 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = y − 4 − 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\frac{y − 2}{4}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = \\frac{y}{4} − 8\\), multiplying \\(2\\) by \\(4\\). After dividing both sides by \\(4\\), the bracket is just \\(x + 2\\), so only \\(2\\) is moved."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Divide both sides by \\(4\\): \\(\\frac{y}{4} = x + 2\\). Then subtract \\(2\\) from both sides: \\(x = \\frac{y}{4} − 2\\). (bw: solving equations, from Stage 9 (S9-Ch4) (equations with brackets). fw: later in this chapter you rearrange formulae with a bracket and a fraction together.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = y − 4 − 2\\), subtracting \\(4\\) instead of dividing by \\(4\\). The \\(4\\) multiplies the whole bracket, so both sides must be divided by \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\frac{y − 2}{4}\\), subtracting \\(2\\) from \\(y\\) before dividing. The \\(2\\) is inside the bracket with \\(x\\), so it is not part of \\(y\\). Divide by \\(4\\) first, then deal with the \\(2\\)."
+        }
+      ],
+      "retry_hint": "Either divide both sides by the number outside the bracket, or expand the bracket first. Then subtract the number."
+    },
+    {
+      "id": "W8",
+      "stem": "Simplify fully \\((\\frac{x − 4}{x + 8}) ÷ (\\frac{x + 2}{x + 8})\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{x + 2}{x − 4}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{(x − 4)(x + 8)}{(x + 8)(x + 2)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{(x − 4)(x + 2)}{(x + 8)^{2}}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{x − 4}{x + 2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{x + 2}{x − 4}\\), flipping the first fraction instead of the second. The answer is turned upside down."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{(x − 4)(x + 8)}{(x + 8)(x + 2)}\\), multiplying correctly but not cancelling the factors that appear on both the top and the bottom. The answer is not fully simplified."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{(x − 4)(x + 2)}{(x + 8)^{2}}\\), multiplying without flipping the second fraction. Dividing by a fraction means multiplying by its reciprocal."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Dividing means multiplying by the reciprocal of the second fraction, so the second fraction is turned upside down. Multiply across: \\(\\frac{(x − 4)(x + 8)}{(x + 8)(x + 2)}\\). Then cancel the common factors to get \\(\\frac{x − 4}{x + 2}\\). (bw: fractions, from Stage 9 (S9-Ch8) (dividing by a fraction). fw: later in this chapter you divide fractions that contain quadratics.)"
+        }
+      ],
+      "retry_hint": "Flip the second fraction and change to a multiplication. Then cancel the bracket that appears twice."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Simplify fully \\(\\frac{x^{2} − 16}{x + 4}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x − 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{(x − 4)(x + 4)}{x + 4}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The top factorises: \\(x^{2} − 16 = (x − 4)(x + 4)\\). The common factor \\((x + 4)\\) cancels from the top and the bottom, leaving \\(x − 4\\). (bw: the difference of two squares (Ch2). fw: later in this chapter you use the same pattern when the squares have a number in front.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − 4\\), dividing only the last term by the number in the bracket: \\(−16 ÷ 4 = −4\\). The whole top must be factorised first, not divided term by term."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x + 4\\), giving the bracket that was cancelled. After cancelling \\((x + 4)\\), the bracket left on the top is \\((x − 4)\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{(x − 4)(x + 4)}{x + 4}\\), factorising correctly but not cancelling the common factor \\((x + 4)\\). The fraction is not fully simplified."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Simplify fully \\((\\frac{x^{2} − 9x + 14}{x − 3}) × (\\frac{x − 3}{x − 7})\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{1}{x − 2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{(x − 7)(x − 2)(x − 3)}{(x − 3)(x − 7)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x − 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + 2\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{1}{x − 2}\\), writing the answer upside down. The top and bottom of the answer have swapped places."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{(x − 7)(x − 2)(x − 3)}{(x − 3)(x − 7)}\\), multiplying correctly but not cancelling the factors that appear on both the top and the bottom. The answer is not fully simplified."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Factorise: \\(x^{2} − 9x + 14 = (x − 7)(x − 2)\\). Multiply across: \\(\\frac{(x − 7)(x − 2)(x − 3)}{(x − 3)(x − 7)}\\). Then cancel the common factors to get \\(x − 2\\). (bw: factorising a quadratic (Ch2). fw: later in this chapter you factorise two quadratics in one multiplication.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x + 2\\), getting the sign wrong in the bracket that is left. The factors of the first top are \\((x − 7)\\) and \\((x − 2)\\); \\((x − 7)\\) cancels, leaving \\((x − 2)\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Write \\(\\frac{5}{x} − \\frac{2}{x − 6}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{5x − 32}{x(x − 6)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3x − 30}{x(x − 6)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{3}{x(x − 6)}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{3}{6}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{5x − 32}{x(x − 6)}\\), multiplying the first top by \\((x − 6)\\) but not the second top by what its bottom needed. Both tops must be scaled."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The common denominator is \\(x(x − 6)\\). Rewrite both fractions over it: the first top is multiplied by \\((x − 6)\\) and the second top is multiplied by \\(x\\). Then subtract the tops, taking care with every sign: \\(\\frac{3x − 30}{x(x − 6)}\\). (bw: fractions, from Stage 9 (S9-Ch8) (common denominators). fw: later in this chapter you do the same when the tops are also brackets.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{3}{x(x − 6)}\\), using the common denominator but not multiplying the tops by the factors that were missing. Each top must be multiplied by the same thing as its bottom."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{3}{6}\\), combining the tops and combining the bottoms. Fractions with different bottoms cannot be combined like this: they need a common denominator first."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Write \\(x^{2} + 3x − 7\\) in the form \\((x + p)^{2} + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + \\frac{3}{2})^{2} − \\frac{37}{4}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 1)^{2} − 8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − \\frac{3}{2})^{2} − \\frac{37}{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + \\frac{3}{2})^{2} − 7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Half of \\(3\\) is \\(\\frac{3}{2}\\), so write \\((x + \\frac{3}{2})^{2}\\). This equals \\(x^{2} + 3x + \\frac{9}{4}\\), which has an extra \\(\\frac{9}{4}\\). Take it away: \\(x^{2} + 3x − 7 = (x + \\frac{3}{2})^{2} − \\frac{37}{4}\\). (bw: squaring a bracket (Ch2). fw: in a later chapter you use completing the square to solve quadratics that do not factorise.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 1)^{2} − 8\\), rounding half of \\(3\\) to \\(1\\). Half of \\(3\\) is \\(\\frac{3}{2}\\), a fraction, and the bracket must use it exactly. Expanding gives \\(x^{2} + 2x − 7\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − \\frac{3}{2})^{2} − \\frac{37}{4}\\), getting the sign of the number in the bracket wrong. The bracket is \\((x + \\frac{3}{2})\\). Expanding gives \\(x^{2} − 3x − 7\\), not the original."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x + \\frac{3}{2})^{2} − 7\\), forgetting to subtract \\(\\frac{9}{4}\\). The square \\((x + \\frac{3}{2})^{2}\\) contains an extra \\(\\frac{9}{4}\\), which must be taken away. Expanding gives \\(x^{2} + 3x − \\frac{19}{4}\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Rearrange \\(y = \\frac{3x − 4}{2}\\) to make \\(x\\) the subject.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{2y + 4}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 2y + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{2y}{3} + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\frac{y + 4}{6}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Multiply both sides by \\(2\\): \\(2y = 3x − 4\\). Add \\(4\\): \\(2y + 4 = 3x\\). Divide by \\(3\\): \\(x = \\frac{2y + 4}{3}\\). (bw: fractions, from Stage 9 (S9-Ch8) and solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch8) you rearrange the equation of a straight line to make \\(y\\) the subject.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 2y + 4\\), forgetting to divide by \\(3\\). After adding \\(4\\), \\(2y + 4 = 3x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\frac{2y}{3} + 4\\), dividing only \\(2y\\) by \\(3\\). The whole of \\(2y + 4\\) must be divided by \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\frac{y + 4}{6}\\), adding \\(4\\) to \\(y\\) before clearing the \\(2\\), and then dividing by \\(2\\) as well as by \\(3\\). Multiply both sides by \\(2\\) first: \\(2y = 3x − 4\\), then \\(2y + 4 = 3x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Make \\(x\\) the subject of \\(y = 2x^{2} − 6\\), where \\(x\\) is positive.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\sqrt{\\frac{y − 6}{2}}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{\\sqrt{y + 6}}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\sqrt{\\frac{y + 6}{2}}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\sqrt{\\frac{y}{2}} + 6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = \\sqrt{\\frac{y − 6}{2}}\\), getting the sign wrong. To undo − \\(6\\), do the opposite: add \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\frac{\\sqrt{y + 6}}{2}\\), taking the root of the top only. The whole of \\(\\frac{y + 6}{2}\\) must be square-rooted."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Add \\(6\\) on both sides: \\(y + 6 = 2x^{2}\\). Divide by \\(2\\): \\(x^{2} = \\frac{y + 6}{2}\\). Take the positive square root: \\(x = \\sqrt{\\frac{y + 6}{2}}\\). (bw: square roots (Ch1) and solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter you solve equations of the form \\(ax^{2} + b = c\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\sqrt{\\frac{y}{2}} + 6\\), dividing only \\(y\\) by \\(2\\) and moving \\(6\\) outside the root. The whole of \\(y + 6\\) is divided by \\(2\\) inside the root."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Simplify fully \\(\\frac{x^{2} − 2x − 48}{x + 6}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x + 8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 2x − 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x − 8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x + 6\\), giving the bracket that was cancelled. After cancelling \\((x + 6)\\), the bracket left on the top is \\((x − 8)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x + 8\\), getting the sign wrong in the bracket that is left. The top factorises as \\((x − 8)(x + 6)\\), so \\((x − 8)\\) is left."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} − 2x − 8\\), dividing only the last term, \\(−48\\), by \\(6\\). The whole top must be factorised first, not divided term by term."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The top factorises: \\(x^{2} − 2x − 48 = (x − 8)(x + 6)\\). The common factor \\((x + 6)\\) cancels from the top and the bottom, leaving \\(x − 8\\). (bw: factorising a quadratic (Ch2). fw: later in this chapter you multiply and divide fractions where a quadratic on one top cancels a bracket on another bottom.)"
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Simplify fully \\((\\frac{x^{2} − 7x + 6}{x + 3}) ÷ (\\frac{x^{2} − 5x + 4}{x^{2} + 8x + 15})\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{(x − 6)(x − 4)(x − 1)^{2}}{(x + 5)(x + 3)^{2}}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{(x − 6)(x − 1)(x + 3)(x + 5)}{(x + 3)(x − 1)(x − 4)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{x − 6}{x − 4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{(x − 6)(x + 5)}{x − 4}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{(x − 6)(x − 4)(x − 1)^{2}}{(x + 5)(x + 3)^{2}}\\), multiplying without flipping the second fraction. Dividing by a fraction means multiplying by its reciprocal."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{(x − 6)(x − 1)(x + 3)(x + 5)}{(x + 3)(x − 1)(x − 4)}\\), multiplying correctly but not cancelling the factors that appear on both the top and the bottom. The answer is not fully simplified."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{x − 6}{x − 4}\\), losing the bracket \\((x + 5)\\). When the second fraction is flipped, \\((x + 5)\\) moves to the top of the answer."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Factorise: \\(x^{2} − 7x + 6 = (x − 6)(x − 1)\\); \\(x^{2} − 5x + 4 = (x − 1)(x − 4)\\); \\(x^{2} + 8x + 15 = (x + 3)(x + 5)\\). Dividing means multiplying by the reciprocal of the second fraction, so the second fraction is turned upside down. Multiply across: \\(\\frac{(x − 6)(x − 1)(x + 3)(x + 5)}{(x + 3)(x − 1)(x − 4)}\\). Then cancel the common factors to get \\(\\frac{(x − 6)(x + 5)}{x − 4}\\). (bw: factorising quadratics (Ch2). fw: later in this chapter you follow the same steps when the fraction you divide by has a common factor to take out first.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Write \\(\\frac{x + 5}{x + 1} − \\frac{4x + 8}{x + 1}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{−3x − 3}{2x + 2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{−3x + 13}{x + 1}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{−3x − 3}{x + 1}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{−3x − 3}{2x + 2}\\), adding the bottoms as well as the tops. When the bottoms are already the same, they stay the same."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{−3x + 13}{x + 1}\\), subtracting only the first term of \\(4x + 8\\). The minus must apply to every term of the second top, so every sign in it changes."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The bottoms are the same, so combine the tops: \\(x + 5 − (4x + 8) = −3x − 3\\). The top is \\(−3(x + 1)\\), so the bracket cancels with the bottom and the answer is \\(−3\\). (bw: subtracting a bracket and cancelling, from Stage 9 (S9-Ch8) and Ch2. fw: later in this chapter you meet answers that need factorising once the tops are combined.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{−3x − 3}{x + 1}\\), combining the tops correctly but not simplifying. The top \\(−3x − 3 = −3(x + 1)\\) has the factor \\((x + 1)\\), which cancels with the bottom."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "\\(x^{2} − 6x − 5 = (x − 3)^{2} − 14\\). At what value of \\(x\\) does \\(x^{2} − 6x − 5\\) have its minimum value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−3\\), the number in the bracket exactly as it is written. The minimum is where the bracket equals \\(0\\): \\(x − 3 = 0\\), so \\(x = 3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket \\((x − 3)^{2}\\) is \\(0\\) when \\(x − 3 = 0\\), so \\(x = 3\\). That is where the minimum occurs, and the minimum value is \\(−14\\). (bw: squares are never negative (Ch1). fw: in a later chapter you give the coordinates of a turning point from a completed square.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−14\\), the minimum value of the expression. The question asks for the value of \\(x\\) where it occurs, which is \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\), the wrong sign of the minimum value. The question asks for the value of \\(x\\) where the minimum occurs."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Two resistances \\(p\\) and \\(q\\) joined in parallel act like one resistance \\(R\\), where \\(\\frac{1}{R} = \\frac{1}{p} + \\frac{1}{q}\\). Make \\(q\\) the subject.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(q = R − p\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(q = \\frac{p − R}{pR}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(q = \\frac{pR}{p − R}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(q = \\frac{pR}{R − p}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(q = R − p\\), turning each term upside down separately. From \\(\\frac{1}{q} = \\frac{1}{R} − \\frac{1}{p}\\), first write the right side as one fraction, then turn it over."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(q = \\frac{p − R}{pR}\\), stopping at \\(\\frac{1}{q}\\). The working gives \\(\\frac{1}{q} = \\frac{p − R}{pR}\\), so \\(q\\) is the reciprocal of this."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Subtract \\(\\frac{1}{p}\\) from both sides: \\(\\frac{1}{q} = \\frac{1}{R} − \\frac{1}{p}\\). Write the right side over a common denominator: \\(\\frac{1}{q} = \\frac{p − R}{pR}\\). Turn both sides over: \\(q = \\frac{pR}{p − R}\\). (bw: fractions, from Stage 9 (S9-Ch8) (adding fractions) and solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch6) you solve equations with fractions, such as \\(\\frac{1}{x} + \\frac{1}{x + 2} = \\frac{1}{2}\\), in the same way.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(q = \\frac{pR}{R − p}\\), getting the order of the subtraction wrong. \\(\\frac{1}{R} − \\frac{1}{p} = \\frac{p − R}{pR}\\), not \\(\\frac{R − p}{pR}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "The volume of a cylinder of radius \\(r\\) and height \\(h\\) is \\(V = \\pi r^{2}h\\). Make \\(r\\) the subject, where \\(r\\) is positive.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(r = \\frac{\\sqrt{\\frac{V}{\\pi}}}{h}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(r = \\frac{\\sqrt{V}}{\\pi h}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(r = \\sqrt{\\frac{V}{\\pi h}}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(r = \\sqrt{V\\pi h}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(r = \\frac{\\sqrt{\\frac{V}{\\pi}}}{h}\\), taking \\(h\\) outside the root. The \\(h\\) divides \\(r^{2}\\) along with \\(\\pi\\), so it is inside the square root."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(r = \\frac{\\sqrt{V}}{\\pi h}\\), taking the square root of \\(V\\) only. The whole of \\(\\frac{V}{\\pi h}\\) must be square-rooted."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Divide both sides by \\(\\pi h\\): \\(r^{2} = \\frac{V}{\\pi h}\\). Take the square root of both sides, using the positive root: \\(r = \\sqrt{\\frac{V}{\\pi h}}\\). (bw: square roots (Ch1) and the volume of a cylinder, from earlier years. fw: in a later chapter you find the radius of a cylinder from its volume.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(r = \\sqrt{V\\pi h}\\), multiplying by \\(\\pi\\) and \\(h\\) instead of dividing. They multiply \\(r^{2}\\), so they are undone by dividing."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Simplify \\(\\frac{x^{2} − 4}{x + 8}\\) as far as possible.",
+      "options": [
+        {
+          "label": "A",
+          "text": "It cannot be simplified"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{x^{2} − 4}{8}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x − 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + 2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The top factorises as \\(x^{2} − 4 = (x − 2)(x + 2)\\). The bottom is \\(x + 8\\), which is not the same as either bracket. There is no common factor, so the fraction cannot be simplified. (bw: the difference of two squares (Ch2). fw: later in this chapter you check that a bracket really appears on both lines before you cancel.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{x^{2} − 4}{8}\\), cancelling the \\(x\\) on the bottom with an \\(x\\) on the top. The \\(x\\) on the bottom is part of a sum, so it cannot be cancelled."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x − 2\\), cancelling \\((x + 2)\\) on the top with \\((x + 8)\\) on the bottom as if they were the same. They are different brackets, so nothing cancels."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x + 2\\), cancelling \\((x − 2)\\) on the top with \\((x + 8)\\) on the bottom as if they were the same. They are different brackets, so nothing cancels."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "What must \\(\\frac{x + 3}{x + 1}\\) be multiplied by to give \\(\\frac{x + 3}{x − 4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{x + 1}{x + 3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{x + 1}{x − 4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{x + 3}{x − 4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{x − 4}{x + 1}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{x + 1}{x + 3}\\), giving the reciprocal of the given fraction. That would only make the product \\(1\\), not \\(\\frac{x + 3}{x − 4}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Divide the target by the given fraction: \\((\\frac{x + 3}{x − 4}) ÷ (\\frac{x + 3}{x + 1}) = (\\frac{x + 3}{x − 4}) × (\\frac{x + 1}{x + 3}) = \\frac{x + 1}{x − 4}\\). Check: \\((\\frac{x + 3}{x + 1}) × (\\frac{x + 1}{x − 4})\\) cancels to \\(\\frac{x + 3}{x − 4}\\). (bw: multiplying and dividing fractions, from Stage 9 (S9-Ch8). fw: in a later chapter (Ch6) you multiply both sides of an equation by an expression to clear its fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{x + 3}{x − 4}\\), giving the target itself. Multiplying the given fraction by this would not return the target."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{x − 4}{x + 1}\\), turning the answer upside down. The bracket \\((x + 1)\\) on the bottom of the given fraction has to be cancelled, so it belongs on the top of the answer, not the bottom."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Write \\(\\frac{2}{x + 6} − \\frac{5}{x − 5}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{−3x + 20}{(x − 5)(x + 6)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−\\frac{3}{(x − 5)(x + 6)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−\\frac{3}{11}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{−3x − 40}{(x − 5)(x + 6)}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{−3x + 20}{(x − 5)(x + 6)}\\), subtracting only the first term of \\(5x + 30\\). The minus must apply to every term of the second top, so the signs of all its terms change."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−\\frac{3}{(x − 5)(x + 6)}\\), using the common denominator but not multiplying the tops by the factors that were missing. Each top must be multiplied by the same thing as its bottom."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−\\frac{3}{11}\\), combining the tops and combining the bottoms. Fractions with different bottoms cannot be combined like this: they need a common denominator first."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The common denominator is \\((x − 5)(x + 6)\\). Rewrite both fractions over it: the first top is multiplied by \\((x − 5)\\) and the second top is multiplied by \\((x + 6)\\). Then subtract the tops, taking care with every sign: \\(\\frac{−3x − 40}{(x − 5)(x + 6)}\\). (bw: common denominators, from Stage 9 (S9-Ch8). fw: in a later chapter (Ch6) you use a common denominator to clear the fractions in an equation before you solve it.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "\\(x^{2} + 8x + 9 = (x + p)^{2} + q\\). What is the value of \\(p\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\((x + p)^{2} = x^{2} + 2px + p^{2}\\), so \\(2p = 8\\) and \\(p = 4\\). Then \\(q = 9 − 16 = −7\\). (bw: squaring a bracket (Ch2). fw: later in this chapter you use completed squares to find the smallest or largest value of a quadratic.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\), the whole number in front of \\(x\\). \\(p\\) is half of \\(8\\), which is \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\), the constant term. \\(p\\) comes from the number in front of \\(x\\), not from the constant."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\), the square of \\(p\\). \\(p\\) itself is half of \\(8\\), which is \\(4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "An object starts at speed \\(u\\) and speeds up steadily with acceleration \\(a\\). After time \\(t\\) its speed is \\(v = u + at\\). Make \\(t\\) the subject.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(t = a(v − u)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(t = \\frac{v + u}{a}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(t = \\frac{v − u}{a}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(t = v − \\frac{u}{a}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(t = a(v − u)\\), multiplying by \\(a\\) instead of dividing. The \\(a\\) multiplies \\(t\\), so it is undone by dividing by \\(a\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(t = \\frac{v + u}{a}\\), getting the sign wrong. To undo + \\(u\\), subtract \\(u\\) from both sides."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Subtract \\(u\\) from both sides: \\(v − u = at\\). Divide both sides by \\(a\\): \\(t = \\frac{v − u}{a}\\). (bw: expressions and formulae, from Stage 9 (S9-Ch2) (substituting into formulae). fw: in a later chapter you use rearranged motion formulae in problems about speed and time.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(t = v − \\frac{u}{a}\\), dividing only \\(u\\) by \\(a\\). The whole of \\(v − u\\) must be divided by \\(a\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Make \\(x\\) the subject of \\(y = \\sqrt{x} − 6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = y^{2} + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = (y + 6)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\sqrt{y + 6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = y^{2} + 36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = y^{2} + 6\\), squaring \\(y\\) before dealing with the \\(6\\). First add \\(6\\) to isolate \\(\\sqrt{x}\\), then square both sides."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Add \\(6\\) on both sides: \\(\\sqrt{x} = y + 6\\). Square both sides: \\(x = (y + 6)^{2}\\). (bw: square roots and squaring (Ch1). fw: in a later chapter you work with inverse functions that contain roots.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\sqrt{y + 6}\\), taking a square root instead of squaring. \\(\\sqrt{x}\\) is undone by squaring."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = y^{2} + 36\\), squaring each term separately: \\(y^{2}\\) and \\(6^{2} = 36\\). The whole of \\(y + 6\\) must be squared, which also gives a middle term + \\(12y\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A learner simplifies \\(\\frac{x^{2} − 25}{x^{2} + 5x}\\). Step 1: \\(\\frac{x^{2} − 25}{x^{2} + 5x} = \\frac{(x − 5)(x + 5)}{x(x + 5)}\\); Step 2: \\(\\frac{(x − 5)(x + 5)}{x(x + 5)} = \\frac{x − 5}{x}\\); Step 3: \\(\\frac{x − 5}{x} = 1 − \\frac{5}{x}\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "Step 2"
+        },
+        {
+          "label": "D",
+          "text": "There is no mistake"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Step 3\". Step 3 is correct: it splits the fraction into two parts. Every line follows from the one before it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 1\". Step 1 is correct: it factorises the top and the bottom. Every line follows from the one before it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Step 2\". Step 2 is correct: it cancels the common bracket. Every line follows from the one before it."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Every step is correct: step 1 factorises the top and the bottom; step 2 cancels the common bracket; step 3 splits the fraction into two parts. (bw: factorising and cancelling (Ch2). fw: in a later chapter (Ch1\\(1\\)) you check each step of a proof follows from the one before.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A learner works out \\((\\frac{x − 7}{x + 6}) ÷ (\\frac{x − 2}{x + 6})\\). Step 1: \\((\\frac{x − 7}{x + 6}) ÷ (\\frac{x − 2}{x + 6}) = (\\frac{x − 7}{x + 6}) × (\\frac{x + 6}{x − 2})\\); Step 2: \\((\\frac{x − 7}{x + 6}) × (\\frac{x + 6}{x − 2}) = \\frac{(x − 7)(x + 6)}{(x + 6)(x − 2)}\\); Step 3: \\(\\frac{(x − 7)(x + 6)}{(x + 6)(x − 2)} = \\frac{7}{2}\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "Step 2"
+        },
+        {
+          "label": "D",
+          "text": "There is no mistake"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 3 is where the working goes wrong: the \\(x\\) terms are parts of brackets, so they cannot be cancelled. Cancelling the whole bracket \\((x + 6)\\) leaves \\(\\frac{x − 7}{x − 2}\\). This is the first line that does not follow from the line before it. (bw: dividing fractions, from Stage 9 (S9-Ch8). fw: later in this chapter you check each line of your own working against the line before it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 1\". Step 1 is correct: it changes the division into a multiplication by the reciprocal. The first line that does not follow is Step 3."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Step 2\". Step 2 is correct: it multiplies the tops and multiplies the bottoms. The first line that does not follow is Step 3."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: the \\(x\\) terms are parts of brackets, so they cannot be cancelled. Cancelling the whole bracket \\((x + 6)\\) leaves \\(\\frac{x − 7}{x − 2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "What is the lowest common denominator of \\(\\frac{1}{x^{2} − 16} + \\frac{1}{x + 4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x − 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − 4)(x + 4)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 4)(x + 4)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + 4\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x − 4\\), using the factor of \\(x^{2} − 16\\) that is not in \\(x + 4\\). The common denominator needs both factors of \\(x^{2} − 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − 4)(x + 4)^{2}\\), multiplying the two bottoms together. The bottom \\(x + 4\\) is already a factor of \\(x^{2} − 16\\), so it does not need to be included again."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(x^{2} − 16 = (x − 4)(x + 4)\\), which already contains the other bottom \\((x + 4)\\). So the lowest common denominator is \\((x − 4)(x + 4)\\). (bw: factorising quadratics (Ch2). fw: later in this chapter you use the lowest common denominator to keep the working short.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x + 4\\), using only the smaller bottom. The common denominator must be divisible by \\(x^{2} − 16\\) too, and \\(x + 4\\) is not."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A learner completes the square for \\(x^{2} + 12x + 11\\). Step 1: \\(x^{2} + 12x + 11 = (x + 12)^{2} − 144 + 11\\); Step 2: \\((x + 12)^{2} − 144 + 11 = (x + 12)^{2} − 133\\); Step 3: \\((x + 12)^{2} − 133 = x^{2} + 24x + 11\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "D",
+          "text": "Step 3"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 1 is where the working goes wrong: the number in the bracket must be half of \\(12\\), which is \\(6\\), not \\(12\\). This is the first line that does not follow from the line before it. (bw: expanding brackets (Ch2). fw: later in this chapter you check a completed square by expanding it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 2\". Step 2 is correct: it collects the constant terms. The first line that does not follow is Step 1."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"There is no mistake\". Step 1 is wrong: the number in the bracket must be half of \\(12\\), which is \\(6\\), not \\(12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Step 3\". Step 3 is correct: it expands the answer to check it. The first line that does not follow is Step 1."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "A learner makes \\(x\\) the subject of \\(y = 2(x + 9)\\). Step 1: \\(\\frac{y}{2} = x + 9\\); Step 2: \\(\\frac{y}{2} − 9 = x\\); Step 3: \\(x = \\frac{y}{2} − 18\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "D",
+          "text": "Step 3"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Step 1\". Step 1 is correct: it divides both sides by \\(2\\). The first line that does not follow is Step 3."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Step 2\". Step 2 is correct: it subtracts \\(9\\) on both sides. The first line that does not follow is Step 3."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: the \\(9\\) was multiplied by \\(2\\). After dividing both sides by \\(2\\) the bracket is just \\(x + 9\\), so only \\(9\\) is moved."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Step 3 is where the working goes wrong: the \\(9\\) was multiplied by \\(2\\). After dividing both sides by \\(2\\) the bracket is just \\(x + 9\\), so only \\(9\\) is moved. This is the first line that does not follow from the line before it. (bw: solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch6) you check each line of your working when you solve equations.)"
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Which equation is equivalent to \\(y = \\sqrt{x + 5}\\), where \\(y\\) is positive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt{y} = x + 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y^{2} = x + 25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y^{2} = x + 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y^{2} = x^{2} + 5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\sqrt{y} = x + 5\\), which takes a root instead of squaring. A square root is undone by squaring both sides."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y^{2} = x + 25\\), which squares the \\(5\\) as well. Squaring a square root gives back what was inside it, \\(x + 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Squaring both sides of \\(y = \\sqrt{x + 5}\\) gives \\(y^{2} = x + 5\\). The square root and the square cancel. (bw: squares and square roots (Ch1). fw: in a later chapter you check an inverse function by substituting numbers.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y^{2} = x^{2} + 5\\), which squares \\(x\\) but not the \\(5\\). The whole of \\(x + 5\\) is under the root, so squaring gives \\(x + 5\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Simplify fully \\(\\frac{x^{2} − 36}{x − 6}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x − 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{(x − 6)(x + 6)}{x − 6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + 6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x − 6\\), giving the bracket that was cancelled. After cancelling \\((x − 6)\\), the bracket left on the top is \\((x + 6)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 6\\), dividing only the last term by the number in the bracket: \\(−36 ÷ (−6) = 6\\). The whole top must be factorised first, not divided term by term."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{(x − 6)(x + 6)}{x − 6}\\), factorising correctly but not cancelling the common factor \\((x − 6)\\). The fraction is not fully simplified."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The top factorises: \\(x^{2} − 36 = (x − 6)(x + 6)\\). The common factor \\((x − 6)\\) cancels from the top and the bottom, leaving \\(x + 6\\). (bw: the difference of two squares (Ch2). fw: later in this chapter you use the same pattern when the squares have a number in front.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A learner simplifies \\(\\frac{x^{2} − 4}{x^{2} + 2x}\\). Step 1: \\(\\frac{x^{2} − 4}{x^{2} + 2x} = \\frac{(x − 2)(x + 2)}{x(x − 2)}\\); Step 2: \\(\\frac{(x − 2)(x + 2)}{x(x − 2)} = \\frac{x + 2}{x}\\); Step 3: \\(\\frac{x + 2}{x} = 1 + \\frac{2}{x}\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "Step 2"
+        },
+        {
+          "label": "D",
+          "text": "There is no mistake"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Step 3\". Step 3 is correct: it splits the fraction into two parts. The first line that does not follow is Step 1."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 1 is where the working goes wrong: the bottom \\(x^{2} + 2x\\) factorises as \\(x(x + 2)\\), not \\(x(x − 2)\\). The mistake is the first line that does not follow from the line before it. (bw: factorising and cancelling (Ch2). fw: in a later chapter (Ch1\\(1\\)) you check each step of a proof follows from the one before.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Step 2\". Step 2 is correct: it cancels the common bracket. The first line that does not follow is Step 1."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"There is no mistake\". Step 1 is wrong: the bottom \\(x^{2} + 2x\\) factorises as \\(x(x + 2)\\), not \\(x(x − 2)\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "What must \\(\\frac{x − 5}{x − 7}\\) be multiplied by to give \\(\\frac{x − 5}{x − 4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{x − 4}{x − 7}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{x − 5}{x − 4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{x − 7}{x − 5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{x − 7}{x − 4}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{x − 4}{x − 7}\\), turning the answer upside down. The bracket \\((x − 7)\\) on the bottom of the given fraction has to be cancelled, so it belongs on the top of the answer, not the bottom."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{x − 5}{x − 4}\\), giving the target itself. Multiplying the given fraction by this would not return the target."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{x − 7}{x − 5}\\), giving the reciprocal of the given fraction. That would only make the product \\(1\\), not \\(\\frac{x − 5}{x − 4}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Divide the target by the given fraction: \\((\\frac{x − 5}{x − 4}) ÷ (\\frac{x − 5}{x − 7}) = (\\frac{x − 5}{x − 4}) × (\\frac{x − 7}{x − 5}) = \\frac{x − 7}{x − 4}\\). Check: \\((\\frac{x − 5}{x − 7}) × (\\frac{x − 7}{x − 4})\\) cancels to \\(\\frac{x − 5}{x − 4}\\). (bw: multiplying and dividing fractions, from Stage 9 (S9-Ch8). fw: in a later chapter (Ch6) you multiply both sides of an equation by an expression to clear its fractions.)"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Simplify fully \\((\\frac{x^{2} − 3x + 2}{x − 5}) × (\\frac{x − 5}{x − 2})\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{(x − 2)(x − 1)(x − 5)}{(x − 5)(x − 2)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x − 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{1}{x − 1}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{(x − 2)(x − 1)(x − 5)}{(x − 5)(x − 2)}\\), multiplying correctly but not cancelling the factors that appear on both the top and the bottom. The answer is not fully simplified."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Factorise: \\(x^{2} − 3x + 2 = (x − 2)(x − 1)\\). Multiply across: \\(\\frac{(x − 2)(x − 1)(x − 5)}{(x − 5)(x − 2)}\\). Then cancel the common factors to get \\(x − 1\\). (bw: factorising a quadratic (Ch2). fw: later in this chapter you factorise two quadratics in one multiplication.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x + 1\\), getting the sign wrong in the bracket that is left. The factors of the first top are \\((x − 2)\\) and \\((x − 1)\\); \\((x − 2)\\) cancels, leaving \\((x − 1)\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{1}{x − 1}\\), writing the answer upside down. The top and bottom of the answer have swapped places."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Write \\(\\frac{3}{x − 5} − \\frac{2}{x + 2}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{x + 16}{(x − 5)(x + 2)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3x + 4}{(x − 5)(x + 2)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{1}{(x − 5)(x + 2)}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{x − 4}{(x − 5)(x + 2)}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The common denominator is \\((x − 5)(x + 2)\\). Rewrite both fractions over it: the first top is multiplied by \\((x + 2)\\) and the second top is multiplied by \\((x − 5)\\). Then subtract the tops, taking care with every sign: \\(\\frac{x + 16}{(x − 5)(x + 2)}\\). (bw: common denominators, from Stage 9 (S9-Ch8). fw: in a later chapter (Ch6) you use a common denominator to clear the fractions in an equation before you solve it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{3x + 4}{(x − 5)(x + 2)}\\), multiplying the first top by \\((x + 2)\\) but not the second top by what its bottom needed. Both tops must be scaled."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{1}{(x − 5)(x + 2)}\\), using the common denominator but not multiplying the tops by the factors that were missing. Each top must be multiplied by the same thing as its bottom."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{x − 4}{(x − 5)(x + 2)}\\), subtracting only the first term of \\(2x − 10\\). The minus must apply to every term of the second top, so the signs of all its terms change."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Write \\(\\frac{5}{x} + \\frac{3}{x − 4}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{8}{x(x − 4)}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{5x − 17}{x(x − 4)}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{8x − 20}{x(x − 4)}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{8}{2x − 4}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{8}{x(x − 4)}\\), using the common denominator but not multiplying the tops by the factors that were missing. Each top must be multiplied by the same thing as its bottom."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{5x − 17}{x(x − 4)}\\), multiplying the first top by \\((x − 4)\\) but not the second top by what its bottom needed. Both tops must be scaled."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The common denominator is \\(x(x − 4)\\). Rewrite both fractions over it: the first top is multiplied by \\((x − 4)\\) and the second top is multiplied by \\(x\\). Then add the tops: \\(\\frac{8x − 20}{x(x − 4)}\\). (bw: fractions, from Stage 9 (S9-Ch8) (common denominators). fw: later in this chapter you do the same when the tops are also brackets.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{8}{2x − 4}\\), combining the tops and combining the bottoms. Fractions with different bottoms cannot be combined like this: they need a common denominator first."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "\\(x^{2} − 12x − 4 = (x + p)^{2} + q\\). What is the value of \\(p\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\), the answer with the wrong sign. The bracket is \\((x + p)\\), and \\(2p = −12\\), so \\(p = −6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\), the square of \\(p\\). \\(p\\) itself is half of \\(−12\\), which is \\(−6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−4\\), the constant term. \\(p\\) comes from the number in front of \\(x\\), not from the constant."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((x + p)^{2} = x^{2} + 2px + p^{2}\\), so \\(2p = −12\\) and \\(p = −6\\). Then \\(q = −4 − 36 = −40\\). (bw: squaring a bracket (Ch2). fw: later in this chapter you use completed squares to find the smallest or largest value of a quadratic.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Write \\(x^{2} − 3x + 10\\) in the form \\((x + p)^{2} + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + \\frac{3}{2})^{2} + \\frac{31}{4}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x − \\frac{3}{2})^{2} + 10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − \\frac{3}{2})^{2} + \\frac{31}{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 1)^{2} + 9\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + \\frac{3}{2})^{2} + \\frac{31}{4}\\), getting the sign of the number in the bracket wrong. The bracket is \\((x − \\frac{3}{2})\\). Expanding gives \\(x^{2} + 3x + 10\\), not the original."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x − \\frac{3}{2})^{2} + 10\\), forgetting to subtract \\(\\frac{9}{4}\\). The square \\((x − \\frac{3}{2})^{2}\\) contains an extra \\(\\frac{9}{4}\\), which must be taken away. Expanding gives \\(x^{2} − 3x + \\frac{49}{4}\\), not the original."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Half of \\(−3\\) is \\(−\\frac{3}{2}\\), so write \\((x − \\frac{3}{2})^{2}\\). This equals \\(x^{2} − 3x + \\frac{9}{4}\\), which has an extra \\(\\frac{9}{4}\\). Take it away: \\(x^{2} − 3x + 10 = (x − \\frac{3}{2})^{2} + \\frac{31}{4}\\). (bw: squaring a bracket (Ch2). fw: in a later chapter you use completing the square to solve quadratics that do not factorise.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 1)^{2} + 9\\), rounding half of \\(−3\\) to \\(−1\\). Half of \\(−3\\) is \\(−\\frac{3}{2}\\), a fraction, and the bracket must use it exactly. Expanding gives \\(x^{2} − 2x + 10\\), not the original."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Make \\(x\\) the subject of \\(y = \\frac{5x + 7}{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{y − 7}{15}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{3y − 7}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 3y − 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\frac{3y + 7}{5}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = \\frac{y − 7}{15}\\), dividing by \\(3\\) instead of multiplying by \\(3\\), and subtracting \\(7\\) from \\(y\\) too early. Multiply both sides by \\(3\\) first."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply both sides by \\(3\\): \\(3y = 5x + 7\\). Subtract \\(7\\): \\(3y − 7 = 5x\\). Divide by \\(5\\): \\(x = \\frac{3y − 7}{5}\\). (bw: fractions, from Stage 9 (S9-Ch8) and solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch8) you rearrange the equation of a straight line to make \\(y\\) the subject.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 3y − 7\\), forgetting to divide by \\(5\\). After taking away \\(7\\), \\(3y − 7 = 5x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\frac{3y + 7}{5}\\), getting the sign wrong. After multiplying by \\(3\\), \\(3y = 5x + 7\\), so \\(7\\) is subtracted."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A learner makes \\(x\\) the subject of \\(y = 4x + 7\\). Step 1: \\(y − 7 = 4x\\); Step 2: \\(\\frac{y − 7}{4} = x\\); Step 3: \\(x = \\frac{y}{4} − 7\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2"
+        },
+        {
+          "label": "B",
+          "text": "Step 3"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "There is no mistake"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Step 2\". Step 2 is correct: it divides both sides by \\(4\\). The first line that does not follow is Step 3."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 3 is where the working goes wrong: the \\(7\\) was not divided by \\(4\\). Splitting \\(\\frac{y − 7}{4}\\) gives \\(\\frac{y}{4} − \\frac{7}{4}\\). This is the first line that does not follow from the line before it. (bw: solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter (Ch6) you check each line of your working when you solve equations.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Step 1\". Step 1 is correct: it subtracts \\(7\\) on both sides. The first line that does not follow is Step 3."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: the \\(7\\) was not divided by \\(4\\). Splitting \\(\\frac{y − 7}{4}\\) gives \\(\\frac{y}{4} − \\frac{7}{4}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Make \\(x\\) the subject of \\(y = 5x^{2} + 6\\), where \\(x\\) is positive.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{\\sqrt{y − 6}}{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\sqrt{\\frac{y}{5}} − 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\sqrt{y − 6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\sqrt{\\frac{y − 6}{5}}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = \\frac{\\sqrt{y − 6}}{5}\\), taking the root of the top only. The whole of \\(\\frac{y − 6}{5}\\) must be square-rooted."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\sqrt{\\frac{y}{5}} − 6\\), dividing only \\(y\\) by \\(5\\) and moving \\(6\\) outside the root. The whole of \\(y − 6\\) is divided by \\(5\\) inside the root."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\sqrt{y − 6}\\), forgetting to divide by \\(5\\). After subtracting \\(6\\), \\(x^{2} = \\frac{y − 6}{5}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Subtract \\(6\\) on both sides: \\(y − 6 = 5x^{2}\\). Divide by \\(5\\): \\(x^{2} = \\frac{y − 6}{5}\\). Take the positive square root: \\(x = \\sqrt{\\frac{y − 6}{5}}\\). (bw: square roots (Ch1) and solving equations, from Stage 9 (S9-Ch4). fw: in a later chapter you solve equations of the form \\(ax^{2} + b = c\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Make \\(x\\) the subject of \\(y = \\sqrt{x} − 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = (y − 3)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = y^{2} + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = y^{2} + 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = (y + 3)^{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = (y − 3)^{2}\\), getting the sign wrong. To undo − \\(3\\), do the opposite: add \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = y^{2} + 9\\), squaring each term separately: \\(y^{2}\\) and \\(3^{2} = 9\\). The whole of \\(y + 3\\) must be squared, which also gives a middle term + \\(6y\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = y^{2} + 3\\), squaring \\(y\\) before dealing with the \\(3\\). First add \\(3\\) to isolate \\(\\sqrt{x}\\), then square both sides."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Add \\(3\\) on both sides: \\(\\sqrt{x} = y + 3\\). Square both sides: \\(x = (y + 3)^{2}\\). (bw: square roots and squaring (Ch1). fw: in a later chapter you work with inverse functions that contain roots.)"
+        }
+      ]
+    }
+  ]
+}

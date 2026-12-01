@@ -1,0 +1,1851 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Number systems and rational numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Decimal expansions"
+    },
+    {
+      "id": "C3",
+      "name": "Irrational numbers and the real line"
+    },
+    {
+      "id": "C4",
+      "name": "Laws of exponents"
+    },
+    {
+      "id": "C5",
+      "name": "Surds"
+    },
+    {
+      "id": "C6",
+      "name": "Mixed real-number problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> In this diagnostic most questions join two ideas: a recurring decimal becomes a fraction and is then used, a power is rewritten before an equation can be solved, or a method is run backwards from a known answer. Before you calculate, decide what the question is really asking and the order of your steps. There is no calculator and no time limit: the thinking is the point. A few questions show a learner's working: look for the first line that is not equal to the line before it.</p><p>You will meet all six topics, mixed together.</p>",
+  "diagrams": {
+    "W5_numberlineRootP": "<!-- number line: scale 70 px per unit; value 0 at x=44, value 9 at x=674; ticks and labels at the whole numbers 0 to 9; P at x=486.7 (the value of the root, between 6 and 7) -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 718 100\" width=\"718\" height=\"100\" role=\"img\" aria-label=\"A number line labelled at the whole numbers from 0 to 9; between 6 and 7 a point P is drawn, visibly closer to 6.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line labelled at the whole numbers from 0 to 9; between 6 and 7 a point P is drawn, visibly closer to 6.</title>\n<line x1=\"18\" y1=\"58\" x2=\"700\" y2=\"58\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"12,58 22,53 22,63\" fill=\"#1f2937\"/>\n<polygon points=\"706,58 696,53 696,63\" fill=\"#1f2937\"/>\n<line class=\"tick\" x1=\"44\" y1=\"50\" x2=\"44\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"44\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">0</text>\n<line class=\"tick\" x1=\"114\" y1=\"50\" x2=\"114\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"114\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">1</text>\n<line class=\"tick\" x1=\"184\" y1=\"50\" x2=\"184\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"184\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">2</text>\n<line class=\"tick\" x1=\"254\" y1=\"50\" x2=\"254\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"254\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">3</text>\n<line class=\"tick\" x1=\"324\" y1=\"50\" x2=\"324\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"324\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">4</text>\n<line class=\"tick\" x1=\"394\" y1=\"50\" x2=\"394\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"394\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">5</text>\n<line class=\"tick\" x1=\"464\" y1=\"50\" x2=\"464\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"464\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">6</text>\n<line class=\"tick\" x1=\"534\" y1=\"50\" x2=\"534\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"534\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">7</text>\n<line class=\"tick\" x1=\"604\" y1=\"50\" x2=\"604\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"604\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">8</text>\n<line class=\"tick\" x1=\"674\" y1=\"50\" x2=\"674\" y2=\"66\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" x=\"674\" y=\"88\" text-anchor=\"middle\" font-size=\"17\" fill=\"#1f2937\">9</text>\n<circle id=\"P\" cx=\"486.72\" cy=\"58\" r=\"6.5\" fill=\"#1d4ed8\"/>\n<text class=\"point-label\" x=\"486.72\" y=\"40\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"bold\" fill=\"#1d4ed8\">P</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which of these numbers can be written in the form \\(\\frac{p}{q}\\), where \\(p\\) and \\(q\\) are integers and \\(q ≠ 0\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt{19}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\sqrt{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\sqrt{30}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\sqrt{19}\\). \\(19\\) lies between \\(4^{2} = 16\\) and \\(5^{2} = 25\\), so it is not a perfect square and \\(\\sqrt{19}\\) is irrational: it cannot be written as \\(\\frac{p}{q}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\sqrt{3}\\). \\(3\\) lies between \\(1^{2} = 1\\) and \\(2^{2} = 4\\), so it is not a perfect square and \\(\\sqrt{3}\\) is irrational: it cannot be written as \\(\\frac{p}{q}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\sqrt{30}\\). \\(30\\) lies between \\(5^{2} = 25\\) and \\(6^{2} = 36\\), so it is not a perfect square and \\(\\sqrt{30}\\) is irrational: it cannot be written as \\(\\frac{p}{q}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(4\\) can be written as a fraction with integer top and bottom, so it is rational. (bw: writing a number as a fraction of two integers, from Stage 9 (S9-Ch8). fw: in a later chapter you work with fractions that contain letters.)"
+        }
+      ],
+      "retry_hint": "Ask of each number: does it equal a fraction of two whole numbers? A root of a perfect square does."
+    },
+    {
+      "id": "W2",
+      "stem": "What is the value of \\(144^{\\frac{1}{2}}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\,736\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(72\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−12\\), taking the negative square root. A power of \\(\\frac{1}{2}\\) means the positive square root."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(144^{\\frac{1}{2}}\\) is the square root of \\(144\\), and \\(12^{2} = 144\\), so it equals \\(12\\). (bw: square roots and cube roots, from Stage 9 (S9-Ch1). fw: in a later chapter fractional indices rewrite roots inside equations.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\,736\\), reading the power \\(\\frac{1}{2}\\) as \\(2\\). A power of \\(\\frac{1}{2}\\) means \"the square root\", not \"to the power \\(2\\)\"."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(72\\), halving \\(144\\). A power of \\(\\frac{1}{2}\\) is a square root, not half of the number."
+        }
+      ],
+      "retry_hint": "A power of \\(\\frac{1}{2}\\) means the square root. Which number multiplies by itself \\(2\\) times to give \\(144\\)?"
+    },
+    {
+      "id": "W3",
+      "stem": "Write \\(\\frac{14}{15}\\) as a decimal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.93\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.9333\\ldots\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.999\\ldots\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.939393\\ldots\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.93\\), stopping after the digits shown as if the decimal ended. \\(\\frac{14}{15}\\) never ends: the digit \\(3\\) keeps repeating, so the decimal is not terminating."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(14 ÷ 15 = 0.9333\\ldots\\): the digit \\(3\\) repeats for ever. (bw: dividing the top number by the bottom when digits repeat, from Stage 9 (S9-Ch8). fw: in a later chapter switching between fraction and decimal form speeds up percentage work.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.999\\ldots\\), repeating only the first digit. The repeating part of \\(\\frac{14}{15}\\) is \\(3\\), which starts after \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.939393\\ldots\\), repeating all the digits \\(93\\) together. Only \\(3\\) repeats; the \\(9\\) comes first and does not repeat."
+        }
+      ],
+      "retry_hint": "Divide \\(14\\) by \\(15\\) and keep going until the same remainder comes round again."
+    },
+    {
+      "id": "W4",
+      "stem": "Write \\(\\frac{12}{\\sqrt{2}}\\) with a whole-number denominator, in simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\sqrt{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\sqrt{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\sqrt{2}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Multiply top and bottom by \\(\\sqrt{2}\\): \\(\\frac{12}{\\sqrt{2}} = \\frac{12\\sqrt{2}}{2} = 6\\sqrt{2}\\). (bw: a square root times itself, from Stage 9 (S9-Ch1). fw: in a later chapter (Ch2\\(1\\)) you meet exact values such as \\(\\frac{1}{\\sqrt{2}}\\) and rationalise them.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\sqrt{2}\\), multiplying by \\(2\\) where you should divide by \\(2\\). After multiplying top and bottom by \\(\\sqrt{2}\\), the bottom is \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\), cancelling the root away. The top is multiplied by \\(\\sqrt{2}\\), so the root stays on the top: \\(12\\sqrt{2} ÷ 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\sqrt{2}\\), multiplying the top by \\(\\sqrt{2}\\) but not dividing by the \\(2\\) from \\(\\sqrt{2} × \\sqrt{2}\\). The bottom becomes \\(2\\), so divide by \\(2\\)."
+        }
+      ],
+      "retry_hint": "Multiply the top and the bottom by \\(\\sqrt{2}\\). What is \\(\\sqrt{2} × \\sqrt{2}\\)?"
+    },
+    {
+      "id": "W5",
+      "diagram": "W5_numberlineRootP",
+      "stem": "Point \\(P\\) is marked on the number line. Which of these numbers is at \\(P\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt{57}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\sqrt{55}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\sqrt{40}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\sqrt{47}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\sqrt{57}\\). \\(57\\) is more than \\(7^{2} = 49\\), so \\(\\sqrt{57}\\) is more than \\(7\\): it lies to the right of the interval where \\(P\\) is."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\sqrt{55}\\). \\(55\\) is more than \\(7^{2} = 49\\), so \\(\\sqrt{55}\\) is more than \\(7\\): it lies to the right of the interval where \\(P\\) is."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(P\\) is between \\(6\\) and \\(7\\), nearer \\(6\\). \\(6^{2} = 36 &lt; 40 &lt; 49 = 7^{2}\\), and \\(40\\) is less than \\(6.5^{2} = 42.25\\), so \\(\\sqrt{40}\\) is less than \\(6.5\\), the halfway mark, and is nearer \\(6\\). The other roots are in a different interval or nearer \\(7\\). (bw: reading a position on a number line, from earlier years. fw: in a later chapter you read values from scales on graph axes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\sqrt{47}\\). It lies between \\(6\\) and \\(7\\), but on the other side of the halfway mark: \\(47\\) is more than \\(6.5^{2} = 42.25\\), so \\(\\sqrt{47}\\) is more than \\(6.5\\), the halfway mark, and is nearer \\(7\\). \\(P\\) is nearer \\(6\\)."
+        }
+      ],
+      "retry_hint": "Square the halfway mark and each number: which root lies between \\(6\\) and \\(7\\), on the same side of the middle as \\(P\\)?"
+    },
+    {
+      "id": "W6",
+      "stem": "Write \\((\\sqrt{6})^{5}\\) in the form \\(a\\sqrt{b}\\) (\\(a\\), \\(b\\) integers, \\(b\\) as small as possible).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7776\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\sqrt{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(216\\sqrt{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7776\\), working out \\(6^{5}\\) and dropping the root. \\((\\sqrt{6})^{5}\\) still contains a root when the power is odd."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((\\sqrt{6})^{2} = 6\\), so \\((\\sqrt{6})^{5} = (\\sqrt{6})^{4} × \\sqrt{6} = 6^{2} × \\sqrt{6} = 36\\sqrt{6}\\). (bw: pairs of a root multiplying to a whole number, from Stage 9 (S9-Ch1). fw: in a later chapter you simplify powers of roots in the quadratic formula.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(216\\sqrt{6}\\), one pair of roots too many. \\((\\sqrt{6})^{4} = 36\\), so the answer is \\(36\\sqrt{6}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\), stopping at \\((\\sqrt{6})^{4} = 36\\). There is still one more \\(\\sqrt{6}\\) to multiply in."
+        }
+      ],
+      "retry_hint": "Split \\((\\sqrt{6})^{5}\\) into pairs of \\(\\sqrt{6}\\). Each pair equals \\(6\\)."
+    },
+    {
+      "id": "W7",
+      "stem": "How many of these numbers are integers? \\(0.5\\), \\(\\frac{16}{8}\\), \\(−\\frac{5}{3}\\), \\(5\\), \\(9\\), \\(−7\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) numbers"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) numbers. Counted two of the numbers that are not integers as well, giving \\(6\\). Each of them lies between two integers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) numbers, leaving out \\(\\frac{16}{8}\\). It looks like a fraction, but \\(16 ÷ 8 = 2\\) is an integer."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The integers are \\(5\\), \\(9\\), \\(−7\\), together with \\(\\frac{16}{8} = 2\\). That makes \\(4\\) numbers. (bw: integers, decimals and negative numbers, from earlier years. fw: in a later chapter you list the integers that satisfy an inequality.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) numbers. Counted the numbers that are not integers, \\(2\\), instead of the ones that are. The question asks how many are integers."
+        }
+      ],
+      "retry_hint": "Simplify each fraction first. A number is an integer when it equals a whole number or a negative whole number."
+    },
+    {
+      "id": "W8",
+      "stem": "If \\(x^{\\frac{2}{3}} = 16\\) and \\(x &gt; 0\\), what is \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 64\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 4096\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Raise both sides to the power \\(\\frac{3}{2}\\): \\(x = 16^{\\frac{3}{2}}\\). The square root of \\(16\\) is \\(4\\), and \\(4^{3} = 64\\). (bw: powers and roots of whole numbers, from Stage 9 (S9-Ch1). fw: later in this chapter the same skill returns in solving an equation with a fractional index.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 24\\). It multiplies \\(16\\) by \\(\\frac{3}{2}\\), treating the index as a multiplier."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 4096\\). It raises \\(16\\) to the power \\(3\\) but forgets the square root."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 4\\). It takes the square root of \\(16\\) but stops there; that is \\(x^{\\frac{1}{3}}\\), not \\(x\\)."
+        }
+      ],
+      "retry_hint": "Raise both sides to the reciprocal of the index: \\(x^{\\frac{p}{q}} = v\\) gives \\(x = v^{\\frac{q}{p}}\\)."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Here is a worked attempt at \\(0.444\\ldots − 0.333\\ldots\\), with each decimal written as a fraction on the way. Check each line against the one before it. Step 1: \\(0.444\\ldots = \\frac{4}{10}\\); Step 2: \\(0.333\\ldots = \\frac{3}{9}\\); Step 3: \\(\\frac{4}{10} − \\frac{3}{9} = \\frac{1}{15}\\). Which is the first step that goes wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 3. Step 3 is correct: the fractions are combined over a common bottom, giving \\(\\frac{1}{15}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"There is no mistake\". Step 1 is wrong: one repeating digit gives a \\(9\\) on the bottom, so \\(0.444\\ldots = \\frac{4}{9}\\), not \\(\\frac{4}{10}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 1 is where the working goes wrong: one repeating digit gives a \\(9\\) on the bottom, so \\(0.444\\ldots = \\frac{4}{9}\\), not \\(\\frac{4}{10}\\). Later lines can look tidy because they build on the wrong line; the mistake is still the first line that is false. (bw: writing recurring decimals as fractions and subtracting fractions, from Stage 9 (S9-Ch8). fw: later in this chapter the same skill returns in finding the first wrong line in a worked decimal calculation.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2. Step 2 is correct: one repeating digit gives a \\(9\\) on the bottom: \\(0.333\\ldots = \\frac{3}{9}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "A square garden has an area of \\(88\\) square metres. Fencing is sold only in whole metres. What is the least length of fencing that will go all the way round it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\) \\(m\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\) \\(m\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(37\\) \\(m\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) \\(m\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The side is \\(\\sqrt{88}\\) \\(m\\), so the perimeter is \\(4\\sqrt{88} = \\sqrt{16 × 88} = \\sqrt{1408}\\) \\(m\\). \\(37^{2} = 1369\\) and \\(38^{2} = 1444\\), so \\(\\sqrt{1408}\\) is between \\(37\\) and \\(38\\). The least whole length that is enough is \\(38\\) \\(m\\). (bw: estimating a square root between two whole numbers, from Stage 9 (S9-Ch1). fw: later in this chapter the same skill returns in deciding which whole numbers a perimeter in surd form lies between.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(40\\) \\(m\\). It rounds the side \\(\\sqrt{88}\\) up to \\(10\\) \\(m\\) first, then multiplies by \\(4\\). Round only the perimeter, \\(4\\sqrt{88}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(37\\) \\(m\\). It rounds the perimeter \\(4\\sqrt{88} = \\sqrt{1408}\\) down to \\(37\\) \\(m\\). \\(37^{2} = 1369 &lt; 1408\\), so \\(37\\) \\(m\\) is not enough."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\) \\(m\\). It rounds the side \\(\\sqrt{88}\\) down to \\(9\\) \\(m\\). That length would be too short."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "One square tile has area \\(216\\) cm² and another has area \\(96\\) cm². The side of the first is how many times the side of the second?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\sqrt{6}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{9}{4}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\sqrt{6}\\). It finds how much longer the first side is: \\(6\\sqrt{6} − 4\\sqrt{6}\\). The question asks how many times as long."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(\\sqrt{216} = 6\\sqrt{6}\\) and \\(\\sqrt{96} = 4\\sqrt{6}\\). Dividing, the \\(\\sqrt{6}\\) cancels: \\(6\\sqrt{6} ÷ 4\\sqrt{6} = \\frac{3}{2}\\), a rational number even though both sides are irrational. (bw: simplifying a root by taking out a square factor, from Stage 9 (S9-Ch1). fw: later in this chapter the same skill returns in comparing the sides of two squares from their areas.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2}{3}\\). It divides the smaller side by the larger one. The question asks how many times longer the larger side is, so divide the larger side by the smaller."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{9}{4}\\). It divides the areas, \\(\\frac{216}{96}\\). Area grows with the square of the side, so take square roots first."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Here is a worked attempt at \\((2^{2})^{4} ÷ 2^{2}\\). Check each line against the one before it. Step 1: \\((2^{2})^{4} = 2^{6}\\); Step 2: \\(2^{6} ÷ 2^{2} = 2^{4}\\); Step 3: \\(2^{4} = 16\\). Which step contains the first mistake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 3. Step 3 is correct: \\(2^{4}\\) means \\(2\\) multiplied by itself \\(4\\) times, which is \\(16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"There is no mistake\". Step 1 is wrong: a power of a power multiplies the powers: \\(2 × 4 = 8\\), not \\(2 + 4 = 6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 1 is where the working goes wrong: a power of a power multiplies the powers: \\(2 × 4 = 8\\), not \\(2 + 4 = 6\\). The steps after it are carried out correctly on the wrong line, so the mistake is the first false line. (bw: a power of a power, checked line by line, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same skill again for finding the first wrong line in a worked index calculation.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2. Step 2 is correct: dividing subtracts the powers, \\(6 − 2 = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "A tank is filled to \\(0.222\\ldots\\) of its capacity. After \\(16\\) litres are poured in, it is filled to \\(0.666\\ldots\\) of its capacity. What is the capacity of the tank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(40\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{64}{9}\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(40\\) litres. It uses \\(0.666\\ldots − 0.222\\ldots = 0.4\\), as if the decimals stopped. \\(0.444\\ldots\\) is \\(\\frac{4}{9}\\), not \\(\\frac{4}{10}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(0.222\\ldots = \\frac{2}{9}\\) and \\(0.666\\ldots = \\frac{6}{9}\\), so the \\(16\\) litres fill \\(\\frac{6}{9} − \\frac{2}{9} = \\frac{4}{9}\\) of the tank. Capacity = \\(16 ÷ \\frac{4}{9} = 16 × \\frac{9}{4} = 36\\) litres. (bw: writing a recurring decimal as a fraction, from Stage 9 (S9-Ch8). fw: later in this chapter you use the same skill again for turning recurring decimals into fractions to find a whole amount.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{64}{9}\\) litres. It multiplies \\(16\\) by \\(\\frac{4}{9}\\). The \\(16\\) litres are \\(\\frac{4}{9}\\) of the capacity, so divide by \\(\\frac{4}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\) litres. It treats the \\(16\\) litres as \\(0.666\\ldots\\) of the capacity, as if the tank started empty."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "A square has area \\(5^{5}\\) cm². Write the length of its side in the form \\(p\\sqrt{q}\\), where \\(p\\) and \\(q\\) are whole numbers and \\(q\\) is as small as possible.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{3125}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2.5\\sqrt{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\sqrt{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(125\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{3125}{2}\\). It halves the area instead of taking its square root. The side is \\(\\sqrt{5^{5}} = 5^{\\frac{5}{2}}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2.5\\sqrt{5}\\). It writes the index \\(\\frac{5}{2} = 2.5\\) in front of \\(\\sqrt{5}\\). \\(5^{\\frac{5}{2}} = 5^{2} × 5^{\\frac{1}{2}} = 25\\sqrt{5}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The side is \\(\\sqrt{5^{5}} = 5^{\\frac{5}{2}} = 5^{2} × 5^{\\frac{1}{2}} = 25\\sqrt{5}\\) cm. (bw: powers and square roots of whole numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same skill again for writing the side of a square with a power for its area as a surd.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(125\\). It takes \\(2\\) away from the index to undo the square. A square root halves the index: \\(5 ÷ 2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Solve \\(25^{x + 2} = 125^{x}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 6\\). It multiplies the \\(2\\) by \\(3\\), the index of the other side: \\(2x + 6 = 3x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −6\\). It puts the indices on the wrong sides: \\(3(x + 2) = 2x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 2\\). It writes \\(25\\) as \\(5^{2}\\) but multiplies only the \\(x\\) by \\(2\\): \\(2x + 2 = 3x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Write both sides as powers of \\(5\\): \\(25 = 5^{2}\\) and \\(125 = 5^{3}\\). So \\(5^{2(x + 2)} = 5^{3x}\\), which gives \\(2x + 4 = 3x\\) and \\(x = 4\\). (bw: writing a number as a power of a smaller number, from Stage 9 (S9-Ch1). fw: in a later chapter equations like this one describe growth that repeats by the same factor.)"
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Work out \\(0.111\\ldots × 8^{\\frac{2}{3}}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{4}{9}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{2}{9}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{8}{9}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(0.111\\ldots = \\frac{1}{9}\\) and \\(8^{\\frac{2}{3}} = 2^{2} = 4\\), so \\(0.111\\ldots × 8^{\\frac{2}{3}} = (\\frac{1}{9}) × 4 = \\frac{4}{9}\\). (bw: recurring decimals as fractions, from Stage 9 (S9-Ch8). fw: in a later chapter exact fraction forms are carried through longer calculations like this.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{2}{9}\\), taking only the cube root, \\(2\\), and leaving out the power \\(2\\). \\(2^{2} = 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2}{5}\\), using \\(0.111\\ldots\\) as \\(\\frac{1}{10}\\). The recurring decimal \\(0.111\\ldots\\) equals \\(\\frac{1}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{8}{9}\\), leaving out the index \\(\\frac{2}{3}\\) and using \\(8\\) itself. \\(8^{\\frac{2}{3}}\\) means the cube root of \\(8\\), squared: \\(2^{2} = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Which fraction lies strictly between \\(0.464646\\ldots\\) and \\(0.5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{7}{15}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{23}{50}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{1}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{46}{99}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(0.464646\\ldots = \\frac{46}{99}\\). In decimals \\(\\frac{7}{15} = 0.4667\\ldots\\), which is between \\(0.4646\\ldots\\) and \\(0.5\\). (bw: comparing fractions and decimals, from Stage 9 (S9-Ch8). fw: in a later chapter the same comparison decides which of two exact answers to an equation is larger.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{23}{50}\\). It reads \\(0.464646\\ldots\\) as \\(0.46\\), so \\(\\frac{23}{50}\\) looks inside the range; but \\(0.46\\) is smaller than \\(0.464646\\ldots\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{1}{2}\\). It is equal to \\(0.5\\), the other end point."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{46}{99}\\). It is equal to \\(0.464646\\ldots\\), so it is an end point, not strictly between."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Write \\(\\frac{57}{5 − \\sqrt{6}}\\) in the form \\(a + b\\sqrt{6}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15 − 3\\sqrt{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(285 + 57\\sqrt{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(15 + 3\\sqrt{6}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). It multiplies the bottom by \\((5 + \\sqrt{6})\\) but not the top."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15 − 3\\sqrt{6}\\). It keeps the minus sign from the denominator: \\(57(5 − \\sqrt{6}) ÷ 19\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(285 + 57\\sqrt{6}\\). It multiplies the top by \\((5 + \\sqrt{6})\\) but leaves the bottom as \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Multiply top and bottom by \\((5 + \\sqrt{6})\\): the bottom becomes \\(5^{2} − 6 = 19\\), so \\(\\frac{57(5 + \\sqrt{6})}{19} = 15 + 3\\sqrt{6}\\). (bw: equivalent fractions made by multiplying top and bottom by the same number, from Stage 9 (S9-Ch8). fw: in a later chapter the same conjugate step simplifies exact answers from the quadratic formula.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "For which value of \\(n\\) is \\(\\frac{7}{40 × n}\\) a terminating decimal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). It gives \\(\\frac{7}{40 × 3} = \\frac{7}{120}\\), whose denominator still has the factor \\(3\\), so the decimal recurs."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A fraction in lowest terms terminates when its denominator has no prime factors except \\(2\\) and \\(5\\). \\(40 = 2 × 2 × 2 × 5\\), so the \\(40\\) is fine. \\(n = 7\\) is a factor of \\(7\\), so it cancels, giving \\(\\frac{7}{40 × 7} = \\frac{1}{40}\\), which terminates. Each of the other choices leaves a factor such as \\(3\\) in the denominator. (bw: prime factors of a whole number, from earlier years. fw: in a later chapter you decide before dividing whether a measurement can be written exactly as a decimal.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\). It gives \\(\\frac{7}{40 × 21} = \\frac{1}{120}\\), whose denominator still has the factor \\(3\\), so the decimal recurs."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\). It gives \\(\\frac{7}{40 × 12} = \\frac{7}{480}\\), whose denominator still has the factor \\(3\\), so the decimal recurs."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "How many whole numbers \\(n\\) make \\(\\sqrt{n}\\) lie strictly between \\(3\\) and \\(6\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(26\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\). It includes \\(n = 9\\) and \\(n = 36\\), but then \\(\\sqrt{n}\\) equals \\(3\\) or \\(6\\) exactly."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\). It includes one end, but both ends are excluded."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). It counts the whole numbers between \\(3\\) and \\(6\\), not the values of \\(n\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(3 &lt; \\sqrt{n} &lt; 6\\) means \\(9 &lt; n &lt; 36\\), so \\(n\\) runs from \\(10\\) to \\(35\\): \\(35 − 10 + 1 = 26\\) numbers. (bw: squares and square roots, from earlier years. fw: in a later chapter the same squaring bounds a side length found by Pythagoras.)"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Write \\(0.2111\\ldots + \\frac{1}{4}\\) as a single fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{83}{180}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{23}{50}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{13}{36}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{61}{132}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Let \\(x = 0.2111\\ldots\\). Then \\(10x = 2.111\\ldots\\) and \\(100x = 21.111\\ldots\\), so \\(90x = 21 − 2 = 19\\) and \\(x = \\frac{19}{90}\\). So the sum is \\(\\frac{19}{90} + \\frac{1}{4} = \\frac{83}{180}\\). (bw: writing a recurring decimal as a fraction, from Stage 9 (S9-Ch8). fw: in a later chapter exact fractions like these are kept through algebraic fraction work.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{23}{50}\\). It cuts \\(0.2111\\ldots\\) off at \\(0.21\\), using \\(\\frac{21}{100}\\), so the value is not exact."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{13}{36}\\). It uses \\(\\frac{1}{9}\\), the value of \\(0.111\\ldots\\), and leaves out the first digit \\(2\\). The decimal is \\(0.2 + 0.0111\\ldots\\), which is \\(\\frac{2}{10} + \\frac{1}{90} = \\frac{19}{90}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{61}{132}\\). It treats \\(0.2111\\ldots\\) as if the block \\(21\\) repeats, using \\(\\frac{21}{99}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Write \\(4^{\\frac{1}{3}}\\), \\(2^{\\frac{1}{2}}\\), \\(3^{\\frac{1}{2}}\\) in order of size, smallest first.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2^{\\frac{1}{2}}\\), \\(3^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4^{\\frac{1}{3}}\\), \\(2^{\\frac{1}{2}}\\), \\(3^{\\frac{1}{2}}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\), \\(3^{\\frac{1}{2}}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\), \\(2^{\\frac{1}{2}}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2^{\\frac{1}{2}}\\), \\(3^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\). It orders by the number under the root alone; a cube root of a bigger number can still be smaller."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4^{\\frac{1}{3}}\\), \\(2^{\\frac{1}{2}}\\), \\(3^{\\frac{1}{2}}\\). It orders by the root alone, putting the cube roots first."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Raise each to the power \\(6\\), which clears both square and cube roots: \\((4^{\\frac{1}{3}})^{6} = 16\\), \\((2^{\\frac{1}{2}})^{6} = 8\\), \\((3^{\\frac{1}{2}})^{6} = 27\\). So the order is \\(2^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\), \\(3^{\\frac{1}{2}}\\). (bw: powers and roots of whole numbers, from Stage 9 (S9-Ch1). fw: in a later chapter comparing powers with different indices helps decide which growth is faster.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3^{\\frac{1}{2}}\\), \\(4^{\\frac{1}{3}}\\), \\(2^{\\frac{1}{2}}\\). It has the order right but writes it largest first."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "A square has area \\((22 + 8\\sqrt{6})\\) cm². Its side is \\((p + \\sqrt{q})\\) cm, where \\(p\\) and \\(q\\) are whole numbers. Find \\(p + q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\). It takes \\(22\\), the whole-number part, as \\(p\\); that part is \\(p^{2} + q\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\). It takes \\(8\\), the number in front of \\(\\sqrt{6}\\), as \\(p\\); but that number is \\(2p\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Area = side², so \\((p + \\sqrt{q})^{2} = 22 + 8\\sqrt{6}\\). \\((p + \\sqrt{q})^{2} = p^{2} + q + 2p\\sqrt{q}\\). Matching the surd part: \\(q = 6\\) and \\(2p = 8\\), so \\(p = 4\\). Check: \\(4^{2} + 6 = 22\\). So \\(p + q = 10\\). (bw: expanding a squared bracket, from earlier years. fw: in a later chapter comparing coefficients like this is how identities are checked.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\). It finds \\(p = 4\\) and \\(q = 6\\) but multiplies them."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "The fraction \\(\\frac{a}{33}\\) is equal to \\(0.939393\\ldots\\). What is the whole number a?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(93\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(279\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(341\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A block of \\(2\\) repeating digits gives \\(0.939393\\ldots = \\frac{93}{99}\\). Then \\(a = \\frac{93}{99} × 33 = 93 ÷ 3 = 31\\). Check: \\(\\frac{31}{33} = 0.939393\\ldots\\). (bw: the repeating block of a recurring decimal, from Stage 9 (S9-Ch8). fw: later in this chapter you use the same skill again for finding the numerator of a fraction from its recurring decimal.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(93\\). It takes the repeating block \\(93\\) itself as the top number."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(279\\). It scales the block by \\(99 ÷ 33\\) instead of \\(33 ÷ 99\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(341\\). It uses \\(9\\) as the denominator, one \\(9\\) short for a \\(2\\)-digit block."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Solve \\(x^{\\frac{2}{5}} = 4\\), where \\(x\\) is positive.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 32\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 10\\). It multiplies \\(4\\) by \\(\\frac{5}{2}\\), treating the index as a multiplier."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Raise both sides to the power \\(\\frac{5}{2}\\): \\(x = 4^{\\frac{5}{2}}\\). The square root of \\(4\\) is \\(2\\), and \\(2^{5} = 32\\). (bw: powers and roots of whole numbers, from Stage 9 (S9-Ch1). fw: in a later chapter fractional powers return in formulas for growth and scaling.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 16\\). It squares \\(4\\) whatever the index."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 2\\). It takes the square root of \\(4\\) but stops there; that is \\(x^{\\frac{1}{5}}\\), not \\(x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A square has area \\(198k\\) cm², where \\(k\\) is a positive whole number, and each side is a whole number of centimetres. What is the smallest possible value of \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(66\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(198\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(22\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(88\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(66\\). It finds the side, \\(\\sqrt{198 × 22} = 66\\) cm, and gives that instead of \\(k\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(198\\). It multiplies by \\(198\\) itself, so \\(198 × 198\\) is a square; it works, but a smaller \\(k\\) also works."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The side is the square root of the area, so \\(\\sqrt{198k}\\) must be a whole number. \\(198 = 9 × 22\\). The \\(9\\) is already a square, so only the \\(22\\) needs a partner: \\(k = 22\\), and \\(\\sqrt{198 × 22} = \\sqrt{4356} = 66\\). (bw: square numbers and prime factors, from earlier years. fw: later in this chapter the same skill returns in finding the smallest factor that makes a root whole.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(88\\). It gives \\(198 × 88 = 17\\,424\\), which is a square, but the extra \\(4\\) is not needed."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "If \\(2^{a} = 3\\), find the value of \\(4^{a} + 8^{a}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(243\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(243\\). It multiplies the two powers instead of adding them: \\(3^{2} × 3^{3}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\). It treats \\(4^{a}\\) as \\(2 × 2^{a}\\) and \\(8^{a}\\) as \\(3 × 2^{a}\\), multiplying instead of raising to a power."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\). It writes \\(8\\) as \\(2^{2}\\) as well, so both terms become \\(3^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(4 = 2^{2}\\), so \\(4^{a}\\) is \\((2^{a})^{2}\\), which is \\(3^{2} = 9\\). In the same way \\(8^{a}\\) is \\(3^{3} = 27\\). Total: \\(9 + 27 = 36\\). (bw: the index law for a power of a power, from Stage 9 (S9-Ch1). fw: later in this chapter the same skill returns in evaluating powers from a given value of another power.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "\\(x = 3 + \\sqrt{5}\\) and \\(y = 3 − \\sqrt{5}\\). Which of these is irrational?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + y\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(xy\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + y^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x − y\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x + y\\). It is rational: the \\(\\sqrt{5}\\) terms cancel, so \\(x + y = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(xy\\). It is rational: \\(xy = 3^{2} − 5 = 4\\), a difference of two squares."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + y^{2}\\). It is rational: the \\(\\sqrt{5}\\) terms cancel when the squares are added, giving \\(28\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(x − y = (3 + \\sqrt{5}) − (3 − \\sqrt{5}) = 2\\sqrt{5}\\), which is irrational. The other three come out as whole numbers. (bw: multiplying brackets that differ only in sign, from earlier years. fw: in a later chapter pairs like \\(p + \\sqrt{n}\\) and \\(p − \\sqrt{n}\\) appear as the two roots of one quadratic equation.)"
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Simplify \\(\\sqrt{45} + \\sqrt{180} − \\sqrt{20}\\), giving a single surd.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\sqrt{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\sqrt{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(41\\sqrt{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\sqrt{205}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\sqrt{45} = 3\\sqrt{5}\\), \\(\\sqrt{180} = 6\\sqrt{5}\\) and \\(\\sqrt{20} = 2\\sqrt{5}\\). Collect the like surds: \\((3 + 6 − 2)\\sqrt{5} = 7\\sqrt{5}\\). (bw: square factors of whole numbers, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same skill again for simplifying three surds and collecting them.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\sqrt{5}\\). It simplifies each surd but loses the minus sign: \\(3 + 6 + 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(41\\sqrt{5}\\). It uses the square factors \\(9\\), \\(36\\) and \\(4\\) instead of their roots."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\sqrt{205}\\). It adds and subtracts under one root: \\(\\sqrt{45 + 180 − 20} = \\sqrt{205}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Solve \\((\\sqrt{3})^{x} = 27\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 243\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{3}{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 3\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 243\\). It reads \\((\\sqrt{3})^{x}\\) as \\(\\sqrt{3x}\\), so \\(3x = 27^{2}\\) and \\(x = 243\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\frac{3}{2}\\). It divides by \\(2\\) instead of multiplying."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(\\sqrt{3} = 3^{\\frac{1}{2}}\\), so \\((\\sqrt{3})^{x} = 3^{\\frac{x}{2}}\\). Also \\(27 = 3^{3}\\). So \\(\\frac{x}{2} = 3\\) and \\(x = 6\\). (bw: square roots and cube roots as inverse operations, from Stage 9 (S9-Ch1). fw: later in this chapter you use the same skill again for solving an equation with a root raised to an unknown power.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 3\\). It treats \\(\\sqrt{3}\\) as \\(3\\), forgetting that \\(\\sqrt{3} = 3^{\\frac{1}{2}}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Write \\(0.333\\ldots × 0.414141\\ldots\\) as a fraction in its simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{41}{330}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{41}{297}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{41}{300}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{123}{1000}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{41}{330}\\). It converts \\(0.414141\\ldots\\) correctly but uses \\(\\frac{3}{10}\\) for \\(0.333\\ldots\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(0.333\\ldots = \\frac{3}{9} = \\frac{1}{3}\\) and \\(0.414141\\ldots = \\frac{41}{99}\\). So the product is \\(\\frac{1}{3} × \\frac{41}{99} = \\frac{41}{297}\\). (bw: multiplying fractions, from Stage 9 (S9-Ch8). fw: in a later chapter products of exact values are simplified before any rounding.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{41}{300}\\). It converts \\(0.333\\ldots\\) correctly but uses \\(\\frac{41}{100}\\) for \\(0.414141\\ldots\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{123}{1000}\\). It multiplies the cut-off decimals \\(0.3 × 0.41\\), so the answer is not exact."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Find the number exactly halfway between \\(0.383838\\ldots\\) and \\(\\frac{3}{5}\\). Give it as a fraction.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{41}{104}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{49}{100}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{487}{990}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{107}{990}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{41}{104}\\). It puts the two tops together and the two bottoms together, giving the fraction \\(\\frac{41}{104}\\); it lies between \\(\\frac{38}{99}\\) and \\(\\frac{3}{5}\\) but is not halfway."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{49}{100}\\). It cuts \\(0.383838\\ldots\\) to \\(0.38\\) before finding the midpoint."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(0.383838\\ldots = \\frac{38}{99}\\). Halfway is \\((\\frac{38}{99} + \\frac{3}{5}) ÷ 2 = \\frac{487}{495} ÷ 2 = \\frac{487}{990}\\). (bw: the number halfway between two numbers, from earlier years. fw: later in this chapter the same skill returns in finding the midpoint of a recurring decimal and a fraction.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{107}{990}\\). It gives half the gap, \\((\\frac{3}{5} − \\frac{38}{99}) ÷ 2\\), without starting from the smaller number."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "What fraction lies exactly midway between \\(\\frac{1}{2}\\) and \\(0.191919\\ldots\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{61}{396}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{20}{101}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{69}{200}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{137}{396}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{61}{396}\\). It gives half the gap, \\((\\frac{1}{2} − \\frac{19}{99}) ÷ 2\\), without starting from the smaller number."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{20}{101}\\). It puts the two tops together and the two bottoms together, giving the fraction \\(\\frac{20}{101}\\); it lies between \\(\\frac{19}{99}\\) and \\(\\frac{1}{2}\\) but is not halfway."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{69}{200}\\). It cuts \\(0.191919\\ldots\\) to \\(0.19\\) before finding the midpoint."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(0.191919\\ldots = \\frac{19}{99}\\). Halfway is \\((\\frac{19}{99} + \\frac{1}{2}) ÷ 2 = \\frac{137}{198} ÷ 2 = \\frac{137}{396}\\). (bw: earlier in this chapter the same skill was used for finding the midpoint of a recurring decimal and a fraction. fw: in a later chapter the same halfway point is the average of two roots of a quadratic equation.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "The fraction \\(\\frac{a}{11}\\) is equal to \\(0.454545\\ldots\\). What is the whole number a?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(405\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(55\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(45\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(405\\). It scales the block by \\(99 ÷ 11\\) instead of \\(11 ÷ 99\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A block of \\(2\\) repeating digits gives \\(0.454545\\ldots = \\frac{45}{99}\\). Then \\(a = \\frac{45}{99} × 11 = 45 ÷ 9 = 5\\). Check: \\(\\frac{5}{11} = 0.454545\\ldots\\). (bw: earlier in this chapter the same skill was used for finding the numerator of a fraction from its recurring decimal. fw: in a later chapter the same reverse step finds an unknown numerator in an algebraic fraction.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(55\\). It uses \\(9\\) as the denominator, one \\(9\\) short for a \\(2\\)-digit block."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(45\\). It takes the repeating block \\(45\\) itself as the top number."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Bilal works out \\(3^{2} × 3^{5} ÷ 3^{2}\\) in three steps. Check each line against the one before it. Step 1 gives \\(3^{2} × 3^{5} = 3^{7}\\), then step 2 gives \\(3^{7} ÷ 3^{2} = 3^{5}\\), then step 3 gives \\(3^{5} = 243\\). In which step does the working first go wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. Step 1 is correct: multiplying powers of the same base adds the powers, \\(2 + 5 = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Every step is correct: step 1: multiplying powers of the same base adds the powers, \\(2 + 5 = 7\\); step 2: dividing subtracts the powers, \\(7 − 2 = 5\\); step 3: \\(3^{5}\\) means \\(3\\) multiplied by itself \\(5\\) times, which is \\(243\\). (bw: earlier in this chapter the same skill was used for finding the first wrong line in a worked index calculation. fw: in a later chapter index steps are checked line by line when algebraic working is marked.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Step 3 is correct: \\(3^{5}\\) means \\(3\\) multiplied by itself \\(5\\) times, which is \\(243\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2. Step 2 is correct: dividing subtracts the powers, \\(7 − 2 = 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Write \\(\\sqrt{72} + \\sqrt{32} − \\sqrt{8}\\) in the form \\(k\\sqrt{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\sqrt{6}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\sqrt{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\sqrt{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\sqrt{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\sqrt{6}\\). It adds and subtracts under one root: \\(\\sqrt{72 + 32 − 8} = \\sqrt{96}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\sqrt{2}\\). It uses the square factors \\(36\\), \\(16\\) and \\(4\\) instead of their roots."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\sqrt{2}\\). It simplifies each surd but loses the minus sign: \\(6 + 4 + 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\sqrt{72} = 6\\sqrt{2}\\), \\(\\sqrt{32} = 4\\sqrt{2}\\) and \\(\\sqrt{8} = 2\\sqrt{2}\\). Collect the like surds: \\((6 + 4 − 2)\\sqrt{2} = 8\\sqrt{2}\\). (bw: earlier in this chapter the same skill was used for simplifying three surds and collecting them. fw: in a later chapter exact side lengths are collected like this before an answer is given.)"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Given that \\(3^{a} = 6\\), work out \\(9^{a} + 27^{a}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(252\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7776\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(72\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(9 = 3^{2}\\), so \\(9^{a}\\) is \\((3^{a})^{2}\\), which is \\(6^{2} = 36\\). In the same way \\(27^{a}\\) is \\(6^{3} = 216\\). Total: \\(36 + 216 = 252\\). (bw: earlier in this chapter the same skill was used for evaluating powers from a given value of another power. fw: in a later chapter an exponential expression is rewritten using a value you already know.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\). It treats \\(9^{a}\\) as \\(2 × 3^{a}\\) and \\(27^{a}\\) as \\(3 × 3^{a}\\), multiplying instead of raising to a power."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7776\\). It multiplies the two powers instead of adding them: \\(6^{2} × 6^{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(72\\). It writes \\(27\\) as \\(3^{2}\\) as well, so both terms become \\(6^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "What is the smallest positive whole number \\(k\\) for which \\(\\sqrt{27k}\\) is a whole number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27\\). It multiplies by \\(27\\) itself, so \\(27 × 27\\) is a square; it works, but a smaller \\(k\\) also works."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\). It gives \\(27 × 12 = 324\\), which is a square, but the extra \\(4\\) is not needed."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\). It uses the square factor \\(9\\) instead of the part left over, \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(27 = 9 × 3\\). The \\(9\\) is already a square, so only the \\(3\\) needs a partner: \\(k = 3\\), and \\(\\sqrt{27 × 3} = \\sqrt{81} = 9\\). (bw: earlier in this chapter the same skill was used for finding the smallest factor that makes a root whole. fw: in a later chapter the same factor pairing simplifies exact lengths in right-angled triangles.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Find \\(x\\) if \\((\\sqrt[3]{3})^{x} = 27\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 6561\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 6561\\). It reads \\((\\sqrt[3]{3})^{x}\\) as \\(\\sqrt[3]{3x}\\), so \\(3x = 27^{3}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 1\\). It divides by \\(3\\) instead of multiplying."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 3\\). It treats \\(\\sqrt[3]{3}\\) as \\(3\\), forgetting that \\(\\sqrt[3]{3} = 3^{\\frac{1}{3}}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\sqrt[3]{3} = 3^{\\frac{1}{3}}\\), so \\((\\sqrt[3]{3})^{x} = 3^{\\frac{x}{3}}\\). Also \\(27 = 3^{3}\\). So \\(\\frac{x}{3} = 3\\) and \\(x = 9\\). (bw: earlier in this chapter the same skill was used for solving an equation with a root raised to an unknown power. fw: in a later chapter equations with an unknown index return in exponential growth.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Here is a worked attempt at \\(0.222\\ldots − 0.111\\ldots\\), with each decimal written as a fraction on the way. Step 1: \\(0.222\\ldots = \\frac{2}{9}\\); Step 2: \\(0.111\\ldots = \\frac{1}{9}\\); Step 3: \\(\\frac{2}{9} − \\frac{1}{9} = \\frac{1}{18}\\). Which is the first step that goes wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 3 is where the working goes wrong: fractions are combined over a common bottom, not by subtracting the tops and adding the bottoms; the result is \\(\\frac{1}{9}\\). Nothing earlier goes wrong; the first false line is the last one. (bw: earlier in this chapter the same skill was used for finding the first wrong line in a worked decimal calculation. fw: in a later chapter longer worked solutions are marked line by line in the same way.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1. Step 1 is correct: one repeating digit gives a \\(9\\) on the bottom: \\(0.222\\ldots = \\frac{2}{9}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: fractions are combined over a common bottom, not by subtracting the tops and adding the bottoms; the result is \\(\\frac{1}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2. Step 2 is correct: one repeating digit gives a \\(9\\) on the bottom: \\(0.111\\ldots = \\frac{1}{9}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "The area of a square mat is \\(2^{9}\\) cm². Find the length of one side in the form \\(p\\sqrt{q}\\) (\\(p\\) and \\(q\\) whole numbers, \\(q\\) as small as possible).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\sqrt{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.5\\sqrt{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(256\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(128\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The side is \\(\\sqrt{2^{9}} = 2^{\\frac{9}{2}} = 2^{4} × 2^{\\frac{1}{2}} = 16\\sqrt{2}\\) cm. (bw: earlier in this chapter the same skill was used for writing the side of a square with a power for its area as a surd. fw: in a later chapter you rearrange formulas that mix fractional indices and surds.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.5\\sqrt{2}\\). It writes the index \\(\\frac{9}{2} = 4.5\\) in front of \\(\\sqrt{2}\\). \\(2^{\\frac{9}{2}} = 2^{4} × 2^{\\frac{1}{2}} = 16\\sqrt{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(256\\). It halves the area instead of taking its square root. The side is \\(\\sqrt{2^{9}} = 2^{\\frac{9}{2}}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(128\\). It takes \\(2\\) away from the index to undo the square. A square root halves the index: \\(9 ÷ 2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A square courtyard has an area of \\(19\\) square metres. A border is to be laid along all four sides, and the border strip is bought in whole metres. What is the shortest length that is enough?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) \\(m\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\) \\(m\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) \\(m\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) \\(m\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\) \\(m\\). It rounds the perimeter \\(4\\sqrt{19} = \\sqrt{304}\\) down to \\(17\\) \\(m\\). \\(17^{2} = 289 &lt; 304\\), so \\(17\\) \\(m\\) is not enough."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\) \\(m\\). It rounds the side \\(\\sqrt{19}\\) up to \\(5\\) \\(m\\) first, then multiplies by \\(4\\). Round only the perimeter, \\(4\\sqrt{19}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The side is \\(\\sqrt{19}\\) \\(m\\), so the perimeter is \\(4\\sqrt{19} = \\sqrt{16 × 19} = \\sqrt{304}\\) \\(m\\). \\(17^{2} = 289\\) and \\(18^{2} = 324\\), so \\(\\sqrt{304}\\) is between \\(17\\) and \\(18\\). The least whole length that is enough is \\(18\\) \\(m\\). (bw: earlier in this chapter the same skill was used for deciding which whole numbers a perimeter in surd form lies between. fw: in a later chapter you find exact lengths with Pythagoras and then decide how much material to buy.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\) \\(m\\). It rounds the side \\(\\sqrt{19}\\) down to \\(4\\) \\(m\\). That length would be too short."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Two square coasters have areas \\(125\\) cm² and \\(45\\) cm². How many times longer is a side of the larger coaster than a side of the smaller one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\sqrt{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{5}{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{3}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{25}{9}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\sqrt{5}\\). It finds how much longer the first side is: \\(5\\sqrt{5} − 3\\sqrt{5}\\). The question asks how many times as long."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(\\sqrt{125} = 5\\sqrt{5}\\) and \\(\\sqrt{45} = 3\\sqrt{5}\\). Dividing, the \\(\\sqrt{5}\\) cancels: \\(5\\sqrt{5} ÷ 3\\sqrt{5} = \\frac{5}{3}\\), a rational number even though both sides are irrational. (bw: earlier in this chapter the same skill was used for comparing the sides of two squares from their areas. fw: in a later chapter you compare exact lengths of similar right-angled triangles in the same way.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{3}{5}\\). It divides the smaller side by the larger one. The question asks how many times longer the larger side is, so divide the larger side by the smaller."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{25}{9}\\). It divides the areas, \\(\\frac{125}{45}\\). Area grows with the square of the side, so take square roots first."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "A rain barrel holds water up to \\(0.222\\ldots\\) of its capacity. A storm adds \\(6\\) litres, and the barrel is then \\(0.333\\ldots\\) full. How many litres does the full barrel hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2}{3}\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(54\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) litres. It treats the \\(6\\) litres as \\(0.333\\ldots\\) of the capacity, as if the barrel started empty."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(60\\) litres. It uses \\(0.333\\ldots − 0.222\\ldots = 0.1\\), as if the decimals stopped. \\(0.111\\ldots\\) is \\(\\frac{1}{9}\\), not \\(\\frac{1}{10}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2}{3}\\) litres. It multiplies \\(6\\) by \\(\\frac{1}{9}\\). The \\(6\\) litres are \\(\\frac{1}{9}\\) of the capacity, so divide by \\(\\frac{1}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(0.222\\ldots = \\frac{2}{9}\\) and \\(0.333\\ldots = \\frac{3}{9}\\), so the \\(6\\) litres fill \\(\\frac{3}{9} − \\frac{2}{9} = \\frac{1}{9}\\) of the barrel. Capacity = \\(6 ÷ \\frac{1}{9} = 6 × \\frac{9}{1} = 54\\) litres. (bw: earlier in this chapter the same skill was used for turning recurring decimals into fractions to find a whole amount. fw: in a later chapter you set up and solve equations from situations like this one.)"
+        }
+      ]
+    }
+  ]
+}

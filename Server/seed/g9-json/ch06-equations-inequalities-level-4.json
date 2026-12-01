@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Linear equations in one unknown"
+    },
+    {
+      "id": "C2",
+      "name": "Fractional equations"
+    },
+    {
+      "id": "C3",
+      "name": "Two unknowns and simultaneous linear equations"
+    },
+    {
+      "id": "C4",
+      "name": "Quadratic equations by factorising"
+    },
+    {
+      "id": "C5",
+      "name": "Completing the square, the formula and non-linear simultaneous equations"
+    },
+    {
+      "id": "C6",
+      "name": "Inequalities"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 35 minutes for them. Some are quick one-step questions that should take well under a minute; others are longer problems that can take three or four minutes, so plan your time. Four of the questions are traps: they hide a common pitfall, so read each one carefully before you answer. The last four diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, mark it, move on, and come back. A wrong answer here shows which pitfalls still catch you, so it is useful information.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "S",
+      "stem": "Solve \\(\\frac{v}{5} = 5\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(v = 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(v = 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(v = 25\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(v = 10\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(v = 0\\). It takes \\(5\\) from \\(5\\) instead of multiplying by \\(5\\): \\(v = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(v = 5\\). It copies the right-hand side and ignores the division by \\(5\\): \\(v = 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(\\frac{v}{5} = 5\\). Multiply both sides by \\(5\\): \\(v = 5 × 5 = 25\\). (bw: solving a one-step equation with the inverse operation, from Stage 9 (S9-Ch4). fw: in a later chapter the inverse of a function is found by solving \\(y\\) = ax + b for \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(v = 10\\). It moves the \\(5\\) across as if it were added: \\(v = 5 + 5 = 10\\)."
+        }
+      ],
+      "retry_hint": "Do the opposite operation to both sides so that the unknown is left on its own."
+    },
+    {
+      "id": "W2",
+      "tier": "C",
+      "stem": "Solve \\(v^{2} + 2v = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(v = −2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(v = −2\\) or \\(v = 0\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(v = 0\\) or \\(v = 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(v = 2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(v = −2\\). It divides both sides by \\(v\\) and loses the solution \\(v = 0\\): \\(v = −2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(v^{2} + 2v = 0\\). Factorise: \\(v(v + 2) = 0\\), so \\(v = 0\\) or \\(v = −2\\). (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: in a later chapter the factorised form of a quadratic shows where its graph crosses the \\(x\\)-axis.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(v = 0\\) or \\(v = 2\\). It factorises as \\(v(v + 2) = 0\\) but reads the bracket without changing the sign: \\(v = 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(v = 2\\). It divides by \\(v\\), which loses the root \\(v = 0\\), and then does not change the sign of \\(2\\): \\(v = 2\\)."
+        }
+      ],
+      "retry_hint": "Take the common factor out of both terms. Then put each factor equal to zero and solve."
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "Work out \\(x\\) when \\(\\frac{x}{6} = \\frac{4}{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\frac{4}{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{22}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 24\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\frac{x}{6} = \\frac{4}{3}\\). Multiply both sides by \\(6\\): \\(x = \\frac{4}{3} × 6 = 8\\). (bw: multiplying a fraction by a whole number, from Stage 9 (S9-Ch8). fw: in a later chapter a pair of values is tested in the equation of a line to see whether the point lies on the line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\frac{4}{3}\\). It forgets to multiply by \\(6\\): \\(x = \\frac{4}{3}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\frac{22}{3}\\). It moves the \\(6\\) across as if it were added: \\(x = 6 + \\frac{4}{3} = \\frac{22}{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 24\\). It times only by \\(4\\) and forgets to divide by \\(3\\): \\(x = 24\\)."
+        }
+      ],
+      "retry_hint": "Multiply both sides by each denominator to clear the fractions, or cross-multiply, then solve."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "Which values of a, b and c should be used in the quadratic formula for \\(5x^{2} = −9x + 6\\), written as \\(ax^{2} + bx + c = 0\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a = 5\\), \\(b = −9\\), \\(c = −6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(a = 5\\), \\(b = −9\\), \\(c = 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(a = 5\\), \\(b = 6\\), \\(c = −9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(a = 5\\), \\(b = 9\\), \\(c = −6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(a = 5\\), \\(b = −9\\), \\(c = −6\\). It changes the sign of the number term but not the \\(x\\)-term."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(a = 5\\), \\(b = −9\\), \\(c = 6\\). It copies the numbers from the right-hand side without changing their signs when moving them to the left."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a = 5\\), \\(b = 6\\), \\(c = −9\\). It swaps b and c."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Move everything to the left: \\(5x^{2} + 9x − 6 = 0\\), so \\(a = 5\\), \\(b = 9\\), \\(c = −6\\). (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: in a later chapter an equation such as \\(x^{2} = x + 6\\) is solved by finding where a curve and a line meet.)"
+        }
+      ],
+      "retry_hint": "Write the equation as \\(ax^{2} + bx + c = 0\\) first. Then read off the number in front of each term, including its sign."
+    },
+    {
+      "id": "W5",
+      "tier": "C",
+      "stem": "The equation \\(−2x + 5y = −3\\) has \\(y = −1\\). What is the value of \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 4\\). It moves \\(−5\\) across without changing its sign: \\(−2x = −8\\), so \\(x = 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Put \\(y = −1\\) in: \\(−2x − 5 = −3\\), so \\(−2x = 2\\) and \\(x = −1\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2). fw: in a later chapter the point where a straight line crosses an axis is found by putting \\(y = 0\\) or \\(x = 0\\) in its equation.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 1\\). It puts \\(y = −1\\) in without multiplying by \\(5\\): \\(−2x = −2\\), so \\(x = 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 2\\). It forgets to divide by \\(−2\\): \\(x = 2\\)."
+        }
+      ],
+      "retry_hint": "Put the given value into the equation. This leaves an equation in the other unknown only. Solve it."
+    },
+    {
+      "id": "W6",
+      "tier": "C",
+      "stem": "Find the values of w for which \\(5(w + 4) ≥ −5\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(w ≥ 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(w ≥ −5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(w ≥ −1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(w &gt; −5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(w ≥ 3\\). It divides by \\(5\\) and then adds \\(4\\) instead of taking it away: \\(w ≥ 3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5(w + 4) ≥ −5\\). Divide both sides by \\(5\\): \\(w + 4 ≥ −1\\). Then \\(w ≥ −5\\). (bw: solving a simple inequality, from Stage 9 (S9-Ch4). fw: in a later chapter the whole-number points inside a shaded region are found using inequalities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(w ≥ −1\\). It ignores the \\(4\\) in the bracket: \\(w ≥ −1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(w &gt; −5\\). It gets the right boundary \\(−5\\) but treats \\(≥\\) as \\(&gt;\\), so the boundary value is left out."
+        }
+      ],
+      "retry_hint": "Undo the adding or taking away first, then the multiplying or dividing. The sign only changes if you divide by a negative."
+    },
+    {
+      "id": "W7",
+      "tier": "C",
+      "stem": "Which value of \\(x\\) makes \\(4x + 4 = 8\\) true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). It moves \\(4\\) without changing its sign and gets \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\). It ignores the \\(4\\) and gets \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−1\\). It takes \\(8\\) from \\(4\\) the wrong way round and gets \\(−1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Substitute \\(x = 1\\): \\(4 × 1 + 4 = 8\\), which is true. The other values fail the same check. (bw: substituting a number into an expression, from Stage 9 (S9-Ch2). fw: in a later chapter a pair of values is tested in the equation of a line to see whether the point lies on the line.)"
+        }
+      ],
+      "retry_hint": "Put each value in place of the unknown. The correct value makes both sides equal."
+    },
+    {
+      "id": "W8",
+      "tier": "C",
+      "stem": "Solve \\(t^{2} − 25 = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(t = −25\\) or \\(t = 25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(t = −5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(t = 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(t = −5\\) or \\(t = 5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(t = −25\\) or \\(t = 25\\). It forgets to take the square root: t = ±\\(25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(t = −5\\). It takes only the negative square root: \\(t = −5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(t = 5\\). It takes only the positive square root: \\(t = 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(t^{2} − 25 = 0\\). \\(t^{2} = 25\\), so \\(t = 5\\) or \\(t = −5\\). (Also \\(t^{2} − 25 = (t − 5)(t + 5)\\).) (bw: the difference of two squares, from Chapter 2 (Ch2). fw: in a later chapter a circle and a line are drawn together to see how many times they meet.)"
+        }
+      ],
+      "retry_hint": "A difference of two squares factorises into two brackets with the same terms, one with a plus and one with a minus. Then put each bracket equal to zero."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "\\(x + y = 5\\) and \\(x − y = −11\\). Write down the value of \\(2x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−11\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\). It takes one equation away from the other, which gives \\(2y = 16\\), not \\(2x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\). It copies the first total, \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Putting the two equations together gives \\(2x = 5 − 11 = −6\\); \\(y\\) drops out. (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: later in this chapter the same skill returns in combining two equations in a single step.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−11\\). It copies the second total, \\(−11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "H",
+      "stem": "Find the larger of two positive numbers that add up to \\(14\\) and multiply to \\(48\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\). It finds the smaller number instead: \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\). It picks a factor pair of \\(48\\), \\(4 × 12\\), without checking that the two numbers add up to \\(14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Let the numbers be \\(x\\) and \\(14 − x\\): \\(x(14 − x) = 48\\), so \\(x^{2} − 14x + 48 = 0\\), \\((x − 6)(x − 8) = 0\\). The numbers are \\(6\\) and \\(8\\); the larger is \\(8\\). (bw: expanding a single bracket, from Stage 9 (S9-Ch2). fw: later in this chapter the same skill returns in writing a quadratic from a situation and solving it.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\). It picks the factor pair \\(2 × 24\\) of \\(48\\) without checking the sum."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "H",
+      "stem": "A money box holds \\(30\\) coins, all ₹\\(2\\) and ₹\\(5\\) coins, worth ₹\\(120\\) altogether. How many ₹\\(5\\) coins are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\). It solves correctly but gives the number of ₹\\(2\\) coins, \\(30 − 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Let \\(x\\) be the number at ₹\\(2\\) and \\(y\\) the number at ₹\\(5\\): \\(x + y = 30\\) and \\(2x + 5y = 120\\). Multiply the first by \\(2\\) and take it from the second: \\(3y = 120 − 60 = 60\\), so \\(y = 20\\) and \\(x = 10\\). Check: \\(2 × 10 + 5 × 20 = 120\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in finding how many of each item from a count and a total value.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\). It eliminates but keeps \\(5\\) as the coefficient of \\(y\\) instead of \\(5 − 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\). It assumes every one is worth ₹\\(5\\): \\(120 ÷ 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "S",
+      "stem": "Which of these says that a number \\(x\\) is at least \\(2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x ≥ 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x &gt; 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x ≤ 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x &lt; 2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \"At least \\(2\\)\" means \\(2\\) or more: \\(x ≥ 2\\). (bw: solving a simple inequality, from Stage 9 (S9-Ch4). fw: in a later chapter \"at least\" and \"at most\" decide which side of a boundary line a shaded region lies on.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x &gt; 2\\). It leaves \\(2\\) itself out, but \"at least \\(2\\)\" allows exactly \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x ≤ 2\\). It says that \\(x\\) is at most \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x &lt; 2\\). It says that \\(x\\) is less than \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "For which number \\(k\\) is \\(x^{2} + 30x + k\\) a perfect square?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(450\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(225\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(900\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(450\\). It writes the number term of \\((x + 15)^{2}\\) as \\(2 × 15^{2}\\) instead of \\(15^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A squared bracket expands as \\((x + n)^{2} = x^{2} + 2nx + n^{2}\\). Matching the \\(x\\) terms: \\(2n = 30\\), so \\(n = 15\\) and \\(k = n^{2} = 225\\). Check: \\((x + 15)^{2} = x^{2} + 30x + 225\\). (bw: multiplying out brackets, from Stage 9 (S9-Ch2). fw: later in this chapter you use the same skill again for finding the number that makes a quadratic a perfect square.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). It uses the coefficient of \\(x\\), \\(30\\), as \\(k\\); that number is \\(2n\\), not \\(n^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(900\\). It squares \\(30\\) without halving it first: \\((30)^{2} = 900\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "Solve \\(x^{2} = 4x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 0\\) or \\(x = 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −4\\) or \\(x = 0\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Bring everything to one side: \\(x^{2} − 4x = 0\\). Take out the common factor: \\(x(x − 4) = 0\\). So \\(x = 0\\) or \\(x = 4\\). Cancelling \\(x\\) would lose \\(x = 0\\), which is a true solution: \\(0^{2} = 4 × 0\\). (bw: taking out a common factor, from Chapter 2 (Ch2). fw: in a later chapter the solution \\(x = 0\\) is where the graph of such a quadratic passes through the origin.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 4\\). It cancels \\(x\\) from both sides, which throws away the solution \\(x = 0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 0\\). It finds the solution from the factor \\(x\\) but forgets the second factor."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −4\\) or \\(x = 0\\). It writes \\(x(x + 4) = 0\\), keeping the sign of \\(4\\) from the wrong side."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "H",
+      "stem": "Working together, two taps fill a tank in \\(15\\) minutes. On its own the second tap takes \\(40\\) minutes longer than the first. How long does the first tap take on its own?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(55\\) minutes"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\) minutes"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) minutes"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) minutes"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(55\\) minutes. It puts the extra \\(40\\) minutes on the joint time instead: \\(15 + 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In one minute the first tap does \\(\\frac{1}{x}\\) of the tank and the second tap \\(\\frac{1}{(x + 40)}\\); together \\(\\frac{1}{15}\\). So \\(\\frac{1}{x} + \\frac{1}{(x + 40)} = \\frac{1}{15}\\). Multiply by \\(15x(x + 40)\\): \\(15(x + 40) + 15x = x(x + 40)\\), so \\(x^{2} + 10x − 600 = 0\\), giving \\(x = 20\\) (the other solution is negative). Check: \\(\\frac{1}{20} + \\frac{1}{60} = \\frac{1}{15}\\). (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: later in this chapter you use the same skill again for writing a combined-work problem as a fractional equation and solving the quadratic.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) minutes. It doubles the joint time, \\(2 × 15\\), as if each tap did half the work; the faster tap does more than half. (The equation’s other solution, \\(−30\\), is not a time.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) minutes. It solves correctly but gives the time for the second tap, \\(20 + 40\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "H",
+      "stem": "The rule \\(f = 1.8c + 32\\) changes a Celsius temperature c into a Fahrenheit temperature \\(f\\). At what Celsius temperature is the Fahrenheit reading equal to \\(2\\) times the Celsius reading plus \\(11\\)? Give the answer in °C.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−215\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−105\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(105\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−55\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−215\\). It moves the \\(32\\) across without changing its sign: \\(1.8c − 2c = 11 + 32\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−105\\). It gets \\(−0.2c = −21\\) right but loses the minus sign when solving for c."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Set the two expressions equal: \\(1.8c + 32 = 2c + 11\\). Multiply by \\(5\\) to clear the decimal: \\(9c + 160 = 10c + 55\\), so −\\(c = −105\\) and \\(c = 105\\). Check: \\(f = 1.8 × 105 + 32 = 221\\), and \\(2 × 105 + 11 = 221\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: in a later chapter the point where two straight-line graphs cross is found by setting their equations equal in just this way.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−55\\). It leaves out the + \\(32\\) of the formula: \\(1.8c = 2c + 11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "T",
+      "stem": "Find the values of \\(p\\) for which \\(20 − 3p &lt; −1\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p &gt; −7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(p ≥ 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p &gt; 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(p &lt; 7\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(p &gt; −7\\). It writes \\(−3p &lt; 21\\), dropping the minus sign of \\(−21\\) when it takes \\(20\\) from both sides, then divides by \\(−3\\) and reverses the sign. \\(20\\) taken from both sides gives \\(−3p &lt; −21\\), so \\(p &gt; 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(p ≥ 7\\). It gets the right boundary \\(7\\) but treats \\(&lt;\\) as \\(≤\\), so the boundary value is included."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(20 − 3p &lt; −1\\). Take away \\(20\\) from both sides: \\(−3p &lt; −21\\). Divide by \\(−3\\) and reverse the sign: \\(p &gt; 7\\). (bw: solving a simple inequality, from Stage 9 (S9-Ch4). fw: in a later chapter an inequality is used to describe the values of \\(x\\) for which a graph is above or below a given line.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(p &lt; 7\\). It divides by \\(−3\\) but leaves the sign as \\(&lt;\\); dividing by a negative number reverses it."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "H",
+      "stem": "A positive number added to its own square gives \\(19\\). Find the number exactly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{(−1 + \\sqrt{77})}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = \\sqrt{19}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{(1 + \\sqrt{77})}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −1 + \\sqrt{77}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x + x^{2} = 19\\) gives \\(x^{2} + x − 19 = 0\\), so \\(a = 1\\), \\(b = 1\\), \\(c = −19\\). \\(b^{2} − 4ac = 1 + 76 = 77\\). \\(x = \\frac{(−1 \\pm \\sqrt{77})}{2}\\), and only \\(\\frac{(−1 + \\sqrt{77})}{2}\\) is positive. (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: later in this chapter the same skill returns in forming a quadratic from words and solving it with the formula.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = \\sqrt{19}\\). It leaves out the \\(x\\) term and solves \\(x^{2} = 19\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = \\frac{(1 + \\sqrt{77})}{2}\\). It uses b instead of −b at the start of the formula; this value does not satisfy \\(x^{2} + x = 19\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −1 + \\sqrt{77}\\). It forgets to divide the whole top by \\(2a = 2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "H",
+      "stem": "Arjun and Kavya live \\(51\\) km apart. Arjun sets off walking towards Kavya's home at \\(6\\) km/h. \\(1\\) hour later Kavya cycles towards Arjun at \\(9\\) km/h. For how many hours does Kavya cycle before they meet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\) hours"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) hours"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) hours"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) hours"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\) hours. It uses the difference of the speeds, \\(9 − 6\\), as if one were catching the other up."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) hours. It leaves the first traveller out after the head start: \\(9T = 51 − 6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) hours. It solves correctly but counts from the first start, giving \\(3 + 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In the head start the first traveller covers \\(6 × 1 = 6\\) km, leaving \\(45\\) km. After that the gap closes at \\(6 + 9 = 15\\) km/h, so \\(15T = 45\\) and \\(T = 3\\). Check: \\(6 + 15 × 3 = 51\\). (bw: writing a word problem as an equation, from Stage 9 (S9-Ch4). fw: in a later chapter the meeting time is read off a distance–time graph where the two journeys cross.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "Find \\(x\\) when \\(5 = \\frac{x}{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 8\\). It moves the \\(3\\) across as though it were joined on: \\(x = 5 + 3 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(\\frac{x}{3} = 5\\), so \\(x = 5 × 3 = 15\\). (bw: solving a one-step equation with the inverse operation, from Stage 9 (S9-Ch4). fw: in a later chapter reading an input from \\(\\frac{f(x)}{4} = 11\\) on a function machine starts from a one-step equation like this.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 5\\). It copies the \\(5\\) and leaves the ÷\\(3\\) undone."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 2\\). It takes the \\(3\\) away instead of multiplying by it: \\(x = 5 − 3 = 2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "T",
+      "stem": "Find the value of t: \\(2t + 5 = 3t + 11\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(t = −16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(t = −6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(t = 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(t = 6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(t = −16\\). It moves \\(5\\) across without changing its sign: −\\(t = 16\\), so \\(t = −16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(2t + 5 = 3t + 11\\). Take away \\(3t\\) from both sides: −\\(t + 5 = 11\\). Take away \\(5\\) on both sides: −\\(t = 6\\). Divide by \\(−1\\): \\(t = −6\\). (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: later in this chapter the same skill returns in solving an equation with \\(x\\) on both sides.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(t = 3\\). It collects the numbers but leaves \\(3t\\) on the right: \\(2t = 6\\), so \\(t = 3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(t = 6\\). It takes \\(11\\) from \\(5\\) the wrong way round: −\\(t = −6\\), so \\(t = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "Solve \\(x^{2} − 12x = 19\\), giving exact answers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 6 \\pm \\sqrt{55}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −6 \\pm \\sqrt{55}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 12 \\pm 2\\sqrt{55}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 6 \\pm \\sqrt{17}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. First make one side zero: \\(x^{2} − 12x − 19 = 0\\), so \\(a = 1\\), \\(b = −12\\), \\(c = −19\\). \\(b^{2} − 4ac = 144 + 76 = 220\\), and \\(\\sqrt{220} = 2\\sqrt{55}\\). So \\(x = \\frac{(12 \\pm 2\\sqrt{55})}{2} = 6 \\pm \\sqrt{55}\\). (bw: simplifying a square root such as \\(\\sqrt{20}\\), from Chapter 1 (Ch1). fw: later in this chapter you use the same skill again for rearranging to \\(ax^{2} + bx + c = 0\\) before using the formula.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −6 \\pm \\sqrt{55}\\). It uses b instead of −b at the start of the formula."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 12 \\pm 2\\sqrt{55}\\). It forgets to divide the whole top by \\(2a = 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 6 \\pm \\sqrt{17}\\). It uses \\(c = 19\\) straight from the question; the equation must be \\(x^{2} − 12x − 19 = 0\\) first, so \\(c = −19\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "H",
+      "stem": "Eshan compares two phone plans. Plan A costs ₹\\(99\\) a month plus ₹\\(12\\) for each GB of data. Plan B costs ₹\\(259\\) a month plus ₹\\(4\\) for each GB. What is the smallest whole number of GB in a month for which plan B is cheaper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) GB"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\) GB"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\) GB"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) GB"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) GB. It finds where the two cost the same, \\(20\\); at exactly \\(20\\) they are equal, so B is not yet cheaper."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(19\\) GB. It turns the inequality round, so it finds the last value at which plan A is cheaper."
+        },
+        {
+          "label": "C",
+          "text": "Correct. B is cheaper when \\(259 + 4g &lt; 99 + 12g\\), that is \\(8g &gt; 160\\), so \\(g &gt; 20\\). At \\(g = 20\\) the costs are equal \\((\\)₹\\(339)\\), so the smallest whole number is \\(21\\). (bw: solving a simple inequality, from Stage 9 (S9-Ch4). fw: later in this chapter you use the same skill again for comparing two cost rules with an inequality and taking the next whole number.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) GB. It uses only the second rate, ₹\\(4\\), instead of the difference in rates."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "H",
+      "stem": "Omar builds a rectangular pen against a long wall, so fencing is needed on three sides only. \\(46\\) m of fencing is used and the pen has area \\(180\\) m². The side along the wall is the longest side. How long is each side that meets the wall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) m"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) m. It takes the other solution, \\(18\\) m; then the side along the wall would be \\(10\\) m, shorter than \\(18\\) m."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\) m. It solves correctly but gives the side along the wall, \\(46 − 2 × 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10\\) m. It gives the two sides that meet the wall together, \\(2 × 5\\), instead of one of them."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Let each side meeting the wall be \\(x\\) m; the other side is \\((46 − 2x)\\) m. So \\(x(46 − 2x) = 180\\): \\(2x^{2} − 46x + 180 = 0\\), which gives \\(x = 5\\) or \\(x = 18\\). With \\(x = 18\\) the long side would be \\(10\\) m, which is not the longest, so \\(x = 5\\) m (the sides are \\(5\\) m, \\(5\\) m and \\(36\\) m). (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: later in this chapter you use the same skill again for writing a fencing problem as a quadratic and choosing the root that fits the condition.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "The digits of a two-digit number add up to \\(8\\). When the digits are swapped, the new number is \\(18\\) more than the original. What is the original number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(53\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(88\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(53\\). It finds the digits \\(3\\) and \\(5\\) but gives the number after the swap, \\(53\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Write the number as \\(10a + b\\). Then \\(a + b = 8\\), and \\((10b + a) − (10a + b) = 9(b − a) = 18\\), so \\(b − a = 2\\). Solving together: \\(a = 3\\), \\(b = 5\\), so the number is \\(35\\). Check: \\(53 − 35 = 18\\). (bw: collecting like terms, from Stage 9 (S9-Ch2). fw: in a later chapter the two conditions are drawn as straight lines and the digits are read from where they cross.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(88\\). It gives the original plus the swapped number, which is always \\(11\\) × the digit sum, \\(11 × 8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\). It goes the wrong way: it takes \\(18\\) from the original, but the swapped number is the bigger one."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Jay's four test marks are \\(40\\), \\(62\\), \\(87\\) and \\(62\\). The final exam counts twice, so the average is taken over six marks. The target is an average of at least \\(70\\). What is the lowest whole-number mark that reaches it in the final exam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(85\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(84\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(169\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(99\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Average over \\(6\\) marks: \\(\\frac{(251 + 2x)}{6} ≥ 70\\), so \\(251 + 2x ≥ 420\\), \\(2x ≥ 169\\) and \\(x ≥ \\frac{169}{2}\\). The lowest whole-number mark is \\(85\\). Check: \\(\\frac{(251 + 170)}{6} = \\frac{421}{6} ≥ 70\\). (bw: rounding to a whole number in a real situation, from earlier years. fw: in a later chapter the same rounding-up step finds the first term of a sequence that passes a target.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(84\\). It rounds \\(\\frac{169}{2}\\) down to \\(84\\); that falls short, so the mark must be rounded up."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(169\\). It counts the mark twice in the total but forgets the \\(2\\) in \\(2x\\): \\(x ≥ 169\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(99\\). It counts the final exam only once: the total must reach \\(350\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "A number greater than \\(1\\) is added to its reciprocal, and the answer is \\(\\frac{74}{35}\\). What is the number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{39}{35}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{37}{35}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{5}{7}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{7}{5}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{39}{35}\\). It takes the reciprocal to be \\(1\\), so \\(x + 1 = \\frac{74}{35}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{37}{35}\\). It assumes the number and its reciprocal are equal, so \\(2x = \\frac{74}{35}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{5}{7}\\). It finds the other solution of the quadratic, \\(\\frac{5}{7}\\), but that is less than \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(x + \\frac{1}{x} = \\frac{74}{35}\\). Multiply by \\(35x\\): \\(35x^{2} − 74x + 35 = 0\\), which factorises as \\((5x − 7)(7x − 5) = 0\\). So \\(x = \\frac{7}{5}\\) or \\(x = \\frac{5}{7}\\); the number greater than \\(1\\) is \\(\\frac{7}{5}\\). Check: \\(\\frac{7}{5} + \\frac{5}{7} = \\frac{74}{35}\\). (bw: adding algebraic fractions, from Chapter 3 (Ch3). fw: in a later chapter the graph of \\(y = x + \\frac{1}{x}\\) is drawn, and this equation is where it meets a horizontal line.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "A ball is thrown straight up. Its height after t seconds is \\(h = 25t − 5t^{2}\\) metres. At what times is the ball \\(20\\) m above the ground?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(t = \\frac{4}{5}\\) s only"
+        },
+        {
+          "label": "B",
+          "text": "\\(t = 4\\) s only"
+        },
+        {
+          "label": "C",
+          "text": "\\(t = −4\\) s and \\(t = −1\\) s"
+        },
+        {
+          "label": "D",
+          "text": "\\(t = 1\\) s and \\(t = 4\\) s"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(t = \\frac{4}{5}\\) s only. It ignores the squared part and solves \\(25t = 20\\) instead."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(t = 4\\) s only. It keeps only the later solution; the earlier one, on the way up, is just as real."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(t = −4\\) s and \\(t = −1\\) s. It writes the equation as \\(5t^{2} + 25t + 20 = 0\\), losing the minus sign on \\(25t\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Set \\(h = 20\\): \\(25t − 5t^{2} = 20\\), so \\(5t^{2} − 25t + 20 = 0\\). Divide by \\(5\\): \\(t^{2} − 5t + 4 = 0\\), \\((t − 1)(t − 4) = 0\\). Both times are positive: the ball is at \\(20\\) m at \\(t = 1\\) s on the way up and at \\(t = 4\\) s on the way down. (bw: factorising a quadratic expression, from Chapter 2 (Ch2). fw: in a later chapter the two times are read off the graph of height against time, where the curve meets a horizontal line.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Two numbers have sum \\(7\\) and difference \\(5\\). What is twice the smaller number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\). It copies the difference, \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\). It finds twice the larger number: \\(12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Twice the smaller number is the sum take away the difference: \\(7 − 5 = 2\\); the numbers themselves are \\(6\\) and \\(1\\). (bw: earlier in this chapter the same skill was used for combining two equations in a single step. fw: in a later chapter the point where two straight lines cross is found by solving their equations together.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\). It copies the sum, \\(7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Find the smaller of two consecutive positive integers whose product is \\(210\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(29\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Let the smaller integer be \\(n\\): \\(n(n + 1) = 210\\), \\(n^{2} + n − 210 = 0\\), \\((n − 14)(n + 15) = 0\\). \\(n = 14\\) (the other solution is negative). (bw: earlier in this chapter the same skill was used for writing a quadratic from a situation and solving it. fw: in a later chapter the \\(x\\)-values where a curve crosses the \\(x\\)-axis are found by solving a quadratic equation.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\). It finds the larger integer instead: \\(15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\). It is the integer before the smaller one: \\(13\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(29\\). It finds the sum of the two integers instead of the smaller one: \\(14 + 15 = 29\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Work out \\(p\\) when \\(4(p − 6) = (p − 9)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p = 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(p = 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p = −1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(p = −5\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(4(p − 6) = (p − 9)\\). Expand both brackets: \\(4p − 24 = p − 9\\). Collect: \\(3p = 15\\). Divide by \\(3\\): \\(p = 5\\). (bw: earlier in this chapter the same skill was used for solving an equation with \\(x\\) on both sides. fw: in a later chapter the break-even point of two cost lines is found by setting their equations equal.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(p = 3\\). It moves \\(p\\) to the left without changing its sign: \\(5p = 15\\), so \\(p = 3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(p = −1\\). It expands the left bracket as \\(4p − 6\\) (only the \\(p\\) is multiplied): \\(3p = −3\\), so \\(p = −1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(p = −5\\). It moves the numbers the wrong way round: \\(3p = −15\\), so \\(p = −5\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "\\(x^{2} − 22x + k\\) can be written as \\((x − n)^{2}\\) for some number \\(n\\). What is \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(484\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(121\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(484\\). It squares \\(22\\) without halving it first: \\((22)^{2} = 484\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\). It halves \\(22\\) to get \\(11\\) but forgets to square it."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A squared bracket expands as \\((x − n)^{2} = x^{2} − 2nx + n^{2}\\). Matching the \\(x\\) terms: \\(2n = 22\\), so \\(n = 11\\) and \\(k = n^{2} = 121\\). Check: \\((x − 11)^{2} = x^{2} − 22x + 121\\). (bw: earlier in this chapter the same skill was used for finding the number that makes a quadratic a perfect square. fw: in a later chapter a perfect-square quadratic is one whose graph just touches the \\(x\\)-axis.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(22\\). It uses the coefficient of \\(x\\), \\(22\\), as \\(k\\); that number is \\(2n\\), not \\(n^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A farmer fences a rectangular plot beside a straight river, with no fence along the river. She uses \\(56\\) m of fence and encloses \\(192\\) m². The river side is longer than each of the other sides. Find the length of each side at right angles to the river.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(48\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) m"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(48\\) m. It solves correctly but gives the side along the river, \\(56 − 2 × 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Let each side meeting the river be \\(x\\) m; the other side is \\((56 − 2x)\\) m. So \\(x(56 − 2x) = 192\\): \\(2x^{2} − 56x + 192 = 0\\), which gives \\(x = 4\\) or \\(x = 24\\). With \\(x = 24\\) the long side would be \\(8\\) m, which is not the longest, so \\(x = 4\\) m (the sides are \\(4\\) m, \\(4\\) m and \\(48\\) m). (bw: earlier in this chapter the same skill was used for writing a fencing problem as a quadratic and choosing the root that fits the condition. fw: in a later chapter the largest area such a fence can enclose is found from the top of the graph of \\(A = x\\)(L − \\(2x\\)).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) m. It fences all four sides, so it solves \\(x(28 − x) = 192\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\) m. It takes the other solution, \\(24\\) m; then the side along the river would be \\(8\\) m, shorter than \\(24\\) m."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A school sold \\(24\\) tickets for a concert: student tickets at ₹\\(60\\) and adult tickets at ₹\\(90\\). The takings were ₹\\(2070\\). How many adult tickets were sold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Let \\(x\\) be the number at ₹\\(60\\) and \\(y\\) the number at ₹\\(90\\): \\(x + y = 24\\) and \\(60x + 90y = 2070\\). Multiply the first by \\(60\\) and take it from the second: \\(30y = 2070 − 1440 = 630\\), so \\(y = 21\\) and \\(x = 3\\). Check: \\(60 × 3 + 90 × 21 = 2070\\). (bw: earlier in this chapter the same skill was used for finding how many of each item from a count and a total value. fw: in a later chapter the two conditions are drawn as straight lines and the answer is where they cross.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(23\\). It assumes every one is worth ₹\\(90\\): \\(2070 ÷ 90\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). It solves correctly but gives the number of ₹\\(60\\) tickets, \\(24 − 21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\). It eliminates but keeps \\(90\\) as the coefficient of \\(y\\) instead of \\(90 − 60\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Two printers working together finish a print job in \\(21\\) minutes. The older printer alone would take \\(40\\) minutes longer than the newer one. How many minutes would the newer printer take alone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(70\\) minutes"
+        },
+        {
+          "label": "B",
+          "text": "\\(61\\) minutes"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\) minutes"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) minutes"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(70\\) minutes. It solves correctly but gives the time for the older printer, \\(30 + 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(61\\) minutes. It puts the extra \\(40\\) minutes on the joint time instead: \\(21 + 40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\) minutes. It takes the other solution of the quadratic, \\(−28\\), and drops its minus sign."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In one minute the newer printer does \\(\\frac{1}{x}\\) of the job and the older printer \\(\\frac{1}{(x + 40)}\\); together \\(\\frac{1}{21}\\). So \\(\\frac{1}{x} + \\frac{1}{(x + 40)} = \\frac{1}{21}\\). Multiply by \\(21x(x + 40)\\): \\(21(x + 40) + 21x = x(x + 40)\\), so \\(x^{2} − 2x − 840 = 0\\), giving \\(x = 30\\) (the other solution is negative). Check: \\(\\frac{1}{30} + \\frac{1}{70} = \\frac{1}{21}\\). (bw: earlier in this chapter the same skill was used for writing a combined-work problem as a fractional equation and solving the quadratic. fw: in a later chapter equations like this are solved on a graph, where a curve meets a horizontal line.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Find the exact solutions of \\(x^{2} + 8x = 6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = −4 \\pm \\sqrt{22}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 4 \\pm \\sqrt{22}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = −4 \\pm \\sqrt{10}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = −8 \\pm 2\\sqrt{22}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. First make one side zero: \\(x^{2} + 8x − 6 = 0\\), so \\(a = 1\\), \\(b = 8\\), \\(c = −6\\). \\(b^{2} − 4ac = 64 + 24 = 88\\), and \\(\\sqrt{88} = 2\\sqrt{22}\\). So \\(x = \\frac{(−8 \\pm 2\\sqrt{22})}{2} = −4 \\pm \\sqrt{22}\\). (bw: earlier in this chapter the same skill was used for rearranging to \\(ax^{2} + bx + c = 0\\) before using the formula. fw: in a later chapter an equation such as \\(x^{2} − 2x = 5\\) is solved on a graph by drawing \\(y = x^{2} − 2x\\) and the line \\(y = 5\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 4 \\pm \\sqrt{22}\\). It uses b instead of −b at the start of the formula."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = −4 \\pm \\sqrt{10}\\). It uses \\(c = 6\\) straight from the question; the equation must be \\(x^{2} + 8x − 6 = 0\\) first, so \\(c = −6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = −8 \\pm 2\\sqrt{22}\\). It forgets to divide the whole top by \\(2a = 2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Gym A charges a joining fee of ₹\\(990\\) and ₹\\(160\\) a visit. Gym B charges ₹\\(1470\\) to join and ₹\\(80\\) a visit. What is the least whole number of visits for which gym B costs less?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) visits"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) visits"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) visits"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) visits"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) visits. It uses only the first rate, ₹\\(160\\), instead of the difference in rates."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) visits. It turns the inequality round, so it finds the last value at which gym A is cheaper."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) visits. It finds where the two cost the same, \\(6\\); at exactly \\(6\\) they are equal, so B is not yet cheaper."
+        },
+        {
+          "label": "D",
+          "text": "Correct. B is cheaper when \\(1470 + 80g &lt; 990 + 160g\\), that is \\(80g &gt; 480\\), so \\(g &gt; 6\\). At \\(g = 6\\) the costs are equal \\((\\)₹\\(1950)\\), so the smallest whole number is \\(7\\). (bw: earlier in this chapter the same skill was used for comparing two cost rules with an inequality and taking the next whole number. fw: in a later chapter the two costs are drawn as straight lines and the cheaper plan is the lower line.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The product of a positive number and the number \\(1\\) more than it is \\(18\\). Find the positive number exactly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = \\frac{(1 + \\sqrt{73})}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = −1 + \\sqrt{73}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = \\frac{(−1 + \\sqrt{73})}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = \\sqrt{18}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = \\frac{(1 + \\sqrt{73})}{2}\\). It uses b instead of −b at the start of the formula; this value does not satisfy \\(x^{2} + x = 18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = −1 + \\sqrt{73}\\). It forgets to divide the whole top by \\(2a = 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(x(x + 1) = 18\\) gives \\(x^{2} + x − 18 = 0\\), so \\(a = 1\\), \\(b = 1\\), \\(c = −18\\). \\(b^{2} − 4ac = 1 + 72 = 73\\). \\(x = \\frac{(−1 \\pm \\sqrt{73})}{2}\\), and only \\(\\frac{(−1 + \\sqrt{73})}{2}\\) is positive. (bw: earlier in this chapter the same skill was used for forming a quadratic from words and solving it with the formula. fw: in a later chapter the positive solution is read from where the graph of \\(y = x^{2} + x\\) meets a horizontal line.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = \\sqrt{18}\\). It leaves out the \\(x\\) term and solves \\(x^{2} = 18\\)."
+        }
+      ]
+    }
+  ]
+}

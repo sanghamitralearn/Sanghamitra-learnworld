@@ -1,0 +1,204 @@
+// Converts the Grade 9 v4 JSON question banks into seed scripts in the same
+// shape as the existing seed/mathSeedG9Ch*L*.js files.
+//
+// Usage: node seed/tools/convertG9Json.js <folder with chNN-...-level-N.json files>
+// Each JSON file needs a cluster map entry in seed/tools/g9Clusters.js and its
+// chapter needs an entry in CHAPTERS below.
+const fs = require('fs');
+const path = require('path');
+const CLUSTERS = require('./g9Clusters');
+
+const CHAPTERS = {
+  'ch01-real-numbers-indices-surds': {
+    num: 1, slug: 'ch-1-real-numbers-indices-surds', name: 'Real Numbers, Indices and Surds', file: 'RealNumbersIndicesSurds',
+    topics: 'Number sets and rational numbers, decimal expansions, irrational numbers and the real line, laws of indices, and surds',
+    short: 'real numbers, indices and surds', l4Minutes: 30
+  },
+  'ch02-polynomials-identities-factorising': {
+    num: 2, slug: 'ch-2-polynomials-identities-factorising', name: 'Polynomials, Identities and Factorising', file: 'PolynomialsIdentitiesFactorising',
+    topics: 'Polynomial basics and substitution, collecting and expanding, factorising, the standard identities, and the remainder and factor theorems',
+    short: 'polynomials, identities and factorising', l4Minutes: 25
+  },
+  'ch03-algebraic-fractions-rearranging-formulae': {
+    num: 3, slug: 'ch-3-algebraic-fractions-rearranging-formulae', name: 'Algebraic Fractions and Rearranging Formulae', file: 'AlgebraicFractionsRearrangingFormulae',
+    topics: 'Simplifying, multiplying, dividing, adding and subtracting algebraic fractions, completing the square, and changing the subject of a formula',
+    short: 'algebraic fractions and rearranging formulae', l4Minutes: 40
+  },
+  'ch04-accuracy-percentages-growth': {
+    num: 4, slug: 'ch-4-accuracy-percentages-growth', name: 'Accuracy, Percentages and Growth', file: 'AccuracyPercentagesGrowth',
+    topics: 'Rounding and estimation, standard form, bounds, percentage change, reverse percentages, and interest, growth and decay',
+    short: 'accuracy, percentages and growth', l4Minutes: 25
+  },
+  'ch05-ratio-rate-proportion': {
+    num: 5, slug: 'ch-5-ratio-rate-proportion', name: 'Ratio, Rate and Proportion', file: 'RatioRateProportion',
+    topics: 'Ratio and sharing, rates and exchange, speed and density, time, and direct and inverse proportion',
+    short: 'ratio, rate and proportion', l4Minutes: 18
+  },
+  'ch06-equations-inequalities': {
+    num: 6, slug: 'ch-6-equations-inequalities', name: 'Equations and Inequalities', file: 'EquationsInequalities',
+    topics: 'Linear and fractional equations, simultaneous equations, quadratic equations, and inequalities',
+    short: 'equations and inequalities', l4Minutes: 35
+  }
+};
+
+const LEVELS = { 1: 'Core Fluency', 2: 'Advanced Core', 3: 'Synthesis', 4: 'Speed & Strategy' };
+
+// "Ch2\(1\)" is a broken "Ch21" in the source text.
+const fixText = (s) => (s || '').replace(/Ch(\d)\\\((\d)\\\)/g, 'Ch$1$2');
+const sentence = (s) => {
+  s = s.trim();
+  if (!s) return '';
+  s = s[0].toUpperCase() + s.slice(1);
+  return /[.!?]$/.test(s) ? s : s + '.';
+};
+
+// Correct-option feedback ends "(bw: X. fw: Y.)": split that off into backward/forward.
+function splitLinks(text) {
+  const m = text.match(/\s*\(bw: ([\s\S]*?)\. fw: ([\s\S]*?)\.\)\s*$/);
+  if (!m) return { text, backward: '', forward: '' };
+  return { text: text.slice(0, m.index).trim(), backward: sentence(m[1]), forward: sentence(m[2]) };
+}
+
+function diagramHtml(svg) {
+  const clean = svg.replace(/<!--[\s\S]*?-->\s*/g, '').replace('<svg ', '<svg style="max-width:100%;height:auto" ');
+  return `<div class="mb-diagram" style="margin:14px 0;">${clean}</div>`;
+}
+
+function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label) {
+  if (clusterDigits.length !== list.length) throw new Error(`${label} ${phase}: ${list.length} items but ${clusterDigits.length} cluster digits`);
+  return list.map((q, i) => {
+    const cluster = 'C' + clusterDigits[i];
+    if (!clusterNames[cluster]) throw new Error(`${label} ${q.id}: unknown cluster ${cluster}`);
+    const fbByLabel = Object.fromEntries(q.feedback.map(f => [f.label, f.text]));
+    let backward = '', forward = '';
+    const options = q.options.map(o => {
+      const correct = o.label === q.correct;
+      let feedback = fixText(fbByLabel[o.label]);
+      if (!feedback) throw new Error(`${label} ${q.id}: no feedback for option ${o.label}`);
+      if (correct) ({ text: feedback, backward, forward } = splitLinks(feedback));
+      return { text: fixText(o.text), correct, feedback };
+    });
+    if (options.filter(o => o.correct).length !== 1) throw new Error(`${label} ${q.id}: needs exactly one correct option`);
+    let question = fixText(q.stem);
+    if (q.diagram) {
+      if (!diagrams[q.diagram]) throw new Error(`${label} ${q.id}: missing diagram ${q.diagram}`);
+      question += diagramHtml(diagrams[q.diagram]);
+    }
+    const item = {
+      itemId: q.id.toLowerCase(), order: i + 1, cluster, clusterName: clusterNames[cluster]
+    };
+    if (q.tier) item.tier = q.tier;
+    Object.assign(item, { question, options });
+    if (phase === 'warmup' && q.retry_hint) item.retryHint = fixText(q.retry_hint);
+    item.backward = backward;
+    item.forward = forward;
+    return item;
+  });
+}
+
+function buildSeed(jsonPath) {
+  const base = path.basename(jsonPath, '.json');
+  const m = base.match(/^(ch\d\d-.+)-level-(\d)$/);
+  if (!m) throw new Error(`Unexpected file name: ${base}`);
+  const ch = CHAPTERS[m[1]];
+  const level = Number(m[2]);
+  const clusters = CLUSTERS[base];
+  if (!ch) throw new Error(`No CHAPTERS entry for ${m[1]}`);
+  if (!clusters) throw new Error(`No cluster map for ${base}`);
+
+  const src = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+  const clusterNames = Object.fromEntries(src.clusterNames.map(c => [c.id, c.name]));
+  const diagrams = src.diagrams || {};
+  const warmup = convertItems(src.warmupQuestions, 'warmup', clusters.w, clusterNames, diagrams, base);
+  const diagnostic = convertItems(src.diagnosticQuestions, 'diagnostic', clusters.d, clusterNames, diagrams, base);
+  const recheck = convertItems(src.recheckBankOriginal, 'recheck', clusters.r, clusterNames, diagrams, base);
+
+  const levelName = LEVELS[level];
+  const timedSeconds = level === 4 ? ch.l4Minutes * 60 : 0;
+  const chapter = {
+    title: `${ch.name} — ${levelName}`,
+    subtitle: `Grade 9 · Level ${level} · ${levelName}${level === 4 ? ' · Olympiad Simulation' : ''}`,
+    description: level === 4
+      ? `A ${ch.l4Minutes}-minute timed diagnostic mixing Speed, Core, Hard and Trap items across every ${ch.short} cluster.`
+      : `${ch.topics} — warm-up, diagnostic, and spaced recheck for ${levelName.toLowerCase()}.`,
+    gateReviewHTML: fixText(src.gateReviewHTML),
+    timedSeconds
+  };
+
+  const J = (v) => JSON.stringify(v, null, 2);
+  const out = `// ${ch.name} — Grade 9, Level ${level} (${levelName}).
+// Warm-up, diagnostic and spaced recheck items, converted from
+// ${base}.json (v4 text bank) by seed/tools/convertG9Json.js.
+// Run with: node seed/mathSeedG9Ch${ch.num}${ch.file}L${level}.js
+const path = require('path');
+const mongoose = require('mongoose');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
+const MathChapter = require('../model/MathChapter');
+const MathQuestion = require('../model/MathQuestion');
+
+const GRADE = "grade-9";
+const GRADE_LABEL = "Grade 9";
+const CHAPTER_SLUG = ${J(ch.slug)};
+const CHAPTER_NAME = ${J(ch.name)};
+const LEVEL = ${level};
+
+const CLUSTER_NAMES = ${J(clusterNames)};
+
+const warmupItems = ${J(warmup)};
+
+const diagnosticItems = ${J(diagnostic)};
+
+const recheckItems = ${J(recheck)};
+
+function buildDocs(phase, items) {
+  return items.map((item) => ({ grade: GRADE, chapterSlug: CHAPTER_SLUG, chapterName: CHAPTER_NAME, level: LEVEL, phase, ...item }));
+}
+
+const allQuestions = [
+  ...buildDocs('warmup', warmupItems),
+  ...buildDocs('diagnostic', diagnosticItems),
+  ...buildDocs('recheck', recheckItems)
+];
+
+const chapterDocs = [{
+  grade: GRADE,
+  gradeLabel: GRADE_LABEL,
+  chapterSlug: CHAPTER_SLUG,
+  chapterName: CHAPTER_NAME,
+  level: LEVEL,
+  title: ${J(chapter.title)},
+  subtitle: ${J(chapter.subtitle)},
+  description: ${J(chapter.description)},
+  clusterNames: CLUSTER_NAMES,
+  gateReviewHTML: ${J(chapter.gateReviewHTML)},
+  timedSeconds: ${timedSeconds}
+}];
+
+async function run() {
+  await mongoose.connect(process.env.DATABASE);
+  const filter = { grade: GRADE, chapterSlug: CHAPTER_SLUG, level: LEVEL };
+  await MathChapter.deleteMany(filter);
+  await MathQuestion.deleteMany(filter);
+  await MathChapter.insertMany(chapterDocs);
+  const inserted = await MathQuestion.insertMany(allQuestions);
+  console.log(\`Seeded \${CHAPTER_NAME} L\${LEVEL}: \${inserted.length} questions (\${warmupItems.length} warm-up, \${diagnosticItems.length} diagnostic, \${recheckItems.length} recheck)\`);
+  await mongoose.disconnect();
+}
+
+if (require.main === module) {
+  run().catch(err => { console.error('Seed failed:', err); process.exit(1); });
+}
+
+module.exports = { chapterDocs, allQuestions };
+`;
+  const outPath = path.join(__dirname, '..', `mathSeedG9Ch${ch.num}${ch.file}L${level}.js`);
+  fs.writeFileSync(outPath, out, 'utf8');
+  const noLinks = [...warmup, ...diagnostic, ...recheck].filter(q => !q.backward).map(q => q.itemId);
+  console.log(`${path.basename(outPath)}: ${warmup.length}w ${diagnostic.length}d ${recheck.length}r${noLinks.length ? '  (no bw/fw: ' + noLinks.join(',') + ')' : ''}`);
+}
+
+const dir = process.argv[2];
+if (!dir) { console.error('Usage: node seed/tools/convertG9Json.js <json folder>'); process.exit(1); }
+for (const f of fs.readdirSync(dir).filter(f => /^ch\d\d-.+-level-\d\.json$/.test(f)).sort()) {
+  buildSeed(path.join(dir, f));
+}
