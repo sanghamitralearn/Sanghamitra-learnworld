@@ -1,0 +1,107 @@
+[
+  {
+    "question_id": "AIME-I-2025-Q01", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Number bases and divisibility", "question_number": 1, "passage": "",
+    "question_text": "Find the sum of all integer bases $b > 9$ for which $17_b$ is a divisor of $97_b$.",
+    "type": "numerical", "image_url": null, "correct_answer": "70", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$17_b = b + 7$ and $97_b = 9b + 7 = 9(b + 7) - 56$. So $b + 7$ must divide $56$, and with $b > 9$ that means $b + 7 = 28$ or $56$. So $b = 21$ or $49$, with sum $70$.",
+    "source_citation": "2025 AIME I, Problem 1", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q02", "section": "Mathematics", "topic": "Geometry", "subtopic": "Area ratios", "question_number": 2, "passage": "",
+    "question_text": "On $\\triangle ABC$ points $A$, $D$, $E$, and $B$ lie in that order on side $\\overline{AB}$ with $AD = 4$, $DE = 16$, and $EB = 8$. Points $A$, $F$, $G$, and $C$ lie in that order on side $\\overline{AC}$ with $AF = 13$, $FG = 52$, and $GC = 26$. Let $M$ be the reflection of $D$ through $F$, and let $N$ be the reflection of $G$ through $E$. Quadrilateral $DEGF$ has area $288$. Find the area of heptagon $AFNBCEM$.",
+    "type": "numerical", "image_url": "q02.svg", "correct_answer": "588", "difficulty": "medium", "points": 1,
+    "solution_explanation": "On $AB$, $D$ and $E$ are at $\\tfrac17$ and $\\tfrac57$ of the way; on $AC$, $F$ and $G$ are also at $\\tfrac17$ and $\\tfrac57$. So $[DEGF] = [AEG] - [ADF] = (\\tfrac{25}{49} - \\tfrac1{49})[ABC]$, giving $[ABC] = 288 \\cdot \\tfrac{49}{24} = 588$. Put $A$ at the origin with $AB$ and $AC$ as unit vectors. Then $M = 2F - D$ and $N = 2E - G$, and the shoelace formula shows the heptagon $AFNBCEM$ has exactly the area of $\\triangle ABC$: $588$.",
+    "source_citation": "2025 AIME I, Problem 2", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q03", "section": "Mathematics", "topic": "Counting", "subtopic": "Multinomial coefficients", "question_number": 3, "passage": "",
+    "question_text": "The $9$ members of a baseball team went to an ice-cream parlor after their game. Each player had a single scoop cone of chocolate, vanilla, or strawberry ice cream. At least one player chose each flavor, and the number of players who chose chocolate was greater than the number of players who chose vanilla, which was greater than the number of players who chose strawberry. Let $N$ be the number of different assignments of flavors to players that meet these conditions. Find the remainder when $N$ is divided by $1000$.",
+    "type": "numerical", "image_url": null, "correct_answer": "16", "difficulty": "medium", "points": 1,
+    "solution_explanation": "The counts (chocolate, vanilla, strawberry) must be $(6, 2, 1)$, $(5, 3, 1)$ or $(4, 3, 2)$. These give $\\tfrac{9!}{6!\\,2!\\,1!} = 252$, $\\tfrac{9!}{5!\\,3!\\,1!} = 504$ and $\\tfrac{9!}{4!\\,3!\\,2!} = 1260$ assignments. $N = 2016$, which leaves $16$.",
+    "source_citation": "2025 AIME I, Problem 3", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q04", "section": "Mathematics", "topic": "Algebra", "subtopic": "Factoring quadratic forms", "question_number": 4, "passage": "",
+    "question_text": "Find the number of ordered pairs $(x, y)$, where both $x$ and $y$ are integers between $-100$ and $100$, inclusive, such that $12x^2 - xy - 6y^2 = 0$.",
+    "type": "numerical", "image_url": null, "correct_answer": "117", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$12x^2 - xy - 6y^2 = (4x - 3y)(3x + 2y)$. If $4x = 3y$, then $(x, y) = (3t, 4t)$ with $|t| \\le 25$: $51$ pairs. If $3x = -2y$, then $(x, y) = (2t, -3t)$ with $|t| \\le 33$: $67$ pairs. Both include $(0, 0)$, so the total is $51 + 67 - 1 = 117$.",
+    "source_citation": "2025 AIME I, Problem 4", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q05", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Divisibility by 11", "question_number": 5, "passage": "",
+    "question_text": "There are $8! = 40320$ eight-digit positive integers that use each of the digits $1, 2, 3, 4, 5, 6, 7, 8$ exactly once. Let $N$ be the number of these integers that are divisible by $22$. Find the difference between $N$ and $2025$.",
+    "type": "numerical", "image_url": null, "correct_answer": "279", "difficulty": "medium", "points": 1,
+    "solution_explanation": "Divisible by $11$: the digits in odd and even positions have sums differing by a multiple of $11$; with total $36$, both must be $18$. There are $8$ four-digit sets summing to $18$, and each contains exactly two even digits. Divisible by $2$: the last digit, which is in an even position, must be even. Count: $8$ sets for the odd positions, $4!$ orders for them, $2$ choices of even last digit, and $3!$ orders for the rest. $N = 8 \\cdot 24 \\cdot 2 \\cdot 6 = 2304$, and $2304 - 2025 = 279$.",
+    "source_citation": "2025 AIME I, Problem 5", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q06", "section": "Mathematics", "topic": "Geometry", "subtopic": "Tangential trapezoids", "question_number": 6, "passage": "",
+    "question_text": "An isosceles trapezoid has an inscribed circle tangent to each of its four sides. The radius of the circle is $3$, and the area of the trapezoid is $72$. Let the parallel sides of the trapezoid have lengths $r$ and $s$, with $r \\neq s$. Find $r^2 + s^2$.",
+    "type": "numerical", "image_url": null, "correct_answer": "504", "difficulty": "medium", "points": 1,
+    "solution_explanation": "The height is $6$, so $\\tfrac{r + s}{2} \\cdot 6 = 72$ and $r + s = 24$. A circle fits inside, so the two legs add up to the two bases: each leg is $12$. Then $12^2 = 6^2 + \\left(\\tfrac{r - s}{2}\\right)^2$, so $(r - s)^2 = 432$. Finally $r^2 + s^2 = \\tfrac{(r + s)^2 + (r - s)^2}{2} = \\tfrac{576 + 432}{2} = 504$.",
+    "source_citation": "2025 AIME I, Problem 6", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q07", "section": "Mathematics", "topic": "Probability", "subtopic": "Random pairings", "question_number": 7, "passage": "",
+    "question_text": "The twelve letters $A$, $B$, $C$, $D$, $E$, $F$, $G$, $H$, $I$, $J$, $K$, and $L$ are randomly grouped into six pairs of letters. The two letters in each pair are placed next to each other in alphabetical order to form six two-letter words, and then those six words are listed alphabetically. For example, a possible result is $AB, CJ, DG, EK, FL, HI$. The probability that the last word listed contains $G$ is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "821", "difficulty": "hard", "points": 1,
+    "solution_explanation": "There are $11!! = 10395$ pairings, and the last word is the one with the largest first letter. If $G$ is that first letter, $G$ pairs with one of $H$ to $L$ ($5$ ways), and the other four of $H$ to $L$ each pair with a different letter from $A$ to $F$ ($6 \\cdot 5 \\cdot 4 \\cdot 3 = 360$ ways): $1800$. If $G$ is second, the word must be $FG$ and $H$ to $L$ pair with $A$ to $E$: $5! = 120$ ways. The probability is $\\tfrac{1920}{10395} = \\tfrac{128}{693}$, so $m + n = 821$.",
+    "source_citation": "2025 AIME I, Problem 7", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q08", "section": "Mathematics", "topic": "Complex Numbers", "subtopic": "Loci in the plane", "question_number": 8, "passage": "",
+    "question_text": "Let $k$ be a real number such that the system\n$|25 + 20i - z| = 5$\n$|z - 4 - k| = |z - 3i - k|$\nhas exactly one complex solution $z$. The sum of all possible values of $k$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$. Here $i = \\sqrt{-1}$.",
+    "type": "numerical", "image_url": null, "correct_answer": "77", "difficulty": "hard", "points": 1,
+    "solution_explanation": "The first equation is a circle with centre $(25, 20)$ and radius $5$. The second is the perpendicular bisector of $(4 + k, 0)$ and $(k, 3)$: $-4x + 3y + 4k + 3.5 = 0$. Exactly one solution means the line is tangent: $\\tfrac{|-100 + 60 + 4k + 3.5|}{5} = 5$. That gives $4k = 61.5$ or $11.5$, so $k = \\tfrac{123}{8}$ or $\\tfrac{23}{8}$. Their sum is $\\tfrac{73}{4}$, so $m + n = 77$.",
+    "source_citation": "2025 AIME I, Problem 8", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q09", "section": "Mathematics", "topic": "Algebra", "subtopic": "Rotations of curves", "question_number": 9, "passage": "",
+    "question_text": "The parabola with equation $y = x^2 - 4$ is rotated $60^\\circ$ counterclockwise around the origin. The unique point in the fourth quadrant where the original parabola and its image intersect has $y$-coordinate $\\frac{a - \\sqrt{b}}{c}$, where $a$, $b$, and $c$ are positive integers, and $a$ and $c$ are relatively prime. Find $a + b + c$.",
+    "type": "numerical", "image_url": null, "correct_answer": "62", "difficulty": "hard", "points": 1,
+    "solution_explanation": "$P$ is on the image exactly when $P$ rotated back by $60^\\circ$ is on the parabola. The parabola is symmetric about the $y$-axis, so look for $P = (x, y)$ whose back-rotation is $(-x, y)$. The $x$-coordinate condition $\\tfrac x2 + \\tfrac{\\sqrt3}{2}y = -x$ gives $y = -\\sqrt3\\,x$, and the $y$-coordinate condition then holds automatically. On the parabola: $-\\sqrt3\\,x = x^2 - 4$, so $x = \\tfrac{-\\sqrt3 + \\sqrt{19}}{2} > 0$ and $y = -\\sqrt3\\,x = \\tfrac{3 - \\sqrt{57}}{2}$. So $a + b + c = 62$.",
+    "source_citation": "2025 AIME I, Problem 9", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q10", "section": "Mathematics", "topic": "Counting", "subtopic": "Latin-square style grids", "question_number": 10, "passage": "",
+    "question_text": "The $27$ cells of a $3 \\times 9$ grid are filled in using the numbers $1$ through $9$ so that each row contains $9$ different numbers, and each of the three $3 \\times 3$ blocks heavily outlined in the example below contains $9$ different numbers, as in the first three rows of a Sudoku puzzle.\nThe number of different ways to fill such a grid can be written as $p^a \\cdot q^b \\cdot r^c \\cdot s^d$ where $p$, $q$, $r$, and $s$ are distinct prime numbers and $a$, $b$, $c$, $d$ are positive integers. Find $p \\cdot a + q \\cdot b + r \\cdot c + s \\cdot d$.",
+    "type": "numerical", "image_url": "q10.svg", "correct_answer": "81", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Fill row $1$ in $9!$ ways, giving top-row sets $A$, $B$, $C$ for the three blocks. Row $2$ of block $1$ takes $k$ digits from $B$ and $3 - k$ from $C$. That forces the rest: block $2$'s row $2$ has the other $k$ digits of $C$ and $3 - k$ from $A$, and so on. So there are $\\sum_k \\binom3k^3 = 1 + 27 + 27 + 1 = 56$ ways to choose the digit sets. Each of the six row segments can then be ordered in $3!$ ways. Total $9! \\cdot 56 \\cdot 6^6 = 2^{16} \\cdot 3^{10} \\cdot 5 \\cdot 7^2$, and $2 \\cdot 16 + 3 \\cdot 10 + 5 \\cdot 1 + 7 \\cdot 2 = 81$.",
+    "source_citation": "2025 AIME I, Problem 10", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q11", "section": "Mathematics", "topic": "Functions", "subtopic": "Periodic functions and parabolas", "question_number": 11, "passage": "",
+    "question_text": "A piecewise linear function is defined by\n$f(x) = \\begin{cases} x & \\text{if } -1 \\le x < 1 \\\\ 2 - x & \\text{if } 1 \\le x < 3 \\end{cases}$\nand $f(x + 4) = f(x)$ for all real numbers $x$. The graph of $f(x)$ has the sawtooth pattern depicted below.\nThe parabola $x = 34y^2$ intersects the graph of $f(x)$ at finitely many points. The sum of the $y$-coordinates of all these intersection points can be expressed in the form $\\frac{a + b\\sqrt{c}}{d}$, where $a$, $b$, $c$, and $d$ are positive integers such that $a$, $b$, $d$ have greatest common divisor equal to $1$, and $c$ is not divisible by the square of any prime. Find $a + b + c + d$.",
+    "type": "numerical", "image_url": "q11.svg", "correct_answer": "259", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Since $|y| \\le 1$, all intersections have $0 \\le x \\le 34$. On a rising piece ($x \\in [4k - 1, 4k + 1)$) the equation is $34y^2 - y - 4k = 0$, whose roots add to $\\tfrac1{34}$. Both roots are valid for $k = 0, \\ldots, 8$, contributing $\\tfrac{9}{34}$. On a falling piece the equation is $34y^2 + y - (4k + 2) = 0$, whose roots add to $-\\tfrac1{34}$. Both are valid for $k = 0, \\ldots, 7$, contributing $-\\tfrac{8}{34}$. For $k = 8$ only the root $\\tfrac{-1 + \\sqrt{4625}}{68}$ is valid. The total is $\\tfrac1{34} + \\tfrac{-1 + 5\\sqrt{185}}{68} = \\tfrac{1 + 5\\sqrt{185}}{68}$, so $a + b + c + d = 259$.",
+    "source_citation": "2025 AIME I, Problem 11", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q12", "section": "Mathematics", "topic": "Geometry", "subtopic": "Regions in a plane", "question_number": 12, "passage": "",
+    "question_text": "The set of points in $3$-dimensional coordinate space that lie in the plane $x + y + z = 75$ whose coordinates satisfy the inequalities\n$x - yz < y - zx < z - xy$\nforms three disjoint convex regions. Exactly one of those regions has finite area. The area of this finite region can be expressed in the form $a\\sqrt{b}$, where $a$ and $b$ are positive integers and $b$ is not divisible by the square of any prime. Find $a + b$.",
+    "type": "numerical", "image_url": null, "correct_answer": "510", "difficulty": "hard", "points": 1,
+    "solution_explanation": "The inequalities factor as $(x - y)(1 + z) < 0$ and $(y - z)(1 + x) < 0$. The bounded region is $x > -1$, $x < y < z$. It is the triangle with vertices $(-1, -1, 77)$, $(-1, 38, 38)$ and $(25, 25, 25)$. Its edge vectors $(0, 39, -39)$ and $(26, 26, -52)$ have cross product $(-1014, -1014, -1014)$, of length $1014\\sqrt3$. The area is $507\\sqrt3$, so $a + b = 510$.",
+    "source_citation": "2025 AIME I, Problem 12", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q13", "section": "Mathematics", "topic": "Probability", "subtopic": "Expected regions", "question_number": 13, "passage": "",
+    "question_text": "Alex divides a disk into four quadrants with two perpendicular diameters intersecting at the center of the disk. He draws $25$ more line segments through the disk, drawing each segment by selecting two points at random on the perimeter of the disk in different quadrants and connecting these two points. Find the expected number of regions into which these $27$ line segments divide the disk.",
+    "type": "numerical", "image_url": null, "correct_answer": "204", "difficulty": "hard", "points": 1,
+    "solution_explanation": "With no three segments through one point, regions $= 1 + (\\text{segments}) + (\\text{crossing points})$. The two diameters cross once. A random chord joins adjacent quadrants with probability $\\tfrac23$ (crossing $1$ diameter) or opposite ones with probability $\\tfrac13$ (crossing $2$). So on average it crosses $\\tfrac43$ diameters: $25 \\cdot \\tfrac43 = \\tfrac{100}{3}$. Two random chords cross with probability $\\tfrac{17}{36}$, and there are $\\binom{25}{2} = 300$ pairs: $\\tfrac{425}{3}$. Expected regions: $1 + 27 + 1 + \\tfrac{100}{3} + \\tfrac{425}{3} = 204$.",
+    "source_citation": "2025 AIME I, Problem 13", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q14", "section": "Mathematics", "topic": "Geometry", "subtopic": "Minimizing sums of distances", "question_number": 14, "passage": "",
+    "question_text": "Let $ABCDE$ be a convex pentagon with $AB = 14$, $BC = 7$, $CD = 24$, $DE = 13$, $EA = 26$, and $\\angle B = \\angle E = 60^\\circ$. For each point $X$ in the plane, define $f(X) = AX + BX + CX + DX + EX$. The least possible value of $f(X)$ can be expressed as $m + n\\sqrt{p}$, where $m$ and $n$ are positive integers and $p$ is not divisible by the square of any prime. Find $m + n + p$.",
+    "type": "numerical", "image_url": null, "correct_answer": "60", "difficulty": "hard", "points": 1,
+    "solution_explanation": "The $60^\\circ$ angles make triangles $ABC$ and $AED$ right-angled at $C$ and $D$. So $AC = 7\\sqrt3$ and $AD = 13\\sqrt3$, and the pentagon is fixed (with $\\cos\\angle CAD = \\tfrac17$). Minimising the sum of the five distances, using these right triangles and $60^\\circ$ rotations, gives the least value $38 + 19\\sqrt3 \\approx 70.909$; a numerical minimisation agrees. So $m + n + p = 38 + 19 + 3 = 60$.",
+    "source_citation": "2025 AIME I, Problem 14", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2025-Q15", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Cubes modulo prime powers", "question_number": 15, "passage": "",
+    "question_text": "Let $N$ denote the number of ordered triples of positive integers $(a, b, c)$ such that $a, b, c \\le 3^6$ and $a^3 + b^3 + c^3$ is a multiple of $3^7$. Find the remainder when $N$ is divided by $1000$.",
+    "type": "numerical", "image_url": null, "correct_answer": "735", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Group the numbers up to $3^6$ by how many factors of $3$ they have. For $a = 3^k u$ with $3 \\nmid u$, the cube $a^3 = 3^{3k}u^3$, and the residues of $u^3$ mod powers of $3$ are tightly controlled (cubes of units mod $3^j$ are determined mod $3^{j-1}$). Counting the triples whose cube residues add to $0$ mod $3^7$, case by case on the valuations, gives $N = 885735$, which leaves $735$.",
+    "source_citation": "2025 AIME I, Problem 15", "source_type": "official"
+  }
+]

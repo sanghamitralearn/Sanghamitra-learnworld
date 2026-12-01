@@ -4,7 +4,7 @@ const { forFamily } = require('../model/ExamQuestion');
 
 const COURSE_LABELS = {
     sat: 'SAT', gre: 'GRE', gmat: 'GMAT', act: 'ACT', cat: 'CAT',
-    'jee-main': 'JEE Main', 'jee-advanced': 'JEE Advanced', 'gate-da': 'GATE DA'
+    'jee-main': 'JEE Main', 'jee-advanced': 'JEE Advanced', 'gate-da': 'GATE DA', 'amc-8': 'AMC 8', 'amc-10': 'AMC 10', 'amc-12': 'AMC 12', aime: 'AIME'
 };
 
 const examPercent = (a) => (typeof a.percent === 'number' ? a.percent : (a.total ? Math.round((a.correct / a.total) * 100) : 0));

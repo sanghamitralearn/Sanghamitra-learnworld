@@ -20,7 +20,11 @@ export const COURSE_GROUPS = [
       { key: 'cat', label: 'CAT', icon: 'bi-check2-square', tone: 'green' },
       { key: 'jee-main', label: 'JEE Main', icon: 'bi-lightning-charge-fill', tone: 'yellow' },
       { key: 'jee-advanced', label: 'JEE Advanced', icon: 'bi-award-fill', tone: 'red' },
-      { key: 'gate-da', label: 'GATE DA', icon: 'bi-cpu-fill', tone: 'blue' }
+      { key: 'gate-da', label: 'GATE DA', icon: 'bi-cpu-fill', tone: 'blue' },
+      { key: 'amc-8', label: 'AMC 8', icon: 'bi-calculator-fill', tone: 'orange' },
+      { key: 'amc-10', label: 'AMC 10', icon: 'bi-calculator', tone: 'pink' },
+      { key: 'amc-12', label: 'AMC 12', icon: 'bi-calculator', tone: 'green' },
+      { key: 'aime', label: 'AIME', icon: 'bi-infinity', tone: 'teal' }
     ]
   }
 ];

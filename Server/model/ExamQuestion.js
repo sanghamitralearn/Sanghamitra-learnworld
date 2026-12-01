@@ -56,8 +56,8 @@ examQuestionSchema.index({ itemId: 1 }, { unique: true });
 
 // Each exam family keeps its questions in its own collection: sat_questions, gre_questions,
 // gmat_questions, act_questions, cat_questions, jee_main_questions, jee_advanced_questions,
-// gate_da_questions. The family comes from ExamModule.family.
-const FAMILIES = ['sat', 'gre', 'gmat', 'act', 'cat', 'jee-main', 'jee-advanced', 'gate-da'];
+// gate_da_questions, amc_8_questions, amc_10_questions, aime_questions. The family comes from ExamModule.family.
+const FAMILIES = ['sat', 'gre', 'gmat', 'act', 'cat', 'jee-main', 'jee-advanced', 'gate-da', 'amc-8', 'amc-10', 'amc-12', 'aime'];
 const models = {};
 
 // "jee-main" → collection prefix "jee_main", model prefix "JeeMain".

@@ -1,0 +1,107 @@
+[
+  {
+    "question_id": "AIME-I-2022-Q01", "section": "Mathematics", "topic": "Algebra", "subtopic": "Quadratic polynomials", "question_number": 1, "passage": "",
+    "question_text": "Quadratic polynomials $P(x)$ and $Q(x)$ have leading coefficients $2$ and $-2$, respectively. The graphs of both polynomials pass through the two points $(16, 54)$ and $(20, 53)$. Find $P(0) + Q(0)$.",
+    "type": "numerical", "image_url": null, "correct_answer": "116", "difficulty": "medium", "points": 1,
+    "solution_explanation": "The $x^2$ terms cancel, so $P + Q$ is a linear function. It passes through $(16, 108)$ and $(20, 106)$, so its slope is $-\\tfrac12$. Going back $16$ units from $x = 16$: $P(0) + Q(0) = 108 + 8 = 116$.",
+    "source_citation": "2022 AIME I, Problem 1", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q02", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Number bases", "question_number": 2, "passage": "",
+    "question_text": "Find the three-digit positive integer $\\underline{a}\\,\\underline{b}\\,\\underline{c}$ whose representation in base nine is $\\underline{b}\\,\\underline{c}\\,\\underline{a}_{\\,\\text{nine}}$, where $a$, $b$, and $c$ are (not necessarily distinct) digits.",
+    "type": "numerical", "image_url": null, "correct_answer": "227", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$100a + 10b + c = 81b + 9c + a$, so $99a = 71b + 8c$. The base-nine digits are at most $8$, and $a \\ge 1$. $a = 1$ gives $99 = 71b + 8c$, which has no digit solution. $a = 2$ gives $198 = 71b + 8c$, solved by $b = 2$, $c = 7$. The number is $227$.",
+    "source_citation": "2022 AIME I, Problem 2", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q03", "section": "Mathematics", "topic": "Geometry", "subtopic": "Angle bisectors in a trapezoid", "question_number": 3, "passage": "",
+    "question_text": "In isosceles trapezoid $ABCD$, parallel bases $\\overline{AB}$ and $\\overline{CD}$ have lengths $500$ and $650$, respectively, and $AD = BC = 333$. The angle bisectors of $\\angle A$ and $\\angle D$ meet at $P$, and the angle bisectors of $\\angle B$ and $\\angle C$ meet at $Q$. Find $PQ$.",
+    "type": "numerical", "image_url": null, "correct_answer": "242", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$P$ is equally far from $AB$ and $CD$, so it lies on the midline, which has length $\\tfrac{500 + 650}{2} = 575$. Angles $A$ and $D$ add to $180^\\circ$, so $\\angle APD = 90^\\circ$. That puts $P$ on the circle with diameter $AD$, at distance $\\tfrac{333}{2}$ from the midpoint of $AD$ along the midline. The same holds for $Q$ at the other leg. So $PQ = 575 - 333 = 242$.",
+    "source_citation": "2022 AIME I, Problem 3", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q04", "section": "Mathematics", "topic": "Complex Numbers", "subtopic": "Roots of unity", "question_number": 4, "passage": "",
+    "question_text": "Let $w = \\dfrac{\\sqrt{3} + i}{2}$ and $z = \\dfrac{-1 + i\\sqrt{3}}{2}$, where $i = \\sqrt{-1}$. Find the number of ordered pairs $(r, s)$ of positive integers not exceeding $100$ that satisfy the equation $i \\cdot w^r = z^s$.",
+    "type": "numerical", "image_url": null, "correct_answer": "834", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$i = e^{i\\pi/2}$, $w = e^{i\\pi/6}$ and $z = e^{2\\pi i/3}$. Comparing angles in units of $\\tfrac{\\pi}{6}$: $3 + r \\equiv 4s \\pmod{12}$, so $r \\equiv 4s - 3 \\pmod{12}$. If $s \\equiv 1 \\pmod 3$, then $r \\equiv 1 \\pmod{12}$: $9$ values of $r$, for each of $34$ values of $s$. If $s \\equiv 2$ or $0 \\pmod 3$, then $r \\equiv 5$ or $9 \\pmod{12}$: $8$ values each, for $33$ values of $s$ each. Total: $34 \\cdot 9 + 33 \\cdot 8 + 33 \\cdot 8 = 834$.",
+    "source_citation": "2022 AIME I, Problem 4", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q05", "section": "Mathematics", "topic": "Algebra", "subtopic": "Relative motion", "question_number": 5, "passage": "",
+    "question_text": "A straight river that is $264$ meters wide flows from west to east at a rate of $14$ meters per minute. Melanie and Sherry sit on the south bank of the river with Melanie a distance of $D$ meters downstream from Sherry. Relative to the water, Melanie swims at $80$ meters per minute, and Sherry swims at $60$ meters per minute. At the same time, Melanie and Sherry begin swimming in straight lines to a point on the north bank of the river that is equidistant from their starting positions. The two women arrive at this point simultaneously. Find $D$.",
+    "type": "numerical", "image_url": null, "correct_answer": "550", "difficulty": "medium", "points": 1,
+    "solution_explanation": "Put Sherry at $(0, 0)$ and Melanie at $(D, 0)$; the target is $(\\tfrac D2, 264)$. Both take $t$ minutes. In the water's frame each swims in a straight line: $(\\tfrac D2 + 14t)^2 + 264^2 = (80t)^2$ and $(\\tfrac D2 - 14t)^2 + 264^2 = (60t)^2$. Subtracting gives $28Dt = 2800t^2$, so $D = 100t$. Substituting back: $(36t)^2 + 264^2 = (60t)^2$, so $t = 5.5$ and $D = 550$.",
+    "source_citation": "2022 AIME I, Problem 5", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q06", "section": "Mathematics", "topic": "Counting", "subtopic": "Complementary counting", "question_number": 6, "passage": "",
+    "question_text": "Find the number of ordered pairs of integers $(a, b)$ such that the sequence\n$3, 4, 5, a, b, 30, 40, 50$\nis strictly increasing and no set of four (not necessarily consecutive) terms forms an arithmetic progression.",
+    "type": "numerical", "image_url": null, "correct_answer": "228", "difficulty": "hard", "points": 1,
+    "solution_explanation": "We need $6 \\le a < b \\le 29$: $\\binom{24}{2} = 276$ pairs. Now remove the pairs that create a 4-term progression. $a = 6$ ($3, 4, 5, 6$): $23$ pairs. $b = 20$ ($20, 30, 40, 50$): $14$ pairs, one of them $(6, 20)$ already counted. $a = 20$ ($20, 30, 40, 50$): $9$ pairs. Finally $(7, 9)$ from $3, 5, 7, 9$, $(12, 21)$ from $3, 12, 21, 30$, and $(16, 28)$ from $4, 16, 28, 40$. That is $23 + 13 + 9 + 3 = 48$ bad pairs, leaving $276 - 48 = 228$.",
+    "source_citation": "2022 AIME I, Problem 6", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q07", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Optimization with digits", "question_number": 7, "passage": "",
+    "question_text": "Let $a, b, c, d, e, f, g, h, i$ be distinct integers from $1$ to $9$. The minimum possible positive value of\n$\\dfrac{a \\cdot b \\cdot c - d \\cdot e \\cdot f}{g \\cdot h \\cdot i}$\ncan be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "289", "difficulty": "hard", "points": 1,
+    "solution_explanation": "We want a large denominator with a small positive numerator. Denominator $9 \\cdot 8 \\cdot 4 = 288$ leaves $1, 2, 3, 5, 6, 7$, and $2 \\cdot 3 \\cdot 6 - 1 \\cdot 5 \\cdot 7 = 1$, giving $\\tfrac{1}{288}$. Every larger denominator does worse. $504$: best numerator $6$. $432$: best $2$. $378$: best $2$. $360$: best $8$. $336$: best $6$. $315$: best $4$. So the minimum is $\\tfrac{1}{288}$ and $m + n = 289$.",
+    "source_citation": "2022 AIME I, Problem 7", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q08", "section": "Mathematics", "topic": "Geometry", "subtopic": "Tangent circles", "question_number": 8, "passage": "",
+    "question_text": "Equilateral triangle $\\triangle ABC$ is inscribed in circle $\\omega$ with radius $18$. Circle $\\omega_A$ is tangent to sides $\\overline{AB}$ and $\\overline{AC}$ and is internally tangent to $\\omega$. Circles $\\omega_B$ and $\\omega_C$ are defined analogously. Circles $\\omega_A$, $\\omega_B$, and $\\omega_C$ meet in six points, two points for each pair of circles. The three intersection points closest to the vertices of $\\triangle ABC$ are the vertices of a large equilateral triangle in the interior of $\\triangle ABC$, and the other three intersection points are the vertices of a smaller equilateral triangle in the interior of $\\triangle ABC$. The side length of the smaller equilateral triangle can be written as $\\sqrt{a} - \\sqrt{b}$, where $a$ and $b$ are positive integers. Find $a + b$.",
+    "type": "numerical", "image_url": null, "correct_answer": "378", "difficulty": "hard", "points": 1,
+    "solution_explanation": "The centre of $\\omega_A$ lies on line $AO$ at distance $d$ from $A$, so its radius is $d \\sin 30^\\circ = \\tfrac d2$. Internal tangency at the point of $\\omega$ opposite $A$ gives $d - 18 = 18 - \\tfrac d2$, so $d = 24$ and the radius is $12$. So each small circle has radius $12$, with its centre $6$ from $O$ on the side away from its vertex. The centres of $\\omega_B$ and $\\omega_C$ are $6\\sqrt3$ apart, and their midpoint is $3$ from $O$ towards $A$. The circles meet on line $OA$ at distance $\\sqrt{144 - 27} = 3\\sqrt{13}$ either side of that midpoint. The inner point is $3\\sqrt{13} - 3$ from $O$, so the small triangle has side $\\sqrt3(3\\sqrt{13} - 3) = \\sqrt{351} - \\sqrt{27}$. Then $a + b = 378$.",
+    "source_citation": "2022 AIME I, Problem 8", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q09", "section": "Mathematics", "topic": "Probability", "subtopic": "Arrangements with parity", "question_number": 9, "passage": "",
+    "question_text": "Ellina has twelve blocks, two each of red ($\\mathbf{R}$), blue ($\\mathbf{B}$), yellow ($\\mathbf{Y}$), green ($\\mathbf{G}$), orange ($\\mathbf{O}$), and purple ($\\mathbf{P}$). Call an arrangement of blocks $\\mathit{even}$ if there is an even number of blocks between each pair of blocks of the same color. For example, the arrangement\n$\\mathbf{R\\;B\\;B\\;Y\\;G\\;G\\;Y\\;R\\;O\\;P\\;P\\;O}$\nis even. Ellina arranges her blocks in a row in random order. The probability that her arrangement is even is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "247", "difficulty": "hard", "points": 1,
+    "solution_explanation": "An even number of blocks between a pair means one block is in an odd position and the other in an even position. So the six odd positions hold one block of each colour ($6!$ ways), and so do the six even positions ($6!$ ways). There are $\\tfrac{12!}{2^6} = 7484400$ arrangements in all, so the probability is $\\tfrac{(6!)^2}{7484400} = \\tfrac{518400}{7484400} = \\tfrac{16}{231}$, and $m + n = 247$.",
+    "source_citation": "2022 AIME I, Problem 9", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q10", "section": "Mathematics", "topic": "Geometry", "subtopic": "Spheres and planes", "question_number": 10, "passage": "",
+    "question_text": "Three spheres with radii $11$, $13$, and $19$ are mutually externally tangent. A plane intersects the spheres in three congruent circles centered at $A$, $B$, and $C$, respectively, and the centers of the spheres all lie on the same side of this plane. Suppose that $AB^2 = 560$. Find $AC^2$.",
+    "type": "numerical", "image_url": null, "correct_answer": "756", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Let the sphere centres be at heights $h_1, h_2, h_3$ above the plane, with common circle radius $\\rho$, so $h_i^2 = r_i^2 - \\rho^2$. The centres of the $11$ and $13$ spheres are $24$ apart, so $AB^2 = 24^2 - (h_1 - h_2)^2 = 560$, giving $(h_1 - h_2)^2 = 16$. Also $h_1^2 - h_2^2 = 121 - 169 = -48$, so $h_1 + h_2 = 12$, hence $h_1 = 4$ and $h_2 = 8$. Then $h_3^2 = 361 - 121 + 16 = 256$, so $h_3 = 16$. $AC^2 = 30^2 - (16 - 4)^2 = 756$.",
+    "source_citation": "2022 AIME I, Problem 10", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q11", "section": "Mathematics", "topic": "Geometry", "subtopic": "Power of a point", "question_number": 11, "passage": "",
+    "question_text": "Let $ABCD$ be a parallelogram with $\\angle BAD < 90^\\circ$. A circle tangent to sides $\\overline{DA}$, $\\overline{AB}$, and $\\overline{BC}$ intersects diagonal $\\overline{AC}$ at points $P$ and $Q$ with $AP < AQ$, as shown. Suppose that $AP = 3$, $PQ = 9$, and $QC = 16$. Then the area of $ABCD$ can be expressed in the form $m\\sqrt{n}$, where $m$ and $n$ are positive integers, and $n$ is not divisible by the square of any prime. Find $m + n$.",
+    "type": "numerical", "image_url": "q11.svg", "correct_answer": "150", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Power of a point: the tangent from $A$ is $\\sqrt{3 \\cdot 12} = 6$ and from $C$ is $\\sqrt{16 \\cdot 25} = 20$. Set $A = (0, 0)$ with $AD$ along the $x$-axis. The circle touches $AD$ at $(6, 0)$ and $BC$ directly above, at $(6, 2r)$, so $C = (26, 2r)$. $AC = 28$ gives $26^2 + 4r^2 = 784$, so $2r = 6\\sqrt3$. Let $x$ be the tangent from $B$, so $B = (6 - x, 2r)$ and $AB = 6 + x$. Then $(6 - x)^2 + 108 = (6 + x)^2$, so $x = 4.5$ and $BC = 24.5$. Area $= 24.5 \\cdot 6\\sqrt3 = 147\\sqrt3$, so $m + n = 150$.",
+    "source_citation": "2022 AIME I, Problem 11", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q12", "section": "Mathematics", "topic": "Counting", "subtopic": "Sums over subsets", "question_number": 12, "passage": "",
+    "question_text": "For any finite set $X$, let $|X|$ denote the number of elements in $X$. Define\n$S_n = \\sum |A \\cap B|,$\nwhere the sum is taken over all ordered pairs $(A, B)$ such that $A$ and $B$ are subsets of $\\{1, 2, 3, \\ldots, n\\}$ with $|A| = |B|$. For example, $S_2 = 4$ because the sum is taken over the pairs of subsets\n$(A, B) \\in \\{(\\emptyset, \\emptyset), (\\{1\\}, \\{1\\}), (\\{1\\}, \\{2\\}), (\\{2\\}, \\{1\\}), (\\{2\\}, \\{2\\}), (\\{1, 2\\}, \\{1, 2\\})\\},$\ngiving $S_2 = 0 + 1 + 0 + 0 + 1 + 2 = 4$. Let $\\frac{S_{2022}}{S_{2021}} = \\frac{p}{q}$, where $p$ and $q$ are relatively prime positive integers. Find the remainder when $p + q$ is divided by $1000$.",
+    "type": "numerical", "image_url": null, "correct_answer": "245", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Count each element's contribution. Element $i$ lies in both sets of size $k$ in $\\binom{n-1}{k-1}^2$ pairs. Summing over $k$ gives $\\binom{2n-2}{n-1}$, so $S_n = n\\binom{2n-2}{n-1}$ (check: $S_2 = 4$). Then $\\tfrac{S_{2022}}{S_{2021}} = \\tfrac{2022}{2021} \\cdot \\tfrac{4042 \\cdot 4041}{2021 \\cdot 2021} = \\tfrac{2022 \\cdot 8082}{2021^2}$. This is already in lowest terms, since $2021 = 43 \\cdot 47$ shares no factor with the top. $p + q = 16341804 + 4084441 = 20426245$, which leaves $245$.",
+    "source_citation": "2022 AIME I, Problem 12", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q13", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Repeating decimals", "question_number": 13, "passage": "",
+    "question_text": "Let $S$ be the set of all rational numbers that can be expressed as a repeating decimal in the form $0.\\overline{abcd}$, where at least one of the digits $a$, $b$, $c$, or $d$ is nonzero. Let $N$ be the number of distinct numerators obtained when numbers in $S$ are written as fractions in lowest terms. For example, both $4$ and $410$ are counted among the distinct numerators for numbers in $S$ because $0.\\overline{3636} = \\frac{4}{11}$ and $0.\\overline{1230} = \\frac{410}{3333}$. Find the remainder when $N$ is divided by $1000$.",
+    "type": "numerical", "image_url": null, "correct_answer": "392", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Each number is $\\tfrac{k}{9999}$ with $9999 = 3^2 \\cdot 11 \\cdot 101$. So $m$ is a numerator exactly when $\\tfrac{m}{d}$ is in lowest terms for some divisor $d > m$ of $9999$. First, $\\varphi(9999) = 6000$ numerators are coprime to $9999$. Multiples of $3$ (not of $11$ or $101$) below $1111$: $334$. Multiples of $11$ (not of $3$ or $101$) below $909$: $55$. Multiples of $33$ below $101$: $3$. Multiples of $101$ can't work, since they would need $d = 99$, which is smaller. Total $6000 + 334 + 55 + 3 = 6392$, which leaves $392$.",
+    "source_citation": "2022 AIME I, Problem 13", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q14", "section": "Mathematics", "topic": "Geometry", "subtopic": "Perimeter-bisecting lines", "question_number": 14, "passage": "",
+    "question_text": "Given $\\triangle ABC$ and a point $P$ on one of its sides, call line $\\ell$ the $\\mathit{splitting\\ line}$ of $\\triangle ABC$ through $P$ if $\\ell$ passes through $P$ and divides $\\triangle ABC$ into two polygons of equal perimeter. Let $\\triangle ABC$ be a triangle where $BC = 219$ and $AB$ and $AC$ are positive integers. Let $M$ and $N$ be the midpoints of $\\overline{AB}$ and $\\overline{AC}$, respectively, and suppose that the splitting lines of $\\triangle ABC$ through $M$ and $N$ intersect at $30^\\circ$. Find the perimeter of $\\triangle ABC$.",
+    "type": "numerical", "image_url": null, "correct_answer": "459", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Let $a = BC$, $b = CA$, $c = AB$. The splitting line through $M$ meets $BC$ at $X$ with $BX = \\tfrac{a + b}{2}$. The bisector from $C$ meets $AB$ at $D$ with $BD = \\tfrac{ac}{a + b}$, so $\\tfrac{BX}{BC} = \\tfrac{BM}{BD}$ and $MX \\parallel CD$. So the splitting line through $M$ is parallel to the bisector of $\\angle C$. Likewise the one through $N$ is parallel to the bisector of $\\angle B$. Those bisectors meet at $90^\\circ + \\tfrac A2$, and this must be $150^\\circ$, so $A = 120^\\circ$. Then $b^2 + bc + c^2 = 219^2$. With $b + c = s$: $bc = s^2 - 47961$, and $b, c$ must be integers. $s = 240$ works ($b, c = 189, 51$), so the perimeter is $219 + 240 = 459$.",
+    "source_citation": "2022 AIME I, Problem 14", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2022-Q15", "section": "Mathematics", "topic": "Algebra", "subtopic": "Trigonometric substitution", "question_number": 15, "passage": "",
+    "question_text": "Let $x$, $y$, and $z$ be positive real numbers satisfying the system of equations:\n$\\sqrt{2x - xy} + \\sqrt{2y - xy} = 1$\n$\\sqrt{2y - yz} + \\sqrt{2z - yz} = \\sqrt{2}$\n$\\sqrt{2z - zx} + \\sqrt{2x - zx} = \\sqrt{3}.$\nThen $\\left[(1 - x)(1 - y)(1 - z)\\right]^2$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "33", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Substitute $x = 2\\sin^2 A$, $y = 2\\sin^2 B$, $z = 2\\sin^2 C$ with angles between $0^\\circ$ and $90^\\circ$. Then $\\sqrt{x(2 - y)} = 2\\sin A \\cos B$, so the equations become $\\sin(A + B) = \\tfrac12$, $\\sin(B + C) = \\tfrac{\\sqrt2}{2}$ and $\\sin(C + A) = \\tfrac{\\sqrt3}{2}$. One consistent choice is $A + B = 30^\\circ$, $B + C = 45^\\circ$, $C + A = 60^\\circ$, giving $A = 22.5^\\circ$, $B = 7.5^\\circ$, $C = 37.5^\\circ$; the other valid choice gives the same final value. Since $1 - x = \\cos 2A$, the product is $\\cos 45^\\circ \\cos 15^\\circ \\cos 75^\\circ = \\tfrac{\\sqrt2}{2} \\cdot \\tfrac14 = \\tfrac{\\sqrt2}{8}$. Its square is $\\tfrac{1}{32}$, so $m + n = 33$.",
+    "source_citation": "2022 AIME I, Problem 15", "source_type": "official"
+  }
+]

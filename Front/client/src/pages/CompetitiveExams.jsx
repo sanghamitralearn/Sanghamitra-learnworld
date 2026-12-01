@@ -19,6 +19,10 @@ export const COURSES = [
   { id: 'jee-main', label: 'JEE Main', icon: 'bi-mortarboard-fill' },
   { id: 'jee-advanced', label: 'JEE Advanced', icon: 'bi-trophy-fill' },
   { id: 'gate-da', label: 'GATE DA', icon: 'bi-cpu-fill' },
+  { id: 'amc-8', label: 'AMC 8', icon: 'bi-calculator-fill' },
+  { id: 'amc-10', label: 'AMC 10', icon: 'bi-calculator' },
+  { id: 'amc-12', label: 'AMC 12', icon: 'bi-calculator' },
+  { id: 'aime', label: 'AIME', icon: 'bi-infinity' },
 ];
 
 function formatDuration(totalSeconds) {

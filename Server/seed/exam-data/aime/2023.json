@@ -1,0 +1,107 @@
+[
+  {
+    "question_id": "AIME-I-2023-Q01", "section": "Mathematics", "topic": "Probability", "subtopic": "Circular arrangements", "question_number": 1, "passage": "",
+    "question_text": "Five men and nine women stand equally spaced around a circle in random order. The probability that every man stands diametrically opposite a woman is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "191", "difficulty": "medium", "points": 1,
+    "solution_explanation": "The $14$ spots form $7$ diametric pairs. The men must take $5$ different pairs, one spot in each: $\\binom75 \\cdot 2^5 = 672$ of the $\\binom{14}{5} = 2002$ equally likely sets of spots. The probability is $\\tfrac{672}{2002} = \\tfrac{48}{143}$, so $m + n = 191$.",
+    "source_citation": "2023 AIME I, Problem 1", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q02", "section": "Mathematics", "topic": "Algebra", "subtopic": "Logarithms", "question_number": 2, "passage": "",
+    "question_text": "Positive real numbers $b \\neq 1$ and $n$ satisfy the equations\n$\\sqrt{\\log_b n} = \\log_b \\sqrt{n} \\qquad \\text{and} \\qquad b \\cdot \\log_b n = \\log_b (bn).$\nThe value of $n$ is $\\frac{j}{k}$, where $j$ and $k$ are relatively prime positive integers. Find $j + k$.",
+    "type": "numerical", "image_url": null, "correct_answer": "881", "difficulty": "medium", "points": 1,
+    "solution_explanation": "Let $L = \\log_b n$. The first equation says $\\sqrt{L} = \\tfrac L2$, so $L = 4$; $L = 0$ would make the second equation read $0 = 1$. The second says $bL = 1 + L$, so $4b = 5$ and $b = \\tfrac54$. Then $n = b^4 = \\tfrac{625}{256}$ and $j + k = 881$.",
+    "source_citation": "2023 AIME I, Problem 2", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q03", "section": "Mathematics", "topic": "Counting", "subtopic": "Double counting", "question_number": 3, "passage": "",
+    "question_text": "A plane contains $40$ lines, no $2$ of which are parallel. Suppose that there are $3$ points where exactly $3$ lines intersect, $4$ points where exactly $4$ lines intersect, $5$ points where exactly $5$ lines intersect, $6$ points where exactly $6$ lines intersect, and no points where more than $6$ lines intersect. Find the number of points where exactly $2$ lines intersect.",
+    "type": "numerical", "image_url": null, "correct_answer": "607", "difficulty": "medium", "points": 1,
+    "solution_explanation": "Each of the $\\binom{40}{2} = 780$ pairs of lines meets exactly once. A point where $k$ lines meet accounts for $\\binom k2$ pairs: $3 \\cdot 3 + 4 \\cdot 6 + 5 \\cdot 10 + 6 \\cdot 15 = 173$. The remaining $780 - 173 = 607$ pairs each meet at a point with just two lines.",
+    "source_citation": "2023 AIME I, Problem 3", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q04", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Perfect squares and divisors", "question_number": 4, "passage": "",
+    "question_text": "The sum of all positive integers $m$ such that $\\frac{13!}{m}$ is a perfect square can be written as $2^a 3^b 5^c 7^d 11^e 13^f$, where $a, b, c, d, e,$ and $f$ are positive integers. Find $a + b + c + d + e + f$.",
+    "type": "numerical", "image_url": null, "correct_answer": "12", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$13! = 2^{10} 3^5 5^2 7 \\cdot 11 \\cdot 13$. For $\\tfrac{13!}{m}$ to be a square, $m$ needs an even power of $2$ (up to $2^{10}$), an odd power of $3$, an even power of $5$, and exactly one each of $7$, $11$, $13$. The sum is $(1 + 4 + \\cdots + 1024)(3 + 27 + 243)(1 + 25) \\cdot 1001 = 1365 \\cdot 273 \\cdot 26 \\cdot 1001 = 2^1 3^2 5^1 7^3 11^1 13^4$. The exponents add to $12$.",
+    "source_citation": "2023 AIME I, Problem 4", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q05", "section": "Mathematics", "topic": "Geometry", "subtopic": "Circles and squares", "question_number": 5, "passage": "",
+    "question_text": "Let $P$ be a point on the circle circumscribing square $ABCD$ that satisfies $PA \\cdot PC = 56$ and $PB \\cdot PD = 90$. Find the area of $ABCD$.",
+    "type": "numerical", "image_url": null, "correct_answer": "106", "difficulty": "medium", "points": 1,
+    "solution_explanation": "$AC$ and $BD$ are perpendicular diameters of length $d$. Triangle $PAC$ has a right angle at $P$, so $PA \\cdot PC = 2[PAC] = d \\cdot h_1$, where $h_1$ is the distance from $P$ to $AC$. Similarly $PB \\cdot PD = d \\cdot h_2$. Since $h_1$ and $h_2$ are $P$'s coordinates along the two diameters, $h_1^2 + h_2^2 = (\\tfrac d2)^2$. So $\\tfrac{56^2 + 90^2}{d^2} = \\tfrac{d^2}{4}$, giving $d^4 = 44944$ and $d^2 = 212$. The area is $\\tfrac{d^2}{2} = 106$.",
+    "source_citation": "2023 AIME I, Problem 5", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q06", "section": "Mathematics", "topic": "Probability", "subtopic": "Expected value", "question_number": 6, "passage": "",
+    "question_text": "Alice knows that $3$ red cards and $3$ black cards will be revealed to her one at a time in random order. Before each card is revealed, Alice must guess its color. If Alice plays optimally, the expected number of cards she will guess correctly is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.",
+    "type": "numerical", "image_url": null, "correct_answer": "51", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Alice should always guess the colour with more cards remaining. Each guess made from an unequal state is right exactly when the majority colour comes up. Those guesses total $3$ correct, plus a coin-flip $\\tfrac12$ each time the counts are tied. Ties happen at $3$-$3$ (always), at $2$-$2$ (probability $\\tfrac{2 \\cdot 6}{20} = \\tfrac35$) and at $1$-$1$ (probability $\\tfrac{6 \\cdot 2}{20} = \\tfrac35$). Expected correct $= 3 + \\tfrac12(1 + \\tfrac35 + \\tfrac35) = \\tfrac{41}{10}$, so $m + n = 51$.",
+    "source_citation": "2023 AIME I, Problem 6", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q07", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Remainders", "question_number": 7, "passage": "",
+    "question_text": "Call a positive integer $n$ extra-distinct if the remainders when $n$ is divided by $2, 3, 4, 5,$ and $6$ are distinct. Find the number of extra-distinct positive integers less than $1000$.",
+    "type": "numerical", "image_url": null, "correct_answer": "49", "difficulty": "hard", "points": 1,
+    "solution_explanation": "The remainders mod $4$ and mod $6$ have the same parity as the remainder mod $2$, but must differ from it. If $n$ is even: $n \\bmod 4 = 2$, $n \\bmod 6 = 4$, so $n \\bmod 3 = 1$ and $n \\bmod 5 = 3$, giving $n \\equiv 58 \\pmod{60}$. If $n$ is odd: $n \\bmod 4 = 3$, $n \\bmod 6 = 5$, so $n \\bmod 3 = 2$ and $n \\bmod 5$ is $0$ or $4$, giving $n \\equiv 35$ or $59 \\pmod{60}$. Below $1000$ there are $16$ full blocks of $60$ ($48$ numbers) plus $995$: $49$.",
+    "source_citation": "2023 AIME I, Problem 7", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q08", "section": "Mathematics", "topic": "Geometry", "subtopic": "Incircle of a rhombus", "question_number": 8, "passage": "",
+    "question_text": "Rhombus $ABCD$ has $\\angle BAD < 90^\\circ$. There is a point $P$ on the incircle of the rhombus such that the distances from $P$ to the lines $DA$, $AB$, and $BC$ are $9$, $5$, and $16$, respectively. Find the perimeter of $ABCD$.",
+    "type": "numerical", "image_url": null, "correct_answer": "125", "difficulty": "hard", "points": 1,
+    "solution_explanation": "$DA \\parallel BC$, so the height is $9 + 16 = 25$ and the inradius is $12.5$. With the centre at the origin and $DA$ on $y = 12.5$, $P = (\\pm 12, 3.5)$. A tangent line with unit normal $(c, s)$ is at distance $12.5 - (12c + 3.5s) = 5$ from $P$. Solving gives $s = -\\tfrac35$ or $s \\approx 0.936$; the second makes $\\angle BAD$ obtuse. So $\\sin \\angle BAD = \\tfrac45$, the side is $\\tfrac{25}{4/5} = 31.25$, and the perimeter is $125$.",
+    "source_citation": "2023 AIME I, Problem 8", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q09", "section": "Mathematics", "topic": "Algebra", "subtopic": "Polynomials", "question_number": 9, "passage": "",
+    "question_text": "Find the number of cubic polynomials $p(x) = x^3 + ax^2 + bx + c$, where $a, b,$ and $c$ are integers in $\\{-20, -19, -18, \\ldots, 18, 19, 20\\}$, such that there is a unique integer $m \\neq 2$ with $p(m) = p(2)$.",
+    "type": "numerical", "image_url": null, "correct_answer": "738", "difficulty": "hard", "points": 1,
+    "solution_explanation": "$p(x) - p(2) = (x - 2)\\,q(x)$ with $q(x) = x^2 + (a + 2)x + (4 + 2a + b)$; $c$ is free ($41$ choices). There are two ways to get exactly one integer root $m \\ne 2$. Case 1: $q$ has a double root $m \\ne 2$. Then $a = 2k$, $b = k^2 - 2k - 3$ and $m = -(k + 1)$. That needs $k \\ne -3$ and $|b| \\le 20$, so $k = -2, \\ldots, 5$: $8$ pairs. Case 2: $q(2) = 0$ and the other root $-a - 4 \\ne 2$. Then $b = -12 - 4a$ with $-8 \\le a \\le 2$ and $a \\ne -6$: $10$ pairs. Total $18 \\cdot 41 = 738$.",
+    "source_citation": "2023 AIME I, Problem 9", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q10", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Floor sums", "question_number": 10, "passage": "",
+    "question_text": "There exists a unique positive integer $a$ for which the sum\n$U = \\displaystyle\\sum_{n=1}^{2023} \\left\\lfloor \\dfrac{n^2 - na}{5} \\right\\rfloor$\nis an integer strictly between $-1000$ and $1000$. For that unique $a$, find $a + U$.\n(Note that $\\lfloor x \\rfloor$ denotes the greatest integer that is less than or equal to $x$.)",
+    "type": "numerical", "image_url": null, "correct_answer": "944", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Without the floors the sum is $\\tfrac15 \\cdot \\tfrac{2023 \\cdot 2024}{6}(4047 - 3a)$. This is huge unless $3a = 4047$, so $a = 1349$, and then it is exactly $0$. So $U = -\\sum \\{\\tfrac{n^2 - 1349n}{5}\\}$. Since $n^2 - 1349n \\equiv n(n + 1) \\pmod 5$, the fractional parts over each block of five $n$ are $0, \\tfrac25, \\tfrac15, \\tfrac25, 0$, adding to $1$. $404$ full blocks give $404$, and the last three terms add $1$. So $U = -405$ and $a + U = 944$.",
+    "source_citation": "2023 AIME I, Problem 10", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q11", "section": "Mathematics", "topic": "Counting", "subtopic": "Fibonacci counting", "question_number": 11, "passage": "",
+    "question_text": "Find the number of subsets of $\\{1, 2, 3, \\ldots, 10\\}$ that contain exactly one pair of consecutive integers. Examples of such subsets are $\\{\\mathbf{1}, \\mathbf{2}, 5\\}$ and $\\{1, 3, \\mathbf{6}, \\mathbf{7}, 10\\}$.",
+    "type": "numerical", "image_url": null, "correct_answer": "235", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Choose the pair $\\{k, k + 1\\}$. The other elements come from $\\{1, \\ldots, k - 2\\}$ and $\\{k + 3, \\ldots, 10\\}$, with no two consecutive. A run of $L$ numbers has $F_{L+2}$ such subsets: $1, 2, 3, 5, 8, 13, 21, 34$ for $L = 0, \\ldots, 7$. Summing over $k = 1, \\ldots, 9$: $34 + 21 + 26 + 24 + 25 + 24 + 26 + 21 + 34 = 235$.",
+    "source_citation": "2023 AIME I, Problem 11", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q12", "section": "Mathematics", "topic": "Geometry", "subtopic": "Cyclic quadrilaterals", "question_number": 12, "passage": "",
+    "question_text": "Let $\\triangle ABC$ be an equilateral triangle with side length $55$. Points $D$, $E$, and $F$ lie on $\\overline{BC}$, $\\overline{CA}$, and $\\overline{AB}$, respectively, with $BD = 7$, $CE = 30$, and $AF = 40$. Point $P$ inside $\\triangle ABC$ has the property that\n$\\angle AEP = \\angle BFP = \\angle CDP.$\nFind $\\tan^2(\\angle AEP)$.",
+    "type": "numerical", "image_url": null, "correct_answer": "75", "difficulty": "hard", "points": 1,
+    "solution_explanation": "$\\angle AEP + \\angle AFP = \\angle BFP + \\angle AFP = 180^\\circ$, so $AFPE$ is cyclic. Likewise $BDPF$ is cyclic, so $P$ is the second intersection of circles $AEF$ and $BFD$. Set $A = (0, 0)$, $B = (55, 0)$, so $F = (40, 0)$, $E = (12.5, 12.5\\sqrt3)$, $D = (51.5, 3.5\\sqrt3)$. The two circles are $x^2 + y^2 - 40x - \\tfrac{10}{\\sqrt3}y = 0$ and $x^2 + y^2 - 95x + \\tfrac{1}{\\sqrt3}y + 2200 = 0$. Their common chord through $F$ is $y = 5\\sqrt3(x - 40)$. So line $FP$ makes angle $\\theta$ with $FB$ where $\\tan\\theta = 5\\sqrt3$, and $\\tan^2\\theta = 75$.",
+    "source_citation": "2023 AIME I, Problem 12", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q13", "section": "Mathematics", "topic": "Geometry", "subtopic": "Volume of a parallelepiped", "question_number": 13, "passage": "",
+    "question_text": "Each face of two noncongruent parallelepipeds is a rhombus whose diagonals have lengths $\\sqrt{21}$ and $\\sqrt{31}$. The ratio of the volume of the larger of the two polyhedra to the volume of the smaller is $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$. A parallelepiped is a solid with six parallelogram faces such as the one shown below.",
+    "type": "numerical", "image_url": "q13.svg", "correct_answer": "125", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Every edge is $\\sqrt{\\tfrac{21 + 31}{4}} = \\sqrt{13}$, and the face angles have cosine $\\pm c$ with $c = \\tfrac{5}{26}$ (from $21 = 26(1 - \\cos\\theta)$). For edges of length $s$ with pairwise angle cosines $c_1, c_2, c_3$: $V = s^3\\sqrt{1 + 2c_1c_2c_3 - c_1^2 - c_2^2 - c_3^2}$. The two solids correspond to $c_1c_2c_3 = +c^3$ or $-c^3$, so $V^2 \\propto 1 - 3c^2 \\pm 2c^3 = \\tfrac{15876}{17576}$ or $\\tfrac{15376}{17576}$. The volume ratio is $\\tfrac{126}{124} = \\tfrac{63}{62}$, so $m + n = 125$.",
+    "source_citation": "2023 AIME I, Problem 13", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q14", "section": "Mathematics", "topic": "Counting", "subtopic": "Hamiltonian cycles", "question_number": 14, "passage": "",
+    "question_text": "The following analog clock has two hands that can move independently of each other.\nInitially, both hands point to the number $12$. The clock performs a sequence of hand movements so that on each movement, one of the two hands moves clockwise to the next number on the clock face while the other hand does not move.\nLet $N$ be the number of sequences of $144$ hand movements such that during the sequence, every possible positioning of the hands appears exactly once, and at the end of the $144$ movements, the hands have returned to their initial position. Find the remainder when $N$ is divided by $1000$.",
+    "type": "numerical", "image_url": "q14.svg", "correct_answer": "608", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Write a position as $(x, y)$ mod $12$. Position $(x + 1, y)$ can be reached from $(x, y)$ or $(x + 1, y - 1)$, and it is entered only once. So if the move at $(x, y)$ advances $x$, the move at $(x + 1, y - 1)$ must advance $x$ too. Hence the move depends only on $s = x + y \\bmod 12$: a choice for each of the $12$ values of $s$. If $h$ of the $12$ choices move the first hand, every $12$ moves shift the position by $(h, -h)$. For all $12$ positions with the same $s$ to be visited, $\\gcd(h, 12) = 1$. So $N = \\binom{12}{1} + \\binom{12}{5} + \\binom{12}{7} + \\binom{12}{11} = 1608$, which leaves $608$.",
+    "source_citation": "2023 AIME I, Problem 14", "source_type": "official"
+  },
+  {
+    "question_id": "AIME-I-2023-Q15", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Gaussian integers", "question_number": 15, "passage": "",
+    "question_text": "Find the largest prime number $p < 1000$ for which there exists a complex number $z$ satisfying\n• the real and imaginary part of $z$ are both integers;\n• $|z| = \\sqrt{p}$, and\n• there exists a triangle whose three side lengths are $p$, the real part of $z^3$, and the imaginary part of $z^3$.",
+    "type": "numerical", "image_url": null, "correct_answer": "349", "difficulty": "hard", "points": 1,
+    "solution_explanation": "Write $z = a + bi$ with $a^2 + b^2 = p$ (so $p = 2$ or $p \\equiv 1 \\pmod 4$). Let $X = a^3 - 3ab^2$ and $Y = 3a^2b - b^3$, so $X^2 + Y^2 = p^3$. Since $X$ and $Y$ are both far larger than $p$, the triangle needs $X, Y > 0$ and $|X - Y| < p$. Checking the primes from $997$ down, the first that works is $349 = 18^2 + 5^2$: $z^3$ has parts $4482$ and $4735$, and $|4482 - 4735| = 253 < 349$.",
+    "source_citation": "2023 AIME I, Problem 15", "source_type": "official"
+  }
+]

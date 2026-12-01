@@ -1,7 +1,7 @@
 // model/ExamScore.js
 // One document per learner per exam family, holding every attempt they finished. Like the
 // questions, each family has its own collection: sat_scores, gre_scores, gmat_scores,
-// act_scores, cat_scores, jee_main_scores, jee_advanced_scores, gate_da_scores.
+// act_scores, cat_scores, jee_main_scores, jee_advanced_scores, gate_da_scores, amc_8_scores, amc_10_scores, amc_12_scores, aime_scores.
 const mongoose = require('mongoose');
 const { FAMILIES, collectionPrefix, modelPrefix } = require('./ExamQuestion');
 

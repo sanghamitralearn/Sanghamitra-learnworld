@@ -1,0 +1,227 @@
+[
+  {
+    "question_id": "AMC10A-2022-Q01", "section": "Mathematics", "topic": "Arithmetic", "subtopic": "Continued fractions", "question_number": 1, "passage": "",
+    "question_text": "What is the value of\n$3 + \\dfrac{1}{3 + \\dfrac{1}{3 + \\frac{1}{3}}}$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$\\dfrac{31}{10}$"}, {"option_id": "B", "text": "$\\dfrac{49}{15}$"}, {"option_id": "C", "text": "$\\dfrac{33}{10}$"}, {"option_id": "D", "text": "$\\dfrac{109}{33}$"}, {"option_id": "E", "text": "$\\dfrac{15}{4}$"}],
+    "correct_answer": "D", "difficulty": "easy", "points": 1, "average_time_seconds": 90,
+    "solution_explanation": "Work from the inside out: $3 + \\tfrac13 = \\tfrac{10}{3}$, then $3 + \\tfrac{3}{10} = \\tfrac{33}{10}$, then $3 + \\tfrac{10}{33} = \\tfrac{109}{33}$.",
+    "source_citation": "2022 AMC 10A, Problem 1", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q02", "section": "Mathematics", "topic": "Ratios & Rates", "subtopic": "Constant rates", "question_number": 2, "passage": "",
+    "question_text": "Mike cycled $15$ laps in $57$ minutes. Assume he cycled at a constant speed throughout. Approximately how many laps did he complete in the first $27$ minutes?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$5$"}, {"option_id": "B", "text": "$7$"}, {"option_id": "C", "text": "$9$"}, {"option_id": "D", "text": "$11$"}, {"option_id": "E", "text": "$13$"}],
+    "correct_answer": "B", "difficulty": "easy", "points": 1, "average_time_seconds": 90,
+    "solution_explanation": "$15 \\cdot \\tfrac{27}{57} = \\tfrac{405}{57} \\approx 7.1$, so about $7$ laps.",
+    "source_citation": "2022 AMC 10A, Problem 2", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q03", "section": "Mathematics", "topic": "Algebra", "subtopic": "Linear equations", "question_number": 3, "passage": "",
+    "question_text": "The sum of three numbers is $96$. The first number is $6$ times the third number, and the third number is $40$ less than the second number. What is the absolute value of the difference between the first and second numbers?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$1$"}, {"option_id": "B", "text": "$2$"}, {"option_id": "C", "text": "$3$"}, {"option_id": "D", "text": "$4$"}, {"option_id": "E", "text": "$5$"}],
+    "correct_answer": "E", "difficulty": "easy", "points": 1, "average_time_seconds": 90,
+    "solution_explanation": "With third number $c$: the first is $6c$ and the second is $c + 40$, so $8c + 40 = 96$ and $c = 7$. The numbers are $42$, $47$, $7$, and $|42 - 47| = 5$.",
+    "source_citation": "2022 AMC 10A, Problem 3", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q04", "section": "Mathematics", "topic": "Ratios & Rates", "subtopic": "Unit conversion", "question_number": 4, "passage": "",
+    "question_text": "In some countries, automobile fuel efficiency is measured in liters per $100$ kilometers while other countries use miles per gallon. Suppose that $1$ kilometer equals $m$ miles, and $1$ gallon equals $l$ liters. Which of the following gives the fuel efficiency in liters per $100$ kilometers for a car that gets $x$ miles per gallon?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$\\dfrac{x}{100lm}$"}, {"option_id": "B", "text": "$\\dfrac{xlm}{100}$"}, {"option_id": "C", "text": "$\\dfrac{lm}{100x}$"}, {"option_id": "D", "text": "$\\dfrac{100}{xlm}$"}, {"option_id": "E", "text": "$\\dfrac{100lm}{x}$"}],
+    "correct_answer": "E", "difficulty": "easy", "points": 1, "average_time_seconds": 120,
+    "solution_explanation": "The car goes $x$ miles, which is $\\tfrac{x}{m}$ km, on $1$ gallon, which is $l$ liters. So it uses $\\tfrac{l}{x/m} = \\tfrac{lm}{x}$ liters per km, or $\\tfrac{100lm}{x}$ liters per $100$ km.",
+    "source_citation": "2022 AMC 10A, Problem 4", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q05", "section": "Mathematics", "topic": "Geometry", "subtopic": "Polygons in a square", "question_number": 5, "passage": "",
+    "question_text": "Square $ABCD$ has side length $1$. Points $P$, $Q$, $R$, and $S$ each lie on a side of $ABCD$ such that $APQCRS$ is an equilateral convex hexagon with side length $s$. What is $s$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$\\dfrac{\\sqrt2}{3}$"}, {"option_id": "B", "text": "$\\dfrac12$"}, {"option_id": "C", "text": "$2 - \\sqrt2$"}, {"option_id": "D", "text": "$1 - \\dfrac{\\sqrt2}{4}$"}, {"option_id": "E", "text": "$\\dfrac23$"}],
+    "correct_answer": "C", "difficulty": "easy", "points": 1, "average_time_seconds": 120,
+    "solution_explanation": "By symmetry, $P$ on $AB$ and $Q$ on $BC$ cut off an isosceles right triangle at $B$ with legs $1 - s$. Its hypotenuse is $PQ = s$, so $s = \\sqrt2(1 - s)$, giving $s = \\tfrac{\\sqrt2}{1 + \\sqrt2} = 2 - \\sqrt2$.",
+    "source_citation": "2022 AMC 10A, Problem 5", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q06", "section": "Mathematics", "topic": "Algebra", "subtopic": "Absolute value", "question_number": 6, "passage": "",
+    "question_text": "Which expression is equal to\n$\\left|\\,a - 2 - \\sqrt{(a - 1)^2}\\,\\right|$\nfor $a < 0$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$3 - 2a$"}, {"option_id": "B", "text": "$1 - a$"}, {"option_id": "C", "text": "$1$"}, {"option_id": "D", "text": "$a + 1$"}, {"option_id": "E", "text": "$3$"}],
+    "correct_answer": "A", "difficulty": "easy", "points": 1, "average_time_seconds": 90,
+    "solution_explanation": "For $a < 0$, $\\sqrt{(a - 1)^2} = |a - 1| = 1 - a$. Then $a - 2 - (1 - a) = 2a - 3$, which is negative, so its absolute value is $3 - 2a$.",
+    "source_citation": "2022 AMC 10A, Problem 6", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q07", "section": "Mathematics", "topic": "Number Theory", "subtopic": "GCD and LCM", "question_number": 7, "passage": "",
+    "question_text": "The least common multiple of a positive integer $n$ and $18$ is $180$, and the greatest common divisor of $n$ and $45$ is $15$. What is the sum of the digits of $n$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$3$"}, {"option_id": "B", "text": "$6$"}, {"option_id": "C", "text": "$8$"}, {"option_id": "D", "text": "$9$"}, {"option_id": "E", "text": "$12$"}],
+    "correct_answer": "B", "difficulty": "easy", "points": 1, "average_time_seconds": 90,
+    "solution_explanation": "$180 = 2^2 \\cdot 3^2 \\cdot 5$ and $18 = 2 \\cdot 3^2$, so $n$ divides $180$ and must contain $2^2$ and $5$. $\\gcd(n, 45) = 15$ means $n$ has exactly one factor of $3$. So $n = 2^2 \\cdot 3 \\cdot 5 = 60$, with digit sum $6$.",
+    "source_citation": "2022 AMC 10A, Problem 7", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q08", "section": "Mathematics", "topic": "Statistics", "subtopic": "Mean", "question_number": 8, "passage": "",
+    "question_text": "A data set consists of $6$ (not distinct) positive integers: $1$, $7$, $5$, $2$, $5$, and $X$. The average (arithmetic mean) of the $6$ numbers equals a value in the data set. What is the sum of all possible values of $X$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$10$"}, {"option_id": "B", "text": "$26$"}, {"option_id": "C", "text": "$32$"}, {"option_id": "D", "text": "$36$"}, {"option_id": "E", "text": "$40$"}],
+    "correct_answer": "D", "difficulty": "easy", "points": 1, "average_time_seconds": 120,
+    "solution_explanation": "The mean is $\\tfrac{20 + X}{6}$. Setting it equal to $5$ gives $X = 10$, to $7$ gives $X = 22$, and to $X$ itself gives $X = 4$. Means of $1$ or $2$ would need $X < 0$. The sum is $10 + 22 + 4 = 36$.",
+    "source_citation": "2022 AMC 10A, Problem 8", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q09", "section": "Mathematics", "topic": "Counting", "subtopic": "Map colouring", "question_number": 9, "passage": "",
+    "question_text": "A rectangle is partitioned into $5$ regions as shown. Each region is to be painted a solid color, red, orange, yellow, blue, or green, so that regions that touch are painted different colors, and colors can be used more than once. How many different colorings are possible?",
+    "type": "multiple_choice_single", "image_url": "q09.svg", "option_images": {},
+    "options": [{"option_id": "A", "text": "$120$"}, {"option_id": "B", "text": "$270$"}, {"option_id": "C", "text": "$360$"}, {"option_id": "D", "text": "$540$"}, {"option_id": "E", "text": "$720$"}],
+    "correct_answer": "D", "difficulty": "medium", "points": 1, "average_time_seconds": 150,
+    "solution_explanation": "Colour the two top regions first: $5 \\cdot 4$ ways. The long middle bottom region touches both: $3$ ways. The small bottom-left region touches the top-left and the middle: $3$ ways. The bottom-right touches the top-right and the middle: $3$ ways. Total $5 \\cdot 4 \\cdot 3 \\cdot 3 \\cdot 3 = 540$.",
+    "source_citation": "2022 AMC 10A, Problem 9", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q10", "section": "Mathematics", "topic": "Geometry", "subtopic": "Pythagorean theorem", "question_number": 10, "passage": "",
+    "question_text": "Daniel finds a rectangular index card and measures its diagonal to be $8$ centimeters. Daniel then cuts out equal squares of side $1$ cm at two opposite corners of the index card and measures the distance between the two closest vertices of these squares to be $4\\sqrt2$ centimeters, as shown below. What is the area of the original index card?",
+    "type": "multiple_choice_single", "image_url": "q10.svg", "option_images": {},
+    "options": [{"option_id": "A", "text": "$14$"}, {"option_id": "B", "text": "$10\\sqrt2$"}, {"option_id": "C", "text": "$16$"}, {"option_id": "D", "text": "$12\\sqrt2$"}, {"option_id": "E", "text": "$18$"}],
+    "correct_answer": "E", "difficulty": "medium", "points": 1, "average_time_seconds": 150,
+    "solution_explanation": "With sides $w$ and $h$: $w^2 + h^2 = 64$. The inner corners of the cut squares are $(1, 1)$ and $(w - 1, h - 1)$, so $(w - 2)^2 + (h - 2)^2 = 32$. Expanding: $64 - 4(w + h) + 8 = 32$, so $w + h = 10$. Then $wh = \\tfrac{(w + h)^2 - (w^2 + h^2)}{2} = \\tfrac{100 - 64}{2} = 18$.",
+    "source_citation": "2022 AMC 10A, Problem 10", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q11", "section": "Mathematics", "topic": "Algebra", "subtopic": "Exponents", "question_number": 11, "passage": "",
+    "question_text": "Ted mistakenly wrote $2^m \\cdot \\sqrt{\\dfrac{1}{4096}}$ as $2 \\cdot \\sqrt[m]{\\dfrac{1}{4096}}$. What is the sum of all real numbers $m$ for which these two expressions have the same value?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$5$"}, {"option_id": "B", "text": "$6$"}, {"option_id": "C", "text": "$7$"}, {"option_id": "D", "text": "$8$"}, {"option_id": "E", "text": "$9$"}],
+    "correct_answer": "C", "difficulty": "medium", "points": 1, "average_time_seconds": 150,
+    "solution_explanation": "$4096 = 2^{12}$, so the expressions are $2^{m - 6}$ and $2^{1 - 12/m}$. Setting $m - 6 = 1 - \\tfrac{12}{m}$ gives $m^2 - 7m + 12 = 0$, so $m = 3$ or $4$. The sum is $7$.",
+    "source_citation": "2022 AMC 10A, Problem 11", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q12", "section": "Mathematics", "topic": "Logic", "subtopic": "Truth-tellers and liars", "question_number": 12, "passage": "",
+    "question_text": "On Halloween, $31$ children walked into the principal's office asking for candy. They can be classified into three types: Some always lie; some always tell the truth; and some alternately lie and tell the truth. The alternaters arbitrarily choose their first response, either a lie or the truth, but each subsequent statement has the opposite truth value from its predecessor. The principal asked everyone the same three questions in this order.\n\u201cAre you a truth-teller?\u201d The principal gave a piece of candy to each of the $22$ children who answered yes.\n\u201cAre you an alternater?\u201d The principal gave a piece of candy to each of the $15$ children who answered yes.\n\u201cAre you a liar?\u201d The principal gave a piece of candy to each of the $9$ children who answered yes.\nHow many pieces of candy in all did the principal give to the children who always tell the truth?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$7$"}, {"option_id": "B", "text": "$12$"}, {"option_id": "C", "text": "$21$"}, {"option_id": "D", "text": "$27$"}, {"option_id": "E", "text": "$31$"}],
+    "correct_answer": "A", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "Split the alternaters by their first answer: lie first ($A_L$) or truth first ($A_T$). Q1 \u201cyes\u201d comes from truth-tellers, liars and $A_L$: $T + L + A_L = 22$. Q2 \u201cyes\u201d comes from liars and $A_L$ (now telling the truth): $L + A_L = 15$. Q3 \u201cyes\u201d comes only from $A_L$ (lying again): $A_L = 9$. So $L = 6$ and $T = 7$. Truth-tellers said yes only to Q1, so they got $7$ pieces.",
+    "source_citation": "2022 AMC 10A, Problem 12", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q13", "section": "Mathematics", "topic": "Geometry", "subtopic": "Angle bisectors and similar triangles", "question_number": 13, "passage": "",
+    "question_text": "Let $\\triangle ABC$ be a scalene triangle. Point $P$ lies on $\\overline{BC}$ so that $\\overline{AP}$ bisects $\\angle BAC$. The line through $B$ perpendicular to $\\overline{AP}$ intersects the line through $A$ parallel to $\\overline{BC}$ at point $D$. Suppose $BP = 2$ and $PC = 3$. What is $AD$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$8$"}, {"option_id": "B", "text": "$9$"}, {"option_id": "C", "text": "$10$"}, {"option_id": "D", "text": "$11$"}, {"option_id": "E", "text": "$12$"}],
+    "correct_answer": "C", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "By the angle bisector theorem $AB : AC = 2 : 3$; say $AB = 2k$, $AC = 3k$. Line $BD$ is perpendicular to the bisector, so it meets $AC$ at the reflection $B'$ of $B$, with $AB' = 2k$ and $B'C = k$. Triangles $AB'D$ and $CB'B$ are similar ($AD \\parallel BC$), so $\\tfrac{AD}{BC} = \\tfrac{AB'}{CB'} = 2$. Hence $AD = 2 \\cdot 5 = 10$.",
+    "source_citation": "2022 AMC 10A, Problem 13", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q14", "section": "Mathematics", "topic": "Counting", "subtopic": "Pairings", "question_number": 14, "passage": "",
+    "question_text": "How many ways are there to split the integers $1$ through $14$ into $7$ pairs such that in each pair, the greater number is at least $2$ times the lesser number?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$108$"}, {"option_id": "B", "text": "$120$"}, {"option_id": "C", "text": "$126$"}, {"option_id": "D", "text": "$132$"}, {"option_id": "E", "text": "$144$"}],
+    "correct_answer": "E", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "None of $8$ to $14$ can be the smaller number in a pair, so each pairs with one of $1$ to $7$. Assign partners from the top. $7$ needs $14$: $1$ way. $6$ needs $12$ or $13$: $2$ ways. $5$ needs at least $10$: $3$ left. $4$ needs at least $8$: $4$ left. Then $3, 2, 1$ take the rest in $3!$ ways. Total $1 \\cdot 2 \\cdot 3 \\cdot 4 \\cdot 6 = 144$.",
+    "source_citation": "2022 AMC 10A, Problem 14", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q15", "section": "Mathematics", "topic": "Geometry", "subtopic": "Cyclic quadrilaterals", "question_number": 15, "passage": "",
+    "question_text": "Quadrilateral $ABCD$ with side lengths $AB = 7$, $BC = 24$, $CD = 20$, $DA = 15$ is inscribed in a circle. The area interior to the circle but exterior to the quadrilateral can be written in the form $\\frac{a\\pi - b}{c}$, where $a$, $b$, and $c$ are positive integers such that $a$ and $c$ have no common prime factor. What is $a + b + c$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$260$"}, {"option_id": "B", "text": "$855$"}, {"option_id": "C", "text": "$1235$"}, {"option_id": "D", "text": "$1565$"}, {"option_id": "E", "text": "$1997$"}],
+    "correct_answer": "D", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "$7^2 + 24^2 = 15^2 + 20^2 = 625$, so $AC = 25$ makes right angles at $B$ and $D$, and $AC$ is a diameter. The quadrilateral's area is $84 + 150 = 234$ and the circle's area is $\\tfrac{625\\pi}{4}$. The difference is $\\tfrac{625\\pi - 936}{4}$, so $a + b + c = 1565$.",
+    "source_citation": "2022 AMC 10A, Problem 15", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q16", "section": "Mathematics", "topic": "Algebra", "subtopic": "Vieta's formulas", "question_number": 16, "passage": "",
+    "question_text": "The roots of the polynomial $10x^3 - 39x^2 + 29x - 6$ are the height, length, and width of a rectangular box (right rectangular prism). A new rectangular box is formed by lengthening each edge of the original box by $2$ units. What is the volume of the new box?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$\\dfrac{24}{5}$"}, {"option_id": "B", "text": "$\\dfrac{42}{5}$"}, {"option_id": "C", "text": "$\\dfrac{81}{5}$"}, {"option_id": "D", "text": "$30$"}, {"option_id": "E", "text": "$48$"}],
+    "correct_answer": "D", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "Let $p(x) = 10(x - r)(x - s)(x - t)$. Then $p(-2) = -10(r + 2)(s + 2)(t + 2)$. Compute $p(-2) = -80 - 156 - 58 - 6 = -300$, so the new volume is $(r + 2)(s + 2)(t + 2) = 30$.",
+    "source_citation": "2022 AMC 10A, Problem 16", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q17", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Repeating decimals", "question_number": 17, "passage": "",
+    "question_text": "How many three-digit positive integers $\\underline{a}\\,\\underline{b}\\,\\underline{c}$ are there whose nonzero digits $a$, $b$, and $c$ satisfy\n$0.\\overline{\\underline{a}\\,\\underline{b}\\,\\underline{c}} = \\dfrac13\\left(0.\\overline{a} + 0.\\overline{b} + 0.\\overline{c}\\right)$?\n(The bar indicates repetition, thus $0.\\overline{\\underline{a}\\,\\underline{b}\\,\\underline{c}}$ is the infinite repeating decimal $0.\\underline{a}\\,\\underline{b}\\,\\underline{c}\\,\\underline{a}\\,\\underline{b}\\,\\underline{c}\\cdots$)",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$9$"}, {"option_id": "B", "text": "$10$"}, {"option_id": "C", "text": "$11$"}, {"option_id": "D", "text": "$13$"}, {"option_id": "E", "text": "$14$"}],
+    "correct_answer": "D", "difficulty": "medium", "points": 1, "average_time_seconds": 180,
+    "solution_explanation": "The left side is $\\tfrac{100a + 10b + c}{999}$ and the right side is $\\tfrac{a + b + c}{27}$. Multiplying out gives $100a + 10b + c = 37(a + b + c)$, so $7a = 3b + 4c$. Counting digit solutions for $a = 1, \\ldots, 9$: $1, 1, 1, 2, 3, 2, 1, 1, 1$. The total is $13$.",
+    "source_citation": "2022 AMC 10A, Problem 17", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q18", "section": "Mathematics", "topic": "Geometry", "subtopic": "Transformations", "question_number": 18, "passage": "",
+    "question_text": "Let $T_k$ be the transformation of the coordinate plane that first rotates the plane $k$ degrees counterclockwise around the origin and then reflects the plane across the $y$-axis. What is the least positive integer $n$ such that performing the sequence of transformations $T_1, T_2, T_3, \\ldots, T_n$ returns the point $(1, 0)$ back to itself?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$359$"}, {"option_id": "B", "text": "$360$"}, {"option_id": "C", "text": "$719$"}, {"option_id": "D", "text": "$720$"}, {"option_id": "E", "text": "$721$"}],
+    "correct_answer": "A", "difficulty": "hard", "points": 1, "average_time_seconds": 210,
+    "solution_explanation": "Track the point's angle $\\theta$ in degrees. $T_k$ sends $\\theta$ to $180 - (\\theta + k)$. Two steps give $T_{k+1}(T_k(\\theta)) = \\theta - 1$, so after $2m$ steps the angle is $-m$, and after $2m + 1$ steps it is $179 - m$ (starting from $\\theta = 0$). The odd case returns to $0$ first, when $m = 179$, so $n = 359$.",
+    "source_citation": "2022 AMC 10A, Problem 18", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q19", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Harmonic sums mod p", "question_number": 19, "passage": "",
+    "question_text": "Define $L_n$ as the least common multiple of all the integers from $1$ to $n$ inclusive. There is a unique integer $h$ such that\n$\\dfrac11 + \\dfrac12 + \\dfrac13 + \\cdots + \\dfrac{1}{17} = \\dfrac{h}{L_{17}}$.\nWhat is the remainder when $h$ is divided by $17$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$1$"}, {"option_id": "B", "text": "$3$"}, {"option_id": "C", "text": "$5$"}, {"option_id": "D", "text": "$7$"}, {"option_id": "E", "text": "$9$"}],
+    "correct_answer": "C", "difficulty": "hard", "points": 1, "average_time_seconds": 210,
+    "solution_explanation": "$h = \\sum \\tfrac{L_{17}}{k}$. For $k < 17$ each term still contains the factor $17$, so mod $17$ only $\\tfrac{L_{17}}{17} = L_{16} = 2^4 \\cdot 3^2 \\cdot 5 \\cdot 7 \\cdot 11 \\cdot 13$ remains. Mod $17$: $(-1) \\cdot 9 \\cdot 5 \\cdot 7 \\cdot 11 \\cdot 13 \\equiv 5$.",
+    "source_citation": "2022 AMC 10A, Problem 19", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q20", "section": "Mathematics", "topic": "Algebra", "subtopic": "Sequences", "question_number": 20, "passage": "",
+    "question_text": "A four-term sequence is formed by adding each term of a four-term arithmetic sequence of positive integers to the corresponding term of a four-term geometric sequence of positive integers. The first three terms of the resulting four-term sequence are $57$, $60$, and $91$. What is the fourth term of this sequence?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$190$"}, {"option_id": "B", "text": "$194$"}, {"option_id": "C", "text": "$198$"}, {"option_id": "D", "text": "$202$"}, {"option_id": "E", "text": "$206$"}],
+    "correct_answer": "E", "difficulty": "hard", "points": 1, "average_time_seconds": 210,
+    "solution_explanation": "With terms $a + kd + br^k$: the second difference removes the arithmetic part, giving $b(r - 1)^2 = 91 - 2 \\cdot 60 + 57 = 28$. $r = 2$, $b = 28$ forces the arithmetic terms negative. $r = 3$, $b = 7$ gives $a = 50$, $d = -11$: arithmetic terms $50, 39, 28, 17$ and geometric terms $7, 21, 63, 189$. The fourth term is $17 + 189 = 206$.",
+    "source_citation": "2022 AMC 10A, Problem 20", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q21", "section": "Mathematics", "topic": "Geometry", "subtopic": "3D geometry", "question_number": 21, "passage": "",
+    "question_text": "A bowl is formed by attaching four regular hexagons of side $1$ to a square of side $1$: each hexagon is attached along one side of the square and tilted outward, and the edges of adjacent hexagons coincide. What is the area of the octagon obtained by joining the top eight vertices of the four hexagons, situated on the rim of the bowl?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$6$"}, {"option_id": "B", "text": "$7$"}, {"option_id": "C", "text": "$5 + 2\\sqrt2$"}, {"option_id": "D", "text": "$8$"}, {"option_id": "E", "text": "$9$"}],
+    "correct_answer": "B", "difficulty": "hard", "points": 1, "average_time_seconds": 240,
+    "solution_explanation": "Seen from above, each hexagon's two middle vertices lie $\\tfrac12$ beyond the square's corners along its edge. Adjacent hexagons share the edge from a square corner to a middle vertex, so the two middle vertices coincide, at $\\tfrac12$ out from the corner in both directions. That fixes the tilt: each middle vertex is $\\tfrac12$ out horizontally, so each top edge is $1$ unit out from its square edge. The top edges therefore lie on the sides of a $3 \\times 3$ square, each with length $1$ centred on a side. The rim octagon is that square with four corner triangles (legs $1$) cut off: $9 - 4 \\cdot \\tfrac12 = 7$.",
+    "source_citation": "2022 AMC 10A, Problem 21", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q22", "section": "Mathematics", "topic": "Counting", "subtopic": "Permutations", "question_number": 22, "passage": "",
+    "question_text": "Suppose that $13$ cards numbered $1, 2, 3, \\ldots, 13$ are arranged in a row. The task is to pick them up in numerically increasing order, working repeatedly from left to right. In the example below, cards $1, 2, 3$ are picked up on the first pass, $4$ and $5$ on the second pass, $6$ on the third pass, $7, 8, 9, 10$ on the fourth pass, and $11, 12, 13$ on the fifth pass. For how many of the $13!$ possible orderings of the cards will the $13$ cards be picked up in exactly two passes?\n$\\boxed{7}\\;\\boxed{11}\\;\\boxed{8}\\;\\boxed{6}\\;\\boxed{4}\\;\\boxed{5}\\;\\boxed{9}\\;\\boxed{12}\\;\\boxed{1}\\;\\boxed{13}\\;\\boxed{10}\\;\\boxed{2}\\;\\boxed{3}$",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$4082$"}, {"option_id": "B", "text": "$4095$"}, {"option_id": "C", "text": "$4096$"}, {"option_id": "D", "text": "$8178$"}, {"option_id": "E", "text": "$8191$"}],
+    "correct_answer": "D", "difficulty": "hard", "points": 1, "average_time_seconds": 240,
+    "solution_explanation": "Exactly two passes means the cards $1, \\ldots, k$ appear left to right and so do $k + 1, \\ldots, 13$, for some $1 \\le k \\le 12$. Interleaving the two runs gives $\\binom{13}{k}$ orders. Exactly one of them, the fully sorted order, is picked up in a single pass. Total: $\\sum_{k=1}^{12}\\left(\\binom{13}{k} - 1\\right) = (2^{13} - 2) - 12 = 8178$.",
+    "source_citation": "2022 AMC 10A, Problem 22", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q23", "section": "Mathematics", "topic": "Geometry", "subtopic": "Coordinates and trapezoids", "question_number": 23, "passage": "",
+    "question_text": "Isosceles trapezoid $ABCD$ has parallel sides $\\overline{AD}$ and $\\overline{BC}$, with $BC < AD$ and $AB = CD$. There is a point $P$ in the plane such that $PA = 1$, $PB = 2$, $PC = 3$, and $PD = 4$. What is $\\frac{BC}{AD}$?",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$\\dfrac14$"}, {"option_id": "B", "text": "$\\dfrac13$"}, {"option_id": "C", "text": "$\\dfrac12$"}, {"option_id": "D", "text": "$\\dfrac23$"}, {"option_id": "E", "text": "$\\dfrac34$"}],
+    "correct_answer": "B", "difficulty": "hard", "points": 1, "average_time_seconds": 240,
+    "solution_explanation": "Put $A = (-a, 0)$, $D = (a, 0)$, $B = (-b, h)$, $C = (b, h)$ and $P = (x, y)$. Then $PD^2 - PA^2 = -4ax$ and $PC^2 - PB^2 = -4bx$. So $\\tfrac{AD}{BC} = \\tfrac ab = \\tfrac{16 - 1}{9 - 4} = 3$, and $\\tfrac{BC}{AD} = \\tfrac13$.",
+    "source_citation": "2022 AMC 10A, Problem 23", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q24", "section": "Mathematics", "topic": "Counting", "subtopic": "Parking functions", "question_number": 24, "passage": "",
+    "question_text": "How many strings of length $5$ formed from the digits $0$, $1$, $2$, $3$, $4$ are there such that for each $j \\in \\{1, 2, 3, 4\\}$, at least $j$ of the digits are less than $j$? (For example, $02214$ satisfies this condition because it contains at least $1$ digit less than $1$, at least $2$ digits less than $2$, at least $3$ digits less than $3$, and at least $4$ digits less than $4$. The string $23404$ does not satisfy the condition because it does not contain at least $2$ digits less than $2$.)",
+    "type": "multiple_choice_single", "image_url": null, "option_images": {},
+    "options": [{"option_id": "A", "text": "$500$"}, {"option_id": "B", "text": "$625$"}, {"option_id": "C", "text": "$1089$"}, {"option_id": "D", "text": "$1199$"}, {"option_id": "E", "text": "$1296$"}],
+    "correct_answer": "E", "difficulty": "hard", "points": 1, "average_time_seconds": 240,
+    "solution_explanation": "These strings are parking functions of length $5$. Picture $6$ parking spots on a circle and $5$ cars, each with a preferred spot from $0$ to $5$, every car parking at the first free spot clockwise. One spot stays empty, and a string is valid exactly when that empty spot is spot $5$. Rotating all preferences shows each spot is equally likely to be the empty one, so the count is $\\tfrac{6^5}{6} = 6^4 = 1296$.",
+    "source_citation": "2022 AMC 10A, Problem 24", "source_type": "official"
+  },
+  {
+    "question_id": "AMC10A-2022-Q25", "section": "Mathematics", "topic": "Number Theory", "subtopic": "Lattice points", "question_number": 25, "passage": "",
+    "question_text": "Let $R$, $S$, and $T$ be squares that have vertices at lattice points (i.e., points whose coordinates are both integers) in the coordinate plane, together with their interiors. The bottom edge of each square is on the $x$-axis. The left edge of $R$ and the right edge of $S$ are on the $y$-axis, and $R$ contains $\\frac94$ as many lattice points as does $S$. The top two vertices of $T$ are in $R \\cup S$, and $T$ contains $\\frac14$ of the lattice points contained in $R \\cup S$. See the figure (not drawn to scale).\nThe fraction of lattice points in $S$ that are in $S \\cap T$ is $27$ times the fraction of lattice points in $R$ that are in $R \\cap T$. What is the minimum possible value of the edge length of $R$ plus the edge length of $S$ plus the edge length of $T$?",
+    "type": "multiple_choice_single", "image_url": "q25.svg", "option_images": {},
+    "options": [{"option_id": "A", "text": "$336$"}, {"option_id": "B", "text": "$337$"}, {"option_id": "C", "text": "$338$"}, {"option_id": "D", "text": "$339$"}, {"option_id": "E", "text": "$340$"}],
+    "correct_answer": "B", "difficulty": "hard", "points": 1, "average_time_seconds": 300,
+    "solution_explanation": "A square of side $n$ holds $(n + 1)^2$ lattice points; write $s + 1 = 2m$ and $r + 1 = 3m$. $R \\cup S$ holds $9m^2 + 4m^2 - 2m$ points (the $y$-axis column is shared), so $(t + 1)^2 = \\tfrac{13m^2 - 2m}{4}$. If $T$ spans $a + 1$ columns in $S$ and $t - a + 1$ in $R$, the ratio condition becomes $a + 1 = 12(t - a + 1)$. The smallest solution with everything an integer and $t \\le s$ is $m = 50$, $t + 1 = 90$, $a = 83$. That gives $r = 149$, $s = 99$, $t = 89$, and $149 + 99 + 89 = 337$.",
+    "source_citation": "2022 AMC 10A, Problem 25", "source_type": "official"
+  }
+]
