@@ -138,7 +138,7 @@ describe('attempt review', () => {
 
 describe('admin review after sharing the helpers', () => {
     test('exam rows keep their fields and stay free of explanations', async () => {
-        const { attempts } = await getJson(`/admin/scores/exams/${encodeURIComponent(STUDENT)}`);
+        const { attempts } = await getJson(`/admin/scores/exams/${encodeURIComponent(STUDENT)}`, 'admin');
         const answer = attempts[0].answers[0];
         assert.deepEqual(
             [answer.question_number, answer.question_text, answer.response_text, answer.correct_text],
@@ -148,7 +148,7 @@ describe('admin review after sharing the helpers', () => {
     });
 
     test('maths rows keep their misconception fields', async () => {
-        const { attempts } = await getJson(`/admin/scores/math/${encodeURIComponent(STUDENT)}`);
+        const { attempts } = await getJson(`/admin/scores/math/${encodeURIComponent(STUDENT)}`, 'admin');
         const answer = attempts[0].answers[0];
         assert.deepEqual(
             [answer.question_text, answer.chosen_text, answer.correct_text, answer.mistake_tag, answer.mistake_why, answer.mistake_fix],

@@ -11,8 +11,7 @@ const VocabQuestion = require('../../model/vocabSchema');
 const ExamModule = require('../../model/ExamModule');
 const { forFamily } = require('../../model/ExamQuestion');
 const { scoresFor } = require('../../model/ExamScore');
-const meRouter = require('../../router/me');
-const adminRouter = require('../../router/admin');
+const { mountRoutes } = require('../../routes');
 
 const ids = {
     satAttempt: new mongoose.Types.ObjectId(),
@@ -24,13 +23,16 @@ const ids = {
 
 const STUDENT = 'asha@example.com';
 const OTHER_STUDENT = 'ravi@example.com';
+const ADMIN = 'admin@example.com';
 
 const daysAgo = (n) => new Date(Date.now() - n * 864e5);
 
 async function seed() {
-    const [asha, ravi] = await User.insertMany([
+    // Fictional people only (example.com addresses are reserved and never deliver).
+    const [asha, ravi, admin] = await User.insertMany([
         { name: 'Asha Rao', email: STUDENT, password: 'x'.repeat(10) },
-        { name: 'Ravi', email: OTHER_STUDENT, password: 'x'.repeat(10) }
+        { name: 'Ravi', email: OTHER_STUDENT, password: 'x'.repeat(10) },
+        { name: 'Test Admin', email: ADMIN, password: 'x'.repeat(10), role: 'admin' }
     ], { rawResult: false, lean: false });
 
     await forFamily('sat').insertMany([
@@ -78,7 +80,7 @@ async function seed() {
         }]
     });
 
-    return { asha, ravi };
+    return { asha, ravi, admin };
 }
 
 async function startTestApp(port = 0) {
@@ -87,13 +89,14 @@ async function startTestApp(port = 0) {
     const users = await seed();
 
     const app = express();
+    app.use(express.json());
     app.use((req, res, next) => {
         const user = users[req.get('x-test-user')];
-        req.session = user ? { userId: user._id } : {};
+        req.session = user ? { userId: user._id, role: user.role } : {};
         next();
     });
-    app.use('/api/me', meRouter);
-    app.use('/api/admin', adminRouter);
+    // The same routes and auth gates as production (routes.js).
+    mountRoutes(app);
 
     const server = await new Promise((resolve) => {
         const s = app.listen(port, () => resolve(s));
@@ -109,4 +112,4 @@ async function startTestApp(port = 0) {
     };
 }
 
-module.exports = { startTestApp, ids, STUDENT, OTHER_STUDENT };
+module.exports = { startTestApp, ids, STUDENT, OTHER_STUDENT, ADMIN };

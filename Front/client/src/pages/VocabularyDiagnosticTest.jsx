@@ -112,7 +112,7 @@ export default function VocabularyDiagnosticTest() {
 
     async function fetchPreviousAssessment(email) {
       try {
-        const response = await apiFetch(`/vocabscores?email=${encodeURIComponent(email)}`);
+        const response = await apiFetch('/vocabscores');
         if (!response.ok) return null;
         const data = await response.json();
         const assessments = data?.assessments || [];

@@ -40,13 +40,13 @@ function useDashboardData() {
       const user = session.data;
       setState((s) => ({ ...s, user }));
 
-      const email = encodeURIComponent(user.email);
+      // Score endpoints return the signed-in user's own data; no email goes in the URL.
       const results = await Promise.all([
         loadJson('/math/catalog', []),
         loadJson('/exams/catalog', []),
-        loadJson(`/math/scores?email=${email}`, {}),
-        loadJson(`/exams/scores?email=${email}`, {}),
-        loadJson(`/vocabscores?email=${email}`, {})
+        loadJson('/math/scores', {}),
+        loadJson('/exams/scores', {}),
+        loadJson('/vocabscores', {})
       ]);
       if (cancelled) return;
 

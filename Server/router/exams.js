@@ -43,28 +43,31 @@ router.get('/questions', authenticate, async (req, res) => {
 });
 
 // Save a finished module attempt for the signed-in user.
+// The owner is always the session user; any username/email in the body is ignored.
 router.post('/scores', authenticate, async (req, res) => {
-  const { username, email, attempt } = req.body;
-  if (!username || !email || !attempt) {
-    return res.status(400).json({ error: 'username, email and attempt are required' });
+  const { attempt } = req.body || {};
+  if (!attempt || typeof attempt !== 'object') {
+    return res.status(400).json({ error: 'attempt is required' });
   }
   try {
     const family = await familyOf(attempt.exam);
     if (!family) return res.status(400).json({ error: 'Unknown exam' });
-    const user = await addExamAttempt(family, username, email, attempt);
+    const { _id, ...fields } = attempt;
+    const user = await addExamAttempt(family, req.rootUser.name, req.rootUser.email, fields);
     const saved = user.attempts[user.attempts.length - 1];
-    console.log(`[exams/scores] saved attempt ${saved._id} to ${user.collection.collectionName} for ${email} (${attempt.exam} ${attempt.section || 'full'}: ${saved.correct}/${saved.total})`);
+    console.log(`[exams/scores] saved attempt ${saved._id} to ${user.collection.collectionName} (${attempt.exam} ${attempt.section || 'full'}: ${saved.correct}/${saved.total})`);
     res.status(201).json({ message: 'Score saved successfully', attemptId: saved._id });
   } catch (err) {
-    console.error('[exams/scores] failed to save score:', err);
+    console.error('[exams/scores] failed to save score:', err.message);
     res.status(500).json({ error: 'Server error, failed to save score' });
   }
 });
 
-// A user's past attempts, optionally filtered by exam/section/module.
+// The signed-in user's own past attempts, optionally filtered by exam/section/module.
+// An `email` query parameter is ignored.
 router.get('/scores', authenticate, async (req, res) => {
-  const { email, exam, section, module } = req.query;
-  if (!email) return res.status(400).json({ error: 'email is required' });
+  const { exam, section, module } = req.query;
+  const email = req.rootUser.email;
   try {
     // One exam → its family's collection; no exam → every family's attempts together.
     const families = exam ? [await familyOf(exam)].filter(Boolean) : FAMILIES;
@@ -76,7 +79,7 @@ router.get('/scores', authenticate, async (req, res) => {
     if (section) attempts = attempts.filter((a) => a.section === section);
     if (module) attempts = attempts.filter((a) => a.module === Number(module));
 
-    res.status(200).json({ email: docs[0].email, username: docs[0].username, attempts });
+    res.status(200).json({ username: docs[0].username, attempts });
   } catch (err) {
     res.status(500).json({ error: 'Server error' });
   }

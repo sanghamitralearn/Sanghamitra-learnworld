@@ -208,7 +208,7 @@ function useMathProgress() {
             if (!cancelled) setInProgress(new Set(rows.map((p) => `${p.grade}/${p.chapter}/${p.level}`)));
           })
           .catch(() => {});
-        const res = await apiFetch(`/math/scores?email=${encodeURIComponent(email)}`);
+        const res = await apiFetch('/math/scores');
         if (!res.ok) return;
         const { attempts = [] } = await res.json();
         if (cancelled) return;

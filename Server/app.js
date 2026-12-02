@@ -4,12 +4,7 @@ const MongoStore = require('connect-mongo');
 const cookieParser = require('cookie-parser');
 const mongoose = require('mongoose');
 const dns = require('dns');
-const User = require('./model/userSchema');
-const authRouter = require('./router/auth');
-const mathRouter = require('./router/math');
-const examsRouter = require('./router/exams');
-const adminRouter = require('./router/admin');
-const meRouter = require('./router/me');
+const { mountRoutes } = require('./routes');
 const dotenv = require('dotenv');
 const cors = require('cors');
 
@@ -72,12 +67,8 @@ app.use(session({
 }));
 
 
-// Routes
-app.use('/api', authRouter);
-app.use('/api/math', mathRouter);
-app.use('/api/exams', examsRouter);
-app.use('/api/admin', adminRouter);
-app.use('/api/me', meRouter);
+// Routes (and the auth checks in front of them) live in routes.js, shared with the tests.
+mountRoutes(app);
 
 app.get('/', (req, res) => {
     res.send('Hello World');

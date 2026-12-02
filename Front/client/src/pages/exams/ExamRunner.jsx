@@ -956,7 +956,7 @@ export function ExamAnalysis() {
         const s = await requireSession(navigate, `/competitive-exams/${exam}/analysis`);
         if (!s || cancelled) return;
         const [scoresRes, paper] = await Promise.all([
-          apiFetch(`/exams/scores?email=${encodeURIComponent(s.email)}&exam=${encodeURIComponent(exam)}`),
+          apiFetch(`/exams/scores?exam=${encodeURIComponent(exam)}`),
           loadPaper(exam),
         ]);
         if (cancelled) return;

@@ -34,53 +34,69 @@ router.get('/questions', authenticate, async (req, res) => {
   }
 });
 
-// Save a bootcamp attempt for the signed-in user. Called as soon as the diagnostic
-// finishes so progress isn't lost if the user never does the recheck.
+// Fields a client may set on its own attempt. Anything else in the body (e.g. _id, email) is dropped.
+const ATTEMPT_FIELDS = [
+  'grade', 'chapter_slug', 'chapter_name', 'level',
+  'warmup_correct', 'warmup_total', 'diagnostic_correct', 'diagnostic_total', 'diagnostic_unattempted',
+  'recheck_correct', 'recheck_total', 'total_score', 'warmup_time', 'diagnostic_time', 'recheck_time',
+  'avg_time_per_correct', 'answers', 'started_at', 'submitted_at', 'diagnostic_started_at',
+  'diagnostic_submitted_at', 'last_question_reached', 'exit_reason', 'client_errors'
+];
+const pickAttemptFields = (src) => Object.fromEntries(
+  Object.entries(src || {}).filter(([k]) => ATTEMPT_FIELDS.includes(k))
+);
+
+// Save a bootcamp attempt for the signed-in user. Called as soon as the warm-up
+// finishes so progress isn't lost if the user never does the diagnostic or recheck.
+// The owner is always the session user; any username/email in the body is ignored.
 router.post('/scores', authenticate, async (req, res) => {
-  const { username, email, attempt } = req.body;
-  if (!username || !email || !attempt) {
-    console.error('[math/scores] rejected: missing username/email/attempt in request body', { username, email, hasAttempt: !!attempt });
-    return res.status(400).json({ error: 'username, email and attempt are required' });
+  const { attempt } = req.body || {};
+  if (!attempt || typeof attempt !== 'object') {
+    console.error('[math/scores] rejected: missing attempt in request body');
+    return res.status(400).json({ error: 'attempt is required' });
   }
   try {
-    const user = await addOrUpdateMathAttempt(username, email, attempt);
+    const user = await addOrUpdateMathAttempt(req.rootUser.name, req.rootUser.email, pickAttemptFields(attempt));
     const savedAttempt = user.attempts[user.attempts.length - 1];
-    console.log(`[math/scores] saved attempt ${savedAttempt._id} for ${email} (${attempt.chapter_name}, level ${attempt.level})`);
+    console.log(`[math/scores] saved attempt ${savedAttempt._id} (${attempt.chapter_slug}, level ${attempt.level})`);
     res.status(201).json({ message: 'Score saved successfully', attemptId: savedAttempt._id });
-    notifyNewMathAttempt(username, attempt).catch((err) => console.error('Failed to post score notification:', err));
+    notifyNewMathAttempt(req.rootUser.name, attempt).catch((err) => console.error('Failed to post score notification:', err.message));
   } catch (err) {
-    console.error('[math/scores] failed to save score:', err);
+    console.error('[math/scores] failed to save score:', err.message);
     res.status(500).json({ error: 'Server error, failed to save score' });
   }
 });
 
-// Update a previously saved attempt with recheck results once the user finishes it.
+// Update one of the signed-in user's own attempts (diagnostic / recheck checkpoints).
 router.patch('/scores/:attemptId', authenticate, async (req, res) => {
-  const { email, updates } = req.body;
-  if (!email || !updates) {
-    return res.status(400).json({ error: 'email and updates are required' });
+  const { updates } = req.body || {};
+  if (!updates || typeof updates !== 'object') {
+    return res.status(400).json({ error: 'updates are required' });
+  }
+  if (!mongoose.isValidObjectId(req.params.attemptId)) {
+    return res.status(400).json({ error: 'Invalid attempt id' });
   }
   try {
-    const userScores = await MathScore.findOne({ email });
-    if (!userScores) return res.status(404).json({ message: 'User not found' });
+    const userScores = await MathScore.findOne({ email: req.rootUser.email });
+    if (!userScores) return res.status(404).json({ message: 'Attempt not found' });
     const attempt = userScores.attempts.id(req.params.attemptId);
     if (!attempt) return res.status(404).json({ message: 'Attempt not found' });
-    Object.assign(attempt, updates);
+    Object.assign(attempt, pickAttemptFields(updates));
     await userScores.save();
-    console.log(`[math/scores] updated attempt ${req.params.attemptId} for ${email} with recheck results`);
+    console.log(`[math/scores] updated attempt ${req.params.attemptId}`);
     res.status(200).json({ message: 'Attempt updated successfully' });
   } catch (err) {
-    console.error('[math/scores] failed to update score:', err);
+    console.error('[math/scores] failed to update score:', err.message);
     res.status(500).json({ error: 'Server error, failed to update score' });
   }
 });
 
-// Fetch a user's past attempts, optionally filtered by grade/chapter/level.
+// The signed-in user's own past attempts, optionally filtered by grade/chapter/level.
+// An `email` query parameter is ignored: students can only ever read their own scores.
 router.get('/scores', authenticate, async (req, res) => {
-  const { email, grade, chapter, level } = req.query;
-  if (!email) return res.status(400).json({ error: 'email is required' });
+  const { grade, chapter, level } = req.query;
   try {
-    const userScores = await MathScore.findOne({ email });
+    const userScores = await MathScore.findOne({ email: req.rootUser.email });
     if (!userScores) return res.status(404).json({ message: 'User not found' });
 
     let attempts = userScores.attempts;
@@ -88,7 +104,7 @@ router.get('/scores', authenticate, async (req, res) => {
     if (chapter) attempts = attempts.filter((a) => a.chapter_slug === chapter);
     if (level) attempts = attempts.filter((a) => a.level === Number(level));
 
-    res.status(200).json({ email: userScores.email, username: userScores.username, attempts });
+    res.status(200).json({ username: userScores.username, attempts });
   } catch (err) {
     res.status(500).json({ error: 'Server error' });
   }

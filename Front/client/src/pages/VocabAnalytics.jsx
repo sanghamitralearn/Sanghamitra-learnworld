@@ -30,15 +30,15 @@ export default function VocabAnalytics() {
         const data = await response.json();
         if (cancelled) return;
         setUsername(data.username || 'User');
-        await fetchUserData(data.email);
+        await fetchUserData();
       } catch (error) {
         console.error('Error fetching session info:', error);
       }
     }
 
-    async function fetchUserData(email) {
+    async function fetchUserData() {
       try {
-        const response = await apiFetch(`/vocabscores?email=${encodeURIComponent(email)}&date=${encodeURIComponent(quizId)}`);
+        const response = await apiFetch(`/vocabscores?date=${encodeURIComponent(quizId)}`);
         if (!response.ok) throw new Error('Network response was not ok ' + response.statusText);
         const userData = await response.json();
         if (cancelled) return;

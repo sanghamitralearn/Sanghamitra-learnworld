@@ -52,14 +52,12 @@ router.post('/signin', async (req, res) => {
 
     try {
         const user = await User.findOne({ email: email });
-        console.log('User found:');
 
         if (!user) {
             return res.status(400).json({ error: 'Invalid credentials' });
         }
 
         const isMatch = await bcrypt.compare(password, user.password);
-        console.log('Password match:', isMatch);
 
         if (!isMatch) {
             return res.status(400).json({ error: 'Invalid credentials' });
@@ -71,11 +69,10 @@ router.post('/signin', async (req, res) => {
         req.session.username = user.name;
         req.session.email = user.email;
         req.session.role = user.role;
-        console.log(req.session.email, req.session.username);
         res.status(200).json({ message: 'User signed in successfully' });
 
     } catch (error) {
-        console.error('Error signing in user:', error);
+        console.error('Error signing in user:', error.message);
         res.status(500).json({ error: 'Server error, failed to sign in' });
     }
 });
@@ -93,6 +90,9 @@ router.get('/session-info', (req, res) => {
     }
 });
 
+// SECURITY (open issue, see docs/PRIVACY.md): these two reset endpoints let anyone set a new
+// password for any account, admins included, knowing only its email. Left unchanged by decision
+// pending an emailed-token reset; must be fixed before real student data is collected at scale.
 router.post('/reset-password/check-email', async (req, res) => {
     const { email } = req.body;
     try {
@@ -136,10 +136,13 @@ router.get('/gre_writing_topics', authenticate, async (req, res) => {
 });
 
 // Route to save writing response
-router.post('/gre_writing_response', async (req, res) => {
-  const { username, email, topic_id, topic_text, time, response_text } = req.body;
+// The owner is always the session user; any username/email in the body is ignored.
+router.post('/gre_writing_response', authenticate, async (req, res) => {
+  const { topic_id, topic_text, time, response_text } = req.body;
+  const username = req.rootUser.name;
+  const email = req.rootUser.email;
 
-  if (!username || !email || !topic_id || !topic_text || !time || !response_text) {
+  if (!topic_id || !topic_text || !time || !response_text) {
     return res.status(400).json({ message: 'All fields are required' });
   }
 
@@ -189,8 +192,6 @@ router.get('/check-auth', (req, res) => {
 });
 
 router.get('/dashboard', authenticate, (req, res) => {
-    console.log('Inside /dashboard route');
-    console.log('User Data:', req.rootUser);
     res.json({ name: req.rootUser.name, email: req.rootUser.email, role: req.rootUser.role, token: req.token });
 });
 
@@ -221,23 +222,13 @@ router.get('/vocab-questions', authenticate, async (req, res) => {
   }
 });
 
-// Route to get vocab scores
-// Route to get vocab scores
+// The signed-in user's own vocab scores. An `email` query parameter is ignored; admins use
+// /api/admin/... for other students.
 router.get('/vocabscores', authenticate, async (req, res) => {
-  const { email, date } = req.query;
+  const { date } = req.query;
 
   try {
-    if (!email) {
-      // Fetch all scores if no email is provided — admin only
-      if (req.rootUser.role !== 'admin') {
-        return res.status(403).json({ error: 'Forbidden: Admin access required' });
-      }
-      const scores = await VocabScore.find({});
-      return res.status(200).json(scores);
-    }
-
-    // Fetch scores for the specific user
-    const userScores = await VocabScore.findOne({ email: email });
+    const userScores = await VocabScore.findOne({ email: req.rootUser.email });
     
     if (!userScores) {
       return res.status(404).json({ message: 'User not found' });
@@ -249,7 +240,7 @@ router.get('/vocabscores', authenticate, async (req, res) => {
       if (!assessment) {
         return res.status(404).json({ message: 'Assessment not found for the provided date' });
       }
-      return res.status(200).json({ email: userScores.email, assessments: [assessment] });
+      return res.status(200).json({ assessments: [assessment] });
     }
 
     // Return all scores for the user if no date is provided or if date is 'null'
@@ -262,10 +253,13 @@ router.get('/vocabscores', authenticate, async (req, res) => {
 
   
   // POST route to add a new score
-router.post('/vocabscoreadd', async (req, res) => {
-  const { username, email, assessments } = req.body;
+// The owner is always the session user; any username/email in the body is ignored.
+router.post('/vocabscoreadd', authenticate, async (req, res) => {
+  const { assessments } = req.body;
+  const username = req.rootUser.name;
+  const email = req.rootUser.email;
 
-  if (!username || !email || !assessments) {
+  if (!Array.isArray(assessments) || !assessments.length) {
     return res.status(400).json({ error: 'Please provide all required fields' });
   }
 
@@ -278,7 +272,7 @@ router.post('/vocabscoreadd', async (req, res) => {
     res.status(201).json({ message: 'Score added successfully' });
     notifyNewVocabAssessment(username, newAssessment).catch((err) => console.error('Failed to post score notification:', err));
   } catch (error) {
-    console.error('Error adding score:', error);
+    console.error('Error adding score:', error.message);
     res.status(500).json({ error: 'Server error, failed to add score' });
   }
 });

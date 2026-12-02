@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "node --test test/me.test.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
     "seed:math": "node seed/mathSeed.js",
     "seed:exams": "node seed/examSeedSat.js && node seed/examSeedGre.js && node seed/examSeedGmat.js && node seed/examSeedAct.js && node seed/examSeedCat.js && node seed/examSeedJeeMain.js && node seed/examSeedJeeAdvanced.js && node seed/examSeedGateDa.js && node seed/examSeedAmc8.js && node seed/examSeedAmc10.js && node seed/examSeedAmc12.js && node seed/examSeedAime.js",
     "seed:amc-8": "node seed/examSeedAmc8.js",

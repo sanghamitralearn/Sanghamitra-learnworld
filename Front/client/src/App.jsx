@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import Layout from './components/Layout';
 import RequireAuth from './components/RequireAuth';
+import RequireAdmin from './components/RequireAdmin';
 import Home from './pages/Home';
 
 // Every page except Home is loaded on demand, so a visit only downloads the code for the page shown.
@@ -67,10 +68,13 @@ export default function App() {
               <Route path="/competitive-exams/:exam/:section/:module" element={<ExamRunner />} />
             </Route>
 
-            <Route path="/admin" element={<AdminDashboard />} />
-            <Route path="/admin/course/maths/insights" element={<AdminMathInsights />} />
-            <Route path="/admin/course/:course" element={<AdminCourseDashboard />} />
-            <Route path="/admin/user-detail" element={<AdminUserDetail />} />
+            {/* Client-side guard for admin pages. The real check is on the server (routes.js). */}
+            <Route element={<RequireAdmin />}>
+              <Route path="/admin" element={<AdminDashboard />} />
+              <Route path="/admin/course/maths/insights" element={<AdminMathInsights />} />
+              <Route path="/admin/course/:course" element={<AdminCourseDashboard />} />
+              <Route path="/admin/user-detail" element={<AdminUserDetail />} />
+            </Route>
           </Route>
 
           <Route path="/login" element={<Suspense fallback={null}><Login /></Suspense>} />

@@ -168,7 +168,7 @@ export function CourseTests() {
         if (!sessionRes.ok) return;
         const { email } = await sessionRes.json();
         if (cancelled || !email) return;
-        const res = await apiFetch(`/exams/scores?email=${encodeURIComponent(email)}`);
+        const res = await apiFetch('/exams/scores');
         if (!res.ok) return;
         const { attempts = [] } = await res.json();
         if (cancelled) return;
