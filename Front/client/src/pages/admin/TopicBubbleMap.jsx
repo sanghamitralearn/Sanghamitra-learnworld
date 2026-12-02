@@ -96,6 +96,11 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
   const all = useMemo(() => chaptersForPhase(entries, catalog, phase, threshold), [entries, catalog, phase, threshold]);
   const grades = useMemo(() => [...new Set(all.map((c) => c.grade))]
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true })), [all]);
+  // Grades the student attempted but has no answers for in this phase (e.g. every attempt
+  // abandoned before the diagnostic). Shown as disabled tabs so a missing grade is explained.
+  const emptyGrades = useMemo(() => [...new Set(entries.map((a) => a.grade))]
+    .filter((g) => g && !grades.includes(g))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true })), [entries, grades]);
   const inGrade = useMemo(() => all.filter((c) => !grade || c.grade === grade), [all, grade]);
   const chapterOptions = useMemo(() => [...inGrade]
     .sort((a, b) => a.grade.localeCompare(b.grade, undefined, { numeric: true }) || chapterNo(a.key) - chapterNo(b.key)), [inGrade]);
@@ -182,19 +187,25 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
         <label className="tb-field tb-field-grow">
           <span>Chapter</span>
           <select className="adm-trend-select" value={chapterOn} onChange={(e) => { setChapter(e.target.value); setHover(null); }}>
-            <option value="">All chapters with {PHASES[phase].label.toLowerCase()} answers ({chapterOptions.length})</option>
+            <option value="">{phase === 'all' ? 'All chapters with answers' : `All chapters with ${PHASES[phase].label.toLowerCase()} answers`} ({chapterOptions.length})</option>
             {chapterOptions.map((c) => (
               <option key={c.key} value={c.key}>{grades.length > 1 && !grade ? `${gradeLabel(c.grade)} · ` : ''}{c.chapterName} — {c.percent}%</option>
             ))}
           </select>
         </label>
-        {grades.length > 1 && (
+        {(grades.length > 1 || emptyGrades.length > 0) && (
           <div className="tb-field">
             <span>Grade</span>
             <div className="dx-grade-tabs" role="tablist" aria-label="Grade">
               <button type="button" role="tab" aria-selected={!grade} className={!grade ? 'is-active' : ''} onClick={() => setGrade('')}>All</button>
               {grades.map((g) => (
                 <button key={g} type="button" role="tab" aria-selected={grade === g} className={grade === g ? 'is-active' : ''} onClick={() => setGrade(g)}>{gradeLabel(g)}</button>
+              ))}
+              {emptyGrades.map((g) => (
+                <button key={g} type="button" role="tab" aria-selected={false} aria-disabled="true" disabled className="is-empty"
+                  title={`Attempted, but no ${phase === 'all' ? '' : `${PHASES[phase].label.toLowerCase()} `}answers yet (attempts unfinished)`}>
+                  {gradeLabel(g)} <small>· no answers</small>
+                </button>
               ))}
             </div>
           </div>

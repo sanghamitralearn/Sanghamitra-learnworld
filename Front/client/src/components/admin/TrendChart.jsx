@@ -53,13 +53,15 @@ export default function TrendChart({ labels, datasets, height = 280 }) {
           pointBackgroundColor: d.hollow ? '#fff' : d.color,
           pointBorderWidth: d.hollow ? 2.5 : 2,
           tension: 0.15,
-          spanGaps: true
+          spanGaps: true,
+          clip: false, // points exactly at 100% or at the last column aren't cut in half
         }))
       },
       options: {
         responsive: true,
         maintainAspectRatio: false,
-        layout: { padding: { top: 24, right: 12 } },
+        // Room above 100% for the value labels and on the right for the last label.
+        layout: { padding: { top: 26, right: 22, left: 6 } },
         scales: {
           y: {
             min: 0,
@@ -71,7 +73,8 @@ export default function TrendChart({ labels, datasets, height = 280 }) {
           x: { ticks: { color: '#94a3b8' }, grid: { display: false } }
         },
         plugins: {
-          legend: { display: datasets.length > 1, position: 'top', align: 'end', labels: { boxWidth: 10, usePointStyle: true } },
+          // Legend below the chart, so it never sits on top of points or labels near 100%.
+          legend: { display: datasets.length > 1, position: 'bottom', align: 'center', labels: { boxWidth: 8, boxHeight: 8, usePointStyle: true, padding: 16 } },
           tooltip: {
             callbacks: {
               label: (c) => (c.dataset.hollow
