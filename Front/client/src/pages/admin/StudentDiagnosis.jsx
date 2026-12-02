@@ -12,6 +12,10 @@ export default function StudentDiagnosis({ report, catalog, username }) {
   const { summary, chapters, threshold } = report;
   const last = summary.latest;
   const firstName = (username || 'This student').split(' ')[0];
+  const gradeList = [...new Set(report.entries.map((a) => a.grade).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
+    .map((g) => String(g).replace(/^grade-/, ''));
+  const gradeText = gradeList.length ? `Grade${gradeList.length > 1 ? 's' : ''} ${gradeList.join(', ')}` : '';
   // Collapsed by default: the header (title + status) is a button that opens the full report.
   const [open, setOpen] = useState(false);
 
@@ -19,7 +23,7 @@ export default function StudentDiagnosis({ report, catalog, username }) {
     <div className={`adm-panel dx band-${status.tone} ${open ? 'is-open' : 'is-collapsed'}`}>
       <button type="button" className="dx-head dx-toggle" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="dx-body">
         <div>
-          <div className="dx-eyebrow">Diagnostic report · Mathematics</div>
+          <div className="dx-eyebrow">Diagnostic report · Mathematics{gradeText ? ` · ${gradeText}` : ''}</div>
           <h3 className="dx-title">Where {firstName} needs help</h3>
           <div className="dx-sub">
             Based on {summary.attempts} attempts ({summary.completed} completed) across {chapters.attempted} {chapters.attempted === 1 ? 'chapter' : 'chapters'}

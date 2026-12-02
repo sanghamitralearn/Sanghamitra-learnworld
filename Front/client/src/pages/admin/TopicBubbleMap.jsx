@@ -189,18 +189,24 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
           <select className="adm-trend-select" value={chapterOn} onChange={(e) => { setChapter(e.target.value); setHover(null); }}>
             <option value="">{phase === 'all' ? 'All chapters with answers' : `All chapters with ${PHASES[phase].label.toLowerCase()} answers`} ({chapterOptions.length})</option>
             {chapterOptions.map((c) => (
-              <option key={c.key} value={c.key}>{grades.length > 1 && !grade ? `${gradeLabel(c.grade)} · ` : ''}{c.chapterName} — {c.percent}%</option>
+              <option key={c.key} value={c.key}>{gradeLabel(c.grade)} · {c.chapterName} — {c.percent}%</option>
             ))}
           </select>
         </label>
-        {(grades.length > 1 || emptyGrades.length > 0) && (
+        {/* Always shown, even for one grade, so it is clear which grade the chapters belong to. */}
+        {(grades.length > 0 || emptyGrades.length > 0) && (
           <div className="tb-field">
             <span>Grade</span>
             <div className="dx-grade-tabs" role="tablist" aria-label="Grade">
-              <button type="button" role="tab" aria-selected={!grade} className={!grade ? 'is-active' : ''} onClick={() => setGrade('')}>All</button>
-              {grades.map((g) => (
-                <button key={g} type="button" role="tab" aria-selected={grade === g} className={grade === g ? 'is-active' : ''} onClick={() => setGrade(g)}>{gradeLabel(g)}</button>
-              ))}
+              {grades.length > 1 && (
+                <button type="button" role="tab" aria-selected={!grade} className={!grade ? 'is-active' : ''} onClick={() => setGrade('')}>All</button>
+              )}
+              {grades.map((g) => {
+                const active = grade === g || (grades.length === 1 && !grade);
+                return (
+                  <button key={g} type="button" role="tab" aria-selected={active} className={active ? 'is-active' : ''} onClick={() => setGrade(grades.length === 1 ? '' : g)}>{gradeLabel(g)}</button>
+                );
+              })}
               {emptyGrades.map((g) => (
                 <button key={g} type="button" role="tab" aria-selected={false} aria-disabled="true" disabled className="is-empty"
                   title={`Attempted, but no ${phase === 'all' ? '' : `${PHASES[phase].label.toLowerCase()} `}answers yet (attempts unfinished)`}>
@@ -252,7 +258,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
                   {truncate(c.chapterName, nameChars)}
                 </text>
                 <text x={10} y={cy + 13} className="tb-row-meta">
-                  {grades.length > 1 ? `${gradeLabel(c.grade)} · ` : ''}{c.topics.length} topics{unfinished ? ' · ⚠ unfinished' : ''}
+                  {gradeLabel(c.grade)} · {c.topics.length} topics{unfinished ? ' · ⚠ unfinished' : ''}
                 </text>
 
                 {/* score column */}
