@@ -160,4 +160,26 @@ describe('demo mode', () => {
         const { body } = await json('GET', '/admin/notifications', 'demo');
         assert.deepEqual(body, []);
     });
+
+    // Runs last: adds Grade 5, 8 and 9 chapters to the bank and regenerates the demo students.
+    test('demo students work across Grades 5, 8 and 9', async () => {
+        const MathChapter = require('../model/MathChapter');
+        const MathQuestion = require('../model/MathQuestion');
+        const { resetDemoCache } = require('../demo/demoData');
+        for (const g of [5, 8, 9]) {
+            await MathChapter.create({ grade: `grade-${g}`, gradeLabel: `Grade ${g}`, chapterSlug: 'ch-1-demo', chapterName: `Demo Chapter G${g}`, level: 1, title: 't' });
+            await MathQuestion.create({
+                grade: `grade-${g}`, chapterSlug: 'ch-1-demo', chapterName: `Demo Chapter G${g}`, level: 1, phase: 'diagnostic', itemId: 'd1', order: 1,
+                cluster: 'c1', clusterName: 'Topic', question: 'Q?', options: [{ text: 'a', correct: true, feedback: 'f' }, { text: 'b', correct: false, feedback: 'f', misconceptionId: 'M-1' }]
+            });
+        }
+        resetDemoCache();
+        const { body } = await json('GET', '/admin/scores', 'demo');
+        const gradesOf = (d) => new Set(d.attempts.map((a) => a.grade));
+        const all = new Set(body.math.flatMap((d) => [...gradesOf(d)]));
+        ['grade-5', 'grade-8', 'grade-9'].forEach((g) => assert.ok(all.has(g), `no demo student in ${g}`));
+        assert.ok(body.math.some((d) => gradesOf(d).size >= 2), 'some demo students work in two grades');
+        assert.ok(body.math.every((d) => d.attempts.length > 0));
+        resetDemoCache();
+    });
 });

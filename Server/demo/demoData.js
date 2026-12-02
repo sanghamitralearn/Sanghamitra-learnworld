@@ -11,17 +11,23 @@ const { maskEmail } = require('../utils/privacy');
 // Fixed, recognisable IDs: version-4 UUID shape with a "de30" (demo) marker in the last group.
 const demoId = (n) => `00000000-0000-4000-8000-de3000000${String(n).padStart(3, '0')}`;
 
-// First name + initial only, each tagged "(demo)" wherever it is shown.
+// First name + initial only, each tagged "(demo)" wherever it is shown. `grades` are the grades
+// each student works in (a couple work across two grades), so the demo covers Grades 5, 8 and 9.
+// A grade missing from the question bank falls back to whatever grades exist.
 const PEOPLE = [
-    { name: 'Meera K', skill: 0.82, quit: 0.05, speed: 1 },
-    { name: 'Arjun P', skill: 0.58, quit: 0.35, speed: 1 },   // often leaves the diagnostic unfinished
-    { name: 'Zoya S', skill: 0.71, quit: 0.1, speed: 1 },
-    { name: 'Kabir N', skill: 0.44, quit: 0.15, speed: 0.4 }, // answers very fast: possible guessing
-    { name: 'Ishita R', skill: 0.9, quit: 0, speed: 1.2 },
-    { name: 'Dev M', skill: 0.63, quit: 0.2, speed: 1 },
-    { name: 'Tara B', skill: 0.52, quit: 0.1, speed: 1.4 },
-    { name: 'Rohan J', skill: 0.76, quit: 0.25, speed: 0.9 }
+    { name: 'Meera K', skill: 0.82, quit: 0.05, speed: 1, grades: ['grade-5'] },
+    { name: 'Arjun P', skill: 0.58, quit: 0.35, speed: 1, grades: ['grade-5'] },   // often leaves the diagnostic unfinished
+    { name: 'Anaya G', skill: 0.67, quit: 0.12, speed: 1.1, grades: ['grade-5'] },
+    { name: 'Zoya S', skill: 0.71, quit: 0.1, speed: 1, grades: ['grade-8'] },
+    { name: 'Kabir N', skill: 0.44, quit: 0.15, speed: 0.4, grades: ['grade-8'] }, // answers very fast: possible guessing
+    { name: 'Vihaan T', skill: 0.6, quit: 0.2, speed: 1, grades: ['grade-8'] },
+    { name: 'Ishita R', skill: 0.9, quit: 0, speed: 1.2, grades: ['grade-9'] },
+    { name: 'Dev M', skill: 0.63, quit: 0.2, speed: 1, grades: ['grade-9'] },
+    { name: 'Sara L', skill: 0.5, quit: 0.3, speed: 0.8, grades: ['grade-9'] },
+    { name: 'Tara B', skill: 0.52, quit: 0.1, speed: 1.4, grades: ['grade-5', 'grade-8'] },
+    { name: 'Rohan J', skill: 0.76, quit: 0.25, speed: 0.9, grades: ['grade-8', 'grade-9'] }
 ];
+const CHAPTERS_PER_GRADE = 2;
 
 // Small deterministic PRNG (mulberry32).
 function rng(seed) {
@@ -36,33 +42,39 @@ function rng(seed) {
 }
 const hexId = (rand) => Array.from({ length: 24 }, () => Math.floor(rand() * 16).toString(16)).join('');
 
-// Up to 3 chapters x levels 1-3 from the lowest grade that has questions.
-async function loadBank() {
-    const catalog = await MathChapter.find({}).select('grade chapterSlug chapterName level').lean();
+// For every grade in the catalog: up to CHAPTERS_PER_GRADE chapters x levels 1-3, preferring
+// chapters whose wrong options carry misconception tags (so mistake patterns show; the Grade 9
+// bank currently has none, so it uses its first chapters). { 'grade-5': { levels, questions } }
+async function loadBanks() {
+    const catalog = await MathChapter.find({ level: { $lte: 3 } }).select('grade chapterSlug chapterName level').lean();
     const byGrade = new Map();
     catalog.forEach((c) => {
-        if (c.level > 3) return;
         if (!byGrade.has(c.grade)) byGrade.set(c.grade, []);
         byGrade.get(c.grade).push(c);
     });
-    const grades = [...byGrade.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-    // Prefer a grade whose wrong options carry misconception tags (some banks, e.g. Grade 9,
-    // have none), so the demo shows mistake patterns; fall back to the first grade with questions.
-    let fallback = null;
-    for (const grade of grades) {
-        const slugs = [...new Set(byGrade.get(grade).map((c) => c.chapterSlug))]
-            .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
-            .slice(0, 3);
-        const levels = byGrade.get(grade).filter((c) => slugs.includes(c.chapterSlug))
-            .sort((a, b) => a.chapterSlug.localeCompare(b.chapterSlug, undefined, { numeric: true }) || a.level - b.level);
+    const byNumber = (a, b) => a.localeCompare(b, undefined, { numeric: true });
+    const banks = {};
+    for (const [grade, rows] of byGrade) {
+        const tagged = new Set(await MathQuestion.distinct('chapterSlug', { grade, 'options.misconceptionId': { $nin: ['', null] } }));
+        const slugs = [...new Set(rows.map((c) => c.chapterSlug))]
+            .sort((a, b) => (tagged.has(b) - tagged.has(a)) || byNumber(a, b))
+            .slice(0, CHAPTERS_PER_GRADE)
+            .sort(byNumber);
+        const levels = rows.filter((c) => slugs.includes(c.chapterSlug))
+            .sort((a, b) => byNumber(a.chapterSlug, b.chapterSlug) || a.level - b.level);
         const questions = await MathQuestion.find({ grade, chapterSlug: { $in: slugs }, level: { $lte: 3 } })
             .select('grade chapterSlug level phase itemId order cluster options.correct options.misconceptionId recheckFor points')
             .lean();
-        if (!questions.length) continue;
-        if (questions.some((q) => (q.options || []).some((o) => o.misconceptionId))) return { levels, questions };
-        fallback = fallback || { levels, questions };
+        if (questions.length) banks[grade] = { levels, questions };
     }
-    return fallback || { levels: [], questions: [] };
+    return banks;
+}
+
+// The grades a demo student works in, falling back to the available grades in the bank.
+function gradesFor(person, i, available) {
+    const own = person.grades.filter((g) => available.includes(g));
+    if (own.length) return own;
+    return available.length ? [available[i % available.length]] : [];
 }
 
 function answerFor(q, phase, rand, p, speed) {
@@ -179,21 +191,25 @@ let cache = null;
 // [{ studentId, username, emailMasked, demoEmail, attempts }] — generated once per process.
 async function demoStudents() {
     if (cache) return cache;
-    const { levels, questions } = await loadBank();
+    const banks = await loadBanks();
+    const available = Object.keys(banks).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
     const end = Date.UTC(2026, 10, 28, 10, 0); // fixed "today" so every demo looks the same
     cache = PEOPLE.map((person, i) => {
         const rand = rng(1000 + i);
         const attempts = [];
         let t = end - 42 * 864e5 + Math.floor(rand() * 3) * 864e5;
-        levels.forEach((lv) => {
-            // Try each level until completed (at most 3 tries); quitting students restart quickly.
-            for (let tries = 0; tries < 3; tries += 1) {
-                const r = rand();
-                const outcome = r < person.quit ? 'abandoned' : r < person.quit * 1.3 ? 'partial' : 'completed';
-                attempts.push(buildAttempt({ lv, bank: questions, rand, person, date: t, outcome }));
-                t += outcome === 'completed' ? (1 + Math.floor(rand() * 3)) * 864e5 : (3 + Math.floor(rand() * 5)) * 60e3;
-                if (outcome === 'completed' && (rand() < 0.7 || tries === 2)) break;
-            }
+        gradesFor(person, i, available).forEach((grade) => {
+            const { levels, questions } = banks[grade];
+            levels.forEach((lv) => {
+                // Try each level until completed (at most 3 tries); quitting students restart quickly.
+                for (let tries = 0; tries < 3; tries += 1) {
+                    const r = rand();
+                    const outcome = r < person.quit ? 'abandoned' : r < person.quit * 1.3 ? 'partial' : 'completed';
+                    attempts.push(buildAttempt({ lv, bank: questions, rand, person, date: t, outcome }));
+                    t += outcome === 'completed' ? (1 + Math.floor(rand() * 2)) * 864e5 : (3 + Math.floor(rand() * 5)) * 60e3;
+                    if (outcome === 'completed' && (rand() < 0.7 || tries === 2)) break;
+                }
+            });
         });
         const demoEmail = `${person.name.toLowerCase().replace(/\s+/g, '.')}@demo.example`;
         return {
