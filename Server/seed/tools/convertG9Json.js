@@ -59,6 +59,78 @@ function splitLinks(text) {
   return { text: text.slice(0, m.index).trim(), backward: sentence(m[1]), forward: sentence(m[2]) };
 }
 
+// ---- Misconception tags for wrong options (see g9Misconceptions.js) ----
+const MISCONCEPTIONS = require('./g9Misconceptions');
+const tagStats = new Map();
+
+// Sentences, without splitting inside \( … \) maths.
+function sentences(text) {
+  const out = [];
+  let buf = '';
+  let depth = 0;
+  for (let i = 0; i < text.length; i += 1) {
+    if (text.startsWith('\\(', i)) depth += 1;
+    if (text.startsWith('\\)', i)) depth = Math.max(0, depth - 1);
+    buf += text[i];
+    if (!depth && /[.!?]/.test(text[i]) && /\s/.test(text[i + 1] || '') && /[A-Z"“(₹\\0-9]/.test((text.slice(i + 1).trimStart()[0]) || '')) {
+      out.push(buf.trim());
+      buf = '';
+    }
+  }
+  if (buf.trim()) out.push(buf.trim());
+  return out;
+}
+
+// Author feedback "Chose X, <what went wrong>. <how to fix it>." -> { why, fix }.
+function splitWrongFeedback(feedback, optionText) {
+  const parts = sentences(feedback);
+  let first = parts[0] || '';
+  let rest = parts.slice(1);
+  const chose = `Chose ${optionText}`;
+  let why;
+  if (first.startsWith(chose)) {
+    const clause = first.slice(chose.length).replace(/^[\s,;:—–-]+/, '').replace(/^\((.*)\)\.?$/, '$1');
+    if (clause && clause !== '.') why = clause;
+    else { why = rest[0] || ''; rest = rest.slice(1); }
+  } else if (/^Chose\b/.test(first)) {
+    // Option text differs slightly from the feedback: drop "Chose …" up to the first comma.
+    const m = first.match(/^Chose [^,]*,\s*(.+)$/);
+    if (m) why = m[1];
+    else { why = rest[0] || first; rest = rest.slice(1); }
+  } else {
+    why = first;
+  }
+  why = why
+    .replace(/^which is /i, 'It is ')
+    .replace(/^which are /i, 'They are ')
+    .replace(/^which /i, 'It ')
+    .replace(/^(by|but|so|and) /i, '')
+    .trim();
+  why = sentence(why);
+  return { why, fix: rest.join(' ').trim() };
+}
+
+function tagWrongOption(item, label, optionText, feedback) {
+  const { why, fix } = splitWrongFeedback(feedback, optionText);
+  // Match on plain text: "\(5\)" -> "5", so patterns like /moves the \d+ across/ work.
+  const plain = (s) => s.replace(/\\\(|\\\)/g, '');
+  const find = (text) => MISCONCEPTIONS.find((m) => m.match.some((re) => re.test(plain(text))));
+  const entry = find(why) || find(feedback) || MISCONCEPTIONS.FALLBACK;
+  tagStats.set(entry.id, (tagStats.get(entry.id) || 0) + 1);
+  const misconceptionId = `${entry.id}:${item.itemId}-${label}`;
+  return {
+    misconceptionId,
+    misconception: {
+      misconceptionId,
+      description: `Chose ${optionText}`,
+      // "Short Label — explanation": the admin page shows the label as the mistake type and the
+      // author's explanation as the "why" (see utils/attemptReview.js).
+      rootCause: `${entry.label} — ${why}`,
+      remediation: fix || entry.fix
+    }
+  };
+}
+
 function diagramHtml(svg) {
   const clean = svg.replace(/<!--[\s\S]*?-->\s*/g, '').replace('<svg ', '<svg style="max-width:100%;height:auto" ');
   return `<div class="mb-diagram" style="margin:14px 0;">${clean}</div>`;
@@ -71,12 +143,18 @@ function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label)
     if (!clusterNames[cluster]) throw new Error(`${label} ${q.id}: unknown cluster ${cluster}`);
     const fbByLabel = Object.fromEntries(q.feedback.map(f => [f.label, f.text]));
     let backward = '', forward = '';
+    const misconceptions = [];
+    const itemRef = { itemId: q.id.toLowerCase() };
     const options = q.options.map(o => {
       const correct = o.label === q.correct;
       let feedback = fixText(fbByLabel[o.label]);
       if (!feedback) throw new Error(`${label} ${q.id}: no feedback for option ${o.label}`);
       if (correct) ({ text: feedback, backward, forward } = splitLinks(feedback));
-      return { text: fixText(o.text), correct, feedback };
+      const text = fixText(o.text);
+      if (correct) return { text, correct, feedback };
+      const tag = tagWrongOption(itemRef, o.label, text, feedback);
+      misconceptions.push(tag.misconception);
+      return { text, correct, feedback, misconceptionId: tag.misconceptionId };
     });
     if (options.filter(o => o.correct).length !== 1) throw new Error(`${label} ${q.id}: needs exactly one correct option`);
     let question = fixText(q.stem);
@@ -92,6 +170,7 @@ function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label)
     if (phase === 'warmup' && q.retry_hint) item.retryHint = fixText(q.retry_hint);
     item.backward = backward;
     item.forward = forward;
+    item.misconceptions = misconceptions;
     return item;
   });
 }
@@ -197,8 +276,15 @@ module.exports = { chapterDocs, allQuestions };
   console.log(`${path.basename(outPath)}: ${warmup.length}w ${diagnostic.length}d ${recheck.length}r${noLinks.length ? '  (no bw/fw: ' + noLinks.join(',') + ')' : ''}`);
 }
 
-const dir = process.argv[2];
-if (!dir) { console.error('Usage: node seed/tools/convertG9Json.js <json folder>'); process.exit(1); }
-for (const f of fs.readdirSync(dir).filter(f => /^ch\d\d-.+-level-\d\.json$/.test(f)).sort()) {
-  buildSeed(path.join(dir, f));
+module.exports = { splitWrongFeedback, sentences };
+
+if (require.main === module) {
+  const dir = process.argv[2];
+  if (!dir) { console.error('Usage: node seed/tools/convertG9Json.js <json folder>'); process.exit(1); }
+  for (const f of fs.readdirSync(dir).filter(f => /^ch\d\d-.+-level-\d\.json$/.test(f)).sort()) {
+    buildSeed(path.join(dir, f));
+  }
+  const total = [...tagStats.values()].reduce((s, n) => s + n, 0);
+  console.log(`\nMisconception tags on ${total} wrong options:`);
+  [...tagStats.entries()].sort((a, b) => b[1] - a[1]).forEach(([id, n]) => console.log(`  ${String(n).padStart(4)}  ${id}`));
 }

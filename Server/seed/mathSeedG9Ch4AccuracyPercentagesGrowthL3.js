@@ -34,17 +34,20 @@ const warmupItems = [
       {
         "text": "\\(62.68\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(62.68\\) seconds. It cuts the number off after \\(2\\) decimal places without rounding. The next digit is \\(7\\), so the last digit must go up by \\(1\\)."
+        "feedback": "Chose \\(62.68\\) seconds. It cuts the number off after \\(2\\) decimal places without rounding. The next digit is \\(7\\), so the last digit must go up by \\(1\\).",
+        "misconceptionId": "G9-ROUND:w1-A"
       },
       {
         "text": "\\(62.688\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(62.688\\) seconds. It is correct to \\(3\\) decimal places. The question asks for \\(2\\) decimal places."
+        "feedback": "Chose \\(62.688\\) seconds. It is correct to \\(3\\) decimal places. The question asks for \\(2\\) decimal places.",
+        "misconceptionId": "G9-ROUND:w1-B"
       },
       {
         "text": "\\(62.7\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(62.7\\) seconds. It is correct to \\(1\\) decimal place, which is one place too few."
+        "feedback": "Chose \\(62.7\\) seconds. It is correct to \\(1\\) decimal place, which is one place too few.",
+        "misconceptionId": "G9-ROUND:w1-C"
       },
       {
         "text": "\\(62.69\\) seconds",
@@ -54,7 +57,27 @@ const warmupItems = [
     ],
     "retryHint": "Underline the last decimal place you keep. Look only at the digit just after it: \\(5\\) or more rounds up. Write every place the question asks for, even a final zero.",
     "backward": "Rounding to decimal places, from Stage 9 (S9-Ch3).",
-    "forward": "In a later chapter you decide how many decimal places an answer deserves."
+    "forward": "In a later chapter you decide how many decimal places an answer deserves.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:w1-A",
+        "description": "Chose \\(62.68\\) seconds",
+        "rootCause": "Rounding or Significant Figures Error — It cuts the number off after \\(2\\) decimal places without rounding.",
+        "remediation": "The next digit is \\(7\\), so the last digit must go up by \\(1\\)."
+      },
+      {
+        "misconceptionId": "G9-ROUND:w1-B",
+        "description": "Chose \\(62.688\\) seconds",
+        "rootCause": "Rounding or Significant Figures Error — It is correct to \\(3\\) decimal places.",
+        "remediation": "The question asks for \\(2\\) decimal places."
+      },
+      {
+        "misconceptionId": "G9-ROUND:w1-C",
+        "description": "Chose \\(62.7\\) seconds",
+        "rootCause": "Rounding or Significant Figures Error — It is correct to \\(1\\) decimal place, which is one place too few.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      }
+    ]
   },
   {
     "itemId": "w2",
@@ -66,7 +89,8 @@ const warmupItems = [
       {
         "text": "\\(400\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(400\\%\\). It has the decimal point one place out. Multiply the decimal by \\(100\\), not by \\(1000\\)."
+        "feedback": "Chose \\(400\\%\\). It has the decimal point one place out. Multiply the decimal by \\(100\\), not by \\(1000\\).",
+        "misconceptionId": "G9-DECIMAL:w2-A"
       },
       {
         "text": "\\(40\\%\\)",
@@ -76,17 +100,39 @@ const warmupItems = [
       {
         "text": "\\(60\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(60\\%\\). It is the selling price as a percentage of the cost price. The loss is what is taken away from \\(100\\%\\)."
+        "feedback": "Chose \\(60\\%\\). It is the selling price as a percentage of the cost price. The loss is what is taken away from \\(100\\%\\).",
+        "misconceptionId": "G9-WRONGQ:w2-C"
       },
       {
         "text": "\\(320\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(320\\%\\). It is the loss, ₹\\(320\\), written with a percent sign. It must be divided by the cost price and multiplied by \\(100\\)."
+        "feedback": "Chose \\(320\\%\\). It is the loss, ₹\\(320\\), written with a percent sign. It must be divided by the cost price and multiplied by \\(100\\).",
+        "misconceptionId": "G9-SIGN:w2-D"
       }
     ],
     "retryHint": "Find the loss by subtracting the selling price from the cost price. Then write that loss over the cost price and multiply by \\(100\\).",
     "backward": "Percentage loss, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter you find a percentage change from an original amount and a new amount."
+    "forward": "Later in this chapter you find a percentage change from an original amount and a new amount.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-DECIMAL:w2-A",
+        "description": "Chose \\(400\\%\\)",
+        "rootCause": "Decimal Point Shift — It has the decimal point one place out.",
+        "remediation": "Multiply the decimal by \\(100\\), not by \\(1000\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:w2-C",
+        "description": "Chose \\(60\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the selling price as a percentage of the cost price.",
+        "remediation": "The loss is what is taken away from \\(100\\%\\)."
+      },
+      {
+        "misconceptionId": "G9-SIGN:w2-D",
+        "description": "Chose \\(320\\%\\)",
+        "rootCause": "Sign Error (Negative Numbers) — It is the loss, ₹\\(320\\), written with a percent sign.",
+        "remediation": "It must be divided by the cost price and multiplied by \\(100\\)."
+      }
+    ]
   },
   {
     "itemId": "w3",
@@ -98,7 +144,8 @@ const warmupItems = [
       {
         "text": "\\(8.99 × 10^{5}\\)",
         "correct": false,
-        "feedback": "Chose \\(8.99 × 10^{5}\\). It multiplies the numbers in front. For an addition, add them."
+        "feedback": "Chose \\(8.99 × 10^{5}\\). It multiplies the numbers in front. For an addition, add them.",
+        "misconceptionId": "G9-WRONGOP:w3-A"
       },
       {
         "text": "\\(6 × 10^{5}\\)",
@@ -108,17 +155,39 @@ const warmupItems = [
       {
         "text": "\\(6 × 10^{6}\\)",
         "correct": false,
-        "feedback": "Chose \\(6 × 10^{6}\\). It increases the power. The numbers in front add to less than \\(10\\), so the power stays the same."
+        "feedback": "Chose \\(6 × 10^{6}\\). It increases the power. The numbers in front add to less than \\(10\\), so the power stays the same.",
+        "misconceptionId": "G9-INDEX:w3-C"
       },
       {
         "text": "\\(6 × 10^{10}\\)",
         "correct": false,
-        "feedback": "Chose \\(6 × 10^{10}\\). It adds the powers of \\(10\\). When the powers are the same, keep the power and add the numbers in front."
+        "feedback": "Chose \\(6 × 10^{10}\\). It adds the powers of \\(10\\). When the powers are the same, keep the power and add the numbers in front.",
+        "misconceptionId": "G9-WRONGOP:w3-D"
       }
     ],
     "retryHint": "The powers are the same, so write the numbers in front inside a bracket and add them. Then multiply the result by the common power of \\(10\\).",
     "backward": "Adding numbers with the same power of \\(10\\), from Stage 9 (S9-Ch1).",
-    "forward": "In a later chapter (Chapter 17) you add volumes given in different units, which is the same as matching powers of \\(10\\) first."
+    "forward": "In a later chapter (Chapter 17) you add volumes given in different units, which is the same as matching powers of \\(10\\) first.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGOP:w3-A",
+        "description": "Chose \\(8.99 × 10^{5}\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies the numbers in front.",
+        "remediation": "For an addition, add them."
+      },
+      {
+        "misconceptionId": "G9-INDEX:w3-C",
+        "description": "Chose \\(6 × 10^{6}\\)",
+        "rootCause": "Exponent Rule Confused — It increases the power.",
+        "remediation": "The numbers in front add to less than \\(10\\), so the power stays the same."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w3-D",
+        "description": "Chose \\(6 × 10^{10}\\)",
+        "rootCause": "Wrong Operation Substituted — It adds the powers of \\(10\\).",
+        "remediation": "When the powers are the same, keep the power and add the numbers in front."
+      }
+    ]
   },
   {
     "itemId": "w4",
@@ -135,22 +204,45 @@ const warmupItems = [
       {
         "text": "\\(704 ÷ 1.12\\)",
         "correct": false,
-        "feedback": "Chose \\(704 ÷ 1.12\\). It divides by the multiplier for the opposite change. The new amount is \\(88\\%\\) of the original, so divide by \\(0.88\\)."
+        "feedback": "Chose \\(704 ÷ 1.12\\). It divides by the multiplier for the opposite change. The new amount is \\(88\\%\\) of the original, so divide by \\(0.88\\).",
+        "misconceptionId": "G9-MULTIPLIER:w4-B"
       },
       {
         "text": "\\(704 × 1.12\\)",
         "correct": false,
-        "feedback": "Chose \\(704 × 1.12\\). It multiplies by the multiplier for the opposite change. Going back from the new amount means dividing by \\(0.88\\)."
+        "feedback": "Chose \\(704 × 1.12\\). It multiplies by the multiplier for the opposite change. Going back from the new amount means dividing by \\(0.88\\).",
+        "misconceptionId": "G9-MULTIPLIER:w4-C"
       },
       {
         "text": "\\(704 × 0.88\\)",
         "correct": false,
-        "feedback": "Chose \\(704 × 0.88\\). It multiplies by \\(0.88\\). That would apply the \\(12\\%\\) decrease again instead of undoing it."
+        "feedback": "Chose \\(704 × 0.88\\). It multiplies by \\(0.88\\). That would apply the \\(12\\%\\) decrease again instead of undoing it.",
+        "misconceptionId": "G9-WRONGOP:w4-D"
       }
     ],
     "retryHint": "Ask what the given amount stands for: the original, or the amount after the decrease. Then decide whether the multiplier takes you from the given amount to the other amount, or the other way round.",
     "backward": "Dividing by a multiplier below \\(1\\), earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 5) you decide whether to multiply or divide by a scale factor."
+    "forward": "In a later chapter (Chapter 5) you decide whether to multiply or divide by a scale factor.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:w4-B",
+        "description": "Chose \\(704 ÷ 1.12\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It divides by the multiplier for the opposite change.",
+        "remediation": "The new amount is \\(88\\%\\) of the original, so divide by \\(0.88\\)."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:w4-C",
+        "description": "Chose \\(704 × 1.12\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It multiplies by the multiplier for the opposite change.",
+        "remediation": "Going back from the new amount means dividing by \\(0.88\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w4-D",
+        "description": "Chose \\(704 × 0.88\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies by \\(0.88\\).",
+        "remediation": "That would apply the \\(12\\%\\) decrease again instead of undoing it."
+      }
+    ]
   },
   {
     "itemId": "w5",
@@ -162,12 +254,14 @@ const warmupItems = [
       {
         "text": "\\(709.5\\) kg",
         "correct": false,
-        "feedback": "Chose \\(709.5\\) kg. It takes off only \\(0.5\\). Half the rounding unit, \\(5\\), must come off."
+        "feedback": "Chose \\(709.5\\) kg. It takes off only \\(0.5\\). Half the rounding unit, \\(5\\), must come off.",
+        "misconceptionId": "G9-INCOMPLETE:w5-A"
       },
       {
         "text": "\\(710\\) kg",
         "correct": false,
-        "feedback": "Chose \\(710\\) kg. It is the measurement itself, not its lower bound."
+        "feedback": "Chose \\(710\\) kg. It is the measurement itself, not its lower bound.",
+        "misconceptionId": "G9-WRONGQ:w5-B"
       },
       {
         "text": "\\(705\\) kg",
@@ -177,12 +271,33 @@ const warmupItems = [
       {
         "text": "\\(700\\) kg",
         "correct": false,
-        "feedback": "Chose \\(700\\) kg. It takes off a whole unit, \\(10\\), instead of half a unit."
+        "feedback": "Chose \\(700\\) kg. It takes off a whole unit, \\(10\\), instead of half a unit.",
+        "misconceptionId": "G9-BOUNDS:w5-D"
       }
     ],
     "retryHint": "The rounding unit is the number after the word nearest. Halve it and subtract it from the rounded value.",
     "backward": "Rounding to the nearest \\(10\\) or \\(100\\), earlier in this chapter.",
-    "forward": "Later in this chapter you use lower bounds to find the smallest possible difference."
+    "forward": "Later in this chapter you use lower bounds to find the smallest possible difference.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-INCOMPLETE:w5-A",
+        "description": "Chose \\(709.5\\) kg",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — It takes off only \\(0.5\\).",
+        "remediation": "Half the rounding unit, \\(5\\), must come off."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:w5-B",
+        "description": "Chose \\(710\\) kg",
+        "rootCause": "Wrong Value Reported — It is the measurement itself, not its lower bound.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:w5-D",
+        "description": "Chose \\(700\\) kg",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It takes off a whole unit, \\(10\\), instead of half a unit.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      }
+    ]
   },
   {
     "itemId": "w6",
@@ -194,7 +309,8 @@ const warmupItems = [
       {
         "text": "₹\\(6615\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(6615\\). It uses only \\(2\\) years of growth."
+        "feedback": "Chose ₹\\(6615\\). It uses only \\(2\\) years of growth.",
+        "misconceptionId": "G9-GROWTH:w6-A"
       },
       {
         "text": "₹\\(6945.75\\)",
@@ -204,17 +320,39 @@ const warmupItems = [
       {
         "text": "₹\\(6900\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(6900\\). It is the simple interest amount. With compound interest the interest is added to the amount each year before the next year is worked out."
+        "feedback": "Chose ₹\\(6900\\). It is the simple interest amount. With compound interest the interest is added to the amount each year before the next year is worked out.",
+        "misconceptionId": "G9-GROWTH:w6-C"
       },
       {
         "text": "₹\\(945.75\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(945.75\\). It is the interest earned. The question asks for the total amount, so the money first invested must be added."
+        "feedback": "Chose ₹\\(945.75\\). It is the interest earned. The question asks for the total amount, so the money first invested must be added.",
+        "misconceptionId": "G9-GROWTH:w6-D"
       }
     ],
     "retryHint": "The multiplier is \\(1\\) plus the rate as a decimal. Raise it to the power of the number of years, then multiply by the original amount.",
     "backward": "Powers and repeated multiplication, from Chapter 1 (Ch1).",
-    "forward": "Later in this chapter you use the same formula for population growth."
+    "forward": "Later in this chapter you use the same formula for population growth.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-GROWTH:w6-A",
+        "description": "Chose ₹\\(6615\\)",
+        "rootCause": "Growth and Decay Confused (Interest) — It uses only \\(2\\) years of growth.",
+        "remediation": "Rising values use a multiplier above 1, falling values below 1; compound interest multiplies once per year."
+      },
+      {
+        "misconceptionId": "G9-GROWTH:w6-C",
+        "description": "Chose ₹\\(6900\\)",
+        "rootCause": "Growth and Decay Confused (Interest) — It is the simple interest amount.",
+        "remediation": "With compound interest the interest is added to the amount each year before the next year is worked out."
+      },
+      {
+        "misconceptionId": "G9-GROWTH:w6-D",
+        "description": "Chose ₹\\(945.75\\)",
+        "rootCause": "Growth and Decay Confused (Interest) — It is the interest earned.",
+        "remediation": "The question asks for the total amount, so the money first invested must be added."
+      }
+    ]
   },
   {
     "itemId": "w7",
@@ -226,12 +364,14 @@ const warmupItems = [
       {
         "text": "\\(0.0034\\)",
         "correct": false,
-        "feedback": "Chose \\(0.0034\\). It has the right figures but the wrong place value. The zeros after the decimal point must stay."
+        "feedback": "Chose \\(0.0034\\). It has the right figures but the wrong place value. The zeros after the decimal point must stay.",
+        "misconceptionId": "G9-WRONGQ:w7-A"
       },
       {
         "text": "\\(0.00\\)",
         "correct": false,
-        "feedback": "Chose \\(0.00\\). It rounds to \\(2\\) decimal places, not \\(2\\) significant figures. Significant figures start at the first non-zero digit."
+        "feedback": "Chose \\(0.00\\). It rounds to \\(2\\) decimal places, not \\(2\\) significant figures. Significant figures start at the first non-zero digit.",
+        "misconceptionId": "G9-ROUND:w7-B"
       },
       {
         "text": "\\(0.00034\\)",
@@ -241,12 +381,33 @@ const warmupItems = [
       {
         "text": "\\(0.000343\\)",
         "correct": false,
-        "feedback": "Chose \\(0.000343\\). It is correct to \\(3\\) significant figures. The question asks for \\(2\\)."
+        "feedback": "Chose \\(0.000343\\). It is correct to \\(3\\) significant figures. The question asks for \\(2\\).",
+        "misconceptionId": "G9-ROUND:w7-D"
       }
     ],
     "retryHint": "Zeros at the start of a decimal are not significant. Begin counting at the first non-zero digit.",
     "backward": "Place value after the decimal point, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter you write small numbers like this in standard form."
+    "forward": "Later in this chapter you write small numbers like this in standard form.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:w7-A",
+        "description": "Chose \\(0.0034\\)",
+        "rootCause": "Wrong Value Reported — It has the right figures but the wrong place value.",
+        "remediation": "The zeros after the decimal point must stay."
+      },
+      {
+        "misconceptionId": "G9-ROUND:w7-B",
+        "description": "Chose \\(0.00\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds to \\(2\\) decimal places, not \\(2\\) significant figures.",
+        "remediation": "Significant figures start at the first non-zero digit."
+      },
+      {
+        "misconceptionId": "G9-ROUND:w7-D",
+        "description": "Chose \\(0.000343\\)",
+        "rootCause": "Rounding or Significant Figures Error — It is correct to \\(3\\) significant figures.",
+        "remediation": "The question asks for \\(2\\)."
+      }
+    ]
   },
   {
     "itemId": "w8",
@@ -263,22 +424,45 @@ const warmupItems = [
       {
         "text": "\\(1.05\\)",
         "correct": false,
-        "feedback": "Chose \\(1.05\\). It is the multiplier for an increase."
+        "feedback": "Chose \\(1.05\\). It is the multiplier for an increase.",
+        "misconceptionId": "G9-WRONGQ:w8-B"
       },
       {
         "text": "\\(5\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\). It is the percentage as a number. The multiplier is a decimal near \\(1\\)."
+        "feedback": "Chose \\(5\\). It is the percentage as a number. The multiplier is a decimal near \\(1\\).",
+        "misconceptionId": "G9-MULTIPLIER:w8-C"
       },
       {
         "text": "\\(0.995\\)",
         "correct": false,
-        "feedback": "Chose \\(0.995\\). It is \\(0.5\\%\\) less, not \\(5\\%\\) less."
+        "feedback": "Chose \\(0.995\\). It is \\(0.5\\%\\) less, not \\(5\\%\\) less.",
+        "misconceptionId": "G9-MULTIPLIER:w8-D"
       }
     ],
     "retryHint": "Take the percentage decrease away from \\(100\\). Then divide what is left by \\(100\\) to get the multiplier.",
     "backward": "Decimals and percentages, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter the multiplier is raised to a power for repeated decreases."
+    "forward": "Later in this chapter the multiplier is raised to a power for repeated decreases.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:w8-B",
+        "description": "Chose \\(1.05\\)",
+        "rootCause": "Wrong Value Reported — It is the multiplier for an increase.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:w8-C",
+        "description": "Chose \\(5\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is the percentage as a number.",
+        "remediation": "The multiplier is a decimal near \\(1\\)."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:w8-D",
+        "description": "Chose \\(0.995\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(0.5\\%\\) less, not \\(5\\%\\) less.",
+        "remediation": "Turn each percentage change into a multiplier (e.g. +5% → 1.05, −20% → 0.80) and multiply the multipliers."
+      }
+    ]
   }
 ];
 
@@ -293,12 +477,14 @@ const diagnosticItems = [
       {
         "text": "\\(6.94\\) bottles of juice",
         "correct": false,
-        "feedback": "Chose \\(6.94\\) bottles of juice. It gives a decimal. You can only buy a whole number of items."
+        "feedback": "Chose \\(6.94\\) bottles of juice. It gives a decimal. You can only buy a whole number of items.",
+        "misconceptionId": "G9-NUMSET:d1-A"
       },
       {
         "text": "\\(7\\) bottles of juice",
         "correct": false,
-        "feedback": "Chose \\(7\\) bottles of juice. It rounds \\(6.94\\) up to \\(7\\). That many would cost more than the money available, so round down."
+        "feedback": "Chose \\(7\\) bottles of juice. It rounds \\(6.94\\) up to \\(7\\). That many would cost more than the money available, so round down.",
+        "misconceptionId": "G9-ROUND:d1-B"
       },
       {
         "text": "\\(6\\) bottles of juice",
@@ -308,11 +494,32 @@ const diagnosticItems = [
       {
         "text": "\\(17\\) bottles of juice",
         "correct": false,
-        "feedback": "Chose \\(17\\) bottles of juice. It gives the money left over, ₹\\(17\\), as the number of bottles of juice. \\(125 ÷ 18\\) is \\(6\\) remainder \\(17\\)."
+        "feedback": "Chose \\(17\\) bottles of juice. It gives the money left over, ₹\\(17\\), as the number of bottles of juice. \\(125 ÷ 18\\) is \\(6\\) remainder \\(17\\).",
+        "misconceptionId": "G9-FACTORTHM:d1-D"
       }
     ],
     "backward": "Rounding in real situations, from Stage 9 (S9-Ch3).",
-    "forward": "In a later chapter (Chapter 5) you decide whether to round up or down in rate and proportion problems."
+    "forward": "In a later chapter (Chapter 5) you decide whether to round up or down in rate and proportion problems.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-NUMSET:d1-A",
+        "description": "Chose \\(6.94\\) bottles of juice",
+        "rootCause": "Number Set Classification Confused — It gives a decimal.",
+        "remediation": "You can only buy a whole number of items."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d1-B",
+        "description": "Chose \\(7\\) bottles of juice",
+        "rootCause": "Rounding or Significant Figures Error — It rounds \\(6.94\\) up to \\(7\\).",
+        "remediation": "That many would cost more than the money available, so round down."
+      },
+      {
+        "misconceptionId": "G9-FACTORTHM:d1-D",
+        "description": "Chose \\(17\\) bottles of juice",
+        "rootCause": "Factor Theorem Not Verified — It gives the money left over, ₹\\(17\\), as the number of bottles of juice.",
+        "remediation": "\\(125 ÷ 18\\) is \\(6\\) remainder \\(17\\)."
+      }
+    ]
   },
   {
     "itemId": "d2",
@@ -329,21 +536,44 @@ const diagnosticItems = [
       {
         "text": "\\(55\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(55\\%\\). It averages the two percentages. There are more boys, so their percentage counts for more. Find the numbers of pupils first."
+        "feedback": "Chose \\(55\\%\\). It averages the two percentages. There are more boys, so their percentage counts for more. Find the numbers of pupils first.",
+        "misconceptionId": "G9-MULTIPLIER:d2-B"
       },
       {
         "text": "\\(27\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(27\\%\\). It is the number of pupils, \\(27\\), written with a percent sign. Divide it by all \\(50\\) pupils and multiply by \\(100\\)."
+        "feedback": "Chose \\(27\\%\\). It is the number of pupils, \\(27\\), written with a percent sign. Divide it by all \\(50\\) pupils and multiply by \\(100\\).",
+        "misconceptionId": "G9-WRONGQ:d2-C"
       },
       {
         "text": "\\(110\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(110\\%\\). It adds the two percentages. They are percentages of different groups, so they cannot be added."
+        "feedback": "Chose \\(110\\%\\). It adds the two percentages. They are percentages of different groups, so they cannot be added.",
+        "misconceptionId": "G9-WRONGOP:d2-D"
       }
     ],
     "backward": "Percentages of an amount, from Stage 9 (S9-Ch3).",
-    "forward": "In a later chapter you find a combined percentage like this from data in a table."
+    "forward": "In a later chapter you find a combined percentage like this from data in a table.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:d2-B",
+        "description": "Chose \\(55\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It averages the two percentages.",
+        "remediation": "There are more boys, so their percentage counts for more. Find the numbers of pupils first."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d2-C",
+        "description": "Chose \\(27\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the number of pupils, \\(27\\), written with a percent sign.",
+        "remediation": "Divide it by all \\(50\\) pupils and multiply by \\(100\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d2-D",
+        "description": "Chose \\(110\\%\\)",
+        "rootCause": "Wrong Operation Substituted — It adds the two percentages.",
+        "remediation": "They are percentages of different groups, so they cannot be added."
+      }
+    ]
   },
   {
     "itemId": "d3",
@@ -355,7 +585,8 @@ const diagnosticItems = [
       {
         "text": "\\(4.5 × 10^{−3}\\)",
         "correct": false,
-        "feedback": "Chose \\(4.5 × 10^{−3}\\). It subtracts the powers the wrong way round. Dividing by \\(4 × 10^{4}\\) means taking its power away from the power of the answer."
+        "feedback": "Chose \\(4.5 × 10^{−3}\\). It subtracts the powers the wrong way round. Dividing by \\(4 × 10^{4}\\) means taking its power away from the power of the answer.",
+        "misconceptionId": "G9-ROUND:d3-A"
       },
       {
         "text": "\\(4.5 × 10^{1}\\)",
@@ -365,16 +596,38 @@ const diagnosticItems = [
       {
         "text": "\\(7.2 × 10^{10}\\)",
         "correct": false,
-        "feedback": "Chose \\(7.2 × 10^{10}\\). It multiplies by \\(4 × 10^{4}\\). To find n, divide by it."
+        "feedback": "Chose \\(7.2 × 10^{10}\\). It multiplies by \\(4 × 10^{4}\\). To find n, divide by it.",
+        "misconceptionId": "G9-STDFORM:d3-C"
       },
       {
         "text": "\\(4.5 × 10^{2}\\)",
         "correct": false,
-        "feedback": "Chose \\(4.5 × 10^{2}\\). It writes \\(1.8 ÷ 4 = 0.45\\) as \\(4.5\\) but keeps the power \\(2\\). Moving the point one place right makes the power \\(1\\) smaller."
+        "feedback": "Chose \\(4.5 × 10^{2}\\). It writes \\(1.8 ÷ 4 = 0.45\\) as \\(4.5\\) but keeps the power \\(2\\). Moving the point one place right makes the power \\(1\\) smaller.",
+        "misconceptionId": "G9-INDEX:d3-D"
       }
     ],
     "backward": "Dividing powers of \\(10\\) by subtracting the powers, from Stage 9 (S9-Ch1).",
-    "forward": "In a later chapter you solve equations by dividing both sides, as you divided by the multiplier here."
+    "forward": "In a later chapter you solve equations by dividing both sides, as you divided by the multiplier here.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:d3-A",
+        "description": "Chose \\(4.5 × 10^{−3}\\)",
+        "rootCause": "Rounding or Significant Figures Error — It subtracts the powers the wrong way round.",
+        "remediation": "Dividing by \\(4 × 10^{4}\\) means taking its power away from the power of the answer."
+      },
+      {
+        "misconceptionId": "G9-STDFORM:d3-C",
+        "description": "Chose \\(7.2 × 10^{10}\\)",
+        "rootCause": "Standard Form Power-of-Ten Shift — It multiplies by \\(4 × 10^{4}\\).",
+        "remediation": "To find n, divide by it."
+      },
+      {
+        "misconceptionId": "G9-INDEX:d3-D",
+        "description": "Chose \\(4.5 × 10^{2}\\)",
+        "rootCause": "Exponent Rule Confused — It writes \\(1.8 ÷ 4 = 0.45\\) as \\(4.5\\) but keeps the power \\(2\\).",
+        "remediation": "Moving the point one place right makes the power \\(1\\) smaller."
+      }
+    ]
   },
   {
     "itemId": "d4",
@@ -386,12 +639,14 @@ const diagnosticItems = [
       {
         "text": "₹\\(125\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(125\\). It undoes only the second change. The first change must be undone as well."
+        "feedback": "Chose ₹\\(125\\). It undoes only the second change. The first change must be undone as well.",
+        "misconceptionId": "G9-REVERSE:d4-A"
       },
       {
         "text": "₹\\(50\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(50\\). It undoes only the first change. The second change must be undone as well."
+        "feedback": "Chose ₹\\(50\\). It undoes only the first change. The second change must be undone as well.",
+        "misconceptionId": "G9-REVERSE:d4-B"
       },
       {
         "text": "₹\\(100\\)",
@@ -401,11 +656,32 @@ const diagnosticItems = [
       {
         "text": "₹\\(40\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(40\\). It divides by the first multiplier twice. The second change has its own multiplier."
+        "feedback": "Chose ₹\\(40\\). It divides by the first multiplier twice. The second change has its own multiplier.",
+        "misconceptionId": "G9-MULTIPLIER:d4-D"
       }
     ],
     "backward": "Two percentage changes and the multiplier, earlier in this chapter.",
-    "forward": "Later in this chapter you reverse growth over several years to find the starting amount."
+    "forward": "Later in this chapter you reverse growth over several years to find the starting amount.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-REVERSE:d4-A",
+        "description": "Chose ₹\\(125\\)",
+        "rootCause": "Percentage Taken of the New Amount Instead of the Original — It undoes only the second change.",
+        "remediation": "The first change must be undone as well."
+      },
+      {
+        "misconceptionId": "G9-REVERSE:d4-B",
+        "description": "Chose ₹\\(50\\)",
+        "rootCause": "Percentage Taken of the New Amount Instead of the Original — It undoes only the first change.",
+        "remediation": "The second change must be undone as well."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d4-D",
+        "description": "Chose ₹\\(40\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It divides by the first multiplier twice.",
+        "remediation": "The second change has its own multiplier."
+      }
+    ]
   },
   {
     "itemId": "d5",
@@ -417,7 +693,8 @@ const diagnosticItems = [
       {
         "text": "\\(18.7\\) m",
         "correct": false,
-        "feedback": "Chose \\(18.7\\) m. It subtracts the measurements as given, with no bounds."
+        "feedback": "Chose \\(18.7\\) m. It subtracts the measurements as given, with no bounds.",
+        "misconceptionId": "G9-BOUNDS:d5-A"
       },
       {
         "text": "\\(18.15\\) m",
@@ -427,16 +704,38 @@ const diagnosticItems = [
       {
         "text": "\\(18.25\\) m",
         "correct": false,
-        "feedback": "Chose \\(18.25\\) m. It uses the lower bound of both. To make a difference as small as possible, take the largest possible value away from the smallest."
+        "feedback": "Chose \\(18.25\\) m. It uses the lower bound of both. To make a difference as small as possible, take the largest possible value away from the smallest.",
+        "misconceptionId": "G9-BOUNDS:d5-C"
       },
       {
         "text": "\\(19.25\\) m",
         "correct": false,
-        "feedback": "Chose \\(19.25\\) m. It is the upper bound of the difference, not the lower bound."
+        "feedback": "Chose \\(19.25\\) m. It is the upper bound of the difference, not the lower bound.",
+        "misconceptionId": "G9-WRONGQ:d5-D"
       }
     ],
     "backward": "Upper and lower bounds, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 16) you find the least possible length of a shape from rounded measurements."
+    "forward": "In a later chapter (Chapter 16) you find the least possible length of a shape from rounded measurements.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:d5-A",
+        "description": "Chose \\(18.7\\) m",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It subtracts the measurements as given, with no bounds.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:d5-C",
+        "description": "Chose \\(18.25\\) m",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It uses the lower bound of both.",
+        "remediation": "To make a difference as small as possible, take the largest possible value away from the smallest."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d5-D",
+        "description": "Chose \\(19.25\\) m",
+        "rootCause": "Wrong Value Reported — It is the upper bound of the difference, not the lower bound.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "d6",
@@ -448,12 +747,14 @@ const diagnosticItems = [
       {
         "text": "\\(144\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(144\\%\\). It is the final amount as a percentage of the start. The \\(2\\)-year multiplier is \\(1.44\\); take its square root to find one year."
+        "feedback": "Chose \\(144\\%\\). It is the final amount as a percentage of the start. The \\(2\\)-year multiplier is \\(1.44\\); take its square root to find one year.",
+        "misconceptionId": "G9-WRONGQ:d6-A"
       },
       {
         "text": "\\(44\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(44\\%\\). It is the total increase over the \\(2\\) years, \\(14\\,400 − 10\\,000 = 4400\\), as a percentage of \\(10\\,000\\). The rate is per year, with growth on the growth."
+        "feedback": "Chose \\(44\\%\\). It is the total increase over the \\(2\\) years, \\(14\\,400 − 10\\,000 = 4400\\), as a percentage of \\(10\\,000\\). The rate is per year, with growth on the growth.",
+        "misconceptionId": "G9-MULTIPLIER:d6-B"
       },
       {
         "text": "\\(20\\%\\)",
@@ -463,11 +764,32 @@ const diagnosticItems = [
       {
         "text": "\\(22\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(22\\%\\). It divides the total increase by \\(2\\). With compound interest the second year grows by the same percentage, so the two growths are not equal in rupees."
+        "feedback": "Chose \\(22\\%\\). It divides the total increase by \\(2\\). With compound interest the second year grows by the same percentage, so the two growths are not equal in rupees.",
+        "misconceptionId": "G9-WRONGOP:d6-D"
       }
     ],
     "backward": "Square roots of a multiplier, from Chapter 1 (Ch1).",
-    "forward": "In a later chapter (Chapter 7) you find the common ratio of a growing pattern in the same way."
+    "forward": "In a later chapter (Chapter 7) you find the common ratio of a growing pattern in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d6-A",
+        "description": "Chose \\(144\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the final amount as a percentage of the start.",
+        "remediation": "The \\(2\\)-year multiplier is \\(1.44\\); take its square root to find one year."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d6-B",
+        "description": "Chose \\(44\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is the total increase over the \\(2\\) years, \\(14\\,400 − 10\\,000 = 4400\\), as a percentage of \\(10\\,000\\).",
+        "remediation": "The rate is per year, with growth on the growth."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d6-D",
+        "description": "Chose \\(22\\%\\)",
+        "rootCause": "Wrong Operation Substituted — It divides the total increase by \\(2\\).",
+        "remediation": "With compound interest the second year grows by the same percentage, so the two growths are not equal in rupees."
+      }
+    ]
   },
   {
     "itemId": "d7",
@@ -479,17 +801,20 @@ const diagnosticItems = [
       {
         "text": "\\(27.0\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(27.0\\) cm². It is the rounded-first area itself, not how much bigger it is than the other answer."
+        "feedback": "Chose \\(27.0\\) cm². It is the rounded-first area itself, not how much bigger it is than the other answer.",
+        "misconceptionId": "G9-WRONGQ:d7-A"
       },
       {
         "text": "\\(0\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(0\\) cm². It assumes that rounding before multiplying makes no difference. Both lengths were rounded up, so the area grew."
+        "feedback": "Chose \\(0\\) cm². It assumes that rounding before multiplying makes no difference. Both lengths were rounded up, so the area grew.",
+        "misconceptionId": "G9-ROUND:d7-B"
       },
       {
         "text": "\\(0.2604\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(0.2604\\) cm². It is the gap between the two areas before either is rounded. Both answers are rounded to \\(1\\) decimal place first, then compared."
+        "feedback": "Chose \\(0.2604\\) cm². It is the gap between the two areas before either is rounded. Both answers are rounded to \\(1\\) decimal place first, then compared.",
+        "misconceptionId": "G9-WRONGQ:d7-C"
       },
       {
         "text": "\\(0.2\\) cm²",
@@ -498,7 +823,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Rounding to decimal places, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter you see how far a rounded measurement can be from the true value."
+    "forward": "Later in this chapter you see how far a rounded measurement can be from the true value.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d7-A",
+        "description": "Chose \\(27.0\\) cm²",
+        "rootCause": "Wrong Value Reported — It is the rounded-first area itself, not how much bigger it is than the other answer.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d7-B",
+        "description": "Chose \\(0\\) cm²",
+        "rootCause": "Rounding or Significant Figures Error — It assumes that rounding before multiplying makes no difference.",
+        "remediation": "Both lengths were rounded up, so the area grew."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d7-C",
+        "description": "Chose \\(0.2604\\) cm²",
+        "rootCause": "Wrong Value Reported — It is the gap between the two areas before either is rounded.",
+        "remediation": "Both answers are rounded to \\(1\\) decimal place first, then compared."
+      }
+    ]
   },
   {
     "itemId": "d8",
@@ -515,21 +860,44 @@ const diagnosticItems = [
       {
         "text": "\\(84\\) g",
         "correct": false,
-        "feedback": "Chose \\(84\\) g. It adds \\(14\\%\\) of the original \\(600\\) g. Adding nuts makes the bag heavier, so the new total is more than \\(600\\) g."
+        "feedback": "Chose \\(84\\) g. It adds \\(14\\%\\) of the original \\(600\\) g. Adding nuts makes the bag heavier, so the new total is more than \\(600\\) g.",
+        "misconceptionId": "G9-MULTIPLIER:d8-B"
       },
       {
         "text": "\\(14\\) g",
         "correct": false,
-        "feedback": "Chose \\(14\\) g. It uses the change in the percentage as a number of grams."
+        "feedback": "Chose \\(14\\) g. It uses the change in the percentage as a number of grams.",
+        "misconceptionId": "G9-OTHER:d8-C"
       },
       {
         "text": "\\(180\\) g",
         "correct": false,
-        "feedback": "Chose \\(180\\) g. It is \\(30\\%\\) of \\(600\\) g, the nuts a \\(600\\) g bag would need. Some nuts are already in the bag, and the bag gets heavier."
+        "feedback": "Chose \\(180\\) g. It is \\(30\\%\\) of \\(600\\) g, the nuts a \\(600\\) g bag would need. Some nuts are already in the bag, and the bag gets heavier.",
+        "misconceptionId": "G9-MULTIPLIER:d8-D"
       }
     ],
     "backward": "Forming and solving a linear equation, from Stage 9 (S9-Ch4).",
-    "forward": "In a later chapter you set up equations from mixtures and rates in the same way."
+    "forward": "In a later chapter you set up equations from mixtures and rates in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:d8-B",
+        "description": "Chose \\(84\\) g",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(14\\%\\) of the original \\(600\\) g.",
+        "remediation": "Adding nuts makes the bag heavier, so the new total is more than \\(600\\) g."
+      },
+      {
+        "misconceptionId": "G9-OTHER:d8-C",
+        "description": "Chose \\(14\\) g",
+        "rootCause": "Not Yet Grouped (Grade 9) — It uses the change in the percentage as a number of grams.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d8-D",
+        "description": "Chose \\(180\\) g",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(30\\%\\) of \\(600\\) g, the nuts a \\(600\\) g bag would need.",
+        "remediation": "Some nuts are already in the bag, and the bag gets heavier."
+      }
+    ]
   },
   {
     "itemId": "d9",
@@ -546,21 +914,44 @@ const diagnosticItems = [
       {
         "text": "\\(3000\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(3000\\) minutes. It is the time in seconds. There are \\(60\\) seconds in a minute, so divide by \\(60\\)."
+        "feedback": "Chose \\(3000\\) minutes. It is the time in seconds. There are \\(60\\) seconds in a minute, so divide by \\(60\\).",
+        "misconceptionId": "G9-WRONGQ:d9-B"
       },
       {
         "text": "\\(30\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(30\\) minutes. It divides the seconds by \\(100\\). A minute has \\(60\\) seconds, not \\(100\\)."
+        "feedback": "Chose \\(30\\) minutes. It divides the seconds by \\(100\\). A minute has \\(60\\) seconds, not \\(100\\).",
+        "misconceptionId": "G9-WRONGOP:d9-C"
       },
       {
         "text": "\\(180\\,000\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(180\\,000\\) minutes. It multiplies the seconds by \\(60\\). To change seconds into minutes, divide by \\(60\\)."
+        "feedback": "Chose \\(180\\,000\\) minutes. It multiplies the seconds by \\(60\\). To change seconds into minutes, divide by \\(60\\).",
+        "misconceptionId": "G9-WRONGOP:d9-D"
       }
     ],
     "backward": "Dividing numbers in standard form, earlier in this chapter.",
-    "forward": "Later in this chapter you divide a total by a rate again, with bounds on both numbers."
+    "forward": "Later in this chapter you divide a total by a rate again, with bounds on both numbers.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d9-B",
+        "description": "Chose \\(3000\\) minutes",
+        "rootCause": "Wrong Value Reported — It is the time in seconds.",
+        "remediation": "There are \\(60\\) seconds in a minute, so divide by \\(60\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d9-C",
+        "description": "Chose \\(30\\) minutes",
+        "rootCause": "Wrong Operation Substituted — It divides the seconds by \\(100\\).",
+        "remediation": "A minute has \\(60\\) seconds, not \\(100\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d9-D",
+        "description": "Chose \\(180\\,000\\) minutes",
+        "rootCause": "Wrong Operation Substituted — It multiplies the seconds by \\(60\\).",
+        "remediation": "To change seconds into minutes, divide by \\(60\\)."
+      }
+    ]
   },
   {
     "itemId": "d10",
@@ -572,17 +963,20 @@ const diagnosticItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose \"Step 3\". Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\)."
+        "feedback": "Chose \"Step 3\". Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\).",
+        "misconceptionId": "G9-STEP:d10-A"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose \"Step 2\". Step 2 is correct: it divides \\(150\\) by \\(150\\) to find \\(1\\%\\) of the original price."
+        "feedback": "Chose \"Step 2\". Step 2 is correct: it divides \\(150\\) by \\(150\\) to find \\(1\\%\\) of the original price.",
+        "misconceptionId": "G9-STEP:d10-B"
       },
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose \"Step 1\". Step 1 is correct: it writes the new price as \\(100\\% + 50\\% = 150\\%\\) of the original."
+        "feedback": "Chose \"Step 1\". Step 1 is correct: it writes the new price as \\(100\\% + 50\\% = 150\\%\\) of the original.",
+        "misconceptionId": "G9-STEP:d10-C"
       },
       {
         "text": "There is no mistake",
@@ -591,7 +985,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Reverse percentages, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before."
+    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-STEP:d10-A",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:d10-B",
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct: it divides \\(150\\) by \\(150\\) to find \\(1\\%\\) of the original price.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:d10-C",
+        "description": "Chose Step 1",
+        "rootCause": "Error Location Misidentified — Step 1 is correct: it writes the new price as \\(100\\% + 50\\% = 150\\%\\) of the original.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      }
+    ]
   },
   {
     "itemId": "d11",
@@ -603,7 +1017,8 @@ const diagnosticItems = [
       {
         "text": "\\(1959.75\\) m²",
         "correct": false,
-        "feedback": "Chose \\(1959.75\\) m². It multiplies the lower bounds. The upper bound of an area uses the upper bounds."
+        "feedback": "Chose \\(1959.75\\) m². It multiplies the lower bounds. The upper bound of an area uses the upper bounds.",
+        "misconceptionId": "G9-BOUNDS:d11-A"
       },
       {
         "text": "\\(2052.75\\) m²",
@@ -613,16 +1028,38 @@ const diagnosticItems = [
       {
         "text": "\\(2018.25\\) m²",
         "correct": false,
-        "feedback": "Chose \\(2018.25\\) m². It uses the upper bound of one side and the lower bound of the other."
+        "feedback": "Chose \\(2018.25\\) m². It uses the upper bound of one side and the lower bound of the other.",
+        "misconceptionId": "G9-BOUNDS:d11-C"
       },
       {
         "text": "\\(2006\\) m²",
         "correct": false,
-        "feedback": "Chose \\(2006\\) m². It multiplies the measurements as given, with no bounds."
+        "feedback": "Chose \\(2006\\) m². It multiplies the measurements as given, with no bounds.",
+        "misconceptionId": "G9-BOUNDS:d11-D"
       }
     ],
     "backward": "Upper bounds and multiplication, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 16) you find the bounds of areas of circles and compound shapes."
+    "forward": "In a later chapter (Chapter 16) you find the bounds of areas of circles and compound shapes.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:d11-A",
+        "description": "Chose \\(1959.75\\) m²",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It multiplies the lower bounds.",
+        "remediation": "The upper bound of an area uses the upper bounds."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:d11-C",
+        "description": "Chose \\(2018.25\\) m²",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It uses the upper bound of one side and the lower bound of the other.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:d11-D",
+        "description": "Chose \\(2006\\) m²",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It multiplies the measurements as given, with no bounds.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      }
+    ]
   },
   {
     "itemId": "d12",
@@ -634,17 +1071,20 @@ const diagnosticItems = [
       {
         "text": "Compound interest gives ₹\\(400\\) more than simple interest",
         "correct": false,
-        "feedback": "Chose \"Compound interest gives ₹\\(400\\) more than simple interest\". It counts interest on interest in both years. In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(200\\)."
+        "feedback": "Chose \"Compound interest gives ₹\\(400\\) more than simple interest\". It counts interest on interest in both years. In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(200\\).",
+        "misconceptionId": "G9-GROWTH:d12-A"
       },
       {
         "text": "They give exactly the same interest",
         "correct": false,
-        "feedback": "Chose \"They give exactly the same interest\". It says the interest is equal. After the first year the amounts being earned on are different."
+        "feedback": "Chose \"They give exactly the same interest\". It says the interest is equal. After the first year the amounts being earned on are different.",
+        "misconceptionId": "G9-GROWTH:d12-B"
       },
       {
         "text": "Simple interest gives ₹\\(200\\) more than compound interest",
         "correct": false,
-        "feedback": "Chose \"Simple interest gives ₹\\(200\\) more than compound interest\". It has the methods the wrong way round. With compound interest the second year earns interest on the first year interest, so it gives more."
+        "feedback": "Chose \"Simple interest gives ₹\\(200\\) more than compound interest\". It has the methods the wrong way round. With compound interest the second year earns interest on the first year interest, so it gives more.",
+        "misconceptionId": "G9-ROUND:d12-C"
       },
       {
         "text": "Compound interest gives ₹\\(200\\) more than simple interest",
@@ -653,7 +1093,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Simple and compound interest, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 7) you compare sequences that grow by adding the same amount with ones that grow by the same multiplier."
+    "forward": "In a later chapter (Chapter 7) you compare sequences that grow by adding the same amount with ones that grow by the same multiplier.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-GROWTH:d12-A",
+        "description": "Chose Compound interest gives ₹\\(400\\) more than simple interest",
+        "rootCause": "Growth and Decay Confused (Interest) — It counts interest on interest in both years.",
+        "remediation": "In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(200\\)."
+      },
+      {
+        "misconceptionId": "G9-GROWTH:d12-B",
+        "description": "Chose They give exactly the same interest",
+        "rootCause": "Growth and Decay Confused (Interest) — It says the interest is equal.",
+        "remediation": "After the first year the amounts being earned on are different."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d12-C",
+        "description": "Chose Simple interest gives ₹\\(200\\) more than compound interest",
+        "rootCause": "Rounding or Significant Figures Error — It has the methods the wrong way round.",
+        "remediation": "With compound interest the second year earns interest on the first year interest, so it gives more."
+      }
+    ]
   },
   {
     "itemId": "d13",
@@ -670,21 +1130,44 @@ const diagnosticItems = [
       {
         "text": "\\(7.5 × 10^{1}\\)",
         "correct": false,
-        "feedback": "Chose \\(7.5 × 10^{1}\\). It multiplies by \\(0.5\\) instead of dividing by it."
+        "feedback": "Chose \\(7.5 × 10^{1}\\). It multiplies by \\(0.5\\) instead of dividing by it.",
+        "misconceptionId": "G9-OPSWAP:d13-B"
       },
       {
         "text": "\\(3.75 × 10^{2}\\)",
         "correct": false,
-        "feedback": "Chose \\(3.75 × 10^{2}\\). It cuts \\(0.471\\) down to \\(0.4\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.5\\)."
+        "feedback": "Chose \\(3.75 × 10^{2}\\). It cuts \\(0.471\\) down to \\(0.4\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.5\\).",
+        "misconceptionId": "G9-ROUND:d13-C"
       },
       {
         "text": "\\(2 × 10^{2}\\)",
         "correct": false,
-        "feedback": "Chose \\(2 × 10^{2}\\). It cuts \\(0.0283\\) down to \\(0.02\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.03\\)."
+        "feedback": "Chose \\(2 × 10^{2}\\). It cuts \\(0.0283\\) down to \\(0.02\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.03\\).",
+        "misconceptionId": "G9-ROUND:d13-D"
       }
     ],
     "backward": "Rounding to \\(1\\) significant figure and standard form, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 17) you estimate a volume first to check that an exact answer has the right size."
+    "forward": "In a later chapter (Chapter 17) you estimate a volume first to check that an exact answer has the right size.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-OPSWAP:d13-B",
+        "description": "Chose \\(7.5 × 10^{1}\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies by \\(0.5\\) instead of dividing by it.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d13-C",
+        "description": "Chose \\(3.75 × 10^{2}\\)",
+        "rootCause": "Rounding or Significant Figures Error — It cuts \\(0.471\\) down to \\(0.4\\) instead of rounding it.",
+        "remediation": "The next digit is \\(5\\) or more, so it rounds up to \\(0.5\\)."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d13-D",
+        "description": "Chose \\(2 × 10^{2}\\)",
+        "rootCause": "Rounding or Significant Figures Error — It cuts \\(0.0283\\) down to \\(0.02\\) instead of rounding it.",
+        "remediation": "The next digit is \\(5\\) or more, so it rounds up to \\(0.03\\)."
+      }
+    ]
   },
   {
     "itemId": "d14",
@@ -696,12 +1179,14 @@ const diagnosticItems = [
       {
         "text": "\\(1.23\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(1.23\\%\\). It divides \\(0.5\\) by the upper bound, \\(40.5\\) cm, which gives about \\(1.23\\%\\). The percentage error compares the error with the measured length, \\(40\\) cm."
+        "feedback": "Chose \\(1.23\\%\\). It divides \\(0.5\\) by the upper bound, \\(40.5\\) cm, which gives about \\(1.23\\%\\). The percentage error compares the error with the measured length, \\(40\\) cm.",
+        "misconceptionId": "G9-BOUNDS:d14-A"
       },
       {
         "text": "\\(0.0125\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(0.0125\\%\\). It is \\(0.5 ÷ 40\\), the error as a fraction of the length. Multiply by \\(100\\) to make it a percentage."
+        "feedback": "Chose \\(0.0125\\%\\). It is \\(0.5 ÷ 40\\), the error as a fraction of the length. Multiply by \\(100\\) to make it a percentage.",
+        "misconceptionId": "G9-MULTIPLIER:d14-B"
       },
       {
         "text": "\\(1.25\\%\\)",
@@ -711,11 +1196,32 @@ const diagnosticItems = [
       {
         "text": "\\(0.5\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(0.5\\%\\). It is the largest error in centimetres, written with a percent sign. Compare it with the length."
+        "feedback": "Chose \\(0.5\\%\\). It is the largest error in centimetres, written with a percent sign. Compare it with the length.",
+        "misconceptionId": "G9-WRONGQ:d14-D"
       }
     ],
     "backward": "The largest error of a rounded measurement, earlier in this chapter.",
-    "forward": "In a later chapter you judge how accurate an answer is from the accuracy of its measurements."
+    "forward": "In a later chapter you judge how accurate an answer is from the accuracy of its measurements.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:d14-A",
+        "description": "Chose \\(1.23\\%\\)",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It divides \\(0.5\\) by the upper bound, \\(40.5\\) cm, which gives about \\(1.23\\%\\).",
+        "remediation": "The percentage error compares the error with the measured length, \\(40\\) cm."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d14-B",
+        "description": "Chose \\(0.0125\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(0.5 ÷ 40\\), the error as a fraction of the length.",
+        "remediation": "Multiply by \\(100\\) to make it a percentage."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d14-D",
+        "description": "Chose \\(0.5\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the largest error in centimetres, written with a percent sign.",
+        "remediation": "Compare it with the length."
+      }
+    ]
   },
   {
     "itemId": "d15",
@@ -727,12 +1233,14 @@ const diagnosticItems = [
       {
         "text": "\\(1.35 × 10^{7}\\)",
         "correct": false,
-        "feedback": "Chose \\(1.35 × 10^{7}\\). It is the number of people who do not live in the capital."
+        "feedback": "Chose \\(1.35 × 10^{7}\\). It is the number of people who do not live in the capital.",
+        "misconceptionId": "G9-WRONGQ:d15-A"
       },
       {
         "text": "\\(2.25 × 10^{7}\\)",
         "correct": false,
-        "feedback": "Chose \\(2.25 × 10^{7}\\). It adds \\(25\\%\\) on to the population. The question asks for \\(25\\%\\) of it, not the population after an increase."
+        "feedback": "Chose \\(2.25 × 10^{7}\\). It adds \\(25\\%\\) on to the population. The question asks for \\(25\\%\\) of it, not the population after an increase.",
+        "misconceptionId": "G9-MULTIPLIER:d15-B"
       },
       {
         "text": "\\(4.5 × 10^{6}\\)",
@@ -742,11 +1250,32 @@ const diagnosticItems = [
       {
         "text": "\\(4.5 × 10^{7}\\)",
         "correct": false,
-        "feedback": "Chose \\(4.5 × 10^{7}\\). It uses \\(2.5\\) as the decimal for \\(25\\%\\). Divide by \\(100\\), not by \\(10\\)."
+        "feedback": "Chose \\(4.5 × 10^{7}\\). It uses \\(2.5\\) as the decimal for \\(25\\%\\). Divide by \\(100\\), not by \\(10\\).",
+        "misconceptionId": "G9-MULTIPLIER:d15-D"
       }
     ],
     "backward": "Percentages of an amount, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter a percentage of a large amount comes back in compound growth."
+    "forward": "Later in this chapter a percentage of a large amount comes back in compound growth.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d15-A",
+        "description": "Chose \\(1.35 × 10^{7}\\)",
+        "rootCause": "Wrong Value Reported — It is the number of people who do not live in the capital.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d15-B",
+        "description": "Chose \\(2.25 × 10^{7}\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(25\\%\\) on to the population.",
+        "remediation": "The question asks for \\(25\\%\\) of it, not the population after an increase."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d15-D",
+        "description": "Chose \\(4.5 × 10^{7}\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It uses \\(2.5\\) as the decimal for \\(25\\%\\).",
+        "remediation": "Divide by \\(100\\), not by \\(10\\)."
+      }
+    ]
   },
   {
     "itemId": "d16",
@@ -763,21 +1292,44 @@ const diagnosticItems = [
       {
         "text": "₹\\(10\\,237.50\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(10\\,237.50\\). It adds \\(30\\%\\) and then \\(25\\%\\) back on to ₹\\(6300\\). Each percentage was of a bigger amount, so divide by the multipliers instead."
+        "feedback": "Chose ₹\\(10\\,237.50\\). It adds \\(30\\%\\) and then \\(25\\%\\) back on to ₹\\(6300\\). Each percentage was of a bigger amount, so divide by the multipliers instead.",
+        "misconceptionId": "G9-MULTIPLIER:d16-B"
       },
       {
         "text": "₹\\(8400\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(8400\\). It undoes only the bag. The phone must be undone as well: divide by \\(0.7\\) too."
+        "feedback": "Chose ₹\\(8400\\). It undoes only the bag. The phone must be undone as well: divide by \\(0.7\\) too.",
+        "misconceptionId": "G9-REVERSE:d16-C"
       },
       {
         "text": "₹\\(14\\,000\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(14\\,000\\). It takes \\(55\\%\\) off in one go. The \\(25\\%\\) is a percentage of what is left after the phone, not of the savings."
+        "feedback": "Chose ₹\\(14\\,000\\). It takes \\(55\\%\\) off in one go. The \\(25\\%\\) is a percentage of what is left after the phone, not of the savings.",
+        "misconceptionId": "G9-MULTIPLIER:d16-D"
       }
     ],
     "backward": "Reverse percentages, earlier in this chapter.",
-    "forward": "Later in this chapter you undo several years of growth or loss in the same way."
+    "forward": "Later in this chapter you undo several years of growth or loss in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:d16-B",
+        "description": "Chose ₹\\(10\\,237.50\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(30\\%\\) and then \\(25\\%\\) back on to ₹\\(6300\\).",
+        "remediation": "Each percentage was of a bigger amount, so divide by the multipliers instead."
+      },
+      {
+        "misconceptionId": "G9-REVERSE:d16-C",
+        "description": "Chose ₹\\(8400\\)",
+        "rootCause": "Percentage Taken of the New Amount Instead of the Original — It undoes only the bag.",
+        "remediation": "The phone must be undone as well: divide by \\(0.7\\) too."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d16-D",
+        "description": "Chose ₹\\(14\\,000\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It takes \\(55\\%\\) off in one go.",
+        "remediation": "The \\(25\\%\\) is a percentage of what is left after the phone, not of the savings."
+      }
+    ]
   },
   {
     "itemId": "d17",
@@ -789,7 +1341,8 @@ const diagnosticItems = [
       {
         "text": "\\(30.5\\) kg",
         "correct": false,
-        "feedback": "Chose \\(30.5\\) kg. It multiplies the lower bound. The greatest total uses the upper bound of each item."
+        "feedback": "Chose \\(30.5\\) kg. It multiplies the lower bound. The greatest total uses the upper bound of each item.",
+        "misconceptionId": "G9-BOUNDS:d17-A"
       },
       {
         "text": "\\(31.5\\) kg",
@@ -799,16 +1352,38 @@ const diagnosticItems = [
       {
         "text": "\\(31.05\\) kg",
         "correct": false,
-        "feedback": "Chose \\(31.05\\) kg. It adds half a unit once to the total instead of to each of the \\(10\\) items."
+        "feedback": "Chose \\(31.05\\) kg. It adds half a unit once to the total instead of to each of the \\(10\\) items.",
+        "misconceptionId": "G9-BOUNDS:d17-C"
       },
       {
         "text": "\\(31\\) kg",
         "correct": false,
-        "feedback": "Chose \\(31\\) kg. It multiplies the given mass, with no bounds."
+        "feedback": "Chose \\(31\\) kg. It multiplies the given mass, with no bounds.",
+        "misconceptionId": "G9-BOUNDS:d17-D"
       }
     ],
     "backward": "Upper bounds in context, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 16) you decide whether a shape still fits once the bounds of its measurements are allowed for."
+    "forward": "In a later chapter (Chapter 16) you decide whether a shape still fits once the bounds of its measurements are allowed for.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:d17-A",
+        "description": "Chose \\(30.5\\) kg",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It multiplies the lower bound.",
+        "remediation": "The greatest total uses the upper bound of each item."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:d17-C",
+        "description": "Chose \\(31.05\\) kg",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It adds half a unit once to the total instead of to each of the \\(10\\) items.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:d17-D",
+        "description": "Chose \\(31\\) kg",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It multiplies the given mass, with no bounds.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      }
+    ]
   },
   {
     "itemId": "d18",
@@ -820,12 +1395,14 @@ const diagnosticItems = [
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 3 is wrong: it adds \\(2\\) years of simple interest and does not use the \\(2\\)-year multiplier from Step 2. The amount is \\(40\\,000 × 1.44 = 57\\,600\\)."
+        "feedback": "Chose \"There is no mistake\". Step 3 is wrong: it adds \\(2\\) years of simple interest and does not use the \\(2\\)-year multiplier from Step 2. The amount is \\(40\\,000 × 1.44 = 57\\,600\\).",
+        "misconceptionId": "G9-STEP:d18-A"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose \"Step 2\". Step 2 is correct: it squares the yearly multiplier for \\(2\\) years."
+        "feedback": "Chose \"Step 2\". Step 2 is correct: it squares the yearly multiplier for \\(2\\) years.",
+        "misconceptionId": "G9-STEP:d18-B"
       },
       {
         "text": "Step 3",
@@ -835,11 +1412,32 @@ const diagnosticItems = [
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose \"Step 1\". Step 1 is correct: it turns \\(20\\%\\) into the multiplier \\(1.2\\)."
+        "feedback": "Chose \"Step 1\". Step 1 is correct: it turns \\(20\\%\\) into the multiplier \\(1.2\\).",
+        "misconceptionId": "G9-STEP:d18-D"
       }
     ],
     "backward": "The compound interest multiplier and power, earlier in this chapter.",
-    "forward": "In a later chapter you check each line of a longer calculation for the first slip."
+    "forward": "In a later chapter you check each line of a longer calculation for the first slip.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-STEP:d18-A",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 3 is wrong: it adds \\(2\\) years of simple interest and does not use the \\(2\\)-year multiplier from Step 2.",
+        "remediation": "The amount is \\(40\\,000 × 1.44 = 57\\,600\\)."
+      },
+      {
+        "misconceptionId": "G9-STEP:d18-B",
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct: it squares the yearly multiplier for \\(2\\) years.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:d18-D",
+        "description": "Chose Step 1",
+        "rootCause": "Error Location Misidentified — Step 1 is correct: it turns \\(20\\%\\) into the multiplier \\(1.2\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      }
+    ]
   },
   {
     "itemId": "d19",
@@ -851,17 +1449,20 @@ const diagnosticItems = [
       {
         "text": "It could be either; there is no way to tell",
         "correct": false,
-        "feedback": "Chose \"It could be either; there is no way to tell\". Here both changes push the same way: the top went up and the bottom went down, so the quotient must get bigger."
+        "feedback": "Chose \"It could be either; there is no way to tell\". Here both changes push the same way: the top went up and the bottom went down, so the quotient must get bigger.",
+        "misconceptionId": "G9-FRACTION:d19-A"
       },
       {
         "text": "An underestimate",
         "correct": false,
-        "feedback": "Chose \"An underestimate\". The top number was rounded up, which makes the quotient bigger, and the bottom number was rounded down, which also makes it bigger."
+        "feedback": "Chose \"An underestimate\". The top number was rounded up, which makes the quotient bigger, and the bottom number was rounded down, which also makes it bigger.",
+        "misconceptionId": "G9-ROUND:d19-B"
       },
       {
         "text": "Exactly equal to the true value",
         "correct": false,
-        "feedback": "Chose \"Exactly equal to the true value\". Rounding changes the numbers, so the estimate is not exact here."
+        "feedback": "Chose \"Exactly equal to the true value\". Rounding changes the numbers, so the estimate is not exact here.",
+        "misconceptionId": "G9-ROUND:d19-C"
       },
       {
         "text": "An overestimate",
@@ -870,7 +1471,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "How rounding changes a quotient, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter you find bounds of a product or a quotient by choosing each number at its largest or smallest."
+    "forward": "Later in this chapter you find bounds of a product or a quotient by choosing each number at its largest or smallest.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-FRACTION:d19-A",
+        "description": "Chose It could be either; there is no way to tell",
+        "rootCause": "Fraction Rule Misapplied (Denominators) — Here both changes push the same way: the top went up and the bottom went down, so the quotient must get bigger.",
+        "remediation": "Over a common denominator, multiply each top by what its bottom was multiplied by; divide by a fraction by multiplying by its reciprocal."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d19-B",
+        "description": "Chose An underestimate",
+        "rootCause": "Rounding or Significant Figures Error — The top number was rounded up, which makes the quotient bigger, and the bottom number was rounded down, which also makes it bigger.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d19-C",
+        "description": "Chose Exactly equal to the true value",
+        "rootCause": "Rounding or Significant Figures Error — Rounding changes the numbers, so the estimate is not exact here.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      }
+    ]
   },
   {
     "itemId": "d20",
@@ -882,17 +1503,20 @@ const diagnosticItems = [
       {
         "text": "\\(60\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(60\\%\\). It undoes the rise with the same percentage. The fall is a percentage of February's sales, \\(256\\), which is bigger than \\(160\\)."
+        "feedback": "Chose \\(60\\%\\). It undoes the rise with the same percentage. The fall is a percentage of February's sales, \\(256\\), which is bigger than \\(160\\).",
+        "misconceptionId": "G9-REARRANGE:d20-A"
       },
       {
         "text": "\\(62.5\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(62.5\\%\\). It is March's sales as a percentage of February's. The fall is the part below \\(100\\%\\)."
+        "feedback": "Chose \\(62.5\\%\\). It is March's sales as a percentage of February's. The fall is the part below \\(100\\%\\).",
+        "misconceptionId": "G9-MULTIPLIER:d20-B"
       },
       {
         "text": "\\(96\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(96\\%\\). It is the fall in the number of phones, \\(96\\), written with a percent sign. Divide it by February's sales."
+        "feedback": "Chose \\(96\\%\\). It is the fall in the number of phones, \\(96\\), written with a percent sign. Divide it by February's sales.",
+        "misconceptionId": "G9-WRONGQ:d20-C"
       },
       {
         "text": "\\(37.5\\%\\)",
@@ -901,7 +1525,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Percentage change, earlier in this chapter.",
-    "forward": "Later in this chapter you see why a rise and a fall of the same percentage do not cancel."
+    "forward": "Later in this chapter you see why a rise and a fall of the same percentage do not cancel.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-REARRANGE:d20-A",
+        "description": "Chose \\(60\\%\\)",
+        "rootCause": "Inverse Operations Applied in Wrong Order — It undoes the rise with the same percentage.",
+        "remediation": "The fall is a percentage of February's sales, \\(256\\), which is bigger than \\(160\\)."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d20-B",
+        "description": "Chose \\(62.5\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is March's sales as a percentage of February's.",
+        "remediation": "The fall is the part below \\(100\\%\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d20-C",
+        "description": "Chose \\(96\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the fall in the number of phones, \\(96\\), written with a percent sign.",
+        "remediation": "Divide it by February's sales."
+      }
+    ]
   },
   {
     "itemId": "d21",
@@ -918,21 +1562,44 @@ const diagnosticItems = [
       {
         "text": "\\(0.079\\)",
         "correct": false,
-        "feedback": "Chose \\(0.079\\). It divides the wrong way round. How many times longer the bacterium is means bacterium ÷ virus."
+        "feedback": "Chose \\(0.079\\). It divides the wrong way round. How many times longer the bacterium is means bacterium ÷ virus.",
+        "misconceptionId": "G9-ROUND:d21-B"
       },
       {
         "text": "\\(1.3\\)",
         "correct": false,
-        "feedback": "Chose \\(1.3\\). It divides \\(1.9\\) by \\(1.5\\) but leaves out the powers of \\(10\\). \\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger."
+        "feedback": "Chose \\(1.3\\). It divides \\(1.9\\) by \\(1.5\\) but leaves out the powers of \\(10\\). \\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger.",
+        "misconceptionId": "G9-INCOMPLETE:d21-C"
       },
       {
         "text": "\\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). It rounds both lengths to \\(1\\) significant figure before dividing. Round only the final answer."
+        "feedback": "Chose \\(10\\). It rounds both lengths to \\(1\\) significant figure before dividing. Round only the final answer.",
+        "misconceptionId": "G9-ROUND:d21-D"
       }
     ],
     "backward": "Dividing numbers in standard form, earlier in this chapter.",
-    "forward": "In a later chapter you compare the sizes of very large and very small quantities in the same way."
+    "forward": "In a later chapter you compare the sizes of very large and very small quantities in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:d21-B",
+        "description": "Chose \\(0.079\\)",
+        "rootCause": "Rounding or Significant Figures Error — It divides the wrong way round.",
+        "remediation": "How many times longer the bacterium is means bacterium ÷ virus."
+      },
+      {
+        "misconceptionId": "G9-INCOMPLETE:d21-C",
+        "description": "Chose \\(1.3\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — It divides \\(1.9\\) by \\(1.5\\) but leaves out the powers of \\(10\\).",
+        "remediation": "\\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d21-D",
+        "description": "Chose \\(10\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds both lengths to \\(1\\) significant figure before dividing.",
+        "remediation": "Round only the final answer."
+      }
+    ]
   },
   {
     "itemId": "d22",
@@ -944,12 +1611,14 @@ const diagnosticItems = [
       {
         "text": "Shop A, by ₹\\(8\\)",
         "correct": false,
-        "feedback": "Chose \"Shop A, by ₹\\(8\\)\". It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total."
+        "feedback": "Chose \"Shop A, by ₹\\(8\\)\". It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total.",
+        "misconceptionId": "G9-WRONGQ:d22-A"
       },
       {
         "text": "Shop B, by ₹\\(40\\)",
         "correct": false,
-        "feedback": "Chose \"Shop B, by ₹\\(40\\)\". It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(320\\)."
+        "feedback": "Chose \"Shop B, by ₹\\(40\\)\". It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(320\\).",
+        "misconceptionId": "G9-MULTIPLIER:d22-B"
       },
       {
         "text": "Shop B, by ₹\\(8\\)",
@@ -959,11 +1628,32 @@ const diagnosticItems = [
       {
         "text": "They cost the same",
         "correct": false,
-        "feedback": "Chose \"They cost the same\". It adds the two discounts to \\(30\\%\\). Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less."
+        "feedback": "Chose \"They cost the same\". It adds the two discounts to \\(30\\%\\). Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less.",
+        "misconceptionId": "G9-MULTIPLIER:d22-D"
       }
     ],
     "backward": "Successive percentage changes, earlier in this chapter.",
-    "forward": "Later in this chapter compound interest repeats this: each year's percentage is taken from a new amount."
+    "forward": "Later in this chapter compound interest repeats this: each year's percentage is taken from a new amount.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d22-A",
+        "description": "Chose Shop A, by ₹\\(8\\)",
+        "rootCause": "Wrong Value Reported — ₹\\(8\\)\".",
+        "remediation": "It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d22-B",
+        "description": "Chose Shop B, by ₹\\(40\\)",
+        "rootCause": "Percentage Multiplier Misapplied — ₹\\(40\\)\".",
+        "remediation": "It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(320\\)."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d22-D",
+        "description": "Chose They cost the same",
+        "rootCause": "Percentage Multiplier Misapplied — It adds the two discounts to \\(30\\%\\).",
+        "remediation": "Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less."
+      }
+    ]
   },
   {
     "itemId": "d23",
@@ -975,7 +1665,8 @@ const diagnosticItems = [
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(620\\) is \\(620 + 5 = 625\\), not \\(630\\)."
+        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(620\\) is \\(620 + 5 = 625\\), not \\(630\\).",
+        "misconceptionId": "G9-STEP:d23-A"
       },
       {
         "text": "Step 1",
@@ -985,16 +1676,38 @@ const diagnosticItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose \"Step 3\". Step 3 is correct: it takes the smallest second value from the largest first value."
+        "feedback": "Chose \"Step 3\". Step 3 is correct: it takes the smallest second value from the largest first value.",
+        "misconceptionId": "G9-STEP:d23-C"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose \"Step 2\". Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(140\\)."
+        "feedback": "Chose \"Step 2\". Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(140\\).",
+        "misconceptionId": "G9-STEP:d23-D"
       }
     ],
     "backward": "Bounds of a sum or a difference, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before."
+    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-STEP:d23-A",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(620\\) is \\(620 + 5 = 625\\), not \\(630\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:d23-C",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 is correct: it takes the smallest second value from the largest first value.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:d23-D",
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(140\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      }
+    ]
   },
   {
     "itemId": "d24",
@@ -1006,12 +1719,14 @@ const diagnosticItems = [
       {
         "text": "\\(4\\) hours",
         "correct": false,
-        "feedback": "Chose \\(4\\) hours. It counts one hour too many. The amount is already more than \\(1500\\) after \\(3\\) hours."
+        "feedback": "Chose \\(4\\) hours. It counts one hour too many. The amount is already more than \\(1500\\) after \\(3\\) hours.",
+        "misconceptionId": "G9-TIME:d24-A"
       },
       {
         "text": "\\(5\\) hours",
         "correct": false,
-        "feedback": "Chose \\(5\\) hours. It adds \\(50\\%\\) of the starting amount each hour, which is simple growth. Each hour's \\(50\\%\\) is taken from the new, bigger amount."
+        "feedback": "Chose \\(5\\) hours. It adds \\(50\\%\\) of the starting amount each hour, which is simple growth. Each hour's \\(50\\%\\) is taken from the new, bigger amount.",
+        "misconceptionId": "G9-MULTIPLIER:d24-B"
       },
       {
         "text": "\\(3\\) hours",
@@ -1021,11 +1736,32 @@ const diagnosticItems = [
       {
         "text": "\\(2\\) hours",
         "correct": false,
-        "feedback": "Chose \\(2\\) hours. It stops one hour early. After \\(2\\) hours the amount is about \\(1125\\), which is still not more than \\(1500\\)."
+        "feedback": "Chose \\(2\\) hours. It stops one hour early. After \\(2\\) hours the amount is about \\(1125\\), which is still not more than \\(1500\\).",
+        "misconceptionId": "G9-TIME:d24-D"
       }
     ],
     "backward": "Compound interest, earlier in this chapter.",
-    "forward": "In a later chapter you meet sequences that grow by the same multiplier each step."
+    "forward": "In a later chapter you meet sequences that grow by the same multiplier each step.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d24-A",
+        "description": "Chose \\(4\\) hours",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It counts one hour too many.",
+        "remediation": "The amount is already more than \\(1500\\) after \\(3\\) hours."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d24-B",
+        "description": "Chose \\(5\\) hours",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(50\\%\\) of the starting amount each hour, which is simple growth.",
+        "remediation": "Each hour's \\(50\\%\\) is taken from the new, bigger amount."
+      },
+      {
+        "misconceptionId": "G9-TIME:d24-D",
+        "description": "Chose \\(2\\) hours",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It stops one hour early.",
+        "remediation": "After \\(2\\) hours the amount is about \\(1125\\), which is still not more than \\(1500\\)."
+      }
+    ]
   }
 ];
 
@@ -1040,7 +1776,8 @@ const recheckItems = [
       {
         "text": "\\(0.1604\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(0.1604\\) cm². It is the gap between the two areas before either is rounded. Both answers are rounded to \\(1\\) decimal place first, then compared."
+        "feedback": "Chose \\(0.1604\\) cm². It is the gap between the two areas before either is rounded. Both answers are rounded to \\(1\\) decimal place first, then compared.",
+        "misconceptionId": "G9-WRONGQ:r1-A"
       },
       {
         "text": "\\(0.1\\) cm²",
@@ -1050,16 +1787,38 @@ const recheckItems = [
       {
         "text": "\\(0\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(0\\) cm². It assumes that rounding before multiplying makes no difference. Both lengths were rounded up, so the area grew."
+        "feedback": "Chose \\(0\\) cm². It assumes that rounding before multiplying makes no difference. Both lengths were rounded up, so the area grew.",
+        "misconceptionId": "G9-ROUND:r1-C"
       },
       {
         "text": "\\(7.9\\) cm²",
         "correct": false,
-        "feedback": "Chose \\(7.9\\) cm². It is the rounded-first area itself, not how much bigger it is than the other answer."
+        "feedback": "Chose \\(7.9\\) cm². It is the rounded-first area itself, not how much bigger it is than the other answer.",
+        "misconceptionId": "G9-WRONGQ:r1-D"
       }
     ],
     "backward": "Rounding to decimal places, from Stage 9 (S9-Ch3).",
-    "forward": "Later in this chapter you see how far a rounded measurement can be from the true value."
+    "forward": "Later in this chapter you see how far a rounded measurement can be from the true value.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:r1-A",
+        "description": "Chose \\(0.1604\\) cm²",
+        "rootCause": "Wrong Value Reported — It is the gap between the two areas before either is rounded.",
+        "remediation": "Both answers are rounded to \\(1\\) decimal place first, then compared."
+      },
+      {
+        "misconceptionId": "G9-ROUND:r1-C",
+        "description": "Chose \\(0\\) cm²",
+        "rootCause": "Rounding or Significant Figures Error — It assumes that rounding before multiplying makes no difference.",
+        "remediation": "Both lengths were rounded up, so the area grew."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r1-D",
+        "description": "Chose \\(7.9\\) cm²",
+        "rootCause": "Wrong Value Reported — It is the rounded-first area itself, not how much bigger it is than the other answer.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "r2",
@@ -1071,17 +1830,20 @@ const recheckItems = [
       {
         "text": "\\(1.05 × 10^{3}\\)",
         "correct": false,
-        "feedback": "Chose \\(1.05 × 10^{3}\\). It cuts \\(3650\\) down to \\(3000\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(4000\\)."
+        "feedback": "Chose \\(1.05 × 10^{3}\\). It cuts \\(3650\\) down to \\(3000\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(4000\\).",
+        "misconceptionId": "G9-ROUND:r2-A"
       },
       {
         "text": "\\(1.2 × 10^{3}\\)",
         "correct": false,
-        "feedback": "Chose \\(1.2 × 10^{3}\\). It cuts \\(0.0676\\) down to \\(0.06\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.07\\)."
+        "feedback": "Chose \\(1.2 × 10^{3}\\). It cuts \\(0.0676\\) down to \\(0.06\\) instead of rounding it. The next digit is \\(5\\) or more, so it rounds up to \\(0.07\\).",
+        "misconceptionId": "G9-ROUND:r2-B"
       },
       {
         "text": "\\(5.6 × 10^{1}\\)",
         "correct": false,
-        "feedback": "Chose \\(5.6 × 10^{1}\\). It multiplies by \\(0.2\\) instead of dividing by it."
+        "feedback": "Chose \\(5.6 × 10^{1}\\). It multiplies by \\(0.2\\) instead of dividing by it.",
+        "misconceptionId": "G9-OPSWAP:r2-C"
       },
       {
         "text": "\\(1.4 × 10^{3}\\)",
@@ -1090,7 +1852,27 @@ const recheckItems = [
       }
     ],
     "backward": "Rounding to \\(1\\) significant figure and standard form, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 17) you estimate a volume first to check that an exact answer has the right size."
+    "forward": "In a later chapter (Chapter 17) you estimate a volume first to check that an exact answer has the right size.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:r2-A",
+        "description": "Chose \\(1.05 × 10^{3}\\)",
+        "rootCause": "Rounding or Significant Figures Error — It cuts \\(3650\\) down to \\(3000\\) instead of rounding it.",
+        "remediation": "The next digit is \\(5\\) or more, so it rounds up to \\(4000\\)."
+      },
+      {
+        "misconceptionId": "G9-ROUND:r2-B",
+        "description": "Chose \\(1.2 × 10^{3}\\)",
+        "rootCause": "Rounding or Significant Figures Error — It cuts \\(0.0676\\) down to \\(0.06\\) instead of rounding it.",
+        "remediation": "The next digit is \\(5\\) or more, so it rounds up to \\(0.07\\)."
+      },
+      {
+        "misconceptionId": "G9-OPSWAP:r2-C",
+        "description": "Chose \\(5.6 × 10^{1}\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies by \\(0.2\\) instead of dividing by it.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      }
+    ]
   },
   {
     "itemId": "r3",
@@ -1102,7 +1884,8 @@ const recheckItems = [
       {
         "text": "\\(0.11\\)",
         "correct": false,
-        "feedback": "Chose \\(0.11\\). It divides the wrong way round. How many times longer the bacterium is means bacterium ÷ virus."
+        "feedback": "Chose \\(0.11\\). It divides the wrong way round. How many times longer the bacterium is means bacterium ÷ virus.",
+        "misconceptionId": "G9-ROUND:r3-A"
       },
       {
         "text": "\\(8.9\\)",
@@ -1112,16 +1895,38 @@ const recheckItems = [
       {
         "text": "\\(8.0\\)",
         "correct": false,
-        "feedback": "Chose \\(8.0\\). It rounds both lengths to \\(1\\) significant figure before dividing. Round only the final answer."
+        "feedback": "Chose \\(8.0\\). It rounds both lengths to \\(1\\) significant figure before dividing. Round only the final answer.",
+        "misconceptionId": "G9-ROUND:r3-C"
       },
       {
         "text": "\\(0.89\\)",
         "correct": false,
-        "feedback": "Chose \\(0.89\\). It divides \\(4\\) by \\(4.5\\) but leaves out the powers of \\(10\\). \\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger."
+        "feedback": "Chose \\(0.89\\). It divides \\(4\\) by \\(4.5\\) but leaves out the powers of \\(10\\). \\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger.",
+        "misconceptionId": "G9-INCOMPLETE:r3-D"
       }
     ],
     "backward": "Dividing numbers in standard form, earlier in this chapter.",
-    "forward": "In a later chapter you compare the sizes of very large and very small quantities in the same way."
+    "forward": "In a later chapter you compare the sizes of very large and very small quantities in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:r3-A",
+        "description": "Chose \\(0.11\\)",
+        "rootCause": "Rounding or Significant Figures Error — It divides the wrong way round.",
+        "remediation": "How many times longer the bacterium is means bacterium ÷ virus."
+      },
+      {
+        "misconceptionId": "G9-ROUND:r3-C",
+        "description": "Chose \\(8.0\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds both lengths to \\(1\\) significant figure before dividing.",
+        "remediation": "Round only the final answer."
+      },
+      {
+        "misconceptionId": "G9-INCOMPLETE:r3-D",
+        "description": "Chose \\(0.89\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — It divides \\(4\\) by \\(4.5\\) but leaves out the powers of \\(10\\).",
+        "remediation": "\\(10^{−6} ÷ 10^{−7} = 10^{1}\\), so the answer is \\(10\\) times bigger."
+      }
+    ]
   },
   {
     "itemId": "r4",
@@ -1133,17 +1938,20 @@ const recheckItems = [
       {
         "text": "\\(90\\,000\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(90\\,000\\) minutes. It multiplies the seconds by \\(60\\). To change seconds into minutes, divide by \\(60\\)."
+        "feedback": "Chose \\(90\\,000\\) minutes. It multiplies the seconds by \\(60\\). To change seconds into minutes, divide by \\(60\\).",
+        "misconceptionId": "G9-WRONGOP:r4-A"
       },
       {
         "text": "\\(15\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(15\\) minutes. It divides the seconds by \\(100\\). A minute has \\(60\\) seconds, not \\(100\\)."
+        "feedback": "Chose \\(15\\) minutes. It divides the seconds by \\(100\\). A minute has \\(60\\) seconds, not \\(100\\).",
+        "misconceptionId": "G9-WRONGOP:r4-B"
       },
       {
         "text": "\\(1500\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(1500\\) minutes. It is the time in seconds. There are \\(60\\) seconds in a minute, so divide by \\(60\\)."
+        "feedback": "Chose \\(1500\\) minutes. It is the time in seconds. There are \\(60\\) seconds in a minute, so divide by \\(60\\).",
+        "misconceptionId": "G9-WRONGQ:r4-C"
       },
       {
         "text": "\\(25\\) minutes",
@@ -1152,7 +1960,27 @@ const recheckItems = [
       }
     ],
     "backward": "Dividing numbers in standard form, earlier in this chapter.",
-    "forward": "Later in this chapter you divide a total by a rate again, with bounds on both numbers."
+    "forward": "Later in this chapter you divide a total by a rate again, with bounds on both numbers.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGOP:r4-A",
+        "description": "Chose \\(90\\,000\\) minutes",
+        "rootCause": "Wrong Operation Substituted — It multiplies the seconds by \\(60\\).",
+        "remediation": "To change seconds into minutes, divide by \\(60\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r4-B",
+        "description": "Chose \\(15\\) minutes",
+        "rootCause": "Wrong Operation Substituted — It divides the seconds by \\(100\\).",
+        "remediation": "A minute has \\(60\\) seconds, not \\(100\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r4-C",
+        "description": "Chose \\(1500\\) minutes",
+        "rootCause": "Wrong Value Reported — It is the time in seconds.",
+        "remediation": "There are \\(60\\) seconds in a minute, so divide by \\(60\\)."
+      }
+    ]
   },
   {
     "itemId": "r5",
@@ -1169,21 +1997,44 @@ const recheckItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose \"Step 3\". Step 3 is correct: it takes the smallest second value from the largest first value."
+        "feedback": "Chose \"Step 3\". Step 3 is correct: it takes the smallest second value from the largest first value.",
+        "misconceptionId": "G9-STEP:r5-B"
       },
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(300\\) is \\(300 + 5 = 305\\), not \\(310\\)."
+        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(300\\) is \\(300 + 5 = 305\\), not \\(310\\).",
+        "misconceptionId": "G9-STEP:r5-C"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose \"Step 2\". Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(210\\)."
+        "feedback": "Chose \"Step 2\". Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(210\\).",
+        "misconceptionId": "G9-STEP:r5-D"
       }
     ],
     "backward": "Bounds of a calculation, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before."
+    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-STEP:r5-B",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 is correct: it takes the smallest second value from the largest first value.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:r5-C",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 1 is wrong: half of the rounding unit \\(10\\) is \\(5\\), so the upper bound of \\(300\\) is \\(300 + 5 = 305\\), not \\(310\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:r5-D",
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct: it takes half of the rounding unit, \\(5\\), off \\(210\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      }
+    ]
   },
   {
     "itemId": "r6",
@@ -1195,17 +2046,20 @@ const recheckItems = [
       {
         "text": "\\(24.15\\) cm",
         "correct": false,
-        "feedback": "Chose \\(24.15\\) cm. It uses the lower bound of both. To make a difference as small as possible, take the largest possible value away from the smallest."
+        "feedback": "Chose \\(24.15\\) cm. It uses the lower bound of both. To make a difference as small as possible, take the largest possible value away from the smallest.",
+        "misconceptionId": "G9-BOUNDS:r6-A"
       },
       {
         "text": "\\(25.05\\) cm",
         "correct": false,
-        "feedback": "Chose \\(25.05\\) cm. It uses the upper bound of both. To make a difference as small as possible, take the largest possible value away from the smallest."
+        "feedback": "Chose \\(25.05\\) cm. It uses the upper bound of both. To make a difference as small as possible, take the largest possible value away from the smallest.",
+        "misconceptionId": "G9-BOUNDS:r6-B"
       },
       {
         "text": "\\(24.6\\) cm",
         "correct": false,
-        "feedback": "Chose \\(24.6\\) cm. It subtracts the measurements as given, with no bounds."
+        "feedback": "Chose \\(24.6\\) cm. It subtracts the measurements as given, with no bounds.",
+        "misconceptionId": "G9-BOUNDS:r6-C"
       },
       {
         "text": "\\(24.05\\) cm",
@@ -1214,7 +2068,27 @@ const recheckItems = [
       }
     ],
     "backward": "Upper and lower bounds, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 16) you find the least possible length of a shape from rounded measurements."
+    "forward": "In a later chapter (Chapter 16) you find the least possible length of a shape from rounded measurements.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:r6-A",
+        "description": "Chose \\(24.15\\) cm",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It uses the lower bound of both.",
+        "remediation": "To make a difference as small as possible, take the largest possible value away from the smallest."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:r6-B",
+        "description": "Chose \\(25.05\\) cm",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It uses the upper bound of both.",
+        "remediation": "To make a difference as small as possible, take the largest possible value away from the smallest."
+      },
+      {
+        "misconceptionId": "G9-BOUNDS:r6-C",
+        "description": "Chose \\(24.6\\) cm",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It subtracts the measurements as given, with no bounds.",
+        "remediation": "Bounds are half the rounding unit either side; for a maximum or minimum, pick the bound of each value that pushes the answer that way."
+      }
+    ]
   },
   {
     "itemId": "r7",
@@ -1226,17 +2100,20 @@ const recheckItems = [
       {
         "text": "\\(10\\) g",
         "correct": false,
-        "feedback": "Chose \\(10\\) g. It uses the change in the percentage as a number of grams."
+        "feedback": "Chose \\(10\\) g. It uses the change in the percentage as a number of grams.",
+        "misconceptionId": "G9-OTHER:r7-A"
       },
       {
         "text": "\\(240\\) g",
         "correct": false,
-        "feedback": "Chose \\(240\\) g. It is \\(40\\%\\) of \\(600\\) g, the raisins a \\(600\\) g bag would need. Some raisins are already in the bag, and the bag gets heavier."
+        "feedback": "Chose \\(240\\) g. It is \\(40\\%\\) of \\(600\\) g, the raisins a \\(600\\) g bag would need. Some raisins are already in the bag, and the bag gets heavier.",
+        "misconceptionId": "G9-MULTIPLIER:r7-B"
       },
       {
         "text": "\\(60\\) g",
         "correct": false,
-        "feedback": "Chose \\(60\\) g. It adds \\(10\\%\\) of the original \\(600\\) g. Adding raisins makes the bag heavier, so the new total is more than \\(600\\) g."
+        "feedback": "Chose \\(60\\) g. It adds \\(10\\%\\) of the original \\(600\\) g. Adding raisins makes the bag heavier, so the new total is more than \\(600\\) g.",
+        "misconceptionId": "G9-MULTIPLIER:r7-C"
       },
       {
         "text": "\\(100\\) g",
@@ -1245,7 +2122,27 @@ const recheckItems = [
       }
     ],
     "backward": "Forming and solving a linear equation, from Stage 9 (S9-Ch4).",
-    "forward": "In a later chapter you set up equations from mixtures and rates in the same way."
+    "forward": "In a later chapter you set up equations from mixtures and rates in the same way.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-OTHER:r7-A",
+        "description": "Chose \\(10\\) g",
+        "rootCause": "Not Yet Grouped (Grade 9) — It uses the change in the percentage as a number of grams.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:r7-B",
+        "description": "Chose \\(240\\) g",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(40\\%\\) of \\(600\\) g, the raisins a \\(600\\) g bag would need.",
+        "remediation": "Some raisins are already in the bag, and the bag gets heavier."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:r7-C",
+        "description": "Chose \\(60\\) g",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(10\\%\\) of the original \\(600\\) g.",
+        "remediation": "Adding raisins makes the bag heavier, so the new total is more than \\(600\\) g."
+      }
+    ]
   },
   {
     "itemId": "r8",
@@ -1262,21 +2159,44 @@ const recheckItems = [
       {
         "text": "\\(2.44\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(2.44\\%\\). It divides \\(0.5\\) by the upper bound, \\(20.5\\) cm, which gives about \\(2.44\\%\\). The percentage error compares the error with the measured length, \\(20\\) cm."
+        "feedback": "Chose \\(2.44\\%\\). It divides \\(0.5\\) by the upper bound, \\(20.5\\) cm, which gives about \\(2.44\\%\\). The percentage error compares the error with the measured length, \\(20\\) cm.",
+        "misconceptionId": "G9-BOUNDS:r8-B"
       },
       {
         "text": "\\(0.025\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(0.025\\%\\). It is \\(0.5 ÷ 20\\), the error as a fraction of the length. Multiply by \\(100\\) to make it a percentage."
+        "feedback": "Chose \\(0.025\\%\\). It is \\(0.5 ÷ 20\\), the error as a fraction of the length. Multiply by \\(100\\) to make it a percentage.",
+        "misconceptionId": "G9-MULTIPLIER:r8-C"
       },
       {
         "text": "\\(0.5\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(0.5\\%\\). It is the largest error in centimetres, written with a percent sign. Compare it with the length."
+        "feedback": "Chose \\(0.5\\%\\). It is the largest error in centimetres, written with a percent sign. Compare it with the length.",
+        "misconceptionId": "G9-WRONGQ:r8-D"
       }
     ],
     "backward": "The largest error of a rounded measurement, earlier in this chapter.",
-    "forward": "In a later chapter you judge how accurate an answer is from the accuracy of its measurements."
+    "forward": "In a later chapter you judge how accurate an answer is from the accuracy of its measurements.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-BOUNDS:r8-B",
+        "description": "Chose \\(2.44\\%\\)",
+        "rootCause": "Bounds Misapplied (Upper/Lower Boundary) — It divides \\(0.5\\) by the upper bound, \\(20.5\\) cm, which gives about \\(2.44\\%\\).",
+        "remediation": "The percentage error compares the error with the measured length, \\(20\\) cm."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:r8-C",
+        "description": "Chose \\(0.025\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(0.5 ÷ 20\\), the error as a fraction of the length.",
+        "remediation": "Multiply by \\(100\\) to make it a percentage."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r8-D",
+        "description": "Chose \\(0.5\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the largest error in centimetres, written with a percent sign.",
+        "remediation": "Compare it with the length."
+      }
+    ]
   },
   {
     "itemId": "r9",
@@ -1288,17 +2208,20 @@ const recheckItems = [
       {
         "text": "Shop B, by ₹\\(150\\)",
         "correct": false,
-        "feedback": "Chose \"Shop B, by ₹\\(150\\)\". It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(1200\\)."
+        "feedback": "Chose \"Shop B, by ₹\\(150\\)\". It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(1200\\).",
+        "misconceptionId": "G9-MULTIPLIER:r9-A"
       },
       {
         "text": "They cost the same",
         "correct": false,
-        "feedback": "Chose \"They cost the same\". It adds the two discounts to \\(30\\%\\). Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less."
+        "feedback": "Chose \"They cost the same\". It adds the two discounts to \\(30\\%\\). Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less.",
+        "misconceptionId": "G9-MULTIPLIER:r9-B"
       },
       {
         "text": "Shop A, by ₹\\(30\\)",
         "correct": false,
-        "feedback": "Chose \"Shop A, by ₹\\(30\\)\". It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total."
+        "feedback": "Chose \"Shop A, by ₹\\(30\\)\". It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total.",
+        "misconceptionId": "G9-WRONGQ:r9-C"
       },
       {
         "text": "Shop B, by ₹\\(30\\)",
@@ -1307,7 +2230,27 @@ const recheckItems = [
       }
     ],
     "backward": "Successive percentage changes, earlier in this chapter.",
-    "forward": "Later in this chapter compound interest repeats this: each year's percentage is taken from a new amount."
+    "forward": "Later in this chapter compound interest repeats this: each year's percentage is taken from a new amount.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:r9-A",
+        "description": "Chose Shop B, by ₹\\(150\\)",
+        "rootCause": "Percentage Multiplier Misapplied — ₹\\(150\\)\".",
+        "remediation": "It leaves out Shop A's second discount. Shop A also takes \\(10\\%\\) off ₹\\(1200\\)."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:r9-B",
+        "description": "Chose They cost the same",
+        "rootCause": "Percentage Multiplier Misapplied — It adds the two discounts to \\(30\\%\\).",
+        "remediation": "Shop A's \\(10\\%\\) is taken from a smaller price, so it takes off less."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r9-C",
+        "description": "Chose Shop A, by ₹\\(30\\)",
+        "rootCause": "Wrong Value Reported — ₹\\(30\\)\".",
+        "remediation": "It has the right difference but the wrong shop. Shop A's second discount is taken from a smaller price, so Shop A takes off less in total."
+      }
+    ]
   },
   {
     "itemId": "r10",
@@ -1319,12 +2262,14 @@ const recheckItems = [
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose \"Step 2\". Step 2 is correct: it divides \\(990\\) by \\(110\\) to find \\(1\\%\\) of the original price."
+        "feedback": "Chose \"Step 2\". Step 2 is correct: it divides \\(990\\) by \\(110\\) to find \\(1\\%\\) of the original price.",
+        "misconceptionId": "G9-STEP:r10-A"
       },
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose \"Step 1\". Step 1 is correct: it writes the new price as \\(100\\% + 10\\% = 110\\%\\) of the original."
+        "feedback": "Chose \"Step 1\". Step 1 is correct: it writes the new price as \\(100\\% + 10\\% = 110\\%\\) of the original.",
+        "misconceptionId": "G9-STEP:r10-B"
       },
       {
         "text": "There is no mistake",
@@ -1334,11 +2279,32 @@ const recheckItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose \"Step 3\". Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\)."
+        "feedback": "Chose \"Step 3\". Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\).",
+        "misconceptionId": "G9-STEP:r10-D"
       }
     ],
     "backward": "Reverse percentages, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before."
+    "forward": "In a later chapter (Chapter 11) you check that each step of an argument follows from the one before.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-STEP:r10-A",
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct: it divides \\(990\\) by \\(110\\) to find \\(1\\%\\) of the original price.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:r10-B",
+        "description": "Chose Step 1",
+        "rootCause": "Error Location Misidentified — Step 1 is correct: it writes the new price as \\(100\\% + 10\\% = 110\\%\\) of the original.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      },
+      {
+        "misconceptionId": "G9-STEP:r10-D",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 is correct: it multiplies \\(1\\%\\) by \\(100\\) to find \\(100\\%\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+      }
+    ]
   },
   {
     "itemId": "r11",
@@ -1350,7 +2316,8 @@ const recheckItems = [
       {
         "text": "\\(7\\) hours",
         "correct": false,
-        "feedback": "Chose \\(7\\) hours. It adds \\(50\\%\\) of the starting amount each hour, which is simple growth. Each hour's \\(50\\%\\) is taken from the new, bigger amount."
+        "feedback": "Chose \\(7\\) hours. It adds \\(50\\%\\) of the starting amount each hour, which is simple growth. Each hour's \\(50\\%\\) is taken from the new, bigger amount.",
+        "misconceptionId": "G9-MULTIPLIER:r11-A"
       },
       {
         "text": "\\(4\\) hours",
@@ -1360,16 +2327,38 @@ const recheckItems = [
       {
         "text": "\\(3\\) hours",
         "correct": false,
-        "feedback": "Chose \\(3\\) hours. It stops one hour early. After \\(3\\) hours the amount is about \\(3375\\), which is still not more than \\(4000\\)."
+        "feedback": "Chose \\(3\\) hours. It stops one hour early. After \\(3\\) hours the amount is about \\(3375\\), which is still not more than \\(4000\\).",
+        "misconceptionId": "G9-TIME:r11-C"
       },
       {
         "text": "\\(5\\) hours",
         "correct": false,
-        "feedback": "Chose \\(5\\) hours. It counts one hour too many. The amount is already more than \\(4000\\) after \\(4\\) hours."
+        "feedback": "Chose \\(5\\) hours. It counts one hour too many. The amount is already more than \\(4000\\) after \\(4\\) hours.",
+        "misconceptionId": "G9-TIME:r11-D"
       }
     ],
     "backward": "Compound interest, earlier in this chapter.",
-    "forward": "In a later chapter you meet sequences that grow by the same multiplier each step."
+    "forward": "In a later chapter you meet sequences that grow by the same multiplier each step.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:r11-A",
+        "description": "Chose \\(7\\) hours",
+        "rootCause": "Percentage Multiplier Misapplied — It adds \\(50\\%\\) of the starting amount each hour, which is simple growth.",
+        "remediation": "Each hour's \\(50\\%\\) is taken from the new, bigger amount."
+      },
+      {
+        "misconceptionId": "G9-TIME:r11-C",
+        "description": "Chose \\(3\\) hours",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It stops one hour early.",
+        "remediation": "After \\(3\\) hours the amount is about \\(3375\\), which is still not more than \\(4000\\)."
+      },
+      {
+        "misconceptionId": "G9-TIME:r11-D",
+        "description": "Chose \\(5\\) hours",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It counts one hour too many.",
+        "remediation": "The amount is already more than \\(4000\\) after \\(4\\) hours."
+      }
+    ]
   },
   {
     "itemId": "r12",
@@ -1386,21 +2375,44 @@ const recheckItems = [
       {
         "text": "Simple interest gives ₹\\(80\\) more than compound interest",
         "correct": false,
-        "feedback": "Chose \"Simple interest gives ₹\\(80\\) more than compound interest\". It has the methods the wrong way round. With compound interest the second year earns interest on the first year interest, so it gives more."
+        "feedback": "Chose \"Simple interest gives ₹\\(80\\) more than compound interest\". It has the methods the wrong way round. With compound interest the second year earns interest on the first year interest, so it gives more.",
+        "misconceptionId": "G9-ROUND:r12-B"
       },
       {
         "text": "They give exactly the same interest",
         "correct": false,
-        "feedback": "Chose \"They give exactly the same interest\". It says the interest is equal. After the first year the amounts being earned on are different."
+        "feedback": "Chose \"They give exactly the same interest\". It says the interest is equal. After the first year the amounts being earned on are different.",
+        "misconceptionId": "G9-GROWTH:r12-C"
       },
       {
         "text": "Compound interest gives ₹\\(160\\) more than simple interest",
         "correct": false,
-        "feedback": "Chose \"Compound interest gives ₹\\(160\\) more than simple interest\". It counts interest on interest in both years. In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(80\\)."
+        "feedback": "Chose \"Compound interest gives ₹\\(160\\) more than simple interest\". It counts interest on interest in both years. In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(80\\).",
+        "misconceptionId": "G9-GROWTH:r12-D"
       }
     ],
     "backward": "Simple and compound interest, earlier in this chapter.",
-    "forward": "In a later chapter (Chapter 7) you compare sequences that grow by adding the same amount with ones that grow by the same multiplier."
+    "forward": "In a later chapter (Chapter 7) you compare sequences that grow by adding the same amount with ones that grow by the same multiplier.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:r12-B",
+        "description": "Chose Simple interest gives ₹\\(80\\) more than compound interest",
+        "rootCause": "Rounding or Significant Figures Error — It has the methods the wrong way round.",
+        "remediation": "With compound interest the second year earns interest on the first year interest, so it gives more."
+      },
+      {
+        "misconceptionId": "G9-GROWTH:r12-C",
+        "description": "Chose They give exactly the same interest",
+        "rootCause": "Growth and Decay Confused (Interest) — It says the interest is equal.",
+        "remediation": "After the first year the amounts being earned on are different."
+      },
+      {
+        "misconceptionId": "G9-GROWTH:r12-D",
+        "description": "Chose Compound interest gives ₹\\(160\\) more than simple interest",
+        "rootCause": "Growth and Decay Confused (Interest) — It counts interest on interest in both years.",
+        "remediation": "In the first year both methods earn the same; only the second year earns interest on interest, ₹\\(80\\)."
+      }
+    ]
   }
 ];
 

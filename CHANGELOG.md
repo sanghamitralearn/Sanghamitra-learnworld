@@ -19,8 +19,11 @@ Tests: `cd Server && npm test` (144 tests, all fictional data).
    critical diagnostic gaps. "Needs attention" covers any gap, under 80% completion, or an
    unfinished latest attempt. All numbers are placeholders for the teaching team.
 4. **Does the recheck count towards "completed"?** It currently doesn't (assumption below).
-5. **The Grade 9 question bank has no misconception tags,** so Mistake Patterns stays empty for
-   Grade 9 students until the bank is tagged.
+5. **Grade 9 misconception tags need a curriculum review.** The Grade 9 bank had no tags. All
+   3,060 wrong options are now tagged from the authors' own option feedback, using 38 named Grade 9
+   misconceptions (`Server/seed/tools/g9Misconceptions.js`); 5.5% are "Not yet grouped". The
+   matching is keyword-based, so a teacher should spot-check it. **Re-seed Grade 9** to load them
+   (see below).
 6. **Audit log retention:** kept forever with no IP address, per your choice. Revisit with the
    legal review.
 
@@ -100,3 +103,29 @@ answered, and a final Level 3 attempt left after a 2/8 warm-up. (The fixture is 
 | Status | (driven by any unfinished diagnostic) | **Needs intervention**: "Only 3 of 7 attempts completed (43%)" |
 
 A screenshot of the new page with demo data is at `docs/img/admin-student-demo.png`.
+
+## Grade 9 misconception tags (added later the same day)
+
+The Grade 9 JSON banks had no misconception field, but every wrong option has feedback written by
+the question author ("Chose 7x³⁰, adding the coefficients and multiplying the powers. Do the
+opposite: …"). `seed/tools/convertG9Json.js` now:
+
+- splits that feedback into the **why** (what went wrong, in the author's words) and the **fix**;
+- assigns one of **38 named Grade 9 misconceptions** (`seed/tools/g9Misconceptions.js`, e.g.
+  "Exponent Rule Confused", "Cross Term Lost When Expanding Brackets", "Bounds Misapplied",
+  "Percentage Taken of the New Amount Instead of the Original") by keyword, error clause first;
+- writes `misconceptionId` on every wrong option and a `misconceptions[]` entry per question.
+
+All 3,060 wrong options are tagged: 94.5% with a named misconception, and 167 (5.5%) as
+"Not Yet Grouped (Grade 9)" for a curriculum reviewer. Each label maps to the intended family in
+the consolidated taxonomy (tested). Because the matching is keyword-based, some tags will be
+imperfect: teachers can Dismiss a pattern, and the curriculum team can refine a `match` list and
+re-run the converter.
+
+**To load the tags into the database** (this replaces the 24 Grade 9 chapter-levels' questions
+with the same questions plus tags; student attempts are not touched), from `Server/`:
+
+```
+for %f in (seed\mathSeedG9Ch*.js) do node %f
+```
+(PowerShell: `Get-ChildItem seed\mathSeedG9Ch*.js | ForEach-Object { node $_.FullName }`)

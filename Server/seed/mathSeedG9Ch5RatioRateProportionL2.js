@@ -39,22 +39,45 @@ const warmupItems = [
       {
         "text": "\\(1 : 4.5\\)",
         "correct": false,
-        "feedback": "Chose \\(1 : 4.5\\). It has the \\(1\\) in the wrong place. The form \\(n : 1\\) has the \\(1\\) second."
+        "feedback": "Chose \\(1 : 4.5\\). It has the \\(1\\) in the wrong place. The form \\(n : 1\\) has the \\(1\\) second.",
+        "misconceptionId": "G9-OTHER:w1-B"
       },
       {
         "text": "\\(35 : 1\\)",
         "correct": false,
-        "feedback": "Chose \\(35 : 1\\). It subtracts \\(10\\) from \\(45\\). Making the second part \\(1\\) needs dividing by \\(10\\), not subtracting."
+        "feedback": "Chose \\(35 : 1\\). It subtracts \\(10\\) from \\(45\\). Making the second part \\(1\\) needs dividing by \\(10\\), not subtracting.",
+        "misconceptionId": "G9-WRONGOP:w1-C"
       },
       {
         "text": "\\(45 : 1\\)",
         "correct": false,
-        "feedback": "Chose \\(45 : 1\\). It changes the second part to \\(1\\) but leaves the first part as \\(45\\). Both parts must be divided by \\(10\\)."
+        "feedback": "Chose \\(45 : 1\\). It changes the second part to \\(1\\) but leaves the first part as \\(45\\). Both parts must be divided by \\(10\\).",
+        "misconceptionId": "G9-RATIO:w1-D"
       }
     ],
     "retryHint": "To write a ratio as \\(1 : n\\), divide both parts by the first part. To write it as \\(n : 1\\), divide both parts by the second part.",
     "backward": "Dividing a number by a decimal or a whole number, from Stage 9 (S9-Ch1).",
-    "forward": "In a later chapter an enlargement is described by the ratio of an image length to the object length."
+    "forward": "In a later chapter an enlargement is described by the ratio of an image length to the object length.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-OTHER:w1-B",
+        "description": "Chose \\(1 : 4.5\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It has the \\(1\\) in the wrong place.",
+        "remediation": "The form \\(n : 1\\) has the \\(1\\) second."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w1-C",
+        "description": "Chose \\(35 : 1\\)",
+        "rootCause": "Wrong Operation Substituted — It subtracts \\(10\\) from \\(45\\).",
+        "remediation": "Making the second part \\(1\\) needs dividing by \\(10\\), not subtracting."
+      },
+      {
+        "misconceptionId": "G9-RATIO:w1-D",
+        "description": "Chose \\(45 : 1\\)",
+        "rootCause": "Ratio Parts or Order Mixed Up — It changes the second part to \\(1\\) but leaves the first part as \\(45\\).",
+        "remediation": "Both parts must be divided by \\(10\\)."
+      }
+    ]
   },
   {
     "itemId": "w2",
@@ -66,7 +89,8 @@ const warmupItems = [
       {
         "text": "\\(3.36\\)",
         "correct": false,
-        "feedback": "Chose \\(3.36\\). It writes the \\(36\\) minutes after the decimal point. \\(36\\) minutes is \\(\\frac{36}{60}\\) of an hour."
+        "feedback": "Chose \\(3.36\\). It writes the \\(36\\) minutes after the decimal point. \\(36\\) minutes is \\(\\frac{36}{60}\\) of an hour.",
+        "misconceptionId": "G9-DECIMAL:w2-A"
       },
       {
         "text": "\\(3.6\\)",
@@ -76,17 +100,39 @@ const warmupItems = [
       {
         "text": "\\(6.6\\)",
         "correct": false,
-        "feedback": "Chose \\(6.6\\). It turns \\(36\\) minutes into \\(3.6\\) hours by moving the decimal point, then puts that with the \\(3\\) whole hours. The minutes must be divided by \\(60\\): \\(36\\) minutes is \\(0.6\\) hours."
+        "feedback": "Chose \\(6.6\\). It turns \\(36\\) minutes into \\(3.6\\) hours by moving the decimal point, then puts that with the \\(3\\) whole hours. The minutes must be divided by \\(60\\): \\(36\\) minutes is \\(0.6\\) hours.",
+        "misconceptionId": "G9-DECIMAL:w2-C"
       },
       {
         "text": "\\(39\\)",
         "correct": false,
-        "feedback": "Chose \\(39\\). It adds \\(3\\) and \\(36\\)."
+        "feedback": "Chose \\(39\\). It adds \\(3\\) and \\(36\\).",
+        "misconceptionId": "G9-WRONGOP:w2-D"
       }
     ],
     "retryHint": "Divide the minutes by \\(60\\) to get a fraction of an hour. Write that fraction as a decimal and add it to the whole hours.",
     "backward": "Changing minutes to a fraction of an hour, from Stage 9 (S9-Ch7).",
-    "forward": "In a later chapter the gradient of a straight line is its rise divided by its run, a rate of change."
+    "forward": "In a later chapter the gradient of a straight line is its rise divided by its run, a rate of change.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-DECIMAL:w2-A",
+        "description": "Chose \\(3.36\\)",
+        "rootCause": "Decimal Point Shift — It writes the \\(36\\) minutes after the decimal point.",
+        "remediation": "\\(36\\) minutes is \\(\\frac{36}{60}\\) of an hour."
+      },
+      {
+        "misconceptionId": "G9-DECIMAL:w2-C",
+        "description": "Chose \\(6.6\\)",
+        "rootCause": "Decimal Point Shift — It turns \\(36\\) minutes into \\(3.6\\) hours by moving the decimal point, then puts that with the \\(3\\) whole hours.",
+        "remediation": "The minutes must be divided by \\(60\\): \\(36\\) minutes is \\(0.6\\) hours."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w2-D",
+        "description": "Chose \\(39\\)",
+        "rootCause": "Wrong Operation Substituted — It adds \\(3\\) and \\(36\\).",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      }
+    ]
   },
   {
     "itemId": "w3",
@@ -98,12 +144,14 @@ const warmupItems = [
       {
         "text": "₹\\(25\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(25\\). It gives the number of dirhams received. The question asks for the value of \\(1\\) dirham in rupees."
+        "feedback": "Chose ₹\\(25\\). It gives the number of dirhams received. The question asks for the value of \\(1\\) dirham in rupees.",
+        "misconceptionId": "G9-WRONGQ:w3-A"
       },
       {
         "text": "₹\\(240\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(240\\). It moves the decimal point one place to the right."
+        "feedback": "Chose ₹\\(240\\). It moves the decimal point one place to the right.",
+        "misconceptionId": "G9-DECIMAL:w3-B"
       },
       {
         "text": "₹\\(24\\)",
@@ -113,12 +161,33 @@ const warmupItems = [
       {
         "text": "₹\\(150\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(150\\). It multiplies \\(600\\) by \\(25\\) and divides by \\(100\\)."
+        "feedback": "Chose ₹\\(150\\). It multiplies \\(600\\) by \\(25\\) and divides by \\(100\\).",
+        "misconceptionId": "G9-WRONGOP:w3-D"
       }
     ],
     "retryHint": "To find the value of \\(1\\) unit of a currency, divide the other amount by the number of units of that currency. Check which currency the question asks you to find one of.",
     "backward": "Finding the value of one unit by dividing, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter a conversion such as rupees to another currency is drawn as a straight line through the origin."
+    "forward": "In a later chapter a conversion such as rupees to another currency is drawn as a straight line through the origin.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:w3-A",
+        "description": "Chose ₹\\(25\\)",
+        "rootCause": "Wrong Value Reported — It gives the number of dirhams received.",
+        "remediation": "The question asks for the value of \\(1\\) dirham in rupees."
+      },
+      {
+        "misconceptionId": "G9-DECIMAL:w3-B",
+        "description": "Chose ₹\\(240\\)",
+        "rootCause": "Decimal Point Shift — It moves the decimal point one place to the right.",
+        "remediation": "Line digits up by place value; multiplying by 100 moves digits two places."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w3-D",
+        "description": "Chose ₹\\(150\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies \\(600\\) by \\(25\\) and divides by \\(100\\).",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      }
+    ]
   },
   {
     "itemId": "w4",
@@ -135,22 +204,45 @@ const warmupItems = [
       {
         "text": "₹\\(607\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(607\\). It adds \\(7\\), the change in the first row. The second row changes by multiplying."
+        "feedback": "Chose ₹\\(607\\). It adds \\(7\\), the change in the first row. The second row changes by multiplying.",
+        "misconceptionId": "G9-WRONGOP:w4-B"
       },
       {
         "text": "₹\\(720\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(720\\). It continues the cost going up in equal steps. The length values do not go up in equal steps."
+        "feedback": "Chose ₹\\(720\\). It continues the cost going up in equal steps. The length values do not go up in equal steps.",
+        "misconceptionId": "G9-OTHER:w4-C"
       },
       {
         "text": "₹\\(250\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(250\\). It uses inverse proportion. A larger first-row value gives a larger second-row value."
+        "feedback": "Chose ₹\\(250\\). It uses inverse proportion. A larger first-row value gives a larger second-row value.",
+        "misconceptionId": "G9-PROPORTION:w4-D"
       }
     ],
     "retryHint": "Find what one unit gives in the second row. Then multiply that by the new first-row value.",
     "backward": "Finding the value of one unit, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter \\(y = kx\\) is drawn as a straight line through the origin with gradient \\(k\\)."
+    "forward": "In a later chapter \\(y = kx\\) is drawn as a straight line through the origin with gradient \\(k\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGOP:w4-B",
+        "description": "Chose ₹\\(607\\)",
+        "rootCause": "Wrong Operation Substituted — It adds \\(7\\), the change in the first row.",
+        "remediation": "The second row changes by multiplying."
+      },
+      {
+        "misconceptionId": "G9-OTHER:w4-C",
+        "description": "Chose ₹\\(720\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It continues the cost going up in equal steps.",
+        "remediation": "The length values do not go up in equal steps."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:w4-D",
+        "description": "Chose ₹\\(250\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses inverse proportion.",
+        "remediation": "A larger first-row value gives a larger second-row value."
+      }
+    ]
   },
   {
     "itemId": "w5",
@@ -162,7 +254,8 @@ const warmupItems = [
       {
         "text": "\\(576.3\\) g",
         "correct": false,
-        "feedback": "Chose \\(576.3\\) g. It multiplies the density by \\(51\\) instead of \\(50\\)."
+        "feedback": "Chose \\(576.3\\) g. It multiplies the density by \\(51\\) instead of \\(50\\).",
+        "misconceptionId": "G9-RATE:w5-A"
       },
       {
         "text": "\\(565\\) g",
@@ -172,17 +265,39 @@ const warmupItems = [
       {
         "text": "\\(553.7\\) g",
         "correct": false,
-        "feedback": "Chose \\(553.7\\) g. It multiplies the density by \\(49\\) instead of \\(50\\)."
+        "feedback": "Chose \\(553.7\\) g. It multiplies the density by \\(49\\) instead of \\(50\\).",
+        "misconceptionId": "G9-RATE:w5-C"
       },
       {
         "text": "\\(615\\) g",
         "correct": false,
-        "feedback": "Chose \\(615\\) g. It uses \\(12.3\\) instead of \\(11.3\\) as the density."
+        "feedback": "Chose \\(615\\) g. It uses \\(12.3\\) instead of \\(11.3\\) as the density.",
+        "misconceptionId": "G9-RATE:w5-D"
       }
     ],
     "retryHint": "Density = mass ÷ volume, so mass = density × volume. Check that the volume is in the same unit as the density.",
     "backward": "Volume in cm³, from Stage 9 (S9-Ch7).",
-    "forward": "In a later chapter capacity in litres is linked to volume in cm³ and m³."
+    "forward": "In a later chapter capacity in litres is linked to volume in cm³ and m³.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-RATE:w5-A",
+        "description": "Chose \\(576.3\\) g",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It multiplies the density by \\(51\\) instead of \\(50\\).",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      },
+      {
+        "misconceptionId": "G9-RATE:w5-C",
+        "description": "Chose \\(553.7\\) g",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It multiplies the density by \\(49\\) instead of \\(50\\).",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      },
+      {
+        "misconceptionId": "G9-RATE:w5-D",
+        "description": "Chose \\(615\\) g",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It uses \\(12.3\\) instead of \\(11.3\\) as the density.",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      }
+    ]
   },
   {
     "itemId": "w6",
@@ -199,22 +314,45 @@ const warmupItems = [
       {
         "text": "\\(36\\)",
         "correct": false,
-        "feedback": "Chose \\(36\\). It multiplies \\(y\\) by \\(x\\). The equation has \\(x^{2}\\), which is \\(16\\)."
+        "feedback": "Chose \\(36\\). It multiplies \\(y\\) by \\(x\\). The equation has \\(x^{2}\\), which is \\(16\\).",
+        "misconceptionId": "G9-WRONGOP:w6-B"
       },
       {
         "text": "\\(72\\)",
         "correct": false,
-        "feedback": "Chose \\(72\\). It multiplies \\(y\\) by \\(4 × 2\\). \\(x^{2}\\) means \\(4\\) multiplied by itself, not \\(4 × 2\\)."
+        "feedback": "Chose \\(72\\). It multiplies \\(y\\) by \\(4 × 2\\). \\(x^{2}\\) means \\(4\\) multiplied by itself, not \\(4 × 2\\).",
+        "misconceptionId": "G9-WRONGOP:w6-C"
       },
       {
         "text": "\\(16\\)",
         "correct": false,
-        "feedback": "Chose \\(16\\). It is \\(x^{2}\\), not \\(k\\)."
+        "feedback": "Chose \\(16\\). It is \\(x^{2}\\), not \\(k\\).",
+        "misconceptionId": "G9-OTHER:w6-D"
       }
     ],
     "retryHint": "Write the equation with \\(k\\), such as \\(y = \\frac{k}{x^{2}}\\). Put the given \\(x\\) and \\(y\\) into it, work out the power, then multiply \\(y\\) by that number to get \\(k\\).",
     "backward": "Multiplying whole numbers and decimals, from earlier years.",
-    "forward": "In a later chapter \\(y = \\frac{k}{x}\\) is drawn as a curve in two parts that gets close to the axes without touching them."
+    "forward": "In a later chapter \\(y = \\frac{k}{x}\\) is drawn as a curve in two parts that gets close to the axes without touching them.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGOP:w6-B",
+        "description": "Chose \\(36\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies \\(y\\) by \\(x\\).",
+        "remediation": "The equation has \\(x^{2}\\), which is \\(16\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w6-C",
+        "description": "Chose \\(72\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies \\(y\\) by \\(4 × 2\\).",
+        "remediation": "\\(x^{2}\\) means \\(4\\) multiplied by itself, not \\(4 × 2\\)."
+      },
+      {
+        "misconceptionId": "G9-OTHER:w6-D",
+        "description": "Chose \\(16\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It is \\(x^{2}\\), not \\(k\\).",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      }
+    ]
   },
   {
     "itemId": "w7",
@@ -226,7 +364,8 @@ const warmupItems = [
       {
         "text": "\\(13{:}40\\)",
         "correct": false,
-        "feedback": "Chose \\(13{:}40\\). It is a time in the afternoon one hour later. The hour just after noon is \\(12\\)."
+        "feedback": "Chose \\(13{:}40\\). It is a time in the afternoon one hour later. The hour just after noon is \\(12\\).",
+        "misconceptionId": "G9-TIME:w7-A"
       },
       {
         "text": "\\(12{:}40\\)",
@@ -236,17 +375,39 @@ const warmupItems = [
       {
         "text": "\\(00{:}40\\)",
         "correct": false,
-        "feedback": "Chose \\(00{:}40\\). It adds \\(12\\) hours to \\(12\\) and starts again, giving a time just after midnight. \\(12\\):xx p.m. is just after noon."
+        "feedback": "Chose \\(00{:}40\\). It adds \\(12\\) hours to \\(12\\) and starts again, giving a time just after midnight. \\(12\\):xx p.m. is just after noon.",
+        "misconceptionId": "G9-TIME:w7-C"
       },
       {
         "text": "\\(24{:}40\\)",
         "correct": false,
-        "feedback": "Chose \\(24{:}40\\). It adds \\(12\\) hours to \\(12\\). The hour just after noon is still \\(12\\) on the \\(24\\)-hour clock."
+        "feedback": "Chose \\(24{:}40\\). It adds \\(12\\) hours to \\(12\\). The hour just after noon is still \\(12\\) on the \\(24\\)-hour clock.",
+        "misconceptionId": "G9-TIME:w7-D"
       }
     ],
     "retryHint": "For a p.m. time, add \\(12\\) to the hour. Remember that \\(12\\):xx p.m. stays \\(12\\):xx and \\(12\\):xx a.m. becomes \\(00\\):xx.",
     "backward": "Telling the time in hours and minutes, from earlier years.",
-    "forward": "In a later chapter a journey time read from a travel graph is combined with a start time to find an arrival time."
+    "forward": "In a later chapter a journey time read from a travel graph is combined with a start time to find an arrival time.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:w7-A",
+        "description": "Chose \\(13{:}40\\)",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It is a time in the afternoon one hour later.",
+        "remediation": "The hour just after noon is \\(12\\)."
+      },
+      {
+        "misconceptionId": "G9-TIME:w7-C",
+        "description": "Chose \\(00{:}40\\)",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It adds \\(12\\) hours to \\(12\\) and starts again, giving a time just after midnight.",
+        "remediation": "\\(12\\):xx p.m. is just after noon."
+      },
+      {
+        "misconceptionId": "G9-TIME:w7-D",
+        "description": "Chose \\(24{:}40\\)",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It adds \\(12\\) hours to \\(12\\).",
+        "remediation": "The hour just after noon is still \\(12\\) on the \\(24\\)-hour clock."
+      }
+    ]
   },
   {
     "itemId": "w8",
@@ -258,17 +419,20 @@ const warmupItems = [
       {
         "text": "\\(36\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(36\\) minutes. It is the time for \\(6\\) taps."
+        "feedback": "Chose \\(36\\) minutes. It is the time for \\(6\\) taps.",
+        "misconceptionId": "G9-WRONGQ:w8-A"
       },
       {
         "text": "\\(4\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(4\\) minutes. It divides \\(36\\) by \\(9\\)."
+        "feedback": "Chose \\(4\\) minutes. It divides \\(36\\) by \\(9\\).",
+        "misconceptionId": "G9-WRONGOP:w8-B"
       },
       {
         "text": "\\(216\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(216\\) minutes. It is the time for one tap."
+        "feedback": "Chose \\(216\\) minutes. It is the time for one tap.",
+        "misconceptionId": "G9-WRONGQ:w8-C"
       },
       {
         "text": "\\(24\\) minutes",
@@ -278,7 +442,27 @@ const warmupItems = [
     ],
     "retryHint": "More of them working means less time, so this is not direct proportion. Find the time for one of them by multiplying, then divide by the new number.",
     "backward": "Inverse proportion, from Stage 9 (S9-Ch11).",
-    "forward": "Later in this chapter the same skill returns in inverse proportion in a real context."
+    "forward": "Later in this chapter the same skill returns in inverse proportion in a real context.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:w8-A",
+        "description": "Chose \\(36\\) minutes",
+        "rootCause": "Wrong Value Reported — It is the time for \\(6\\) taps.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:w8-B",
+        "description": "Chose \\(4\\) minutes",
+        "rootCause": "Wrong Operation Substituted — It divides \\(36\\) by \\(9\\).",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:w8-C",
+        "description": "Chose \\(216\\) minutes",
+        "rootCause": "Wrong Value Reported — It is the time for one tap.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   }
 ];
 
@@ -298,21 +482,44 @@ const diagnosticItems = [
       {
         "text": "\\(1\\) h",
         "correct": false,
-        "feedback": "Chose \\(1\\) h. It ignores the minutes."
+        "feedback": "Chose \\(1\\) h. It ignores the minutes.",
+        "misconceptionId": "G9-TIME:d1-B"
       },
       {
         "text": "\\(1\\) h \\(30\\) min",
         "correct": false,
-        "feedback": "Chose \\(1\\) h \\(30\\) min. It adds the minutes \\(25\\) and \\(5\\)."
+        "feedback": "Chose \\(1\\) h \\(30\\) min. It adds the minutes \\(25\\) and \\(5\\).",
+        "misconceptionId": "G9-TIME:d1-C"
       },
       {
         "text": "\\(1\\) h \\(20\\) min",
         "correct": false,
-        "feedback": "Chose \\(1\\) h \\(20\\) min. It subtracts the minutes the wrong way round, \\(25 − 5 = 20\\), instead of borrowing an hour for \\(5 − 25\\)."
+        "feedback": "Chose \\(1\\) h \\(20\\) min. It subtracts the minutes the wrong way round, \\(25 − 5 = 20\\), instead of borrowing an hour for \\(5 − 25\\).",
+        "misconceptionId": "G9-ROUND:d1-D"
       }
     ],
     "backward": "Counting on to the next hour and then the minutes, from earlier years.",
-    "forward": "Later in this chapter the same skill returns in finding how long there is between two times on the same day."
+    "forward": "Later in this chapter the same skill returns in finding how long there is between two times on the same day.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d1-B",
+        "description": "Chose \\(1\\) h",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It ignores the minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d1-C",
+        "description": "Chose \\(1\\) h \\(30\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It adds the minutes \\(25\\) and \\(5\\).",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-ROUND:d1-D",
+        "description": "Chose \\(1\\) h \\(20\\) min",
+        "rootCause": "Rounding or Significant Figures Error — It subtracts the minutes the wrong way round, \\(25 − 5 = 20\\), instead of borrowing an hour for \\(5 − 25\\).",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      }
+    ]
   },
   {
     "itemId": "d2",
@@ -324,12 +531,14 @@ const diagnosticItems = [
       {
         "text": "\\(1 : 4\\)",
         "correct": false,
-        "feedback": "Chose \\(1 : 4\\). It changes litres to ml using \\(100\\) instead of \\(1000\\). There are \\(1000\\) ml in \\(1\\) litre."
+        "feedback": "Chose \\(1 : 4\\). It changes litres to ml using \\(100\\) instead of \\(1000\\). There are \\(1000\\) ml in \\(1\\) litre.",
+        "misconceptionId": "G9-UNITS:d2-A"
       },
       {
         "text": "\\(25 : 1\\)",
         "correct": false,
-        "feedback": "Chose \\(25 : 1\\). It writes the numbers \\(30\\) and \\(1.2\\) as a ratio and ignores the units. \\(1.2\\) litres is \\(1200\\) ml, so both parts must be in the same unit first."
+        "feedback": "Chose \\(25 : 1\\). It writes the numbers \\(30\\) and \\(1.2\\) as a ratio and ignores the units. \\(1.2\\) litres is \\(1200\\) ml, so both parts must be in the same unit first.",
+        "misconceptionId": "G9-RATIO:d2-B"
       },
       {
         "text": "\\(1 : 40\\)",
@@ -339,11 +548,32 @@ const diagnosticItems = [
       {
         "text": "\\(30 : 1200\\)",
         "correct": false,
-        "feedback": "Chose \\(30 : 1200\\). It changes the units correctly but does not simplify. Both parts can be divided by \\(30\\)."
+        "feedback": "Chose \\(30 : 1200\\). It changes the units correctly but does not simplify. Both parts can be divided by \\(30\\).",
+        "misconceptionId": "G9-CANCEL:d2-D"
       }
     ],
     "backward": "Changing between metric units, from Stage 9 (S9-Ch7).",
-    "forward": "Later in this chapter the same skill returns in simplifying a ratio given in different units."
+    "forward": "Later in this chapter the same skill returns in simplifying a ratio given in different units.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-UNITS:d2-A",
+        "description": "Chose \\(1 : 4\\)",
+        "rootCause": "Unit Conversion Error — It changes litres to ml using \\(100\\) instead of \\(1000\\).",
+        "remediation": "There are \\(1000\\) ml in \\(1\\) litre."
+      },
+      {
+        "misconceptionId": "G9-RATIO:d2-B",
+        "description": "Chose \\(25 : 1\\)",
+        "rootCause": "Ratio Parts or Order Mixed Up — It writes the numbers \\(30\\) and \\(1.2\\) as a ratio and ignores the units.",
+        "remediation": "\\(1.2\\) litres is \\(1200\\) ml, so both parts must be in the same unit first."
+      },
+      {
+        "misconceptionId": "G9-CANCEL:d2-D",
+        "description": "Chose \\(30 : 1200\\)",
+        "rootCause": "Fraction Not Fully Simplified (Cancelling) — It changes the units correctly but does not simplify.",
+        "remediation": "Both parts can be divided by \\(30\\)."
+      }
+    ]
   },
   {
     "itemId": "d3",
@@ -355,7 +585,8 @@ const diagnosticItems = [
       {
         "text": "\\(y = \\frac{12}{\\sqrt{x}}\\)",
         "correct": false,
-        "feedback": "Chose \\(y = \\frac{12}{\\sqrt{x}}\\). It uses \\(12\\), which is \\(y\\), as the constant of proportionality. The constant is found by substituting."
+        "feedback": "Chose \\(y = \\frac{12}{\\sqrt{x}}\\). It uses \\(12\\), which is \\(y\\), as the constant of proportionality. The constant is found by substituting.",
+        "misconceptionId": "G9-PROPORTION:d3-A"
       },
       {
         "text": "\\(y = \\frac{60}{\\sqrt{x}}\\)",
@@ -365,16 +596,38 @@ const diagnosticItems = [
       {
         "text": "\\(y = \\frac{7500}{x^{2}}\\)",
         "correct": false,
-        "feedback": "Chose \\(y = \\frac{7500}{x^{2}}\\). It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x^{2}}\\). The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\)."
+        "feedback": "Chose \\(y = \\frac{7500}{x^{2}}\\). It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x^{2}}\\). The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\).",
+        "misconceptionId": "G9-PROPORTION:d3-C"
       },
       {
         "text": "\\(y = \\frac{300}{x}\\)",
         "correct": false,
-        "feedback": "Chose \\(y = \\frac{300}{x}\\). It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x}\\). The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\)."
+        "feedback": "Chose \\(y = \\frac{300}{x}\\). It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x}\\). The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\).",
+        "misconceptionId": "G9-PROPORTION:d3-D"
       }
     ],
     "backward": "Substituting values into a formula, from Stage 9 (S9-Ch2).",
-    "forward": "Later in this chapter the same skill returns in writing the equation of a proportion from one pair of values."
+    "forward": "Later in this chapter the same skill returns in writing the equation of a proportion from one pair of values.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:d3-A",
+        "description": "Chose \\(y = \\frac{12}{\\sqrt{x}}\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses \\(12\\), which is \\(y\\), as the constant of proportionality.",
+        "remediation": "The constant is found by substituting."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d3-C",
+        "description": "Chose \\(y = \\frac{7500}{x^{2}}\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x^{2}}\\).",
+        "remediation": "The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\)."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d3-D",
+        "description": "Chose \\(y = \\frac{300}{x}\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It fits \\(y = 12\\) when \\(x = 25\\) but has the form \\(y \\propto \\frac{1}{x}\\).",
+        "remediation": "The relationship is \\(y \\propto \\frac{1}{\\sqrt{x}}\\)."
+      }
+    ]
   },
   {
     "itemId": "d4",
@@ -391,21 +644,44 @@ const diagnosticItems = [
       {
         "text": "The volume of petrol bought and the amount paid, at a fixed price per litre",
         "correct": false,
-        "feedback": "Chose “The volume of petrol bought and the amount paid, at a fixed price per litre”. It is in direct proportion: when one quantity doubles, the other doubles too."
+        "feedback": "Chose “The volume of petrol bought and the amount paid, at a fixed price per litre”. It is in direct proportion: when one quantity doubles, the other doubles too.",
+        "misconceptionId": "G9-PROPORTION:d4-B"
       },
       {
         "text": "The cost of a taxi ride and the distance travelled, when there is a fixed starting charge",
         "correct": false,
-        "feedback": "Chose “The cost of a taxi ride and the distance travelled, when there is a fixed starting charge”. It is in neither direct nor inverse proportion: the starting charge is paid even for no distance, so the cost is not a fixed multiple of the distance."
+        "feedback": "Chose “The cost of a taxi ride and the distance travelled, when there is a fixed starting charge”. It is in neither direct nor inverse proportion: the starting charge is paid even for no distance, so the cost is not a fixed multiple of the distance.",
+        "misconceptionId": "G9-PROPORTION:d4-C"
       },
       {
         "text": "The height of a tree and its age",
         "correct": false,
-        "feedback": "Chose “The height of a tree and its age”. It is in neither direct nor inverse proportion: a tree does not grow by a fixed multiple of its age, and it does not shrink as it ages."
+        "feedback": "Chose “The height of a tree and its age”. It is in neither direct nor inverse proportion: a tree does not grow by a fixed multiple of its age, and it does not shrink as it ages.",
+        "misconceptionId": "G9-PROPORTION:d4-D"
       }
     ],
     "backward": "Doubling one quantity halves the other, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter a table of values is checked against a rule by testing whether \\(y ÷ x\\) or \\(x × y\\) stays constant."
+    "forward": "In a later chapter a table of values is checked against a rule by testing whether \\(y ÷ x\\) or \\(x × y\\) stays constant.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:d4-B",
+        "description": "Chose The volume of petrol bought and the amount paid, at a fixed price per litre",
+        "rootCause": "Direct and Inverse Proportion Confused — At a fixed price per litre”.",
+        "remediation": "It is in direct proportion: when one quantity doubles, the other doubles too."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d4-C",
+        "description": "Chose The cost of a taxi ride and the distance travelled, when there is a fixed starting charge",
+        "rootCause": "Direct and Inverse Proportion Confused — When there is a fixed starting charge”.",
+        "remediation": "It is in neither direct nor inverse proportion: the starting charge is paid even for no distance, so the cost is not a fixed multiple of the distance."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d4-D",
+        "description": "Chose The height of a tree and its age",
+        "rootCause": "Direct and Inverse Proportion Confused — It is in neither direct nor inverse proportion: a tree does not grow by a fixed multiple of its age, and it does not shrink as it ages.",
+        "remediation": "Direct: both grow together (y = kx). Inverse: one grows as the other shrinks (y = k/x). Find k first."
+      }
+    ]
   },
   {
     "itemId": "d5",
@@ -422,21 +698,44 @@ const diagnosticItems = [
       {
         "text": "\\(3\\) h",
         "correct": false,
-        "feedback": "Chose \\(3\\) h. It rounds \\(165\\) minutes up to the next whole hour."
+        "feedback": "Chose \\(3\\) h. It rounds \\(165\\) minutes up to the next whole hour.",
+        "misconceptionId": "G9-ROUND:d5-B"
       },
       {
         "text": "\\(165\\) h",
         "correct": false,
-        "feedback": "Chose \\(165\\) h. It treats \\(165\\) as a number of hours."
+        "feedback": "Chose \\(165\\) h. It treats \\(165\\) as a number of hours.",
+        "misconceptionId": "G9-TIME:d5-C"
       },
       {
         "text": "\\(3\\) h \\(15\\) min",
         "correct": false,
-        "feedback": "Chose \\(3\\) h \\(15\\) min. It reads \\(2.75\\) hours as \\(2\\) hours \\(75\\) minutes. The part after the decimal point is a fraction of an hour, not a number of minutes."
+        "feedback": "Chose \\(3\\) h \\(15\\) min. It reads \\(2.75\\) hours as \\(2\\) hours \\(75\\) minutes. The part after the decimal point is a fraction of an hour, not a number of minutes.",
+        "misconceptionId": "G9-TIME:d5-D"
       }
     ],
     "backward": "Changing minutes to hours and minutes, from Stage 9 (S9-Ch7).",
-    "forward": "Later in this chapter you use the same skill again for finding how long a rate takes to make a total."
+    "forward": "Later in this chapter you use the same skill again for finding how long a rate takes to make a total.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:d5-B",
+        "description": "Chose \\(3\\) h",
+        "rootCause": "Rounding or Significant Figures Error — It rounds \\(165\\) minutes up to the next whole hour.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      },
+      {
+        "misconceptionId": "G9-TIME:d5-C",
+        "description": "Chose \\(165\\) h",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(165\\) as a number of hours.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d5-D",
+        "description": "Chose \\(3\\) h \\(15\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It reads \\(2.75\\) hours as \\(2\\) hours \\(75\\) minutes.",
+        "remediation": "The part after the decimal point is a fraction of an hour, not a number of minutes."
+      }
+    ]
   },
   {
     "itemId": "d6",
@@ -448,12 +747,14 @@ const diagnosticItems = [
       {
         "text": "\\(25\\) m",
         "correct": false,
-        "feedback": "Chose \\(25\\) m. It multiplies \\(5\\) by \\(5\\) without changing minutes to seconds."
+        "feedback": "Chose \\(25\\) m. It multiplies \\(5\\) by \\(5\\) without changing minutes to seconds.",
+        "misconceptionId": "G9-TIME:d6-A"
       },
       {
         "text": "\\(300\\) m",
         "correct": false,
-        "feedback": "Chose \\(300\\) m. It uses \\(1\\) minute only."
+        "feedback": "Chose \\(300\\) m. It uses \\(1\\) minute only.",
+        "misconceptionId": "G9-TIME:d6-B"
       },
       {
         "text": "\\(1500\\) m",
@@ -463,11 +764,32 @@ const diagnosticItems = [
       {
         "text": "\\(2500\\) m",
         "correct": false,
-        "feedback": "Chose \\(2500\\) m. It treats \\(5\\) minutes as \\(500\\) seconds. There are \\(60\\) seconds in a minute."
+        "feedback": "Chose \\(2500\\) m. It treats \\(5\\) minutes as \\(500\\) seconds. There are \\(60\\) seconds in a minute.",
+        "misconceptionId": "G9-TIME:d6-D"
       }
     ],
     "backward": "Multiplying a rate by an amount of time, from earlier years.",
-    "forward": "Later in this chapter you use the same skill again for finding a distance from a speed in m/s and a time in minutes."
+    "forward": "Later in this chapter you use the same skill again for finding a distance from a speed in m/s and a time in minutes.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d6-A",
+        "description": "Chose \\(25\\) m",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It multiplies \\(5\\) by \\(5\\) without changing minutes to seconds.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d6-B",
+        "description": "Chose \\(300\\) m",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses \\(1\\) minute only.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d6-D",
+        "description": "Chose \\(2500\\) m",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(5\\) minutes as \\(500\\) seconds.",
+        "remediation": "There are \\(60\\) seconds in a minute."
+      }
+    ]
   },
   {
     "itemId": "d7",
@@ -479,17 +801,20 @@ const diagnosticItems = [
       {
         "text": "\\(2\\) kg for ₹\\(114\\)",
         "correct": false,
-        "feedback": "Chose \\(2\\) kg for ₹\\(114\\). It has the same price per unit as the other pack, ₹\\(57\\) per kg, so it is not the better value."
+        "feedback": "Chose \\(2\\) kg for ₹\\(114\\). It has the same price per unit as the other pack, ₹\\(57\\) per kg, so it is not the better value.",
+        "misconceptionId": "G9-OTHER:d7-A"
       },
       {
         "text": "Not enough information",
         "correct": false,
-        "feedback": "Chose “Not enough information”. It thinks the packs cannot be compared because they are different sizes. Dividing each price by its mass gives the price per kg for both."
+        "feedback": "Chose “Not enough information”. It thinks the packs cannot be compared because they are different sizes. Dividing each price by its mass gives the price per kg for both.",
+        "misconceptionId": "G9-COMPARE:d7-B"
       },
       {
         "text": "\\(10\\) kg for ₹\\(570\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\) kg for ₹\\(570\\). It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value."
+        "feedback": "Chose \\(10\\) kg for ₹\\(570\\). It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value.",
+        "misconceptionId": "G9-OTHER:d7-C"
       },
       {
         "text": "They are equal value",
@@ -498,7 +823,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Comparing amounts of money, from earlier years.",
-    "forward": "In a later chapter a price per unit is the gradient of a straight-line graph of cost against quantity."
+    "forward": "In a later chapter a price per unit is the gradient of a straight-line graph of cost against quantity.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-OTHER:d7-A",
+        "description": "Chose \\(2\\) kg for ₹\\(114\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It has the same price per unit as the other pack, ₹\\(57\\) per kg, so it is not the better value.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      },
+      {
+        "misconceptionId": "G9-COMPARE:d7-B",
+        "description": "Chose Not enough information",
+        "rootCause": "Values Not Actually Compared — It thinks the packs cannot be compared because they are different sizes.",
+        "remediation": "Dividing each price by its mass gives the price per kg for both."
+      },
+      {
+        "misconceptionId": "G9-OTHER:d7-C",
+        "description": "Chose \\(10\\) kg for ₹\\(570\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      }
+    ]
   },
   {
     "itemId": "d8",
@@ -510,17 +855,20 @@ const diagnosticItems = [
       {
         "text": "\\(18{:}18\\)",
         "correct": false,
-        "feedback": "Chose \\(18{:}18\\). It treats \\(30\\) minutes as \\(30\\) hundredths of an hour."
+        "feedback": "Chose \\(18{:}18\\). It treats \\(30\\) minutes as \\(30\\) hundredths of an hour.",
+        "misconceptionId": "G9-TIME:d8-A"
       },
       {
         "text": "\\(18{:}00\\)",
         "correct": false,
-        "feedback": "Chose \\(18{:}00\\). It uses only the \\(1\\) whole hour and ignores the \\(30\\) minutes."
+        "feedback": "Chose \\(18{:}00\\). It uses only the \\(1\\) whole hour and ignores the \\(30\\) minutes.",
+        "misconceptionId": "G9-TIME:d8-B"
       },
       {
         "text": "\\(15{:}30\\)",
         "correct": false,
-        "feedback": "Chose \\(15{:}30\\). It subtracts the difference. Bangkok is ahead of Hyderabad, so its time is later."
+        "feedback": "Chose \\(15{:}30\\). It subtracts the difference. Bangkok is ahead of Hyderabad, so its time is later.",
+        "misconceptionId": "G9-WRONGOP:d8-C"
       },
       {
         "text": "\\(18{:}30\\)",
@@ -529,7 +877,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Adding and subtracting hours on a clock, from earlier years.",
-    "forward": "In a later chapter minutes are changed to hours before a speed or a rate of change is worked out from a graph."
+    "forward": "In a later chapter minutes are changed to hours before a speed or a rate of change is worked out from a graph.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d8-A",
+        "description": "Chose \\(18{:}18\\)",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(30\\) minutes as \\(30\\) hundredths of an hour.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d8-B",
+        "description": "Chose \\(18{:}00\\)",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses only the \\(1\\) whole hour and ignores the \\(30\\) minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d8-C",
+        "description": "Chose \\(15{:}30\\)",
+        "rootCause": "Wrong Operation Substituted — It subtracts the difference.",
+        "remediation": "Bangkok is ahead of Hyderabad, so its time is later."
+      }
+    ]
   },
   {
     "itemId": "d9",
@@ -541,12 +909,14 @@ const diagnosticItems = [
       {
         "text": "\\(2\\)",
         "correct": false,
-        "feedback": "Chose \\(2\\). It is the constant of proportionality, not the value of \\(V\\)."
+        "feedback": "Chose \\(2\\). It is the constant of proportionality, not the value of \\(V\\).",
+        "misconceptionId": "G9-WRONGQ:d9-A"
       },
       {
         "text": "\\(64\\)",
         "correct": false,
-        "feedback": "Chose \\(64\\). It treats \\(V\\) as directly proportional to \\(r\\), ignoring the power or root."
+        "feedback": "Chose \\(64\\). It treats \\(V\\) as directly proportional to \\(r\\), ignoring the power or root.",
+        "misconceptionId": "G9-INDEX:d9-B"
       },
       {
         "text": "\\(16\\)",
@@ -556,11 +926,32 @@ const diagnosticItems = [
       {
         "text": "\\(4\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). It multiplies the constant of proportionality, \\(2\\), by \\(r = 2\\), not by \\(r^{3} = 8\\)."
+        "feedback": "Chose \\(4\\). It multiplies the constant of proportionality, \\(2\\), by \\(r = 2\\), not by \\(r^{3} = 8\\).",
+        "misconceptionId": "G9-PROPORTION:d9-D"
       }
     ],
     "backward": "Substituting values into a formula, from Stage 9 (S9-Ch2).",
-    "forward": "In a later chapter a power such as \\(y = kx^{2}\\) or \\(y = kx^{3}\\) is drawn as a curve and read for values of \\(x\\) and \\(y\\)."
+    "forward": "In a later chapter a power such as \\(y = kx^{2}\\) or \\(y = kx^{3}\\) is drawn as a curve and read for values of \\(x\\) and \\(y\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d9-A",
+        "description": "Chose \\(2\\)",
+        "rootCause": "Wrong Value Reported — It is the constant of proportionality, not the value of \\(V\\).",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-INDEX:d9-B",
+        "description": "Chose \\(64\\)",
+        "rootCause": "Exponent Rule Confused — It treats \\(V\\) as directly proportional to \\(r\\), ignoring the power or root.",
+        "remediation": "Write the power out as repeated multiplication to check: multiply → add the powers, divide → subtract, power of a power → multiply."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d9-D",
+        "description": "Chose \\(4\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It multiplies the constant of proportionality, \\(2\\), by \\(r = 2\\), not by \\(r^{3} = 8\\).",
+        "remediation": "Direct: both grow together (y = kx). Inverse: one grows as the other shrinks (y = k/x). Find k first."
+      }
+    ]
   },
   {
     "itemId": "d10",
@@ -572,7 +963,8 @@ const diagnosticItems = [
       {
         "text": "\\(9\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(9\\) seconds. It multiplies \\(0.6\\) by \\(15\\). Time is distance divided by speed."
+        "feedback": "Chose \\(9\\) seconds. It multiplies \\(0.6\\) by \\(15\\). Time is distance divided by speed.",
+        "misconceptionId": "G9-WRONGOP:d10-A"
       },
       {
         "text": "\\(40\\) seconds",
@@ -582,16 +974,38 @@ const diagnosticItems = [
       {
         "text": "\\(20\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(20\\) seconds. It divides by twice the speed, \\(30\\) m/s."
+        "feedback": "Chose \\(20\\) seconds. It divides by twice the speed, \\(30\\) m/s.",
+        "misconceptionId": "G9-RATE:d10-C"
       },
       {
         "text": "\\(4\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(4\\) seconds. It changes \\(0.6\\) km to metres using \\(100\\). There are \\(1000\\) metres in a kilometre."
+        "feedback": "Chose \\(4\\) seconds. It changes \\(0.6\\) km to metres using \\(100\\). There are \\(1000\\) metres in a kilometre.",
+        "misconceptionId": "G9-UNITS:d10-D"
       }
     ],
     "backward": "Changing kilometres to metres, from Stage 9 (S9-Ch7).",
-    "forward": "Later in this chapter the same skill returns in finding a time in seconds from a speed in m/s and a distance in km."
+    "forward": "Later in this chapter the same skill returns in finding a time in seconds from a speed in m/s and a distance in km.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGOP:d10-A",
+        "description": "Chose \\(9\\) seconds",
+        "rootCause": "Wrong Operation Substituted — It multiplies \\(0.6\\) by \\(15\\).",
+        "remediation": "Time is distance divided by speed."
+      },
+      {
+        "misconceptionId": "G9-RATE:d10-C",
+        "description": "Chose \\(20\\) seconds",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It divides by twice the speed, \\(30\\) m/s.",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      },
+      {
+        "misconceptionId": "G9-UNITS:d10-D",
+        "description": "Chose \\(4\\) seconds",
+        "rootCause": "Unit Conversion Error — It changes \\(0.6\\) km to metres using \\(100\\).",
+        "remediation": "There are \\(1000\\) metres in a kilometre."
+      }
+    ]
   },
   {
     "itemId": "d11",
@@ -603,12 +1017,14 @@ const diagnosticItems = [
       {
         "text": "\\(15\\) days",
         "correct": false,
-        "feedback": "Chose \\(15\\) days. It is the number of days for the original number."
+        "feedback": "Chose \\(15\\) days. It is the number of days for the original number.",
+        "misconceptionId": "G9-WRONGQ:d11-A"
       },
       {
         "text": "\\(60\\) days",
         "correct": false,
-        "feedback": "Chose \\(60\\) days. It divides by \\(6\\), the number who arrive."
+        "feedback": "Chose \\(60\\) days. It divides by \\(6\\), the number who arrive.",
+        "misconceptionId": "G9-WRONGOP:d11-B"
       },
       {
         "text": "\\(12\\) days",
@@ -618,11 +1034,32 @@ const diagnosticItems = [
       {
         "text": "\\(18.75\\) days",
         "correct": false,
-        "feedback": "Chose \\(18.75\\) days. It uses direct proportion. More hens use the supply up faster."
+        "feedback": "Chose \\(18.75\\) days. It uses direct proportion. More hens use the supply up faster.",
+        "misconceptionId": "G9-PROPORTION:d11-D"
       }
     ],
     "backward": "Inverse proportion, from Stage 9 (S9-Ch11).",
-    "forward": "Later in this chapter the same skill returns in inverse proportion in a real context."
+    "forward": "Later in this chapter the same skill returns in inverse proportion in a real context.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d11-A",
+        "description": "Chose \\(15\\) days",
+        "rootCause": "Wrong Value Reported — It is the number of days for the original number.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d11-B",
+        "description": "Chose \\(60\\) days",
+        "rootCause": "Wrong Operation Substituted — It divides by \\(6\\), the number who arrive.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d11-D",
+        "description": "Chose \\(18.75\\) days",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses direct proportion.",
+        "remediation": "More hens use the supply up faster."
+      }
+    ]
   },
   {
     "itemId": "d12",
@@ -634,12 +1071,14 @@ const diagnosticItems = [
       {
         "text": "₹\\(15\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(15\\). It is the share of \\(3\\) parts, not of \\(7\\) parts. Karthik has \\(7\\) parts."
+        "feedback": "Chose ₹\\(15\\). It is the share of \\(3\\) parts, not of \\(7\\) parts. Karthik has \\(7\\) parts.",
+        "misconceptionId": "G9-WRONGQ:d12-A"
       },
       {
         "text": "₹\\(5\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(5\\). It is the value of one part. It must be multiplied by the number of parts."
+        "feedback": "Chose ₹\\(5\\). It is the value of one part. It must be multiplied by the number of parts.",
+        "misconceptionId": "G9-WRONGQ:d12-B"
       },
       {
         "text": "₹\\(35\\)",
@@ -649,11 +1088,32 @@ const diagnosticItems = [
       {
         "text": "₹\\(20\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(20\\). It divides the money equally between three people. The ratio is not \\(1 : 1 : 1\\)."
+        "feedback": "Chose ₹\\(20\\). It divides the money equally between three people. The ratio is not \\(1 : 1 : 1\\).",
+        "misconceptionId": "G9-WRONGOP:d12-D"
       }
     ],
     "backward": "Sharing an amount in a ratio, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter the angles of a pie chart are found by sharing \\(360\\)° in the ratio of the data."
+    "forward": "In a later chapter the angles of a pie chart are found by sharing \\(360\\)° in the ratio of the data.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d12-A",
+        "description": "Chose ₹\\(15\\)",
+        "rootCause": "Wrong Value Reported — It is the share of \\(3\\) parts, not of \\(7\\) parts.",
+        "remediation": "Karthik has \\(7\\) parts."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d12-B",
+        "description": "Chose ₹\\(5\\)",
+        "rootCause": "Wrong Value Reported — It is the value of one part.",
+        "remediation": "It must be multiplied by the number of parts."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d12-D",
+        "description": "Chose ₹\\(20\\)",
+        "rootCause": "Wrong Operation Substituted — It divides the money equally between three people.",
+        "remediation": "The ratio is not \\(1 : 1 : 1\\)."
+      }
+    ]
   },
   {
     "itemId": "d13",
@@ -670,21 +1130,44 @@ const diagnosticItems = [
       {
         "text": "\\(2\\) cm³",
         "correct": false,
-        "feedback": "Chose \\(2\\) cm³. It divides by \\(10\\) times the density."
+        "feedback": "Chose \\(2\\) cm³. It divides by \\(10\\) times the density.",
+        "misconceptionId": "G9-RATE:d13-B"
       },
       {
         "text": "\\(18\\) cm³",
         "correct": false,
-        "feedback": "Chose \\(18\\) cm³. It is the mass of the sample. The question asks for its volume."
+        "feedback": "Chose \\(18\\) cm³. It is the mass of the sample. The question asks for its volume.",
+        "misconceptionId": "G9-WRONGQ:d13-C"
       },
       {
         "text": "\\(16.2\\) cm³",
         "correct": false,
-        "feedback": "Chose \\(16.2\\) cm³. It multiplies the mass by the density. Volume is mass divided by density."
+        "feedback": "Chose \\(16.2\\) cm³. It multiplies the mass by the density. Volume is mass divided by density.",
+        "misconceptionId": "G9-RATE:d13-D"
       }
     ],
     "backward": "Dividing a total by a rate, from earlier years.",
-    "forward": "In a later chapter the volume of a prism or cylinder is found so that a mass can be worked out from a density."
+    "forward": "In a later chapter the volume of a prism or cylinder is found so that a mass can be worked out from a density.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-RATE:d13-B",
+        "description": "Chose \\(2\\) cm³",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It divides by \\(10\\) times the density.",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d13-C",
+        "description": "Chose \\(18\\) cm³",
+        "rootCause": "Wrong Value Reported — It is the mass of the sample.",
+        "remediation": "The question asks for its volume."
+      },
+      {
+        "misconceptionId": "G9-RATE:d13-D",
+        "description": "Chose \\(16.2\\) cm³",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It multiplies the mass by the density.",
+        "remediation": "Volume is mass divided by density."
+      }
+    ]
   },
   {
     "itemId": "d14",
@@ -696,7 +1179,8 @@ const diagnosticItems = [
       {
         "text": "\\(6{:}00\\) p.m. the same day",
         "correct": false,
-        "feedback": "Chose \\(6{:}00\\) p.m. the same day. It moves the clock the wrong way. Tokyo is ahead, so its time is later."
+        "feedback": "Chose \\(6{:}00\\) p.m. the same day. It moves the clock the wrong way. Tokyo is ahead, so its time is later.",
+        "misconceptionId": "G9-TIME:d14-A"
       },
       {
         "text": "\\(1{:}00\\) a.m. the next day",
@@ -706,16 +1190,38 @@ const diagnosticItems = [
       {
         "text": "\\(12{:}48\\) a.m. the next day",
         "correct": false,
-        "feedback": "Chose \\(12{:}48\\) a.m. the next day. It treats \\(30\\) minutes as \\(30\\) hundredths of an hour."
+        "feedback": "Chose \\(12{:}48\\) a.m. the next day. It treats \\(30\\) minutes as \\(30\\) hundredths of an hour.",
+        "misconceptionId": "G9-TIME:d14-C"
       },
       {
         "text": "\\(12{:}30\\) a.m. the next day",
         "correct": false,
-        "feedback": "Chose \\(12{:}30\\) a.m. the next day. It uses only the \\(3\\) whole hours and ignores the \\(30\\) minutes."
+        "feedback": "Chose \\(12{:}30\\) a.m. the next day. It uses only the \\(3\\) whole hours and ignores the \\(30\\) minutes.",
+        "misconceptionId": "G9-TIME:d14-D"
       }
     ],
     "backward": "The \\(12\\)-hour and \\(24\\)-hour clock, from earlier years.",
-    "forward": "In a later chapter the time axis of a distance-time graph is read in hours and minutes."
+    "forward": "In a later chapter the time axis of a distance-time graph is read in hours and minutes.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d14-A",
+        "description": "Chose \\(6{:}00\\) p.m. the same day",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It moves the clock the wrong way.",
+        "remediation": "Tokyo is ahead, so its time is later."
+      },
+      {
+        "misconceptionId": "G9-TIME:d14-C",
+        "description": "Chose \\(12{:}48\\) a.m. the next day",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(30\\) minutes as \\(30\\) hundredths of an hour.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d14-D",
+        "description": "Chose \\(12{:}30\\) a.m. the next day",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses only the \\(3\\) whole hours and ignores the \\(30\\) minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      }
+    ]
   },
   {
     "itemId": "d15",
@@ -727,17 +1233,20 @@ const diagnosticItems = [
       {
         "text": "\\(1.5\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(1.5\\) seconds. It treats \\(y\\) as inversely proportional to \\(x\\). Here \\(y\\) increases as \\(x\\) increases."
+        "feedback": "Chose \\(1.5\\) seconds. It treats \\(y\\) as inversely proportional to \\(x\\). Here \\(y\\) increases as \\(x\\) increases.",
+        "misconceptionId": "G9-PROPORTION:d15-A"
       },
       {
         "text": "\\(72\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(72\\) seconds. It multiplies the constant of proportionality, \\(2\\), by \\(x = 36\\), not by \\(\\sqrt{x} = 6\\)."
+        "feedback": "Chose \\(72\\) seconds. It multiplies the constant of proportionality, \\(2\\), by \\(x = 36\\), not by \\(\\sqrt{x} = 6\\).",
+        "misconceptionId": "G9-PROPORTION:d15-B"
       },
       {
         "text": "\\(2\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(2\\) seconds. It is the constant of proportionality, not the value of \\(y\\)."
+        "feedback": "Chose \\(2\\) seconds. It is the constant of proportionality, not the value of \\(y\\).",
+        "misconceptionId": "G9-WRONGQ:d15-C"
       },
       {
         "text": "\\(12\\) seconds",
@@ -746,7 +1255,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Powers and roots of whole numbers, from Chapter 1 (Ch1).",
-    "forward": "Later in this chapter you use the same skill again for a proportion with a power or a root in a real context."
+    "forward": "Later in this chapter you use the same skill again for a proportion with a power or a root in a real context.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:d15-A",
+        "description": "Chose \\(1.5\\) seconds",
+        "rootCause": "Direct and Inverse Proportion Confused — It treats \\(y\\) as inversely proportional to \\(x\\).",
+        "remediation": "Here \\(y\\) increases as \\(x\\) increases."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d15-B",
+        "description": "Chose \\(72\\) seconds",
+        "rootCause": "Direct and Inverse Proportion Confused — It multiplies the constant of proportionality, \\(2\\), by \\(x = 36\\), not by \\(\\sqrt{x} = 6\\).",
+        "remediation": "Direct: both grow together (y = kx). Inverse: one grows as the other shrinks (y = k/x). Find k first."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d15-C",
+        "description": "Chose \\(2\\) seconds",
+        "rootCause": "Wrong Value Reported — It is the constant of proportionality, not the value of \\(y\\).",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "d16",
@@ -763,21 +1292,44 @@ const diagnosticItems = [
       {
         "text": "\\(120\\) litres",
         "correct": false,
-        "feedback": "Chose \\(120\\) litres. It uses \\(30\\) minutes as an hour. There are \\(60\\) minutes in an hour."
+        "feedback": "Chose \\(120\\) litres. It uses \\(30\\) minutes as an hour. There are \\(60\\) minutes in an hour.",
+        "misconceptionId": "G9-TIME:d16-B"
       },
       {
         "text": "\\(900\\) litres",
         "correct": false,
-        "feedback": "Chose \\(900\\) litres. It multiplies the litres by the minutes, \\(60 × 15\\)."
+        "feedback": "Chose \\(900\\) litres. It multiplies the litres by the minutes, \\(60 × 15\\).",
+        "misconceptionId": "G9-TIME:d16-C"
       },
       {
         "text": "\\(400\\) litres",
         "correct": false,
-        "feedback": "Chose \\(400\\) litres. It uses \\(100\\) minutes as an hour. There are \\(60\\) minutes in an hour."
+        "feedback": "Chose \\(400\\) litres. It uses \\(100\\) minutes as an hour. There are \\(60\\) minutes in an hour.",
+        "misconceptionId": "G9-TIME:d16-D"
       }
     ],
     "backward": "Changing a time in hours and minutes into hours, from earlier years.",
-    "forward": "In a later chapter the gradient of a straight line is its rise divided by its run, a rate of change."
+    "forward": "In a later chapter the gradient of a straight line is its rise divided by its run, a rate of change.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d16-B",
+        "description": "Chose \\(120\\) litres",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses \\(30\\) minutes as an hour.",
+        "remediation": "There are \\(60\\) minutes in an hour."
+      },
+      {
+        "misconceptionId": "G9-TIME:d16-C",
+        "description": "Chose \\(900\\) litres",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It multiplies the litres by the minutes, \\(60 × 15\\).",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d16-D",
+        "description": "Chose \\(400\\) litres",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses \\(100\\) minutes as an hour.",
+        "remediation": "There are \\(60\\) minutes in an hour."
+      }
+    ]
   },
   {
     "itemId": "d17",
@@ -789,12 +1341,14 @@ const diagnosticItems = [
       {
         "text": "\\(25\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(25\\%\\). It uses the same percentage as the increase. An increase of \\(25\\%\\) in one quantity does not give a decrease of \\(25\\%\\) in the other."
+        "feedback": "Chose \\(25\\%\\). It uses the same percentage as the increase. An increase of \\(25\\%\\) in one quantity does not give a decrease of \\(25\\%\\) in the other.",
+        "misconceptionId": "G9-MULTIPLIER:d17-A"
       },
       {
         "text": "\\(125\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(125\\%\\). It is \\(125\\%\\), the number of pumps as a percentage of the old amount."
+        "feedback": "Chose \\(125\\%\\). It is \\(125\\%\\), the number of pumps as a percentage of the old amount.",
+        "misconceptionId": "G9-MULTIPLIER:d17-B"
       },
       {
         "text": "\\(20\\%\\)",
@@ -804,11 +1358,32 @@ const diagnosticItems = [
       {
         "text": "\\(80\\%\\)",
         "correct": false,
-        "feedback": "Chose \\(80\\%\\). It is the percentage that the time taken becomes, not the decrease."
+        "feedback": "Chose \\(80\\%\\). It is the percentage that the time taken becomes, not the decrease.",
+        "misconceptionId": "G9-WRONGQ:d17-D"
       }
     ],
     "backward": "Inverse proportion, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter a proportion such as \\(y = kx^{2}\\) is written as a function \\(f(x) = kx^{2}\\)."
+    "forward": "In a later chapter a proportion such as \\(y = kx^{2}\\) is written as a function \\(f(x) = kx^{2}\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-MULTIPLIER:d17-A",
+        "description": "Chose \\(25\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It uses the same percentage as the increase.",
+        "remediation": "An increase of \\(25\\%\\) in one quantity does not give a decrease of \\(25\\%\\) in the other."
+      },
+      {
+        "misconceptionId": "G9-MULTIPLIER:d17-B",
+        "description": "Chose \\(125\\%\\)",
+        "rootCause": "Percentage Multiplier Misapplied — It is \\(125\\%\\), the number of pumps as a percentage of the old amount.",
+        "remediation": "Turn each percentage change into a multiplier (e.g. +5% → 1.05, −20% → 0.80) and multiply the multipliers."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d17-D",
+        "description": "Chose \\(80\\%\\)",
+        "rootCause": "Wrong Value Reported — It is the percentage that the time taken becomes, not the decrease.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "d18",
@@ -820,7 +1395,8 @@ const diagnosticItems = [
       {
         "text": "\\(50\\)",
         "correct": false,
-        "feedback": "Chose \\(50\\). It divides \\(50\\) by \\(1\\) only. First find one part by dividing by all \\(10\\) parts."
+        "feedback": "Chose \\(50\\). It divides \\(50\\) by \\(1\\) only. First find one part by dividing by all \\(10\\) parts.",
+        "misconceptionId": "G9-INCOMPLETE:d18-A"
       },
       {
         "text": "\\(5\\)",
@@ -830,16 +1406,38 @@ const diagnosticItems = [
       {
         "text": "\\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). It is the amount of juice, not of syrup."
+        "feedback": "Chose \\(10\\). It is the amount of juice, not of syrup.",
+        "misconceptionId": "G9-WRONGQ:d18-C"
       },
       {
         "text": "\\(35\\)",
         "correct": false,
-        "feedback": "Chose \\(35\\). It is the amount of water, not of syrup."
+        "feedback": "Chose \\(35\\). It is the amount of water, not of syrup.",
+        "misconceptionId": "G9-WRONGQ:d18-D"
       }
     ],
     "backward": "Sharing an amount in a ratio, from Stage 9 (S9-Ch11).",
-    "forward": "In a later chapter (Chapter 19) the lengths of similar shapes are in the same ratio."
+    "forward": "In a later chapter (Chapter 19) the lengths of similar shapes are in the same ratio.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-INCOMPLETE:d18-A",
+        "description": "Chose \\(50\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — It divides \\(50\\) by \\(1\\) only.",
+        "remediation": "First find one part by dividing by all \\(10\\) parts."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d18-C",
+        "description": "Chose \\(10\\)",
+        "rootCause": "Wrong Value Reported — It is the amount of juice, not of syrup.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d18-D",
+        "description": "Chose \\(35\\)",
+        "rootCause": "Wrong Value Reported — It is the amount of water, not of syrup.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "d19",
@@ -851,17 +1449,20 @@ const diagnosticItems = [
       {
         "text": "\\(48\\) min",
         "correct": false,
-        "feedback": "Chose \\(48\\) min. It divides the speed by the distance, \\(32 ÷ 40\\), instead of the distance by the speed."
+        "feedback": "Chose \\(48\\) min. It divides the speed by the distance, \\(32 ÷ 40\\), instead of the distance by the speed.",
+        "misconceptionId": "G9-RATE:d19-A"
       },
       {
         "text": "\\(2\\) h \\(5\\) min",
         "correct": false,
-        "feedback": "Chose \\(2\\) h \\(5\\) min. It treats \\(1.25\\) hours as \\(125\\) minutes."
+        "feedback": "Chose \\(2\\) h \\(5\\) min. It treats \\(1.25\\) hours as \\(125\\) minutes.",
+        "misconceptionId": "G9-TIME:d19-B"
       },
       {
         "text": "\\(1\\) h",
         "correct": false,
-        "feedback": "Chose \\(1\\) h. It ignores the part of an hour after the \\(1\\) whole hour."
+        "feedback": "Chose \\(1\\) h. It ignores the part of an hour after the \\(1\\) whole hour.",
+        "misconceptionId": "G9-TIME:d19-C"
       },
       {
         "text": "\\(1\\) h \\(15\\) min",
@@ -870,7 +1471,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Dividing a distance by a speed, from earlier years.",
-    "forward": "In a later chapter a journey time read from a travel graph is combined with a start time to find an arrival time."
+    "forward": "In a later chapter a journey time read from a travel graph is combined with a start time to find an arrival time.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-RATE:d19-A",
+        "description": "Chose \\(48\\) min",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It divides the speed by the distance, \\(32 ÷ 40\\), instead of the distance by the speed.",
+        "remediation": "Write the rate with its units (km/h, g/cm³) and use total quantity ÷ total time."
+      },
+      {
+        "misconceptionId": "G9-TIME:d19-B",
+        "description": "Chose \\(2\\) h \\(5\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(1.25\\) hours as \\(125\\) minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:d19-C",
+        "description": "Chose \\(1\\) h",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It ignores the part of an hour after the \\(1\\) whole hour.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      }
+    ]
   },
   {
     "itemId": "d20",
@@ -887,21 +1508,44 @@ const diagnosticItems = [
       {
         "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). It is the number of men at the start, not the number of women."
+        "feedback": "Chose \\(6\\). It is the number of men at the start, not the number of women.",
+        "misconceptionId": "G9-WRONGQ:d20-B"
       },
       {
         "text": "\\(18\\)",
         "correct": false,
-        "feedback": "Chose \\(18\\). It is the number of men after the new ones join."
+        "feedback": "Chose \\(18\\). It is the number of men after the new ones join.",
+        "misconceptionId": "G9-WRONGQ:d20-C"
       },
       {
         "text": "\\(42\\)",
         "correct": false,
-        "feedback": "Chose \\(42\\). It adds the new men to the women. Only the men increase."
+        "feedback": "Chose \\(42\\). It adds the new men to the women. Only the men increase.",
+        "misconceptionId": "G9-WRONGOP:d20-D"
       }
     ],
     "backward": "Equivalent ratios, from Stage 9 (S9-Ch11).",
-    "forward": "Later in this chapter you use the same skill again for a ratio that changes when some are added or removed."
+    "forward": "Later in this chapter you use the same skill again for a ratio that changes when some are added or removed.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d20-B",
+        "description": "Chose \\(6\\)",
+        "rootCause": "Wrong Value Reported — It is the number of men at the start, not the number of women.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d20-C",
+        "description": "Chose \\(18\\)",
+        "rootCause": "Wrong Value Reported — It is the number of men after the new ones join.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d20-D",
+        "description": "Chose \\(42\\)",
+        "rootCause": "Wrong Operation Substituted — It adds the new men to the women.",
+        "remediation": "Only the men increase."
+      }
+    ]
   },
   {
     "itemId": "d21",
@@ -913,12 +1557,14 @@ const diagnosticItems = [
       {
         "text": "₹\\(2\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(2\\). It is the constant of proportionality, not the value of \\(y\\)."
+        "feedback": "Chose ₹\\(2\\). It is the constant of proportionality, not the value of \\(y\\).",
+        "misconceptionId": "G9-WRONGQ:d21-A"
       },
       {
         "text": "₹\\(24\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(24\\). It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root."
+        "feedback": "Chose ₹\\(24\\). It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root.",
+        "misconceptionId": "G9-INDEX:d21-B"
       },
       {
         "text": "₹\\(18\\)",
@@ -928,11 +1574,32 @@ const diagnosticItems = [
       {
         "text": "₹\\(6\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(6\\). It multiplies the constant of proportionality, \\(2\\), by \\(x = 3\\), not by \\(x^{2} = 9\\)."
+        "feedback": "Chose ₹\\(6\\). It multiplies the constant of proportionality, \\(2\\), by \\(x = 3\\), not by \\(x^{2} = 9\\).",
+        "misconceptionId": "G9-PROPORTION:d21-D"
       }
     ],
     "backward": "Powers and roots of whole numbers, from Chapter 1 (Ch1).",
-    "forward": "Later in this chapter you use the same skill again for a proportion with a power or a root in a real context."
+    "forward": "Later in this chapter you use the same skill again for a proportion with a power or a root in a real context.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d21-A",
+        "description": "Chose ₹\\(2\\)",
+        "rootCause": "Wrong Value Reported — It is the constant of proportionality, not the value of \\(y\\).",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-INDEX:d21-B",
+        "description": "Chose ₹\\(24\\)",
+        "rootCause": "Exponent Rule Confused — It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root.",
+        "remediation": "Write the power out as repeated multiplication to check: multiply → add the powers, divide → subtract, power of a power → multiply."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:d21-D",
+        "description": "Chose ₹\\(6\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It multiplies the constant of proportionality, \\(2\\), by \\(x = 3\\), not by \\(x^{2} = 9\\).",
+        "remediation": "Direct: both grow together (y = kx). Inverse: one grows as the other shrinks (y = k/x). Find k first."
+      }
+    ]
   },
   {
     "itemId": "d22",
@@ -949,21 +1616,44 @@ const diagnosticItems = [
       {
         "text": "\\(20\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(20\\) minutes. It uses direct proportion. A larger first-row value gives a smaller second-row value."
+        "feedback": "Chose \\(20\\) minutes. It uses direct proportion. A larger first-row value gives a smaller second-row value.",
+        "misconceptionId": "G9-PROPORTION:d22-B"
       },
       {
         "text": "\\(12\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(12\\) minutes. It is the last value in the first row."
+        "feedback": "Chose \\(12\\) minutes. It is the last value in the first row.",
+        "misconceptionId": "G9-WRONGQ:d22-C"
       },
       {
         "text": "\\(8\\) minutes",
         "correct": false,
-        "feedback": "Chose \\(8\\) minutes. It continues the second row going down in equal steps. The first row does not go up in equal steps."
+        "feedback": "Chose \\(8\\) minutes. It continues the second row going down in equal steps. The first row does not go up in equal steps.",
+        "misconceptionId": "G9-TIME:d22-D"
       }
     ],
     "backward": "Finding a fixed product, from Stage 9 (S9-Ch11).",
-    "forward": "Later in this chapter you use the same skill again for finding a missing value in a table of inverse proportion."
+    "forward": "Later in this chapter you use the same skill again for finding a missing value in a table of inverse proportion.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:d22-B",
+        "description": "Chose \\(20\\) minutes",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses direct proportion.",
+        "remediation": "A larger first-row value gives a smaller second-row value."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:d22-C",
+        "description": "Chose \\(12\\) minutes",
+        "rootCause": "Wrong Value Reported — It is the last value in the first row.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-TIME:d22-D",
+        "description": "Chose \\(8\\) minutes",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It continues the second row going down in equal steps.",
+        "remediation": "The first row does not go up in equal steps."
+      }
+    ]
   },
   {
     "itemId": "d23",
@@ -975,17 +1665,20 @@ const diagnosticItems = [
       {
         "text": "₹\\(700\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(700\\). It is the number of Bangladeshi taka left. The question asks for rupees."
+        "feedback": "Chose ₹\\(700\\). It is the number of Bangladeshi taka left. The question asks for rupees.",
+        "misconceptionId": "G9-WRONGQ:d23-A"
       },
       {
         "text": "₹\\(1225\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(1225\\). It multiplies by \\(1.75\\) instead of \\(0.75\\) in the last step."
+        "feedback": "Chose ₹\\(1225\\). It multiplies by \\(1.75\\) instead of \\(0.75\\) in the last step.",
+        "misconceptionId": "G9-WRONGOP:d23-B"
       },
       {
         "text": "₹\\(900\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(900\\). It is the amount changed at the start. It does not allow for the \\(500\\) Bangladeshi taka spent."
+        "feedback": "Chose ₹\\(900\\). It is the amount changed at the start. It does not allow for the \\(500\\) Bangladeshi taka spent.",
+        "misconceptionId": "G9-OTHER:d23-C"
       },
       {
         "text": "₹\\(525\\)",
@@ -994,7 +1687,27 @@ const diagnosticItems = [
       }
     ],
     "backward": "Subtracting what has been spent, from earlier years.",
-    "forward": "Later in this chapter you use the same skill again for changing money into a currency and back again."
+    "forward": "Later in this chapter you use the same skill again for changing money into a currency and back again.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:d23-A",
+        "description": "Chose ₹\\(700\\)",
+        "rootCause": "Wrong Value Reported — It is the number of Bangladeshi taka left.",
+        "remediation": "The question asks for rupees."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d23-B",
+        "description": "Chose ₹\\(1225\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies by \\(1.75\\) instead of \\(0.75\\) in the last step.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-OTHER:d23-C",
+        "description": "Chose ₹\\(900\\)",
+        "rootCause": "Not Yet Grouped (Grade 9) — It is the amount changed at the start.",
+        "remediation": "It does not allow for the \\(500\\) Bangladeshi taka spent."
+      }
+    ]
   },
   {
     "itemId": "d24",
@@ -1006,12 +1719,14 @@ const diagnosticItems = [
       {
         "text": "\\(8\\) h \\(45\\) min",
         "correct": false,
-        "feedback": "Chose \\(8\\) h \\(45\\) min. It counts from the start of the hour of departure, ignoring the minutes."
+        "feedback": "Chose \\(8\\) h \\(45\\) min. It counts from the start of the hour of departure, ignoring the minutes.",
+        "misconceptionId": "G9-TIME:d24-A"
       },
       {
         "text": "\\(15\\) h \\(50\\) min",
         "correct": false,
-        "feedback": "Chose \\(15\\) h \\(50\\) min. It subtracts \\(06{:}45\\) from \\(22{:}35\\). The journey goes past midnight, so the arrival is on the next day."
+        "feedback": "Chose \\(15\\) h \\(50\\) min. It subtracts \\(06{:}45\\) from \\(22{:}35\\). The journey goes past midnight, so the arrival is on the next day.",
+        "misconceptionId": "G9-WRONGOP:d24-B"
       },
       {
         "text": "\\(8\\) h \\(10\\) min",
@@ -1021,11 +1736,32 @@ const diagnosticItems = [
       {
         "text": "\\(9\\) h \\(10\\) min",
         "correct": false,
-        "feedback": "Chose \\(9\\) h \\(10\\) min. It does not borrow an hour: it takes \\(2\\) h \\(25\\) min to midnight, but the time to midnight is \\(1\\) h \\(25\\) min."
+        "feedback": "Chose \\(9\\) h \\(10\\) min. It does not borrow an hour: it takes \\(2\\) h \\(25\\) min to midnight, but the time to midnight is \\(1\\) h \\(25\\) min.",
+        "misconceptionId": "G9-TIME:d24-D"
       }
     ],
     "backward": "Counting on to the next hour and then the minutes, from earlier years.",
-    "forward": "Later in this chapter the same skill returns in finding how long there is between two times either side of midnight."
+    "forward": "Later in this chapter the same skill returns in finding how long there is between two times either side of midnight.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:d24-A",
+        "description": "Chose \\(8\\) h \\(45\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It counts from the start of the hour of departure, ignoring the minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:d24-B",
+        "description": "Chose \\(15\\) h \\(50\\) min",
+        "rootCause": "Wrong Operation Substituted — It subtracts \\(06{:}45\\) from \\(22{:}35\\).",
+        "remediation": "The journey goes past midnight, so the arrival is on the next day."
+      },
+      {
+        "misconceptionId": "G9-TIME:d24-D",
+        "description": "Chose \\(9\\) h \\(10\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It does not borrow an hour: it takes \\(2\\) h \\(25\\) min to midnight, but the time to midnight is \\(1\\) h \\(25\\) min.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      }
+    ]
   }
 ];
 
@@ -1040,17 +1776,20 @@ const recheckItems = [
       {
         "text": "\\(1\\) h \\(50\\) min",
         "correct": false,
-        "feedback": "Chose \\(1\\) h \\(50\\) min. It reads \\(1.5\\) hours as \\(1\\) hour \\(50\\) minutes. The part after the decimal point is a fraction of an hour, not a number of minutes."
+        "feedback": "Chose \\(1\\) h \\(50\\) min. It reads \\(1.5\\) hours as \\(1\\) hour \\(50\\) minutes. The part after the decimal point is a fraction of an hour, not a number of minutes.",
+        "misconceptionId": "G9-TIME:r1-A"
       },
       {
         "text": "\\(1\\) h",
         "correct": false,
-        "feedback": "Chose \\(1\\) h. It ignores the \\(30\\) minutes left over after the whole hours."
+        "feedback": "Chose \\(1\\) h. It ignores the \\(30\\) minutes left over after the whole hours.",
+        "misconceptionId": "G9-TIME:r1-B"
       },
       {
         "text": "\\(2\\) h",
         "correct": false,
-        "feedback": "Chose \\(2\\) h. It rounds \\(90\\) minutes up to the next whole hour."
+        "feedback": "Chose \\(2\\) h. It rounds \\(90\\) minutes up to the next whole hour.",
+        "misconceptionId": "G9-ROUND:r1-C"
       },
       {
         "text": "\\(1\\) h \\(30\\) min",
@@ -1059,7 +1798,27 @@ const recheckItems = [
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding how long a rate takes to make a total.",
-    "forward": "In a later chapter a formula is rearranged to find any one of its quantities."
+    "forward": "In a later chapter a formula is rearranged to find any one of its quantities.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:r1-A",
+        "description": "Chose \\(1\\) h \\(50\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It reads \\(1.5\\) hours as \\(1\\) hour \\(50\\) minutes.",
+        "remediation": "The part after the decimal point is a fraction of an hour, not a number of minutes."
+      },
+      {
+        "misconceptionId": "G9-TIME:r1-B",
+        "description": "Chose \\(1\\) h",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It ignores the \\(30\\) minutes left over after the whole hours.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-ROUND:r1-C",
+        "description": "Chose \\(2\\) h",
+        "rootCause": "Rounding or Significant Figures Error — It rounds \\(90\\) minutes up to the next whole hour.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      }
+    ]
   },
   {
     "itemId": "r2",
@@ -1071,17 +1830,20 @@ const recheckItems = [
       {
         "text": "\\(240\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(240\\) seconds. It changes \\(0.6\\) km to metres using \\(10\\,000\\). There are \\(1000\\) metres in a kilometre."
+        "feedback": "Chose \\(240\\) seconds. It changes \\(0.6\\) km to metres using \\(10\\,000\\). There are \\(1000\\) metres in a kilometre.",
+        "misconceptionId": "G9-UNITS:r2-A"
       },
       {
         "text": "\\(15\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(15\\) seconds. It multiplies \\(0.6\\) by \\(25\\). Time is distance divided by speed."
+        "feedback": "Chose \\(15\\) seconds. It multiplies \\(0.6\\) by \\(25\\). Time is distance divided by speed.",
+        "misconceptionId": "G9-WRONGOP:r2-B"
       },
       {
         "text": "\\(0.4\\) seconds",
         "correct": false,
-        "feedback": "Chose \\(0.4\\) seconds. It gives the time in minutes. The question asks for seconds."
+        "feedback": "Chose \\(0.4\\) seconds. It gives the time in minutes. The question asks for seconds.",
+        "misconceptionId": "G9-TIME:r2-C"
       },
       {
         "text": "\\(24\\) seconds",
@@ -1090,7 +1852,27 @@ const recheckItems = [
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a time in seconds from a speed in m/s and a distance in km.",
-    "forward": "In a later chapter a formula is rearranged to find any one of its quantities."
+    "forward": "In a later chapter a formula is rearranged to find any one of its quantities.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-UNITS:r2-A",
+        "description": "Chose \\(240\\) seconds",
+        "rootCause": "Unit Conversion Error — It changes \\(0.6\\) km to metres using \\(10\\,000\\).",
+        "remediation": "There are \\(1000\\) metres in a kilometre."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r2-B",
+        "description": "Chose \\(15\\) seconds",
+        "rootCause": "Wrong Operation Substituted — It multiplies \\(0.6\\) by \\(25\\).",
+        "remediation": "Time is distance divided by speed."
+      },
+      {
+        "misconceptionId": "G9-TIME:r2-C",
+        "description": "Chose \\(0.4\\) seconds",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It gives the time in minutes.",
+        "remediation": "The question asks for seconds."
+      }
+    ]
   },
   {
     "itemId": "r3",
@@ -1102,7 +1884,8 @@ const recheckItems = [
       {
         "text": "\\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). It is the number of red counters at the start, not the number of blue counters."
+        "feedback": "Chose \\(10\\). It is the number of red counters at the start, not the number of blue counters.",
+        "misconceptionId": "G9-WRONGQ:r3-A"
       },
       {
         "text": "\\(40\\)",
@@ -1112,16 +1895,38 @@ const recheckItems = [
       {
         "text": "\\(78\\)",
         "correct": false,
-        "feedback": "Chose \\(78\\). It adds the new red counters to the blue counters. Only the red counters increase."
+        "feedback": "Chose \\(78\\). It adds the new red counters to the blue counters. Only the red counters increase.",
+        "misconceptionId": "G9-WRONGOP:r3-C"
       },
       {
         "text": "\\(48\\)",
         "correct": false,
-        "feedback": "Chose \\(48\\). It is the number of red counters after the new ones join."
+        "feedback": "Chose \\(48\\). It is the number of red counters after the new ones join.",
+        "misconceptionId": "G9-WRONGQ:r3-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for a ratio that changes when some are added or removed.",
-    "forward": "In a later chapter two unknowns with two conditions are found by solving simultaneous equations."
+    "forward": "In a later chapter two unknowns with two conditions are found by solving simultaneous equations.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:r3-A",
+        "description": "Chose \\(10\\)",
+        "rootCause": "Wrong Value Reported — It is the number of red counters at the start, not the number of blue counters.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r3-C",
+        "description": "Chose \\(78\\)",
+        "rootCause": "Wrong Operation Substituted — It adds the new red counters to the blue counters.",
+        "remediation": "Only the red counters increase."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r3-D",
+        "description": "Chose \\(48\\)",
+        "rootCause": "Wrong Value Reported — It is the number of red counters after the new ones join.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "r4",
@@ -1133,7 +1938,8 @@ const recheckItems = [
       {
         "text": "\\(48\\) J",
         "correct": false,
-        "feedback": "Chose \\(48\\) J. It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root."
+        "feedback": "Chose \\(48\\) J. It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root.",
+        "misconceptionId": "G9-INDEX:r4-A"
       },
       {
         "text": "\\(128\\) J",
@@ -1143,16 +1949,38 @@ const recheckItems = [
       {
         "text": "\\(6.75\\) J",
         "correct": false,
-        "feedback": "Chose \\(6.75\\) J. It treats \\(y\\) as inversely proportional to \\(x\\). Here \\(y\\) increases as \\(x\\) increases."
+        "feedback": "Chose \\(6.75\\) J. It treats \\(y\\) as inversely proportional to \\(x\\). Here \\(y\\) increases as \\(x\\) increases.",
+        "misconceptionId": "G9-PROPORTION:r4-C"
       },
       {
         "text": "\\(16\\) J",
         "correct": false,
-        "feedback": "Chose \\(16\\) J. It multiplies the constant of proportionality, \\(2\\), by \\(x = 8\\), not by \\(x^{2} = 64\\)."
+        "feedback": "Chose \\(16\\) J. It multiplies the constant of proportionality, \\(2\\), by \\(x = 8\\), not by \\(x^{2} = 64\\).",
+        "misconceptionId": "G9-PROPORTION:r4-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for a proportion with a power or a root in a real context.",
-    "forward": "In a later chapter a power such as \\(y = kx^{2}\\) or \\(y = kx^{3}\\) is drawn as a curve and read for values of \\(x\\) and \\(y\\)."
+    "forward": "In a later chapter a power such as \\(y = kx^{2}\\) or \\(y = kx^{3}\\) is drawn as a curve and read for values of \\(x\\) and \\(y\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-INDEX:r4-A",
+        "description": "Chose \\(48\\) J",
+        "rootCause": "Exponent Rule Confused — It treats \\(y\\) as directly proportional to \\(x\\), ignoring the power or root.",
+        "remediation": "Write the power out as repeated multiplication to check: multiply → add the powers, divide → subtract, power of a power → multiply."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:r4-C",
+        "description": "Chose \\(6.75\\) J",
+        "rootCause": "Direct and Inverse Proportion Confused — It treats \\(y\\) as inversely proportional to \\(x\\).",
+        "remediation": "Here \\(y\\) increases as \\(x\\) increases."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:r4-D",
+        "description": "Chose \\(16\\) J",
+        "rootCause": "Direct and Inverse Proportion Confused — It multiplies the constant of proportionality, \\(2\\), by \\(x = 8\\), not by \\(x^{2} = 64\\).",
+        "remediation": "Direct: both grow together (y = kx). Inverse: one grows as the other shrinks (y = k/x). Find k first."
+      }
+    ]
   },
   {
     "itemId": "r5",
@@ -1169,21 +1997,44 @@ const recheckItems = [
       {
         "text": "\\(12\\) hours",
         "correct": false,
-        "feedback": "Chose \\(12\\) hours. It continues the second row going down in equal steps. The first row does not go up in equal steps."
+        "feedback": "Chose \\(12\\) hours. It continues the second row going down in equal steps. The first row does not go up in equal steps.",
+        "misconceptionId": "G9-TIME:r5-B"
       },
       {
         "text": "\\(86.4\\) hours",
         "correct": false,
-        "feedback": "Chose \\(86.4\\) hours. It uses direct proportion. A larger first-row value gives a smaller second-row value."
+        "feedback": "Chose \\(86.4\\) hours. It uses direct proportion. A larger first-row value gives a smaller second-row value.",
+        "misconceptionId": "G9-PROPORTION:r5-C"
       },
       {
         "text": "\\(180\\) hours",
         "correct": false,
-        "feedback": "Chose \\(180\\) hours. It is the product, not the missing value."
+        "feedback": "Chose \\(180\\) hours. It is the product, not the missing value.",
+        "misconceptionId": "G9-WRONGQ:r5-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a missing value in a table of inverse proportion.",
-    "forward": "In a later chapter \\(y = \\frac{k}{x}\\) is drawn as a curve in two parts that gets close to the axes without touching them."
+    "forward": "In a later chapter \\(y = \\frac{k}{x}\\) is drawn as a curve in two parts that gets close to the axes without touching them.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:r5-B",
+        "description": "Chose \\(12\\) hours",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It continues the second row going down in equal steps.",
+        "remediation": "The first row does not go up in equal steps."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:r5-C",
+        "description": "Chose \\(86.4\\) hours",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses direct proportion.",
+        "remediation": "A larger first-row value gives a smaller second-row value."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r5-D",
+        "description": "Chose \\(180\\) hours",
+        "rootCause": "Wrong Value Reported — It is the product, not the missing value.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "r6",
@@ -1195,12 +2046,14 @@ const recheckItems = [
       {
         "text": "₹\\(1500\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(1500\\). It is the number of Thai baht left. The question asks for rupees."
+        "feedback": "Chose ₹\\(1500\\). It is the number of Thai baht left. The question asks for rupees.",
+        "misconceptionId": "G9-WRONGQ:r6-A"
       },
       {
         "text": "₹\\(600\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(600\\). It divides by the rate in the last step. Changing Thai baht into rupees means multiplying by \\(2.5\\)."
+        "feedback": "Chose ₹\\(600\\). It divides by the rate in the last step. Changing Thai baht into rupees means multiplying by \\(2.5\\).",
+        "misconceptionId": "G9-RATE:r6-B"
       },
       {
         "text": "₹\\(3750\\)",
@@ -1210,11 +2063,32 @@ const recheckItems = [
       {
         "text": "₹\\(5250\\)",
         "correct": false,
-        "feedback": "Chose ₹\\(5250\\). It multiplies by \\(3.5\\) instead of \\(2.5\\) in the last step."
+        "feedback": "Chose ₹\\(5250\\). It multiplies by \\(3.5\\) instead of \\(2.5\\) in the last step.",
+        "misconceptionId": "G9-WRONGOP:r6-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for changing money into a currency and back again.",
-    "forward": "In a later chapter a conversion graph is used to read money or units in the other currency or unit."
+    "forward": "In a later chapter a conversion graph is used to read money or units in the other currency or unit.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-WRONGQ:r6-A",
+        "description": "Chose ₹\\(1500\\)",
+        "rootCause": "Wrong Value Reported — It is the number of Thai baht left.",
+        "remediation": "The question asks for rupees."
+      },
+      {
+        "misconceptionId": "G9-RATE:r6-B",
+        "description": "Chose ₹\\(600\\)",
+        "rootCause": "Rate Misread (Speed, Density, Average) — It divides by the rate in the last step.",
+        "remediation": "Changing Thai baht into rupees means multiplying by \\(2.5\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r6-D",
+        "description": "Chose ₹\\(5250\\)",
+        "rootCause": "Wrong Operation Substituted — It multiplies by \\(3.5\\) instead of \\(2.5\\) in the last step.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      }
+    ]
   },
   {
     "itemId": "r7",
@@ -1226,17 +2100,20 @@ const recheckItems = [
       {
         "text": "\\(y = 180x\\)",
         "correct": false,
-        "feedback": "Chose \\(y = 180x\\). It uses \\(180\\), which is \\(y\\), as the constant of proportionality. The constant is found by substituting."
+        "feedback": "Chose \\(y = 180x\\). It uses \\(180\\), which is \\(y\\), as the constant of proportionality. The constant is found by substituting.",
+        "misconceptionId": "G9-PROPORTION:r7-A"
       },
       {
         "text": "\\(y = \\frac{2160}{x}\\)",
         "correct": false,
-        "feedback": "Chose \\(y = \\frac{2160}{x}\\). It fits \\(y = 180\\) when \\(x = 12\\) but is inversely proportional to \\(x\\). The relationship is directly proportional to \\(x\\)."
+        "feedback": "Chose \\(y = \\frac{2160}{x}\\). It fits \\(y = 180\\) when \\(x = 12\\) but is inversely proportional to \\(x\\). The relationship is directly proportional to \\(x\\).",
+        "misconceptionId": "G9-PROPORTION:r7-B"
       },
       {
         "text": "\\(y = 2160x\\)",
         "correct": false,
-        "feedback": "Chose \\(y = 2160x\\). It has the right form but the wrong constant. Substitute the values to check."
+        "feedback": "Chose \\(y = 2160x\\). It has the right form but the wrong constant. Substitute the values to check.",
+        "misconceptionId": "G9-WRONGQ:r7-C"
       },
       {
         "text": "\\(y = 15x\\)",
@@ -1245,7 +2122,27 @@ const recheckItems = [
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for writing the equation of a proportion from one pair of values.",
-    "forward": "In a later chapter \\(y = kx\\) is drawn as a straight line through the origin with gradient \\(k\\)."
+    "forward": "In a later chapter \\(y = kx\\) is drawn as a straight line through the origin with gradient \\(k\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:r7-A",
+        "description": "Chose \\(y = 180x\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses \\(180\\), which is \\(y\\), as the constant of proportionality.",
+        "remediation": "The constant is found by substituting."
+      },
+      {
+        "misconceptionId": "G9-PROPORTION:r7-B",
+        "description": "Chose \\(y = \\frac{2160}{x}\\)",
+        "rootCause": "Direct and Inverse Proportion Confused — It fits \\(y = 180\\) when \\(x = 12\\) but is inversely proportional to \\(x\\).",
+        "remediation": "The relationship is directly proportional to \\(x\\)."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r7-C",
+        "description": "Chose \\(y = 2160x\\)",
+        "rootCause": "Wrong Value Reported — It has the right form but the wrong constant.",
+        "remediation": "Substitute the values to check."
+      }
+    ]
   },
   {
     "itemId": "r8",
@@ -1257,12 +2154,14 @@ const recheckItems = [
       {
         "text": "\\(0.2\\) m",
         "correct": false,
-        "feedback": "Chose \\(0.2\\) m. It divides by \\(60\\) instead of multiplying."
+        "feedback": "Chose \\(0.2\\) m. It divides by \\(60\\) instead of multiplying.",
+        "misconceptionId": "G9-OPSWAP:r8-A"
       },
       {
         "text": "\\(240\\) m",
         "correct": false,
-        "feedback": "Chose \\(240\\) m. It uses \\(1\\) minute only."
+        "feedback": "Chose \\(240\\) m. It uses \\(1\\) minute only.",
+        "misconceptionId": "G9-TIME:r8-B"
       },
       {
         "text": "\\(720\\) m",
@@ -1272,11 +2171,32 @@ const recheckItems = [
       {
         "text": "\\(1200\\) m",
         "correct": false,
-        "feedback": "Chose \\(1200\\) m. It treats \\(3\\) minutes as \\(300\\) seconds. There are \\(60\\) seconds in a minute."
+        "feedback": "Chose \\(1200\\) m. It treats \\(3\\) minutes as \\(300\\) seconds. There are \\(60\\) seconds in a minute.",
+        "misconceptionId": "G9-TIME:r8-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a distance from a speed in m/s and a time in minutes.",
-    "forward": "In a later chapter the area under a speed–time graph is a distance."
+    "forward": "In a later chapter the area under a speed–time graph is a distance.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-OPSWAP:r8-A",
+        "description": "Chose \\(0.2\\) m",
+        "rootCause": "Wrong Operation Substituted — It divides by \\(60\\) instead of multiplying.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-TIME:r8-B",
+        "description": "Chose \\(240\\) m",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It uses \\(1\\) minute only.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:r8-D",
+        "description": "Chose \\(1200\\) m",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It treats \\(3\\) minutes as \\(300\\) seconds.",
+        "remediation": "There are \\(60\\) seconds in a minute."
+      }
+    ]
   },
   {
     "itemId": "r9",
@@ -1288,7 +2208,8 @@ const recheckItems = [
       {
         "text": "\\(25 : 3\\)",
         "correct": false,
-        "feedback": "Chose \\(25 : 3\\). It has the two parts the wrong way round."
+        "feedback": "Chose \\(25 : 3\\). It has the two parts the wrong way round.",
+        "misconceptionId": "G9-ROUND:r9-A"
       },
       {
         "text": "\\(3 : 25\\)",
@@ -1298,16 +2219,38 @@ const recheckItems = [
       {
         "text": "\\(6 : 5\\)",
         "correct": false,
-        "feedback": "Chose \\(6 : 5\\). It changes kg to g using \\(100\\) instead of \\(1000\\). There are \\(1000\\) g in \\(1\\) kg."
+        "feedback": "Chose \\(6 : 5\\). It changes kg to g using \\(100\\) instead of \\(1000\\). There are \\(1000\\) g in \\(1\\) kg.",
+        "misconceptionId": "G9-UNITS:r9-C"
       },
       {
         "text": "\\(300 : 2500\\)",
         "correct": false,
-        "feedback": "Chose \\(300 : 2500\\). It changes the units correctly but does not simplify. Both parts can be divided by \\(100\\)."
+        "feedback": "Chose \\(300 : 2500\\). It changes the units correctly but does not simplify. Both parts can be divided by \\(100\\).",
+        "misconceptionId": "G9-CANCEL:r9-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for simplifying a ratio given in different units.",
-    "forward": "In a later chapter the ratio of matching lengths of two similar shapes is the scale factor."
+    "forward": "In a later chapter the ratio of matching lengths of two similar shapes is the scale factor.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-ROUND:r9-A",
+        "description": "Chose \\(25 : 3\\)",
+        "rootCause": "Rounding or Significant Figures Error — It has the two parts the wrong way round.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      },
+      {
+        "misconceptionId": "G9-UNITS:r9-C",
+        "description": "Chose \\(6 : 5\\)",
+        "rootCause": "Unit Conversion Error — It changes kg to g using \\(100\\) instead of \\(1000\\).",
+        "remediation": "There are \\(1000\\) g in \\(1\\) kg."
+      },
+      {
+        "misconceptionId": "G9-CANCEL:r9-D",
+        "description": "Chose \\(300 : 2500\\)",
+        "rootCause": "Fraction Not Fully Simplified (Cancelling) — It changes the units correctly but does not simplify.",
+        "remediation": "Both parts can be divided by \\(100\\)."
+      }
+    ]
   },
   {
     "itemId": "r10",
@@ -1319,7 +2262,8 @@ const recheckItems = [
       {
         "text": "\\(3\\) h \\(55\\) min",
         "correct": false,
-        "feedback": "Chose \\(3\\) h \\(55\\) min. It does not borrow an hour: it takes \\(1\\) h \\(15\\) min to midnight, but the time to midnight is \\(0\\) h \\(15\\) min."
+        "feedback": "Chose \\(3\\) h \\(55\\) min. It does not borrow an hour: it takes \\(1\\) h \\(15\\) min to midnight, but the time to midnight is \\(0\\) h \\(15\\) min.",
+        "misconceptionId": "G9-TIME:r10-A"
       },
       {
         "text": "\\(2\\) h \\(55\\) min",
@@ -1329,16 +2273,38 @@ const recheckItems = [
       {
         "text": "\\(21\\) h \\(5\\) min",
         "correct": false,
-        "feedback": "Chose \\(21\\) h \\(5\\) min. It subtracts \\(02{:}40\\) from \\(23{:}45\\). The journey goes past midnight, so the arrival is on the next day."
+        "feedback": "Chose \\(21\\) h \\(5\\) min. It subtracts \\(02{:}40\\) from \\(23{:}45\\). The journey goes past midnight, so the arrival is on the next day.",
+        "misconceptionId": "G9-WRONGOP:r10-C"
       },
       {
         "text": "\\(3\\) h \\(40\\) min",
         "correct": false,
-        "feedback": "Chose \\(3\\) h \\(40\\) min. It counts from the start of the hour of departure, ignoring the minutes."
+        "feedback": "Chose \\(3\\) h \\(40\\) min. It counts from the start of the hour of departure, ignoring the minutes.",
+        "misconceptionId": "G9-TIME:r10-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding how long there is between two times either side of midnight.",
-    "forward": "In a later chapter the difference between two times on a graph axis gives the time taken for one stage of a journey."
+    "forward": "In a later chapter the difference between two times on a graph axis gives the time taken for one stage of a journey.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:r10-A",
+        "description": "Chose \\(3\\) h \\(55\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It does not borrow an hour: it takes \\(1\\) h \\(15\\) min to midnight, but the time to midnight is \\(0\\) h \\(15\\) min.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r10-C",
+        "description": "Chose \\(21\\) h \\(5\\) min",
+        "rootCause": "Wrong Operation Substituted — It subtracts \\(02{:}40\\) from \\(23{:}45\\).",
+        "remediation": "The journey goes past midnight, so the arrival is on the next day."
+      },
+      {
+        "misconceptionId": "G9-TIME:r10-D",
+        "description": "Chose \\(3\\) h \\(40\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It counts from the start of the hour of departure, ignoring the minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      }
+    ]
   },
   {
     "itemId": "r11",
@@ -1350,17 +2316,20 @@ const recheckItems = [
       {
         "text": "\\(4.5\\) days",
         "correct": false,
-        "feedback": "Chose \\(4.5\\) days. It uses direct proportion. Fewer cows make the supply last longer."
+        "feedback": "Chose \\(4.5\\) days. It uses direct proportion. Fewer cows make the supply last longer.",
+        "misconceptionId": "G9-PROPORTION:r11-A"
       },
       {
         "text": "\\(19.2\\) days",
         "correct": false,
-        "feedback": "Chose \\(19.2\\) days. It divides by \\(15\\), the number who leave."
+        "feedback": "Chose \\(19.2\\) days. It divides by \\(15\\), the number who leave.",
+        "misconceptionId": "G9-WRONGOP:r11-B"
       },
       {
         "text": "\\(288\\) days",
         "correct": false,
-        "feedback": "Chose \\(288\\) days. It is the total number of cow-days, not the number of days."
+        "feedback": "Chose \\(288\\) days. It is the total number of cow-days, not the number of days.",
+        "misconceptionId": "G9-WRONGQ:r11-C"
       },
       {
         "text": "\\(32\\) days",
@@ -1369,7 +2338,27 @@ const recheckItems = [
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for inverse proportion in a real context.",
-    "forward": "In a later chapter a proportion such as \\(y = kx^{2}\\) is written as a function \\(f(x) = kx^{2}\\)."
+    "forward": "In a later chapter a proportion such as \\(y = kx^{2}\\) is written as a function \\(f(x) = kx^{2}\\).",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-PROPORTION:r11-A",
+        "description": "Chose \\(4.5\\) days",
+        "rootCause": "Direct and Inverse Proportion Confused — It uses direct proportion.",
+        "remediation": "Fewer cows make the supply last longer."
+      },
+      {
+        "misconceptionId": "G9-WRONGOP:r11-B",
+        "description": "Chose \\(19.2\\) days",
+        "rootCause": "Wrong Operation Substituted — It divides by \\(15\\), the number who leave.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+      },
+      {
+        "misconceptionId": "G9-WRONGQ:r11-C",
+        "description": "Chose \\(288\\) days",
+        "rootCause": "Wrong Value Reported — It is the total number of cow-days, not the number of days.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      }
+    ]
   },
   {
     "itemId": "r12",
@@ -1381,17 +2370,20 @@ const recheckItems = [
       {
         "text": "\\(4\\) h",
         "correct": false,
-        "feedback": "Chose \\(4\\) h. It ignores the minutes."
+        "feedback": "Chose \\(4\\) h. It ignores the minutes.",
+        "misconceptionId": "G9-TIME:r12-A"
       },
       {
         "text": "\\(5\\) h \\(25\\) min",
         "correct": false,
-        "feedback": "Chose \\(5\\) h \\(25\\) min. It adds the minutes \\(50\\) and \\(35\\)."
+        "feedback": "Chose \\(5\\) h \\(25\\) min. It adds the minutes \\(50\\) and \\(35\\).",
+        "misconceptionId": "G9-TIME:r12-B"
       },
       {
         "text": "\\(4\\) h \\(15\\) min",
         "correct": false,
-        "feedback": "Chose \\(4\\) h \\(15\\) min. It subtracts the minutes the wrong way round, \\(50 − 35 = 15\\), instead of borrowing an hour for \\(35 − 50\\)."
+        "feedback": "Chose \\(4\\) h \\(15\\) min. It subtracts the minutes the wrong way round, \\(50 − 35 = 15\\), instead of borrowing an hour for \\(35 − 50\\).",
+        "misconceptionId": "G9-ROUND:r12-C"
       },
       {
         "text": "\\(3\\) h \\(45\\) min",
@@ -1400,7 +2392,27 @@ const recheckItems = [
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding how long there is between two times on the same day.",
-    "forward": "In a later chapter minutes are changed to hours before a speed or a rate of change is worked out from a graph."
+    "forward": "In a later chapter minutes are changed to hours before a speed or a rate of change is worked out from a graph.",
+    "misconceptions": [
+      {
+        "misconceptionId": "G9-TIME:r12-A",
+        "description": "Chose \\(4\\) h",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It ignores the minutes.",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-TIME:r12-B",
+        "description": "Chose \\(5\\) h \\(25\\) min",
+        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — It adds the minutes \\(50\\) and \\(35\\).",
+        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
+      },
+      {
+        "misconceptionId": "G9-ROUND:r12-C",
+        "description": "Chose \\(4\\) h \\(15\\) min",
+        "rootCause": "Rounding or Significant Figures Error — It subtracts the minutes the wrong way round, \\(50 − 35 = 15\\), instead of borrowing an hour for \\(35 − 50\\).",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      }
+    ]
   }
 ];
 

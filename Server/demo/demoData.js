@@ -43,8 +43,8 @@ function rng(seed) {
 const hexId = (rand) => Array.from({ length: 24 }, () => Math.floor(rand() * 16).toString(16)).join('');
 
 // For every grade in the catalog: up to CHAPTERS_PER_GRADE chapters x levels 1-3, preferring
-// chapters whose wrong options carry misconception tags (so mistake patterns show; the Grade 9
-// bank currently has none, so it uses its first chapters). { 'grade-5': { levels, questions } }
+// chapters whose wrong options carry misconception tags, so mistake patterns show.
+// { 'grade-5': { levels, questions } }
 async function loadBanks() {
     const catalog = await MathChapter.find({ level: { $lte: 3 } }).select('grade chapterSlug chapterName level').lean();
     const byGrade = new Map();
