@@ -46,6 +46,9 @@ async function loadBank() {
         byGrade.get(c.grade).push(c);
     });
     const grades = [...byGrade.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+    // Prefer a grade whose wrong options carry misconception tags (some banks, e.g. Grade 9,
+    // have none), so the demo shows mistake patterns; fall back to the first grade with questions.
+    let fallback = null;
     for (const grade of grades) {
         const slugs = [...new Set(byGrade.get(grade).map((c) => c.chapterSlug))]
             .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
@@ -55,9 +58,11 @@ async function loadBank() {
         const questions = await MathQuestion.find({ grade, chapterSlug: { $in: slugs }, level: { $lte: 3 } })
             .select('grade chapterSlug level phase itemId order cluster options.correct options.misconceptionId recheckFor points')
             .lean();
-        if (questions.length) return { levels, questions };
+        if (!questions.length) continue;
+        if (questions.some((q) => (q.options || []).some((o) => o.misconceptionId))) return { levels, questions };
+        fallback = fallback || { levels, questions };
     }
-    return { levels: [], questions: [] };
+    return fallback || { levels: [], questions: [] };
 }
 
 function answerFor(q, phase, rand, p, speed) {
