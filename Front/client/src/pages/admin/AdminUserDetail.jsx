@@ -182,7 +182,7 @@ export default function AdminUserDetail() {
                   </button>
                 </div>
                 <div className="adm-panel-pad table-responsive">
-                  {exam ? <ExamAnswerBreakdown attempt={review} /> : <MathAnswerBreakdown answers={review.answers} />}
+                  {exam ? <ExamAnswerBreakdown attempt={review} /> : <MathAnswerBreakdown attempt={review} />}
                 </div>
               </div>
             )}
@@ -755,12 +755,31 @@ function ExamAnswerBreakdown({ attempt }) {
   );
 }
 
-function MathAnswerBreakdown({ answers }) {
+// "8s", "45s", "1m 05s", "12m 30s" — per-question and phase times in the question review.
+function formatSeconds(seconds) {
+  const s = Math.max(0, Math.round(seconds || 0));
+  if (s < 60) return `${s}s`;
+  const m = Math.floor(s / 60);
+  if (m < 60) return `${m}m ${String(s % 60).padStart(2, '0')}s`;
+  return `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}m`;
+}
+
+function MathAnswerBreakdown({ attempt }) {
+  const answers = attempt?.answers;
   if (!answers?.length) return <p className="text-muted mb-0">No question-level data recorded for this attempt.</p>;
 
   const reached = answers.filter((a) => !a.not_attempted);
   const correct = answers.filter((a) => a.is_correct).length;
   const wrong = reached.filter((a) => !a.is_correct && !a.skipped).length;
+
+  // Time: per phase (active seconds), and per answered question.
+  const timed = answers.filter((a) => a.time_elapsed > 0 && !a.skipped && !a.not_attempted);
+  const avg = timed.length ? timed.reduce((s, a) => s + a.time_elapsed, 0) / timed.length : null;
+  const slowest = timed.reduce((m, a) => (!m || a.time_elapsed > m.time_elapsed ? a : m), null);
+  const phases = ['warmup', 'diagnostic', 'recheck']
+    .map((p) => ({ p, label: { warmup: 'Warm-up', diagnostic: 'Diagnostic', recheck: 'Recheck' }[p], sec: phaseSeconds(attempt, p) }))
+    .filter((x) => x.sec > 0);
+  const total = phases.reduce((s, x) => s + x.sec, 0);
 
   return (
     <>
@@ -769,6 +788,16 @@ function MathAnswerBreakdown({ answers }) {
       {' · '}<span className="tone-high"><strong>Correct:</strong> {correct}</span>
       {' · '}<span className="tone-low"><strong>Wrong:</strong> {wrong}</span>
       {' · '}<strong>Not attempted / skipped:</strong> {answers.length - correct - wrong}
+    </p>
+    <p className="mb-2 small adm-time-summary">
+      <i className="bi bi-stopwatch" aria-hidden="true"></i>{' '}
+      <strong>Time taken:</strong>{' '}
+      {phases.length
+        ? <>{phases.map((x) => `${x.label} ${formatSeconds(x.sec)}`).join(' · ')} · <strong>Total {formatSeconds(total)}</strong></>
+        : 'not recorded'}
+      {avg !== null && <>{' · '}<strong>Average per question:</strong> {formatSeconds(avg)}</>}
+      {slowest && <>{' · '}<strong>Slowest:</strong> {formatSeconds(slowest.time_elapsed)}</>}
+      {!timed.length && <span className="adm-muted-cell"> · per-question time is recorded for attempts made after this update</span>}
     </p>
     <table className="table table-sm table-bordered mb-0 adm-breakdown">
       <thead>
@@ -826,7 +855,7 @@ function MathAnswerBreakdown({ answers }) {
             <td className="text-nowrap">
               {ans.time_elapsed > 0 ? (
                 <>
-                  {ans.time_elapsed}s
+                  <span title={`${ans.time_elapsed} seconds`}>{formatSeconds(ans.time_elapsed)}</span>
                   {ans.time_elapsed < GUESS_RULE.seconds && !ans.skipped && (
                     <i className="bi bi-lightning-charge-fill adm-fast-icon" title={`Answered in under ${GUESS_RULE.seconds} seconds`} aria-label="very fast"></i>
                   )}
