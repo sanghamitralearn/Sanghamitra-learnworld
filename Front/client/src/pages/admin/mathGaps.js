@@ -4,7 +4,7 @@
 // chapter. "Cluster" in the UI means a performance band of students (Advanced, Proficient, …).
 import { apiFetch } from '../../api/client';
 import { gradeNumber } from './adminCourses';
-import { DEFAULT_THRESHOLD, currentAttempts, isCompleted } from '../../shared/attemptMetrics';
+import { DEFAULT_THRESHOLD, MIN_TOPIC_EVIDENCE, currentAttempts, isCompleted } from '../../shared/attemptMetrics';
 
 export { DEFAULT_THRESHOLD };
 
@@ -122,10 +122,11 @@ export function studentChapters(entries, catalogByKey) {
   });
 }
 
-// Topics below the threshold, weakest first, each with a severity and suggested action.
+// Topics below the threshold, weakest first, each with a severity and suggested action. A topic
+// needs MIN_TOPIC_EVIDENCE answered questions before it can be called a gap.
 export function topicGaps(chapter, threshold) {
   return chapter.topics
-    .filter((t) => t.total > 0 && t.percent < threshold)
+    .filter((t) => t.total >= MIN_TOPIC_EVIDENCE && t.percent < threshold)
     .map((t) => {
       const severity = studentSeverity(t.percent, threshold);
       return { ...t, severity, action: ACTIONS[severity] };
@@ -147,39 +148,7 @@ export const DIAGNOSIS_STATUS = {
 // The latest attempt with diagnostic answers at each chapter + level (shared rule).
 export { currentAttempts };
 
-// How much one wrong answer says about a real gap. A slip at a lower level is more foundational
-// (Core > Advanced Core > Synthesis > Speed Run), and a mistake made in the recheck, after the
-// student already had feedback on that idea, weighs more than one in the warm-up or diagnostic.
-const MISTAKE_LEVEL_WEIGHT = { 1: 4, 2: 3, 3: 2, 4: 1 };
-const mistakeWeight = (level, phase) => (MISTAKE_LEVEL_WEIGHT[level] || 1) * (phase === 'recheck' ? 1.5 : 1);
-
-export const MISTAKE_SORTS = {
-  important: { label: 'Top 5 · Most important', hint: 'Foundational levels and repeated-after-feedback mistakes first, then spread across chapters' },
-  frequent: { label: 'Top 5 · Most frequent', hint: 'Mistake types with the most wrong answers first' }
-};
-
-// Mistake types (misconception tags) behind wrong answers in the given attempts.
-// sort: 'frequent' (most wrong answers first) or 'important' (highest importance score first).
-export function mistakePatterns(attempts, limit = 6, sort = 'frequent') {
-  const tagMap = new Map();
-  attempts.forEach((a) => (a.answers || []).forEach((x) => {
-    if (x.is_correct || !x.mistake_tag) return;
-    const e = tagMap.get(x.mistake_tag) || { tag: x.mistake_tag, count: 0, weight: 0, fix: x.mistake_fix, why: x.mistake_why || x.mistake_description, chapters: new Set() };
-    e.count += 1;
-    e.weight += mistakeWeight(a.level, x.phase);
-    e.chapters.add(a.chapter_name);
-    tagMap.set(x.mistake_tag, e);
-  }));
-  const list = [...tagMap.values()].map((m) => ({
-    ...m,
-    // A mistake that shows up in several chapters is a habit, not a one-off.
-    importance: Math.round((m.weight + 2 * (m.chapters.size - 1)) * 10) / 10,
-    chapters: [...m.chapters]
-  }));
-  const byCount = (a, b) => b.count - a.count || b.importance - a.importance;
-  const byImportance = (a, b) => b.importance - a.importance || b.count - a.count;
-  return list.sort(sort === 'important' ? byImportance : byCount).slice(0, limit);
-}
+// Mistake patterns (families, recheck loop, teacher review) live in shared/mistakePatterns.js.
 
 // Everything the insights page shows, from the students' attempts and the chapter catalog.
 // students: [{ studentId, rowKey, emailMasked, username, entries }] from courseStudents().
@@ -216,7 +185,7 @@ export function buildInsights(students, catalog, threshold = DEFAULT_THRESHOLD) 
     rows.forEach(({ person, ch }) => ch.topics.forEach((t) => {
       const e = topicMap.get(t.code) || { code: t.code, name: t.name, scores: [], affected: [] };
       e.scores.push(t.percent);
-      if (t.percent < threshold) e.affected.push({ rowKey: person.rowKey, studentId: person.studentId, username: person.username, percent: t.percent });
+      if (t.total >= MIN_TOPIC_EVIDENCE && t.percent < threshold) e.affected.push({ rowKey: person.rowKey, studentId: person.studentId, username: person.username, percent: t.percent });
       topicMap.set(t.code, e);
     }));
     const topics = [...topicMap.values()].map((t) => ({
@@ -228,7 +197,7 @@ export function buildInsights(students, catalog, threshold = DEFAULT_THRESHOLD) 
       severity: t.affected.length ? chapterGapSeverity(t.affected.length, t.scores.length) : null
     })).sort((a, b) => b.affected.length - a.affected.length || a.percent - b.percent);
 
-    const withGaps = rows.filter((r) => r.ch.topics.some((t) => t.percent < threshold)).length;
+    const withGaps = rows.filter((r) => r.ch.topics.some((t) => t.total >= MIN_TOPIC_EVIDENCE && t.percent < threshold)).length;
     const atRiskShare = rows.length ? bandCounts['at-risk'] / rows.length : 0;
     let status = 'on-track';
     if (percent < 50 || atRiskShare >= 0.4) status = 'critical';

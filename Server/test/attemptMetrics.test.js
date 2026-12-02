@@ -116,15 +116,16 @@ describe('counts agree across the page', () => {
     const row = (phase, cluster, ok, name) => ({ phase, cluster, cluster_name: name, is_correct: ok, skipped: false });
     const chA = { grade: 'grade-5', chapter_slug: 'ch-1-a', chapter_name: 'Chapter A' };
     const chB = { grade: 'grade-5', chapter_slug: 'ch-2-b', chapter_name: 'Chapter B' };
+    const Y = (ok) => row('diagnostic', 'Y', ok, 'Topic Y');
     const entries = [
-        a({ ...chA, level: 1, date: '2026-11-01T10:00:00Z', diagnostic_total: 4, diagnostic_unattempted: 0, diagnostic_correct: 2,
-            answers: [row('diagnostic', 'X', true, 'Topic X'), row('diagnostic', 'X', false, 'Topic X'), row('diagnostic', 'Y', false, 'Topic Y'), row('diagnostic', 'Y', true, 'Topic Y')] }),
+        a({ ...chA, level: 1, date: '2026-11-01T10:00:00Z', diagnostic_total: 7, diagnostic_unattempted: 0, diagnostic_correct: 3,
+            answers: [row('diagnostic', 'X', true, 'Topic X'), row('diagnostic', 'X', false, 'Topic X'), Y(false), Y(true), Y(true), Y(false), Y(false)] }),
         a({ ...chA, level: 2, date: '2026-11-02T10:00:00Z', diagnostic_total: 2, diagnostic_unattempted: 0, diagnostic_correct: 0,
             // different cluster code, same topic name as level 1: merged by name
             answers: [row('diagnostic', 'X2', false, 'Topic X'), row('diagnostic', 'Z', false, 'Topic Z')] }),
         a({ ...chA, level: 2, date: '2026-11-03T10:00:00Z' }), // abandoned restart
-        a({ ...chB, level: 1, date: '2026-11-04T10:00:00Z', diagnostic_total: 2, diagnostic_unattempted: 0, diagnostic_correct: 2,
-            answers: [row('diagnostic', 'W', true, 'Topic W'), row('diagnostic', 'W', true, 'Topic W')] }),
+        a({ ...chB, level: 1, date: '2026-11-04T10:00:00Z', diagnostic_total: 3, diagnostic_unattempted: 0, diagnostic_correct: 3,
+            answers: [row('diagnostic', 'W', true, 'Topic W'), row('diagnostic', 'W', true, 'Topic W'), row('diagnostic', 'W', true, 'Topic W')] }),
         a({ grade: 'grade-5', chapter_slug: 'ch-3-c', chapter_name: 'Chapter C', level: 1, date: '2026-11-05T10:00:00Z' }) // only ever abandoned
     ];
 
@@ -135,11 +136,17 @@ describe('counts agree across the page', () => {
 
     test('summary sentence, KPI and map all count the same topics', () => {
         const r = M.studentReport(entries, null, { threshold: 60 });
-        // Chapter A: X 1/3, Y 1/2, Z 0/1 → three gaps; Chapter B: W 2/2 → secure.
-        assert.deepEqual(r.topics.counts, { topics: 4, gaps: 3, critical: 2, gap: 1, secure: 1, chapters: 2, chaptersWithGaps: 1 });
+        // Chapter A: X 1/3 (critical), Y 2/5 (gap), Z 0/1 (too little evidence); Chapter B: W 3/3 (secure).
+        assert.deepEqual(r.topics.counts, { topics: 4, gaps: 2, critical: 1, gap: 1, secure: 1, insufficient: 1, chapters: 2, chaptersWithGaps: 1 });
         const mapGaps = r.topics.chapters.reduce((s, c) => s + c.gaps, 0);
         assert.equal(mapGaps, r.topics.counts.gaps);
-        assert.match(r.verdict, /has 3 of 4 diagnostic topics below 60% across 1 chapter/);
+        assert.match(r.verdict, /has 2 of 3 diagnostic topics below 60% across 1 chapter/);
+    });
+
+    test('minimum evidence: one wrong answer is not a gap', () => {
+        const z = M.studentReport(entries, null).topics.topics.find((t) => t.name === 'Topic Z');
+        assert.deepEqual([z.total, z.percent, z.status, z.severity], [1, 0, 'insufficient', null]);
+        assert.equal(M.MIN_TOPIC_EVIDENCE, 3);
     });
 
     test('"chapters attempted" and "with diagnostic data" are separate, labelled numbers', () => {

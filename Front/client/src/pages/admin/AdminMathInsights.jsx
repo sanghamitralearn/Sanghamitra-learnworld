@@ -8,6 +8,7 @@ import {
   BANDS, DEFAULT_THRESHOLD, SEVERITIES, SEVERITY_LABEL, STATUS, bandFor, buildInsights, loadMathCatalog, ragTone
 } from './mathGaps';
 import { GapRow, SeverityBadge } from './StudentGaps';
+import { MIN_TOPIC_EVIDENCE } from '../../shared/attemptMetrics';
 import './admin.css';
 import './insights.css';
 
@@ -425,7 +426,7 @@ function InsightsHeatmap({ insights, chapters, filters, nameMatch, layout, setLa
       const scores = cluster.members.map((p) => p.chapterByKey.get(colId)).filter(Boolean);
       if (!scores.length) return null;
       const pcts = scores.map((s) => s.percent);
-      const withGaps = scores.filter((s) => s.topics.some((t) => t.percent < threshold)).length;
+      const withGaps = scores.filter((s) => s.topics.some((t) => t.total >= MIN_TOPIC_EVIDENCE && t.percent < threshold)).length;
       return {
         pct: Math.round(pcts.reduce((a, b) => a + b, 0) / pcts.length),
         lines: [
@@ -438,7 +439,7 @@ function InsightsHeatmap({ insights, chapters, filters, nameMatch, layout, setLa
     const person = insights.people.find((p) => p.rowKey === rowId);
     const ch = person?.chapterByKey.get(colId);
     if (!ch) return null;
-    const gaps = ch.topics.filter((t) => t.percent < threshold);
+    const gaps = ch.topics.filter((t) => t.total >= MIN_TOPIC_EVIDENCE && t.percent < threshold);
     return {
       pct: ch.percent,
       lines: [

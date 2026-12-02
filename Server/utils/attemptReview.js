@@ -61,9 +61,13 @@ function misconceptionExplanation(rootCause) {
     return idx === -1 ? '' : rootCause.slice(idx + 1).trim();
 }
 
-// Copies a misconception's tag / why / fix onto a review row.
+// Copies a misconception's tag / why / fix onto a review row. mistake_source says where the "why"
+// comes from: 'designed-option' = the student picked a wrong option the question's author wrote
+// to catch this misconception. (A model-generated explanation would be 'model-inferred' and is
+// shown as "Likely reason"; none exist yet.)
 function applyMisconception(row, misconception) {
     if (!misconception) return;
+    row.mistake_source = 'designed-option';
     row.mistake_tag = misconceptionTag(misconception.rootCause);
     row.mistake_description = misconception.description || '';
     row.mistake_why = misconceptionExplanation(misconception.rootCause);

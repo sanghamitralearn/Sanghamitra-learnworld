@@ -259,6 +259,11 @@ export function unfinishedLevels(entries) {
 
 export const DEFAULT_THRESHOLD = 60;
 
+// Minimum evidence: a topic is only called a gap (or secure) once at least this many of its
+// questions have been answered. With fewer, one wrong answer would read as a diagnosis, so the
+// topic is shown as "not enough evidence" and left out of the gap counts.
+export const MIN_TOPIC_EVIDENCE = 3;
+
 // How far below the threshold a topic score is.
 export function topicSeverity(percent, threshold = DEFAULT_THRESHOLD) {
   if (percent >= threshold) return null;
@@ -266,6 +271,8 @@ export function topicSeverity(percent, threshold = DEFAULT_THRESHOLD) {
   if (percent < threshold * 0.85) return 'medium';
   return 'low';
 }
+
+const isGap = (t) => t.status === 'critical' || t.status === 'gap';
 
 // Topic scores per chapter for one phase ('diagnostic' | 'warmup' | 'all'), from currentAttempts().
 // Topics are merged by name within a chapter, because different levels can use different cluster
@@ -292,7 +299,8 @@ export function topicMap(entries, catalog, { phase = 'diagnostic', threshold = D
   const chapters = [...byChapter.values()].map((c) => {
     const topics = [...c.topics.values()].map((t) => {
       const percent = pct(t.correct, t.total);
-      const severity = topicSeverity(percent, threshold);
+      const enough = t.total >= MIN_TOPIC_EVIDENCE;
+      const severity = enough ? topicSeverity(percent, threshold) : null;
       return {
         ...t,
         id: `${c.key}|${t.code}`,
@@ -300,16 +308,16 @@ export function topicMap(entries, catalog, { phase = 'diagnostic', threshold = D
         chapterName: c.chapterName,
         percent,
         severity,
-        status: !severity ? 'secure' : severity === 'high' ? 'critical' : 'gap'
+        status: !enough ? 'insufficient' : !severity ? 'secure' : severity === 'high' ? 'critical' : 'gap'
       };
     });
     const correct = topics.reduce((s, t) => s + t.correct, 0);
     const total = topics.reduce((s, t) => s + t.total, 0);
-    return { ...c, topics, correct, total, percent: pct(correct, total), gaps: topics.filter((t) => t.status !== 'secure').length };
+    return { ...c, topics, correct, total, percent: pct(correct, total), gaps: topics.filter(isGap).length };
   }).filter((c) => c.total > 0);
 
   const topics = chapters.flatMap((c) => c.topics);
-  const gaps = topics.filter((t) => t.status !== 'secure');
+  const gaps = topics.filter(isGap);
   return {
     phase,
     threshold,
@@ -322,6 +330,7 @@ export function topicMap(entries, catalog, { phase = 'diagnostic', threshold = D
       critical: topics.filter((t) => t.status === 'critical').length,
       gap: topics.filter((t) => t.status === 'gap').length,
       secure: topics.filter((t) => t.status === 'secure').length,
+      insufficient: topics.filter((t) => t.status === 'insufficient').length,
       chapters: chapters.length,
       chaptersWithGaps: chapters.filter((c) => c.gaps > 0).length
     }
@@ -403,8 +412,9 @@ export function studentReport(entries, catalog, { threshold = DEFAULT_THRESHOLD 
   // One-sentence verdict, generated from the same numbers the page shows.
   const parts = [];
   if (warmup !== null && warmup >= 70) parts.push(`has the basics in place (warm-up ${warmup}%)`);
+  const judged = topics.counts.topics - topics.counts.insufficient;
   if (topics.counts.gaps) {
-    parts.push(`has ${topics.counts.gaps} of ${topics.counts.topics} diagnostic topic${topics.counts.topics === 1 ? '' : 's'} below ${threshold}% `
+    parts.push(`has ${topics.counts.gaps} of ${judged} diagnostic topic${judged === 1 ? '' : 's'} below ${threshold}% `
       + `across ${topics.counts.chaptersWithGaps} chapter${topics.counts.chaptersWithGaps === 1 ? '' : 's'}`);
   }
   if (summary.unfinished) parts.push(`left ${summary.unfinished} of ${summary.attempts} attempts unfinished`);
@@ -416,9 +426,11 @@ export function studentReport(entries, catalog, { threshold = DEFAULT_THRESHOLD 
   }
   const verdict = parts.length
     ? `${parts.join(', ').replace(/, ([^,]*)$/, ' and $1')}.`
-    : topics.counts.topics
+    : judged
       ? `is performing well, with no diagnostic topic below ${threshold}% in the latest attempts.`
-      : 'has no completed diagnostic yet.';
+      : topics.counts.topics
+        ? `has not answered enough questions on any topic yet (${MIN_TOPIC_EVIDENCE} needed per topic).`
+        : 'has no completed diagnostic yet.';
 
   return { entries: list, summary, trend, topics, unfinished, intervention, chapters, warmup, diagnostic, verdict, threshold };
 }

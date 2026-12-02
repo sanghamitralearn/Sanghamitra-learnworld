@@ -140,7 +140,7 @@ export default function AdminUserDetail() {
               </div>
             </div>
 
-            {!exam ? <MistakePatterns entries={report.entries} /> : (
+            {!exam ? <MistakePatterns entries={report.entries} studentId={data.studentId} demo={!!data.demo} /> : (
             <div className="adm-banner">
               <div>
                 <h2>{exam && latestFull ? 'Combined Score' : 'Latest Score'}</h2>
@@ -813,7 +813,10 @@ function MathAnswerBreakdown({ answers }) {
                 <div className="mistake-description"><strong>What:</strong> {ans.mistake_description}</div>
               )}
               {!ans.is_correct && ans.mistake_why && (
-                <div className="mistake-why"><strong>Why:</strong> {ans.mistake_why}</div>
+                <div className="mistake-why">
+                  <strong>Why:</strong> {ans.mistake_why}{' '}
+                  <small className="mp-source">({ans.mistake_source === 'model-inferred' ? 'likely reason' : 'from a designed wrong answer'})</small>
+                </div>
               )}
               {!ans.is_correct && ans.mistake_fix && (
                 <div className="mistake-fix"><strong>Fix:</strong> {ans.mistake_fix}</div>

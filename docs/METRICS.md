@@ -70,3 +70,30 @@ mistakes, and not at all when the diagnostic is 90% or better. The stored data c
 
 The page lists which conditions applied and links to the full rule. **The thresholds are
 placeholders; the teaching team needs to decide them.**
+
+## Mistake patterns
+
+- **Taxonomy.** The question bank has about 1,700 distinct misconception labels, and 77 labels
+  for 88 wrong answers meant patterns almost never repeated. `shared/misconceptionTaxonomy.js`
+  groups them into **22 named families** (e.g. "Reversed operation or direction" merges
+  Operation-Reversal, Direction-Reversal and Same-Sign Default; "Stops before the last step"
+  merges Final-Step Omission, Second-Step-Drop and Missing Final Step). It matches keywords in
+  order, and the original label is kept as a sub-type. About 2% of label uses are still
+  "Other". The families apply across grades; splitting them per grade is a possible follow-up
+  for the curriculum team. A test checks coverage stays at 95% or more.
+- **Where the "Why" comes from.** Every current explanation comes from a wrong option the
+  question author designed to catch that misconception. It is labelled "from a designed wrong
+  answer". Any future model-generated explanation must set `mistake_source: 'model-inferred'`
+  and will be labelled "likely reason".
+- **Minimum evidence.** A topic is only called a gap (or secure) once **3 or more** of its
+  questions have been answered (`MIN_TOPIC_EVIDENCE`). With fewer, the risk map shows an open
+  grey circle ("not enough evidence") and the topic is left out of every gap count. A mistake
+  family seen only once is marked "Seen once", not a pattern.
+- **Recheck loop.** For each family: "Still seen in recheck" if the same family came back in that
+  attempt's recheck on the same topic; "Cleared in recheck" if the topic was rechecked without it;
+  otherwise "Not rechecked yet".
+- **Teacher review.** Admins can Confirm or Dismiss each family per student. This is stored in
+  `pattern_reviews` and audit-logged; dismissed families sort last. It is not stored in demo mode.
+- **Kept unchanged:** plain-language "Why" text from the bank (shown first), patterns from the
+  latest attempt at each level, the risk map with bubble size and unfinished warning, the
+  warm-up → diagnostic comparison, and the recheck step.

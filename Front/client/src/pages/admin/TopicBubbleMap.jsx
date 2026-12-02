@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ACTIONS } from './mathGaps';
-import { topicMap } from '../../shared/attemptMetrics';
+import { MIN_TOPIC_EVIDENCE, topicMap } from '../../shared/attemptMetrics';
 
 // "Topic risk map" for one student's diagnostic report.
 // Rows = chapters (weakest first), x = topic score (0–100%) in the chosen phase, bubble area =
@@ -15,12 +15,15 @@ import { topicMap } from '../../shared/attemptMetrics';
 // Colours were checked with the dataviz validator (--pairs all, light surface): all three pass the
 // colour-blind separation check. Orange is under 3:1 contrast, so every status also carries an
 // icon and a label, gap bubbles are direct-labelled, and the tooltip gives the exact numbers.
+// "Not enough evidence" (fewer than MIN_TOPIC_EVIDENCE answers) is drawn as an open grey circle and
+// never counted as a gap, so one wrong answer is not read as a diagnosis.
 const STATUS = {
   critical: { label: 'Critical gap', color: '#d03b3b', icon: 'bi-exclamation-octagon-fill' },
   gap: { label: 'Gap', color: '#ec835a', icon: 'bi-exclamation-triangle-fill' },
-  secure: { label: 'On track', color: '#3b82c4', icon: 'bi-check-circle-fill' }
+  secure: { label: 'On track', color: '#3b82c4', icon: 'bi-check-circle-fill' },
+  insufficient: { label: `Not enough evidence (<${MIN_TOPIC_EVIDENCE} answers)`, color: '#64748b', icon: 'bi-circle', hollow: true }
 };
-const STATUS_ORDER = ['critical', 'gap', 'secure'];
+const STATUS_ORDER = ['critical', 'gap', 'secure', 'insufficient'];
 
 export const PHASES = {
   diagnostic: { label: 'Diagnostic', hint: 'Applied questions — the main measure of what the student knows' },
@@ -137,7 +140,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
     // Direct labels for gaps only (weakest first): above, then below; skip if it would collide.
     const labels = [];
     const overlapsBubble = (b) => bubbles.some((q) => q.x + q.r > b.x1 && q.x - q.r < b.x2 && q.y + q.r > b.y - 9 && q.y - q.r < b.y + 2);
-    bubbles.filter((p) => p.status !== 'secure').sort((a, b) => a.percent - b.percent).forEach((p) => {
+    bubbles.filter((p) => p.status === 'critical' || p.status === 'gap').sort((a, b) => a.percent - b.percent).forEach((p) => {
       const text = `${truncate(p.name, 24)} · ${p.percent}%`;
       const w = text.length * 5.6;
       const x1 = Math.min(Math.max(p.x - w / 2, plotL + 2), plotR - w);
@@ -160,7 +163,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
     const left = e.clientX - box.left;
     setHover({ p, left, top: e.clientY - box.top, flip: left > box.width - 280 });
   };
-  const summary = `${points.length} topics across ${shown.length} chapters (${PHASES[phase].label}): ${counts.critical} critical gaps, ${counts.gap} gaps, ${counts.secure} on track.`;
+  const summary = `${points.length} topics across ${shown.length} chapters (${PHASES[phase].label}): ${counts.critical} critical gaps, ${counts.gap} gaps, ${counts.secure} on track, ${counts.insufficient} with not enough evidence.`;
 
   return (
     <div className="dx-block tb">
@@ -203,8 +206,8 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
           foot={`${shown.length} ${shown.length === 1 ? 'chapter' : 'chapters'} · latest attempts`} />
         <Kpi label="Warm-up → diagnostic" value={stats.warmup || null} suffix="%" second={stats.diagnostic || null}
           foot={stats.warmup && stats.diagnostic ? `${stats.diagnostic - stats.warmup >= 0 ? '+' : ''}${stats.diagnostic - stats.warmup} pts on applied questions` : 'basics → applied'} />
-        <Kpi label={`${PHASES[phase].label} topics below ${threshold}%`} value={gapsTotal} of={points.length} tone={gapsTotal ? 'bad' : 'ok'}
-          foot={`${counts.critical} critical · ${counts.gap} gap · ${shown.filter((c) => c.gaps).length} of ${shown.length} chapters`} />
+        <Kpi label={`${PHASES[phase].label} topics below ${threshold}%`} value={gapsTotal} of={points.length - counts.insufficient} tone={gapsTotal ? 'bad' : 'ok'}
+          foot={`${counts.critical} critical · ${counts.gap} gap · ${shown.filter((c) => c.gaps).length} of ${shown.length} chapters${counts.insufficient ? ` · ${counts.insufficient} with <${MIN_TOPIC_EVIDENCE} answers not judged` : ''}`} />
         <Kpi label="Levels with unfinished latest attempt" value={incomplete.length} tone={incomplete.length ? 'warn' : 'ok'} foot={incomplete.length ? 'scores may understate' : 'all complete'} />
       </div>
 
@@ -258,7 +261,11 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
                     onBlur={() => setHover(null)}
                     aria-label={`${p.name}, ${p.chapterName}: ${p.percent}%, ${p.correct} of ${p.total} correct, ${STATUS[p.status].label}`}>
                     <circle cx={p.x} cy={p.y} r={Math.max(p.r + 3, 11)} className="tb-hit" />
-                    <circle cx={p.x} cy={p.y} r={p.r} fill={STATUS[p.status].color} className="tb-dot" />
+                    <circle cx={p.x} cy={p.y} r={p.r} className="tb-dot"
+                      fill={STATUS[p.status].hollow ? '#fff' : STATUS[p.status].color}
+                      stroke={STATUS[p.status].hollow ? STATUS[p.status].color : undefined}
+                      strokeWidth={STATUS[p.status].hollow ? 2 : undefined}
+                      strokeDasharray={STATUS[p.status].hollow ? '3 2' : undefined} />
                   </g>
                 ))}
                 {labels.map((l) => <text key={l.id} x={l.x1} y={l.y} className="tb-label">{l.text}</text>)}
@@ -284,7 +291,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
           <div className="tb-legend">
             {STATUS_ORDER.map((s) => (
               <span key={s} className="tb-legend-item">
-                <span className="tb-swatch" style={{ background: STATUS[s].color }}></span>
+                <span className="tb-swatch" style={STATUS[s].hollow ? { background: '#fff', border: `2px dashed ${STATUS[s].color}` } : { background: STATUS[s].color }}></span>
                 <i className={`bi ${STATUS[s].icon}`} style={{ color: STATUS[s].color }}></i>
                 {STATUS[s].label} <b>{counts[s]}</b>
               </span>

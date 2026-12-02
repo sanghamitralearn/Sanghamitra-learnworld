@@ -6,6 +6,7 @@ const MathChapter = require('../model/MathChapter');
 const { VocabScore } = require('../model/vocabScoreSchema');
 const Notification = require('../model/notificationSchema');
 const AuditLog = require('../model/AuditLog');
+const PatternReview = require('../model/PatternReview');
 const User = require('../model/userSchema');
 const { FAMILIES } = require('../model/ExamQuestion');
 const { scoresFor } = require('../model/ExamScore');
@@ -225,6 +226,51 @@ router.post('/students/:studentId/reveal-email', async (req, res) => {
         res.status(200).json({ email });
     } catch (err) {
         console.error('[admin/reveal-email] failed:', err.message);
+        res.status(500).json({ error: 'Server error' });
+    }
+});
+
+// ---- Teacher review of mistake patterns (confirm / dismiss) ----
+
+const FAMILY_ID_RE = /^[a-z0-9-]{2,40}$/;
+
+router.get('/students/:studentId/pattern-reviews', async (req, res) => {
+    try {
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        if (req.demo) return res.status(200).json({});
+        const rows = await PatternReview.find({ studentId: student.publicId }).lean();
+        const names = new Map((await User.find({ _id: { $in: rows.map((r) => r.by) } }).select('name').lean()).map((u) => [String(u._id), u.name]));
+        res.status(200).json(Object.fromEntries(rows.map((r) => [r.familyId, { status: r.status, note: r.note, at: r.at, by: names.get(String(r.by)) || 'Unknown' }])));
+    } catch (err) {
+        console.error('[admin/pattern-reviews] failed:', err.message);
+        res.status(500).json({ error: 'Server error' });
+    }
+});
+
+// status: 'confirmed' | 'dismissed' | null (clear). Not stored in demo mode.
+router.put('/students/:studentId/pattern-reviews/:familyId', requireAdmin, async (req, res) => {
+    try {
+        if (req.demo) return res.status(409).json({ error: 'Pattern reviews are not saved in demo mode' });
+        const { familyId } = req.params;
+        if (!FAMILY_ID_RE.test(familyId)) return res.status(400).json({ error: 'Invalid pattern id' });
+        const { status = null, note = '' } = req.body || {};
+        if (status !== null && !['confirmed', 'dismissed'].includes(status)) return res.status(400).json({ error: 'Invalid status' });
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        if (status === null) {
+            await PatternReview.deleteOne({ studentId: student.publicId, familyId });
+        } else {
+            await PatternReview.updateOne(
+                { studentId: student.publicId, familyId },
+                { $set: { status, note: String(note).slice(0, 500), by: req.rootUser._id, at: new Date() } },
+                { upsert: true }
+            );
+        }
+        await audit(req, 'review_pattern', { studentId: student.publicId, course: 'maths', detail: `${familyId}: ${status || 'cleared'}` });
+        res.status(200).json({ familyId, status });
+    } catch (err) {
+        console.error('[admin/pattern-reviews] save failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
