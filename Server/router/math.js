@@ -5,7 +5,7 @@ const authenticate = require('../middleware/authenticate');
 const MathQuestion = require('../model/MathQuestion');
 const MathChapter = require('../model/MathChapter');
 const MathProgress = require('../model/MathProgress');
-const { MathScore, addOrUpdateMathAttempt } = require('../model/MathScore');
+const { MathScore, addOrUpdateMathAttempt, EXIT_REASONS } = require('../model/MathScore');
 const { notifyNewMathAttempt } = require('../utils/notify');
 
 // Public: catalog of every grade/chapter/level combination, used by the Math hub page.
@@ -39,12 +39,14 @@ const ATTEMPT_FIELDS = [
   'grade', 'chapter_slug', 'chapter_name', 'level',
   'warmup_correct', 'warmup_total', 'diagnostic_correct', 'diagnostic_total', 'diagnostic_unattempted',
   'recheck_correct', 'recheck_total', 'total_score', 'warmup_time', 'diagnostic_time', 'recheck_time',
-  'avg_time_per_correct', 'answers', 'started_at', 'submitted_at', 'diagnostic_started_at',
-  'diagnostic_submitted_at', 'last_question_reached', 'exit_reason', 'client_errors'
+  'avg_time_per_correct', 'answers', 'started_at', 'diagnostic_started_at',
+  'diagnostic_submitted_at', 'recheck_submitted_at', 'last_question_reached', 'exit_reason'
 ];
-const pickAttemptFields = (src) => Object.fromEntries(
-  Object.entries(src || {}).filter(([k]) => ATTEMPT_FIELDS.includes(k))
-);
+const pickAttemptFields = (src) => {
+  const out = Object.fromEntries(Object.entries(src || {}).filter(([k]) => ATTEMPT_FIELDS.includes(k)));
+  if ('exit_reason' in out && !EXIT_REASONS.includes(out.exit_reason)) delete out.exit_reason;
+  return out;
+};
 
 // Save a bootcamp attempt for the signed-in user. Called as soon as the warm-up
 // finishes so progress isn't lost if the user never does the diagnostic or recheck.
@@ -81,9 +83,15 @@ router.patch('/scores/:attemptId', authenticate, async (req, res) => {
     if (!userScores) return res.status(404).json({ message: 'Attempt not found' });
     const attempt = userScores.attempts.id(req.params.attemptId);
     if (!attempt) return res.status(404).json({ message: 'Attempt not found' });
-    Object.assign(attempt, pickAttemptFields(updates));
+    const fields = pickAttemptFields(updates);
+    Object.assign(attempt, fields);
     await userScores.save();
-    console.log(`[math/scores] updated attempt ${req.params.attemptId}`);
+    if (fields.diagnostic_submitted_at) {
+      const answered = attempt.diagnostic_total - attempt.diagnostic_unattempted;
+      console.log(`[math/diagnostic] submitted attempt ${attempt._id}: ${answered}/${attempt.diagnostic_total} answered${attempt.exit_reason ? `, ${attempt.exit_reason}` : ''}`);
+    } else {
+      console.log(`[math/scores] updated attempt ${req.params.attemptId}`);
+    }
     res.status(200).json({ message: 'Attempt updated successfully' });
   } catch (err) {
     console.error('[math/scores] failed to update score:', err.message);
@@ -151,23 +159,74 @@ router.put('/progress', authenticate, async (req, res) => {
   try {
     await MathProgress.updateOne(key, { $set: { state, updated_at: new Date() } }, { upsert: true });
 
-    // Keep the saved attempt's phase times current as the student goes, so time spent
-    // is recorded even if they leave mid-phase. $max: a late/out-of-order save never lowers it.
-    const t = state.phaseTime;
-    if (t && state.savedAttemptId && mongoose.isValidObjectId(state.savedAttemptId)) {
+    // Keep the saved attempt's phase times and timing data current as the student goes, so they
+    // are recorded even if the student leaves mid-phase and never submits.
+    // $max: a late/out-of-order save never lowers a time or the furthest question reached.
+    if (state.savedAttemptId && mongoose.isValidObjectId(state.savedAttemptId)) {
       const secs = (v) => (Number.isFinite(Number(v)) ? Math.max(0, Math.round(Number(v))) : 0);
-      await MathScore.updateOne(
-        { email: key.email, 'attempts._id': state.savedAttemptId },
-        { $max: {
-          'attempts.$.warmup_time': secs(t.warmup),
-          'attempts.$.diagnostic_time': secs(t.diagnostic),
-          'attempts.$.recheck_time': secs(t.recheck)
-        } }
-      );
+      const t = state.phaseTime || {};
+      const max = {
+        'attempts.$.warmup_time': secs(t.warmup),
+        'attempts.$.diagnostic_time': secs(t.diagnostic),
+        'attempts.$.recheck_time': secs(t.recheck)
+      };
+      const set = { 'attempts.$.last_activity_at': new Date() };
+      const tel = state.telemetry;
+      if (tel && typeof tel === 'object') {
+        max['attempts.$.last_question_reached'] = Math.min(secs(tel.lastQuestionReached), 500);
+        max['attempts.$.exits'] = Math.min(secs(tel.exits), 1000);
+        if (EXIT_REASONS.includes(tel.exitReason)) set['attempts.$.exit_reason'] = tel.exitReason;
+        // Seconds per answered diagnostic question, in answer order (kept even if never submitted).
+        const seconds = Object.entries(tel.answers || {})
+          .filter(([k, v]) => k.startsWith('diagnostic|') && v && Number.isFinite(Number(v.s)))
+          .sort(([, a], [, b]) => String(a.at).localeCompare(String(b.at)))
+          .slice(0, 200)
+          .map(([, v]) => Math.max(0, Math.round(Number(v.s) * 10) / 10));
+        set['attempts.$.diagnostic_answer_seconds'] = seconds;
+      }
+      await MathScore.updateOne({ email: key.email, 'attempts._id': state.savedAttemptId }, { $max: max, $set: set });
+
+      // Diagnostic start: written once, and logged once, the first time it is seen.
+      const started = tel && tel.diagnosticStartedAt ? new Date(tel.diagnosticStartedAt) : null;
+      if (started && !Number.isNaN(started.getTime())) {
+        const first = await MathScore.updateOne(
+          { email: key.email, attempts: { $elemMatch: { _id: state.savedAttemptId, diagnostic_started_at: null } } },
+          { $set: { 'attempts.$.diagnostic_started_at': started } }
+        );
+        if (first.modifiedCount) console.log(`[math/diagnostic] started attempt ${state.savedAttemptId}`);
+      }
     }
     res.json({ message: 'Progress saved' });
   } catch (err) {
     console.error('[math/progress] failed to save progress:', err);
+    res.status(500).json({ error: 'Server error' });
+  }
+});
+
+// A save failure seen by the student's browser (attempt create/update, autosave, a diagnostic
+// started without a saved attempt). Logged with ids only — no email or name — and kept on the
+// attempt when it belongs to this student, so failures can be checked per attempt.
+const CLIENT_EVENTS = ['attempt_create_failed', 'attempt_update_failed', 'progress_save_failed', 'diagnostic_started_without_attempt'];
+router.post('/client-log', authenticate, async (req, res) => {
+  const { event, status, phase, attemptId, message } = req.body || {};
+  if (!CLIENT_EVENTS.includes(event)) return res.status(400).json({ error: 'Unknown event' });
+  const entry = {
+    at: new Date(),
+    event,
+    status: Number.isInteger(status) ? status : 0,
+    phase: typeof phase === 'string' ? phase.slice(0, 20) : ''
+  };
+  console.error(`[math/client-error] ${event} status=${entry.status} phase=${entry.phase} attempt=${mongoose.isValidObjectId(attemptId) ? attemptId : '-'} user=${req.rootUser.publicId || req.rootUser._id}${message ? ` msg=${String(message).slice(0, 120).replace(/\S+@\S+/g, '[email]')}` : ''}`);
+  try {
+    if (mongoose.isValidObjectId(attemptId)) {
+      await MathScore.updateOne(
+        { email: req.rootUser.email, 'attempts._id': attemptId },
+        { $push: { 'attempts.$.client_errors': { $each: [entry], $slice: -20 } } }
+      );
+    }
+    res.status(204).end();
+  } catch (err) {
+    console.error('[math/client-log] failed:', err.message);
     res.status(500).json({ error: 'Server error' });
   }
 });

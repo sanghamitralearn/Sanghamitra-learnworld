@@ -129,6 +129,17 @@ function buildAttempt({ lv, bank, rand, person, date, outcome }) {
     const diagSkipped = outcome === 'abandoned' ? diag.length : diagAnswers.filter((a) => a.skipped).length;
     const time = (list) => list.reduce((s, a) => s + a.time_elapsed, 0);
     const startedAt = new Date(date);
+
+    // Timing data, as the app saves it during the diagnostic. Half the abandoned attempts got
+    // a few questions into the diagnostic before leaving.
+    let reached = 0;
+    let seconds = diagAnswers.filter((a) => !a.skipped).map((a) => a.time_elapsed);
+    if (outcome === 'completed') reached = diag.length;
+    if (outcome === 'partial') reached = Math.min(diag.length, diagAnswered.length + 1);
+    if (outcome === 'abandoned' && diag.length && rand() < 0.5) {
+        reached = 1 + Math.floor(rand() * Math.min(10, diag.length));
+        seconds = Array.from({ length: reached - 1 }, () => Math.max(1, Math.round((8 + rand() * 40) * person.speed)));
+    }
     return {
         _id: hexId(rand),
         date: startedAt,
@@ -148,8 +159,12 @@ function buildAttempt({ lv, bank, rand, person, date, outcome }) {
         diagnostic_time: time(diagAnswers),
         recheck_time: time(recheck),
         started_at: startedAt,
-        submitted_at: outcome === 'completed' ? new Date(startedAt.getTime() + time(answers) * 1000) : null,
-        exit_reason: outcome === 'completed' ? '' : (rand() < 0.5 ? 'tab_hidden' : 'unknown'),
+        diagnostic_started_at: reached ? new Date(startedAt.getTime() + time(warmAns) * 1000) : null,
+        diagnostic_submitted_at: outcome === 'abandoned' ? null : new Date(startedAt.getTime() + time(answers) * 1000),
+        last_question_reached: reached,
+        diagnostic_answer_seconds: seconds,
+        exit_reason: outcome === 'abandoned' ? ['tab_hidden', 'page_closed', 'restarted'][Math.floor(rand() * 3)] : '',
+        exits: outcome === 'completed' ? 0 : 1,
         answers
     };
 }

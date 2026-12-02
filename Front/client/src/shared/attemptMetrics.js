@@ -62,6 +62,54 @@ export function attemptStatus(a) {
 
 export const isCompleted = (a) => (a.status || attemptStatus(a)) === 'completed';
 
+// ---------------------------------------------------------------------------------------------
+// Timing (Part C): data collected to review later; it never changes a score or status
+// ---------------------------------------------------------------------------------------------
+
+export const GUESS_RULE = {
+  seconds: 3,   // an answer given in under 3 seconds is "very fast"
+  minFast: 3,   // flag an attempt when at least 3 diagnostic answers…
+  share: 0.25,  // …and at least a quarter of its timed diagnostic answers are very fast
+  text: 'Possible guessing: at least 3 diagnostic answers, and at least a quarter of them, given in under 3 seconds.'
+};
+
+export const EXIT_LABELS = {
+  tab_hidden: 'switched away from the tab',
+  page_closed: 'closed the page',
+  navigated_away: 'went to another page',
+  timeout: 'time ran out',
+  restarted: 'restarted the level'
+};
+
+const median = (list) => {
+  if (!list.length) return null;
+  const s = [...list].sort((x, y) => x - y);
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : Math.round(((s[m - 1] + s[m]) / 2) * 10) / 10;
+};
+
+// Seconds per answered diagnostic question. diagnostic_answer_seconds is saved during the
+// diagnostic (so it exists even if it was never submitted, and on list pages without answers);
+// older attempts fall back to the answer rows.
+export function timingSummary(a) {
+  const stored = Array.isArray(a.diagnostic_answer_seconds) ? a.diagnostic_answer_seconds.filter((s) => s > 0) : [];
+  const rows = (a.answers || [])
+    .filter((x) => x.phase === 'diagnostic' && !x.skipped && !x.not_attempted && x.time_elapsed > 0)
+    .map((x) => x.time_elapsed);
+  const secs = stored.length ? stored : rows;
+  const fast = secs.filter((s) => s < GUESS_RULE.seconds).length;
+  return {
+    timedAnswers: secs.length,
+    medianSeconds: median(secs),
+    fast,
+    possibleGuessing: fast >= GUESS_RULE.minFast && fast / secs.length >= GUESS_RULE.share,
+    lastQuestionReached: num(a.last_question_reached),
+    exitReason: a.exit_reason || '',
+    exits: num(a.exits),
+    errors: (a.client_errors || []).length
+  };
+}
+
 // Adds status and answered-only scores to one attempt. `percent` is correct / answered across
 // all phases (null when nothing was answered); unanswered questions are never counted as wrong.
 export function enrichAttempt(a) {
@@ -81,7 +129,8 @@ export function enrichAttempt(a) {
     percent: pct(correct, answered),
     diagnosticPercent: pct(d.correct, d.answered),
     warmupPercent: pct(w.correct, w.answered),
-    diagnosticCompletion: pct(d.answered, d.offered) ?? 0
+    diagnosticCompletion: pct(d.answered, d.offered) ?? 0,
+    timing: timingSummary(a)
   };
 }
 
@@ -131,7 +180,8 @@ export function summarizeAttempts(entries) {
     latestIsCompleted,
     // The latest card compares a completed latest attempt with the completed one before it.
     previousCompleted: latestIsCompleted ? previousCompleted : null,
-    change: latestIsCompleted && previousCompleted ? latest.percent - previousCompleted.percent : null
+    change: latestIsCompleted && previousCompleted ? latest.percent - previousCompleted.percent : null,
+    possibleGuessing: all.filter((a) => (a.timing || timingSummary(a)).possibleGuessing).length
   };
 }
 

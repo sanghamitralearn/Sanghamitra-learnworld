@@ -10,9 +10,9 @@ import StudentDiagnosis from './StudentDiagnosis';
 import MistakePatterns from './MistakePatterns';
 import { loadMathCatalog } from './mathGaps';
 import MaskedEmail from './MaskedEmail';
-import { PhaseCell, StatusChip } from './attemptUi';
+import { PhaseCell, StatusChip, TimingCell } from './attemptUi';
 import {
-  DEFAULT_THRESHOLD, STATUS, isCompleted, pointsDisplay, studentReport
+  DEFAULT_THRESHOLD, EXIT_LABELS, GUESS_RULE, STATUS, isCompleted, pointsDisplay, studentReport
 } from '../../shared/attemptMetrics';
 import './admin.css';
 
@@ -473,7 +473,9 @@ function LatestScoreCard({ summary: s }) {
           </div>
           <p className="adm-latest-note">
             Warm-up {latest.phases.warmup.correct}/{latest.phases.warmup.answered} ·{' '}
-            {d.answered ? `Diagnostic ${d.answered} of ${d.offered} answered` : 'Diagnostic not reached'}
+            {d.answered ? `Diagnostic ${d.answered} of ${d.offered} answered` : 'Diagnostic not submitted'}
+            {latest.timing.lastQuestionReached > 0 && ` · reached question ${latest.timing.lastQuestionReached} of ${d.offered}`}
+            {latest.timing.exitReason && ` · ${EXIT_LABELS[latest.timing.exitReason] || latest.timing.exitReason}`}
           </p>
           {meta(latest)}
           {s.latestCompleted && (
@@ -571,6 +573,10 @@ function MathSections({ report, catalog, username, onReview }) {
               </span>
             ) : <span className="adm-not-reached">No completed attempt yet</span>}
           </div>
+          <div className="adm-section-row">
+            <span className="adm-section-name" title={GUESS_RULE.text}>Very fast answering</span>
+            <span>{s.possibleGuessing ? <span className="adm-fast-chip"><i className="bi bi-lightning-charge-fill" aria-hidden="true"></i>{s.possibleGuessing} attempt{s.possibleGuessing === 1 ? '' : 's'}</span> : <span className="adm-muted-cell">not flagged</span>}</span>
+          </div>
         </div>
       </div>
 
@@ -593,6 +599,7 @@ function MathSections({ report, catalog, username, onReview }) {
                   <th>Diagnostic</th>
                   <th>Recheck</th>
                   <th>Points</th>
+                  <th>Timing</th>
                   <th>Date</th>
                   <th></th>
                 </tr>
@@ -609,6 +616,7 @@ function MathSections({ report, catalog, username, onReview }) {
                     <td><PhaseCell attempt={a} phase="diagnostic" /></td>
                     <td><PhaseCell attempt={a} phase="recheck" /></td>
                     <td>{pointsDisplay(a)}</td>
+                    <td><TimingCell attempt={a} /></td>
                     <td className="adm-muted-cell">{formatDateTime(a.date)}</td>
                     <td>
                       <button type="button" className="adm-icon-btn" onClick={() => onReview(a)} aria-label="Review questions">
@@ -772,6 +780,7 @@ function MathAnswerBreakdown({ answers }) {
           <th>Correct Answer</th>
           <th>Result</th>
           <th>Why they got it wrong</th>
+          <th>Time</th>
           <th>Points</th>
         </tr>
       </thead>
@@ -810,6 +819,16 @@ function MathAnswerBreakdown({ answers }) {
                 <div className="mistake-fix"><strong>Fix:</strong> {ans.mistake_fix}</div>
               )}
               {(ans.is_correct || (!ans.mistake_tag && !ans.mistake_description && !ans.mistake_why && !ans.mistake_fix)) && '—'}
+            </td>
+            <td className="text-nowrap">
+              {ans.time_elapsed > 0 ? (
+                <>
+                  {ans.time_elapsed}s
+                  {ans.time_elapsed < GUESS_RULE.seconds && !ans.skipped && (
+                    <i className="bi bi-lightning-charge-fill adm-fast-icon" title={`Answered in under ${GUESS_RULE.seconds} seconds`} aria-label="very fast"></i>
+                  )}
+                </>
+              ) : '—'}
             </td>
             <td>{ans.points_awarded}</td>
           </tr>

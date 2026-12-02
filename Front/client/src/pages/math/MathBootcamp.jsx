@@ -297,6 +297,23 @@ function WarmupReviewList({ items, answeredMap, shuffledMapRef }) {
 const RESUMABLE_PHASES = new Set(['warmup', 'gate', 'diagnostic', 'results', 'recheck']);
 const PROGRESS_VERSION = 1;
 
+// ---------------------------------------------------------------------
+// Timing data — collected to find out why attempts go unfinished (restarts,
+// rapid guessing, connection problems, length). It changes nothing the student
+// sees. Stored on the attempt; see docs/TIMING.md.
+// ---------------------------------------------------------------------
+const newTelemetry = () => ({
+  startedAt: new Date().toISOString(),
+  diagnosticStartedAt: null,
+  diagnosticSubmittedAt: null,
+  lastQuestionReached: 0, // highest diagnostic question number shown (1-based)
+  answers: {},            // "phase|itemId" -> { s: seconds to answer, at: ISO time }
+  exitReason: '',         // tab_hidden | page_closed | navigated_away | timeout | restarted
+  exits: 0,               // times the student left the page mid-attempt
+  errors: []
+});
+const answerTime = (tel, phase, itemId) => tel.answers[`${phase}|${itemId}`] || null;
+
 // Shuffled option arrays hold the question's own option objects; store them as
 // indices into item.options so the order can be rebuilt after a reload.
 function serializeShuffled(map, byId) {
@@ -359,7 +376,9 @@ export default function MathBootcamp() {
 
   const shuffledOptionsRef = useRef({});
   const recheckShuffledRef = useRef({});
-  const timeLogRef = useRef({}); // itemId -> { elapsed, correct }
+  const timeLogRef = useRef({}); // itemId -> { elapsed, correct } (timed diagnostics' slow-zone logic)
+  const telemetryRef = useRef(newTelemetry());
+  const shownAtRef = useRef(Date.now()); // when the current question appeared
   const questionStartRef = useRef(null);
   const timerIntervalRef = useRef(null);
   const timerPausedRef = useRef(false);
@@ -470,6 +489,7 @@ export default function MathBootcamp() {
   // -------------------------------------------------------------
   const endDiagnostic = useCallback(() => {
     if (timerIntervalRef.current) clearInterval(timerIntervalRef.current);
+    telemetryRef.current.exitReason = 'timeout';
     setAnsweredMap((prev) => {
       const next = { ...prev };
       diagnosticQuestions.forEach((q) => {
@@ -529,6 +549,44 @@ export default function MathBootcamp() {
     }
   }
 
+  // ---- Timing data (see newTelemetry) ----
+  // Each time a question appears, note the time; on entering the diagnostic, note the start and
+  // how far the student has got.
+  useEffect(() => {
+    shownAtRef.current = Date.now();
+    const tel = telemetryRef.current;
+    if (phase === 'diagnostic') {
+      if (!tel.diagnosticStartedAt) {
+        tel.diagnosticStartedAt = new Date().toISOString();
+        // The warm-up checkpoint should have created the attempt by now; if not, its save failed.
+        if (!savedAttemptIdRef.current && session) reportClientError('diagnostic_started_without_attempt');
+      }
+      tel.lastQuestionReached = Math.max(tel.lastQuestionReached, currentIndex + 1);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, currentIndex, recheckIndex]);
+
+  // Seconds from the question appearing to the first answer. Recorded once per question.
+  function noteAnswer(phaseName, itemId) {
+    const tel = telemetryRef.current;
+    const key = `${phaseName}|${itemId}`;
+    if (tel.answers[key]) return;
+    tel.answers[key] = { s: Math.round((Date.now() - shownAtRef.current) / 100) / 10, at: new Date().toISOString() };
+  }
+
+  // Failures around saving the attempt are logged on the server (no personal data) and kept on
+  // the attempt, so "connection problems" can be told apart from students leaving.
+  function reportClientError(event, detail = {}) {
+    const entry = { event, at: new Date().toISOString(), status: detail.status || 0, phase };
+    const tel = telemetryRef.current;
+    tel.errors = [...tel.errors, entry].slice(-10);
+    apiFetch('/math/client-log', {
+      method: 'POST',
+      keepalive: true,
+      body: JSON.stringify({ ...entry, attemptId: savedAttemptIdRef.current, message: String(detail.message || '').slice(0, 200) })
+    }).catch(() => {});
+  }
+
   // -------------------------------------------------------------
   // Warm-up
   // -------------------------------------------------------------
@@ -539,6 +597,7 @@ export default function MathBootcamp() {
     const shuffled = getShuffled(item, shuffledOptionsRef);
     const isCorrect = shuffled[chosenIdx].correct;
     const attempt = warmupAttempts[item.itemId] || 0;
+    noteAnswer('warmup', item.itemId);
 
     if (attempt === 0) {
       setWarmupFirstCorrect((prev) => ({ ...prev, [item.itemId]: isCorrect }));
@@ -570,6 +629,7 @@ export default function MathBootcamp() {
     if (answeredMap[item.itemId]) return;
     const shuffled = getShuffled(item, shuffledOptionsRef);
     const isCorrect = shuffled[chosenIdx].correct;
+    noteAnswer('diagnostic', item.itemId);
     if (timed) {
       timerPausedRef.current = true;
       recordTime(item.itemId, isCorrect);
@@ -609,6 +669,7 @@ export default function MathBootcamp() {
     if (recheckAnswered[item.itemId]) return;
     const shuffled = getShuffled(item, recheckShuffledRef);
     const isCorrect = shuffled[chosenIdx].correct;
+    noteAnswer('recheck', item.itemId);
     setRecheckAnswered((prev) => ({ ...prev, [item.itemId]: { correct: isCorrect, chosenIdx } }));
   }
 
@@ -707,7 +768,8 @@ export default function MathBootcamp() {
 
     const diagAnswers = diagnosticQuestions.map((q) => {
       const rec = answeredMap[q.itemId] || { correct: false, chosenIdx: -1, unattempted: true };
-      const t = timeLogRef.current[q.itemId];
+      const tel = answerTime(telemetryRef.current, 'diagnostic', q.itemId);
+      const t = tel ? { elapsed: tel.s } : timeLogRef.current[q.itemId];
       const shuffled = shuffledOptionsRef.current[q.itemId] || [];
       const chosenOpt = shuffled[rec.chosenIdx];
       return {
@@ -720,6 +782,7 @@ export default function MathBootcamp() {
         misconception_id: (!rec.correct && chosenOpt) ? (chosenOpt.misconceptionId || '') : '',
         skipped: !!rec.unattempted,
         time_elapsed: t ? t.elapsed : 0,
+        answered_at: !rec.unattempted && tel ? tel.at : null,
         points_awarded: rec.correct ? q.points : 0
       };
     });
@@ -741,6 +804,7 @@ export default function MathBootcamp() {
         const rec = answeredMap[q.itemId];
         const shuffled = shuffledOptionsRef.current[q.itemId] || [];
         const chosenOpt = shuffled[rec.chosenIdx];
+        const tel = answerTime(telemetryRef.current, 'warmup', q.itemId);
         return {
           item_id: q.itemId,
           phase: 'warmup',
@@ -750,7 +814,8 @@ export default function MathBootcamp() {
           is_correct: !!rec.correct,
           misconception_id: (!rec.correct && chosenOpt) ? (chosenOpt.misconceptionId || '') : '',
           skipped: false,
-          time_elapsed: 0,
+          time_elapsed: tel ? tel.s : 0, // first try
+          answered_at: tel ? tel.at : null,
           points_awarded: 0
         };
       });
@@ -761,6 +826,7 @@ export default function MathBootcamp() {
       const rec = recheckAnswered[q.itemId];
       const shuffled = recheckShuffledRef.current[q.itemId] || [];
       const chosenOpt = rec ? shuffled[rec.chosenIdx] : null;
+      const tel = rec ? answerTime(telemetryRef.current, 'recheck', q.itemId) : null;
       return {
         item_id: q.itemId,
         phase: 'recheck',
@@ -770,7 +836,8 @@ export default function MathBootcamp() {
         is_correct: rec ? !!rec.correct : false,
         misconception_id: (rec && !rec.correct && chosenOpt) ? (chosenOpt.misconceptionId || '') : '',
         skipped: !rec,
-        time_elapsed: 0,
+        time_elapsed: tel ? tel.s : 0,
+        answered_at: tel ? tel.at : null,
         points_awarded: rec && rec.correct ? q.points : 0
       };
     });
@@ -783,17 +850,18 @@ export default function MathBootcamp() {
 
     if (savedAttemptIdRef.current) {
       try {
+        // The server always saves to the signed-in student; no email is sent.
         const res = await apiFetch(`/math/scores/${savedAttemptIdRef.current}`, {
           method: 'PATCH',
-          body: JSON.stringify({ email: session.email, updates: fields })
+          body: JSON.stringify({ updates: fields })
         });
         if (!res.ok) {
-          console.error('[math bootcamp] failed to update attempt, status', res.status, await res.text().catch(() => ''));
-        } else {
-          console.log('[math bootcamp] attempt updated:', savedAttemptIdRef.current, fields);
+          console.error('[math bootcamp] failed to update attempt, status', res.status);
+          reportClientError('attempt_update_failed', { status: res.status });
         }
       } catch (err) {
         console.error('[math bootcamp] network error updating attempt:', err);
+        reportClientError('attempt_update_failed', { message: err.message });
       }
       return;
     }
@@ -813,27 +881,40 @@ export default function MathBootcamp() {
       total_score: 0,
       avg_time_per_correct: 0,
       answers: [],
+      started_at: telemetryRef.current.startedAt,
       ...fields
     };
 
     try {
       const res = await apiFetch('/math/scores', {
         method: 'POST',
-        body: JSON.stringify({ username: session.username, email: session.email, attempt })
+        body: JSON.stringify({ attempt })
       });
       if (!res.ok) {
-        console.error('[math bootcamp] failed to save attempt, status', res.status, await res.text().catch(() => ''));
+        console.error('[math bootcamp] failed to save attempt, status', res.status);
+        reportClientError('attempt_create_failed', { status: res.status });
         return;
       }
       const data = await res.json();
       if (data?.attemptId) {
         savedAttemptIdRef.current = data.attemptId;
-        console.log('[math bootcamp] attempt saved:', data.attemptId, fields);
         scheduleProgressSave(); // so a resumed session patches this attempt instead of creating a new one
       }
     } catch (err) {
       console.error('[math bootcamp] network error saving attempt:', err);
+      reportClientError('attempt_create_failed', { message: err.message });
     }
+  }
+
+  // Timing fields saved with each checkpoint.
+  function timingFields(extra = {}) {
+    const tel = telemetryRef.current;
+    return {
+      diagnostic_started_at: tel.diagnosticStartedAt,
+      last_question_reached: tel.lastQuestionReached,
+      exit_reason: tel.exitReason,
+      ...extra
+    };
   }
 
   // Checkpoint 1: warm-up complete (gate screen reached) — saves even if the
@@ -863,8 +944,12 @@ export default function MathBootcamp() {
 
     const { warmupCorrect, warmupTotal, diagAnswers, diagnosticCorrect, diagnosticUnattempted, avgTime } = buildDiagnosticSummary();
     const totalScore = diagAnswers.reduce((s, a) => s + a.points_awarded, 0);
+    const tel = telemetryRef.current;
+    tel.diagnosticSubmittedAt = new Date().toISOString();
+    if (tel.exitReason !== 'timeout') tel.exitReason = '';
 
     saveOrUpdateAttempt({
+      ...timingFields({ diagnostic_submitted_at: tel.diagnosticSubmittedAt }),
       warmup_correct: warmupCorrect,
       warmup_total: warmupTotal,
       diagnostic_correct: diagnosticCorrect,
@@ -889,6 +974,7 @@ export default function MathBootcamp() {
     const totalScore = [...diagAnswers, ...recheckAnswers].reduce((s, a) => s + a.points_awarded, 0);
 
     saveOrUpdateAttempt({
+      ...timingFields({ recheck_submitted_at: new Date().toISOString() }),
       warmup_correct: warmupCorrect,
       warmup_total: warmupTotal,
       diagnostic_correct: diagnosticCorrect,
@@ -925,6 +1011,7 @@ export default function MathBootcamp() {
       shuffled: serializeShuffled(shuffledOptionsRef.current, byId),
       recheckShuffled: serializeShuffled(recheckShuffledRef.current, byId),
       timeLog: timeLogRef.current,
+      telemetry: telemetryRef.current,
       timeRemaining,
       phaseTime: { ...phaseTimeRef.current },
       savedAttemptId: savedAttemptIdRef.current,
@@ -957,6 +1044,7 @@ export default function MathBootcamp() {
     shuffledOptionsRef.current = shuffled;
     recheckShuffledRef.current = recheckShuffled;
     timeLogRef.current = s.timeLog || {};
+    telemetryRef.current = { ...newTelemetry(), ...(s.telemetry || {}) };
     phaseTimeRef.current = { warmup: 0, diagnostic: 0, recheck: 0, ...(s.phaseTime || {}) };
     // Only trust "already submitted" flags if the attempt id came back — otherwise let the checkpoint save again.
     savedAttemptIdRef.current = s.savedAttemptId || null;
@@ -987,7 +1075,13 @@ export default function MathBootcamp() {
   function queueProgressRequest(makeRequest) {
     saveChainRef.current = saveChainRef.current
       .then(makeRequest)
-      .catch((err) => console.error('[math bootcamp] progress request failed:', err));
+      .then((res) => {
+        if (res && !res.ok) reportClientError('progress_save_failed', { status: res.status });
+      })
+      .catch((err) => {
+        console.error('[math bootcamp] progress request failed:', err);
+        reportClientError('progress_save_failed', { message: err.message });
+      });
     return saveChainRef.current;
   }
 
@@ -1037,19 +1131,43 @@ export default function MathBootcamp() {
 
   // Leaving the page (tab close, refresh, app switch, or in-app navigation): save right away.
   useEffect(() => {
-    const onHide = () => flushProgress({ keepalive: true });
-    const onVisibility = () => { if (document.visibilityState === 'hidden') onHide(); };
+    // Record why the student left (tab hidden / page closed) before saving. If they come back
+    // and finish, the diagnostic checkpoint clears it.
+    const noteExit = (reason) => {
+      const tel = telemetryRef.current;
+      if (!progressReadyRef.current || tel.diagnosticSubmittedAt) return;
+      // Closing a tab fires "hidden" then "pagehide": count it once, as a close.
+      const sameExit = reason === 'page_closed' && tel.exitReason === 'tab_hidden';
+      tel.exitReason = reason;
+      if (!sameExit) tel.exits += 1;
+    };
+    const onHide = (e) => {
+      if (e && e.type === 'pagehide') noteExit('page_closed');
+      flushProgress({ keepalive: true });
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') {
+        noteExit('tab_hidden');
+        flushProgress({ keepalive: true });
+      } else if (telemetryRef.current.exitReason === 'tab_hidden') {
+        telemetryRef.current.exitReason = ''; // came back: that exit didn't end the attempt
+      }
+    };
     window.addEventListener('pagehide', onHide);
     document.addEventListener('visibilitychange', onVisibility);
     return () => {
       window.removeEventListener('pagehide', onHide);
       document.removeEventListener('visibilitychange', onVisibility);
+      noteExit('navigated_away'); // left for another page inside the site
       onHide();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   async function restart() {
+    // Mark the old attempt as restarted (saved through the progress request) before clearing it.
+    if (!telemetryRef.current.diagnosticSubmittedAt) telemetryRef.current.exitReason = 'restarted';
+    flushProgress();
     await clearProgress();
     window.location.reload();
   }
