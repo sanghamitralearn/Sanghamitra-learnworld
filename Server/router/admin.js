@@ -5,16 +5,42 @@ const MathQuestion = require('../model/MathQuestion');
 const MathChapter = require('../model/MathChapter');
 const { VocabScore } = require('../model/vocabScoreSchema');
 const Notification = require('../model/notificationSchema');
+const AuditLog = require('../model/AuditLog');
+const User = require('../model/userSchema');
 const { FAMILIES } = require('../model/ExamQuestion');
 const { scoresFor } = require('../model/ExamScore');
+const requireAdmin = require('../middleware/requireAdmin');
 const { accuracyForAttempt, accuracyForAssessment } = require('../utils/scoreStats');
 const { COURSE_LABELS, examPercent, mathReviewRows, examQuestionsByItem, annotateExamAnswer } = require('../utils/attemptReview');
+const { isStudentId, publicIdsFor, userByPublicId, redactDoc } = require('../utils/privacy');
+const { audit } = require('../utils/audit');
+const { demoMathDocs, demoMathDoc, demoEmailFor } = require('../demo/demoData');
 
-// All routes here are mounted behind authenticate + requireAdmin in app.js.
+// Mounted in routes.js behind authenticate + requireStaff, which sets req.demo.
+//
+// Privacy rules for every response from this router:
+// - students are identified by `studentId` (an opaque UUID), never by email;
+// - only a masked email (`emailMasked`) is sent, except from the audited reveal endpoint;
+// - in demo mode (req.demo) only fictional students are returned.
 
-// ---- Competitive exams: one score collection per course (sat_scores, gre_scores, …) ----
+// ---- Data sources: real (redacted) or fictional ----
 
-// Every student's attempts across all courses, newest last, one row per student.
+async function mathDocs(req, { withAnswers = false } = {}) {
+    if (req.demo) return demoMathDocs({ withAnswers });
+    const docs = await MathScore.find({}).select(withAnswers ? '' : '-attempts.answers').lean();
+    const ids = await publicIdsFor(docs.map((d) => d.email));
+    return docs.map((d) => redactDoc(d, ids));
+}
+
+// `select` is a Mongoose projection; inclusion lists must name `username email` themselves.
+async function vocabDocs(req, select) {
+    if (req.demo) return [];
+    const docs = await VocabScore.find({}).select(select).lean();
+    const ids = await publicIdsFor(docs.map((d) => d.email));
+    return docs.map((d) => redactDoc(d, ids));
+}
+
+// Every student's competitive-exam attempts across all courses, oldest first, one row per student.
 // `email` limits it to one student; answers (the bulk of each document) are only loaded when asked for.
 async function allExamScores({ email, withAnswers = false } = {}) {
     const filter = email ? { email } : {};
@@ -27,7 +53,7 @@ async function allExamScores({ email, withAnswers = false } = {}) {
     perFamily.forEach((docs, i) => {
         const family = FAMILIES[i];
         docs.forEach((doc) => {
-            if (!byEmail.has(doc.email)) byEmail.set(doc.email, { _id: doc.email, username: doc.username, email: doc.email, attempts: [] });
+            if (!byEmail.has(doc.email)) byEmail.set(doc.email, { username: doc.username, email: doc.email, attempts: [] });
             const row = byEmail.get(doc.email);
             (doc.attempts || []).forEach((a) => {
                 row.attempts.push({ ...a, family: a.family || family, course: COURSE_LABELS[a.family || family], percent: examPercent(a) });
@@ -36,25 +62,51 @@ async function allExamScores({ email, withAnswers = false } = {}) {
     });
     const rows = [...byEmail.values()];
     rows.forEach((r) => r.attempts.sort((a, b) => new Date(a.date) - new Date(b.date)));
-    return rows;
+    const ids = await publicIdsFor(rows.map((r) => r.email));
+    return rows.map((r) => redactDoc(r, ids));
 }
+
+async function examRows(req, opts) {
+    return req.demo ? [] : allExamScores(opts);
+}
+
+// The account behind :studentId, or a response already sent (400/404).
+async function resolveStudent(req, res) {
+    const { studentId } = req.params;
+    if (!isStudentId(studentId)) {
+        res.status(400).json({ error: 'Invalid student id' });
+        return null;
+    }
+    if (req.demo) return { publicId: studentId, demo: true };
+    const user = await userByPublicId(studentId);
+    if (!user) {
+        res.status(404).json({ message: 'Student not found' });
+        return null;
+    }
+    return user;
+}
+
+// ---- Lists ----
 
 // Dashboards only need per-attempt totals, so answers are left out unless ?answers=1 is passed.
 router.get('/scores', async (req, res) => {
     try {
         const withAnswers = req.query.answers === '1';
         const [math, english, exams] = await Promise.all([
-            MathScore.find({}).select(withAnswers ? '' : '-attempts.answers').lean(),
-            VocabScore.find({}).select('-assessments.questions').lean(),
-            allExamScores({ withAnswers })
+            mathDocs(req, { withAnswers }),
+            vocabDocs(req, '-assessments.questions'),
+            examRows(req, { withAnswers })
         ]);
-        res.status(200).json({ math, english, exams });
+        await audit(req, 'view_student_list', { detail: `${math.length} maths, ${exams.length} exam, ${english.length} english records${withAnswers ? ', with answers' : ''}` });
+        res.status(200).json({ math, english, exams, demo: !!req.demo });
     } catch (err) {
+        console.error('[admin/scores] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
 
 // Maths chapters with their levels and topic (cluster) names, for the chapter / gap dashboards.
+// Curriculum only, no student data, so the same in demo mode.
 router.get('/math/catalog', async (req, res) => {
     try {
         const rows = await MathChapter.find({}).select('grade gradeLabel chapterSlug chapterName level clusterNames').lean();
@@ -75,17 +127,27 @@ router.get('/math/catalog', async (req, res) => {
         chapters.forEach((c) => c.levels.sort((a, b) => a - b));
         res.status(200).json({ chapters });
     } catch (err) {
-        console.error('[admin/math/catalog] failed:', err);
+        console.error('[admin/math/catalog] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
 
-router.get('/scores/math/:email', async (req, res) => {
-    try {
-        const userScores = await MathScore.findOne({ email: req.params.email }).lean();
-        if (!userScores) return res.status(404).json({ message: 'User not found' });
+// ---- One student (by opaque studentId); every view is written to the audit log ----
 
-        const attempts = userScores.attempts || [];
+router.get('/students/:studentId/math', async (req, res) => {
+    try {
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        let doc;
+        if (req.demo) {
+            doc = await demoMathDoc(student.publicId);
+        } else {
+            const raw = await MathScore.findOne({ email: student.email }).lean();
+            doc = raw && redactDoc(raw, new Map([[student.email, student.publicId]]));
+        }
+        if (!doc) return res.status(404).json({ message: 'No maths attempts for this student' });
+
+        const attempts = doc.attempts || [];
         const levels = new Map();
         attempts.forEach((a) => {
             levels.set([a.grade, a.chapter_slug, a.level].join('|'), { grade: a.grade, chapterSlug: a.chapter_slug, level: a.level });
@@ -96,23 +158,27 @@ router.get('/scores/math/:email', async (req, res) => {
                 .select('grade chapterSlug level phase itemId order cluster clusterName question options.text options.correct options.misconceptionId misconceptions')
                 .lean()
             : [];
-
         attempts.forEach((attempt) => {
             const bank = questions.filter((q) => q.grade === attempt.grade && q.chapterSlug === attempt.chapter_slug && q.level === attempt.level);
             attempt.answers = mathReviewRows(attempt, bank);
         });
 
-        res.status(200).json(userScores);
+        await audit(req, 'view_student', { studentId: student.publicId, course: 'maths' });
+        res.status(200).json({ ...doc, demo: !!req.demo });
     } catch (err) {
+        console.error('[admin/students/math] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
 
 // One student's competitive-exam attempts, with each answer's question text and correct answer.
-router.get('/scores/exams/:email', async (req, res) => {
+router.get('/students/:studentId/exams', async (req, res) => {
     try {
-        const [row] = await allExamScores({ email: req.params.email, withAnswers: true });
-        if (!row) return res.status(404).json({ message: 'User not found' });
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        if (req.demo) return res.status(404).json({ message: 'No exam attempts for this student' });
+        const [row] = await allExamScores({ email: student.email, withAnswers: true });
+        if (!row) return res.status(404).json({ message: 'No exam attempts for this student' });
 
         const idsByFamily = {};
         row.attempts.forEach((a) => (a.answers || []).forEach((ans) => {
@@ -120,26 +186,65 @@ router.get('/scores/exams/:email', async (req, res) => {
         }));
         const maps = await Promise.all(Object.entries(idsByFamily).map(([family, ids]) => examQuestionsByItem(family, [...ids])));
         const questionMap = new Map(maps.flatMap((map) => [...map]));
-
         row.attempts.forEach((a) => {
             (a.answers || []).forEach((ans) => annotateExamAnswer(ans, questionMap.get(ans.item_id)));
         });
+
+        await audit(req, 'view_student', { studentId: student.publicId, course: 'exams' });
         res.status(200).json(row);
     } catch (err) {
-        console.error('[admin/scores/exams] failed:', err);
+        console.error('[admin/students/exams] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
 
-router.get('/scores/english/:email', async (req, res) => {
+router.get('/students/:studentId/english', async (req, res) => {
     try {
-        const userScores = await VocabScore.findOne({ email: req.params.email });
-        if (!userScores) return res.status(404).json({ message: 'User not found' });
-        res.status(200).json(userScores);
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        if (req.demo) return res.status(404).json({ message: 'No English attempts for this student' });
+        const raw = await VocabScore.findOne({ email: student.email }).lean();
+        if (!raw) return res.status(404).json({ message: 'No English attempts for this student' });
+        await audit(req, 'view_student', { studentId: student.publicId, course: 'english' });
+        res.status(200).json(redactDoc(raw, new Map([[student.email, student.publicId]])));
     } catch (err) {
+        console.error('[admin/students/english] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
+
+// The only way a full email leaves the server. Any admin may use it; every use is audited, and if
+// the audit entry can't be written the email is not returned.
+router.post('/students/:studentId/reveal-email', async (req, res) => {
+    try {
+        const student = await resolveStudent(req, res);
+        if (!student) return;
+        const email = req.demo ? await demoEmailFor(student.publicId) : student.email;
+        if (!email) return res.status(404).json({ message: 'Student not found' });
+        await audit(req, 'reveal_email', { studentId: student.publicId });
+        res.status(200).json({ email });
+    } catch (err) {
+        console.error('[admin/reveal-email] failed:', err.message);
+        res.status(500).json({ error: 'Server error' });
+    }
+});
+
+// Who viewed which student record, newest first. Real admins only.
+router.get('/audit-log', requireAdmin, async (req, res) => {
+    try {
+        const filter = isStudentId(req.query.student) ? { studentId: req.query.student } : {};
+        const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 100, 1), 500);
+        const entries = await AuditLog.find(filter).sort({ at: -1 }).limit(limit).lean();
+        const actors = await User.find({ _id: { $in: [...new Set(entries.map((e) => String(e.actorId)))] } }).select('name').lean();
+        const names = new Map(actors.map((a) => [String(a._id), a.name]));
+        res.status(200).json(entries.map(({ _id, actorId, ...e }) => ({ ...e, actor: names.get(String(actorId)) || 'Unknown' })));
+    } catch (err) {
+        console.error('[admin/audit-log] failed:', err.message);
+        res.status(500).json({ error: 'Server error' });
+    }
+});
+
+// ---- Aggregates ----
 
 function summarize(accuracies, scores) {
     const count = accuracies.length;
@@ -159,13 +264,13 @@ function summarize(accuracies, scores) {
 
 router.get('/exam-performance', async (req, res) => {
     try {
-        const [mathDocs, vocabDocs, examRows] = await Promise.all([
-            MathScore.find({}).select('-attempts.answers').lean(),
-            VocabScore.find({}).select('assessments.total_score assessments.questions.is_correct').lean(),
-            allExamScores()
+        const [mathRows, vocabRows, exams] = await Promise.all([
+            mathDocs(req),
+            vocabDocs(req, 'username email assessments.total_score assessments.questions.is_correct'),
+            examRows(req)
         ]);
 
-        const examAttempts = examRows.flatMap((r) => r.attempts);
+        const examAttempts = exams.flatMap((r) => r.attempts);
         const examByCourse = {};
         examAttempts.forEach((a) => {
             if (!examByCourse[a.course]) examByCourse[a.course] = { accuracies: [], scores: [] };
@@ -173,7 +278,7 @@ router.get('/exam-performance', async (req, res) => {
             examByCourse[a.course].scores.push(a.correct || 0);
         });
 
-        const mathAttempts = mathDocs.flatMap((doc) => doc.attempts);
+        const mathAttempts = mathRows.flatMap((doc) => doc.attempts);
         const mathAccuracies = mathAttempts.map(accuracyForAttempt);
         const mathScores = mathAttempts.map((a) => a.total_score);
         const mathByGrade = {};
@@ -187,7 +292,7 @@ router.get('/exam-performance', async (req, res) => {
             Object.entries(mathByGrade).map(([grade, data]) => [grade, summarize(data.accuracies, data.scores)])
         );
 
-        const vocabAssessments = vocabDocs.flatMap((doc) => doc.assessments);
+        const vocabAssessments = vocabRows.flatMap((doc) => doc.assessments);
         const vocabAccuracies = vocabAssessments.map(accuracyForAssessment);
         const vocabScores = vocabAssessments.map((a) => a.total_score);
 
@@ -202,6 +307,7 @@ router.get('/exam-performance', async (req, res) => {
             }
         });
     } catch (err) {
+        console.error('[admin/exam-performance] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
@@ -209,67 +315,60 @@ router.get('/exam-performance', async (req, res) => {
 router.get('/recent-activity', async (req, res) => {
     try {
         const limit = Math.min(parseInt(req.query.limit, 10) || 15, 50);
-        const [mathDocs, vocabDocs, examRows] = await Promise.all([
-            MathScore.find({}).select('-attempts.answers').lean(),
-            VocabScore.find({}).select('username email assessments._id assessments.date assessments.questions.is_correct').lean(),
-            allExamScores()
+        const [mathRows, vocabRows, exams] = await Promise.all([
+            mathDocs(req),
+            vocabDocs(req, 'username email assessments._id assessments.date assessments.questions.is_correct'),
+            examRows(req)
         ]);
+        const who = (doc) => ({ username: doc.username, studentId: doc.studentId });
 
-        const examActivity = examRows.flatMap((row) =>
-            row.attempts.map((attempt) => ({
-                id: String(attempt._id),
-                subject: 'exams',
-                username: row.username,
-                email: row.email,
-                topic: `${attempt.exam_label || attempt.exam}${attempt.section_name ? ` — ${attempt.section_name}` : ''}`,
-                percentage: attempt.percent,
-                date: attempt.date
-            }))
-        );
-
-        const mathActivity = mathDocs.flatMap((doc) =>
-            (doc.attempts || []).map((attempt) => ({
-                id: String(attempt._id),
-                subject: 'maths',
-                username: doc.username,
-                email: doc.email,
-                topic: `${attempt.chapter_name} — Level ${attempt.level}`,
-                percentage: Math.round(accuracyForAttempt(attempt)),
-                date: attempt.date
-            }))
-        );
-
-        const vocabActivity = vocabDocs.flatMap((doc) =>
-            (doc.assessments || []).map((assessment) => ({
-                id: String(assessment._id),
-                subject: 'english',
-                username: doc.username,
-                email: doc.email,
-                topic: 'Vocabulary Assessment',
-                percentage: Math.round(accuracyForAssessment(assessment)),
-                date: assessment.date
-            }))
-        );
+        const examActivity = exams.flatMap((row) => row.attempts.map((attempt) => ({
+            id: String(attempt._id),
+            subject: 'exams',
+            ...who(row),
+            topic: `${attempt.exam_label || attempt.exam}${attempt.section_name ? ` — ${attempt.section_name}` : ''}`,
+            percentage: attempt.percent,
+            date: attempt.date
+        })));
+        const mathActivity = mathRows.flatMap((doc) => (doc.attempts || []).map((attempt) => ({
+            id: String(attempt._id),
+            subject: 'maths',
+            ...who(doc),
+            topic: `${attempt.chapter_name} — Level ${attempt.level}`,
+            percentage: Math.round(accuracyForAttempt(attempt)),
+            date: attempt.date
+        })));
+        const vocabActivity = vocabRows.flatMap((doc) => (doc.assessments || []).map((assessment) => ({
+            id: String(assessment._id),
+            subject: 'english',
+            ...who(doc),
+            topic: 'Vocabulary Assessment',
+            percentage: Math.round(accuracyForAssessment(assessment)),
+            date: assessment.date
+        })));
 
         const activity = [...mathActivity, ...vocabActivity, ...examActivity]
             .sort((a, b) => new Date(b.date) - new Date(a.date))
             .slice(0, limit);
-
         res.status(200).json(activity);
     } catch (err) {
+        console.error('[admin/recent-activity] failed:', err.message);
         res.status(500).json({ error: 'Server error' });
     }
 });
 
+// ---- Notifications (messages name real students, so none are shown in demo mode) ----
+
 router.get('/notifications', async (req, res) => {
     try {
+        if (req.demo) return res.status(200).json([]);
         const notifications = await Notification.find({}).sort({ createdAt: -1 });
         const withState = notifications.map((n) => ({
             _id: n._id,
             title: n.title,
             message: n.message,
             type: n.type,
-            createdBy: n.createdBy,
+            createdBy: n.createdBy === 'system' ? 'system' : 'admin',
             createdAt: n.createdAt,
             dismissed: n.dismissedBy.some((id) => id.equals(req.userID))
         }));
@@ -279,8 +378,8 @@ router.get('/notifications', async (req, res) => {
     }
 });
 
-router.post('/notifications', async (req, res) => {
-    const { title, message, type } = req.body;
+router.post('/notifications', requireAdmin, async (req, res) => {
+    const { title, message, type } = req.body || {};
     if (!title || !message) {
         return res.status(400).json({ error: 'title and message are required' });
     }
@@ -289,7 +388,7 @@ router.post('/notifications', async (req, res) => {
             title,
             message,
             type: type || 'info',
-            createdBy: req.rootUser.email
+            createdBy: String(req.rootUser._id)
         });
         await notification.save();
         res.status(201).json(notification);
@@ -298,7 +397,7 @@ router.post('/notifications', async (req, res) => {
     }
 });
 
-router.patch('/notifications/:id/dismiss', async (req, res) => {
+router.patch('/notifications/:id/dismiss', requireAdmin, async (req, res) => {
     try {
         const notification = await Notification.findByIdAndUpdate(
             req.params.id,
@@ -312,7 +411,7 @@ router.patch('/notifications/:id/dismiss', async (req, res) => {
     }
 });
 
-router.delete('/notifications/:id', async (req, res) => {
+router.delete('/notifications/:id', requireAdmin, async (req, res) => {
     try {
         const notification = await Notification.findByIdAndDelete(req.params.id);
         if (!notification) return res.status(404).json({ error: 'Notification not found' });

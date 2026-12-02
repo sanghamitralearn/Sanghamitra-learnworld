@@ -67,11 +67,22 @@ export function entriesFor(key, doc) {
   return entries.sort((a, b) => new Date(a.date) - new Date(b.date));
 }
 
+// Link to one student's page. Students are identified by an opaque studentId, never by email.
+export const studentUrl = (studentId, course = 'maths') =>
+  `/admin/user-detail?course=${encodeURIComponent(course)}&student=${encodeURIComponent(studentId)}`;
+
 // Students who attempted the course (from /admin/scores), most recently active first.
+// The server sends only studentId + emailMasked; a student with no login account has studentId null.
 export function courseStudents(scores, key) {
   const docs = (key === 'maths' ? scores.math : scores.exams) || [];
   return docs
-    .map((doc) => ({ username: doc.username, email: doc.email, entries: entriesFor(key, doc) }))
+    .map((doc, i) => ({
+      studentId: doc.studentId,
+      rowKey: doc.studentId || `no-account-${i}`,
+      username: doc.username,
+      emailMasked: doc.emailMasked,
+      entries: entriesFor(key, doc)
+    }))
     .filter((r) => r.entries.length > 0)
     .sort((a, b) => new Date(b.entries[b.entries.length - 1].date) - new Date(a.entries[a.entries.length - 1].date));
 }

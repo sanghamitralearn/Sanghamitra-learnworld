@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { apiFetch } from '../../api/client';
 import ClusterHeatmap from '../../components/admin/ClusterHeatmap';
 import ClusterBars from '../../components/admin/ClusterBars';
-import { courseStudents, formatDateTime } from './adminCourses';
+import { courseStudents, formatDateTime, studentUrl } from './adminCourses';
 import {
   BANDS, DEFAULT_THRESHOLD, SEVERITIES, SEVERITY_LABEL, STATUS, bandFor, buildInsights, loadMathCatalog, ragTone
 } from './mathGaps';
@@ -85,7 +85,7 @@ export default function AdminMathInsights() {
   const { threshold } = layout;
   const insights = useMemo(() => buildInsights(students, catalog, threshold), [students, catalog, threshold]);
   const setFilter = (k) => (e) => setFilters((f) => ({ ...f, [k]: e.target.value }));
-  const nameMatch = useCallback((p) => !filters.name || `${p.username} ${p.email}`.toLowerCase().includes(filters.name.toLowerCase()), [filters.name]);
+  const nameMatch = useCallback((p) => !filters.name || p.username.toLowerCase().includes(filters.name.toLowerCase()), [filters.name]);
 
   const setGrade = (grade) => setFilters((f) => ({
     ...f,
@@ -171,7 +171,7 @@ export default function AdminMathInsights() {
           </label>
           <label className="ins-filter-grow">
             <span>Student</span>
-            <input type="search" placeholder="Search name or email" value={filters.name} onChange={setFilter('name')} />
+            <input type="search" placeholder="Search by name" value={filters.name} onChange={setFilter('name')} />
           </label>
           <label>
             <span>Gap threshold</span>
@@ -416,7 +416,7 @@ function InsightsHeatmap({ insights, chapters, filters, nameMatch, layout, setLa
     return insights.people
       .filter((p) => (!filters.cluster || p.band === filters.cluster) && nameMatch(p))
       .sort((a, b) => b.percent - a.percent)
-      .map((p) => ({ id: p.email, label: p.username, sub: `${bandFor(p.percent).label} · ${p.percent}%` }));
+      .map((p) => ({ id: p.rowKey, label: p.username, sub: `${bandFor(p.percent).label} · ${p.percent}%` }));
   }, [mode, insights, filters.cluster, nameMatch]);
 
   const cell = useCallback((rowId, colId) => {
@@ -435,7 +435,7 @@ function InsightsHeatmap({ insights, chapters, filters, nameMatch, layout, setLa
         ]
       };
     }
-    const person = insights.people.find((p) => p.email === rowId);
+    const person = insights.people.find((p) => p.rowKey === rowId);
     const ch = person?.chapterByKey.get(colId);
     if (!ch) return null;
     const gaps = ch.topics.filter((t) => t.percent < threshold);
@@ -534,15 +534,15 @@ function ClusterView({ clusters, open, onOpen, highlight, nameMatch, threshold }
               </thead>
               <tbody>
                 {current.members.filter(nameMatch).map((p) => (
-                  <tr key={p.email}>
+                  <tr key={p.rowKey}>
                     <td>
                       <div className="adm-student-name">{p.username}</div>
-                      <div className="adm-student-email">{p.email}</div>
+                      <div className="adm-student-email">{p.emailMasked}</div>
                     </td>
                     <td className={`rag-text-${ragTone(p.percent, threshold)} adm-score`}>{p.percent}%</td>
                     <td>{p.chapters.length}</td>
                     <td>{p.gaps.length ? <span className="rag-text-red adm-score">{p.gaps.length}</span> : <span className="tone-muted">0</span>}</td>
-                    <td><StudentLink email={p.email} /></td>
+                    <td><StudentLink studentId={p.studentId} /></td>
                   </tr>
                 ))}
               </tbody>
@@ -554,9 +554,10 @@ function ClusterView({ clusters, open, onOpen, highlight, nameMatch, threshold }
   );
 }
 
-function StudentLink({ email }) {
+function StudentLink({ studentId }) {
+  if (!studentId) return <span className="adm-muted-cell" title="Scores exist but no login account matches them">No account</span>;
   return (
-    <Link className="adm-btn adm-btn-blue adm-btn-xs" to={`/admin/user-detail?course=maths&email=${encodeURIComponent(email)}`}>
+    <Link className="adm-btn adm-btn-blue adm-btn-xs" to={studentUrl(studentId)}>
       View &rarr;
     </Link>
   );
@@ -730,11 +731,11 @@ function Meter({ pct, threshold, neutral }) {
 // ---------- Gaps ----------
 
 function GapsByChapter({ chapters, insights, filters, nameMatch }) {
-  const allowed = new Set(insights.people.filter((p) => (!filters.cluster || p.band === filters.cluster) && nameMatch(p)).map((p) => p.email));
+  const allowed = new Set(insights.people.filter((p) => (!filters.cluster || p.band === filters.cluster) && nameMatch(p)).map((p) => p.rowKey));
   const groups = chapters.map((c) => ({
     ...c,
     gapTopics: c.topics
-      .map((t) => ({ ...t, affected: t.affected.filter((a) => allowed.has(a.email)) }))
+      .map((t) => ({ ...t, affected: t.affected.filter((a) => allowed.has(a.rowKey)) }))
       .filter((t) => t.affected.length && (!filters.severity || t.severity === filters.severity))
   })).filter((c) => c.gapTopics.length);
 
@@ -758,7 +759,7 @@ function GapsByChapter({ chapters, insights, filters, nameMatch }) {
               <SeverityBadge severity={t.severity} />
               <div className="ins-gap-people">
                 {t.affected.slice(0, 8).map((a) => (
-                  <Link key={a.email} to={`/admin/user-detail?course=maths&email=${encodeURIComponent(a.email)}`} className="ins-person-chip">
+                  <Link key={a.rowKey} to={a.studentId ? studentUrl(a.studentId) : '#'} className="ins-person-chip">
                     {a.username} <em>{a.percent}%</em>
                   </Link>
                 ))}
@@ -791,14 +792,14 @@ function GapsByStudent({ insights, filters, nameMatch }) {
       {rows.map((p) => {
         const band = bandFor(p.percent);
         return (
-          <div key={p.email} className="ins-gap-group">
+          <div key={p.rowKey} className="ins-gap-group">
             <div className="ins-gap-group-head ins-gap-student-head">
               <span>
                 <strong>{p.username}</strong>{' '}
                 <span className={`ins-band-chip band-${band.tone}`}>{band.label}</span>{' '}
                 <small className="adm-muted-cell">{p.shown.length} {p.shown.length === 1 ? 'gap' : 'gaps'}</small>
               </span>
-              <StudentLink email={p.email} />
+              <StudentLink studentId={p.studentId} />
             </div>
             {p.shown.map((g) => <GapRow key={`${g.chapterKey}-${g.code}`} gap={g} showChapter={!filters.chapter} />)}
           </div>

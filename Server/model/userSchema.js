@@ -1,8 +1,16 @@
 const mongoose = require('mongoose')
-const bcrypt = require('bcryptjs') 
+const bcrypt = require('bcryptjs')
 const jwt = require('jsonwebtoken')
+const crypto = require('crypto')
 
 const userSchema = new mongoose.Schema({
+    // Opaque, random, non-guessable ID used in every admin URL and API path instead of the email.
+    // Existing accounts get one from scripts/backfillPublicIds.js (or lazily, see utils/privacy.js).
+    publicId: {
+        type: String,
+        default: () => crypto.randomUUID(),
+        index: { unique: true, sparse: true }
+    },
     name: {
         type: String,
         required: true
@@ -21,7 +29,8 @@ const userSchema = new mongoose.Schema({
     },
     role: {
         type: String,
-        enum: ['user', 'admin'],
+        // 'demo': read-only admin screens that only ever show fictional students (for schools/funders).
+        enum: ['user', 'admin', 'demo'],
         default: 'user'
     },
     tokens: [

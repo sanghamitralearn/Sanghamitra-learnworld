@@ -6,6 +6,7 @@ const { MongoMemoryServer } = require('mongodb-memory-server');
 const User = require('../../model/userSchema');
 const { MathScore } = require('../../model/MathScore');
 const MathQuestion = require('../../model/MathQuestion');
+const MathChapter = require('../../model/MathChapter');
 const { VocabScore } = require('../../model/vocabScoreSchema');
 const VocabQuestion = require('../../model/vocabSchema');
 const ExamModule = require('../../model/ExamModule');
@@ -29,10 +30,11 @@ const daysAgo = (n) => new Date(Date.now() - n * 864e5);
 
 async function seed() {
     // Fictional people only (example.com addresses are reserved and never deliver).
-    const [asha, ravi, admin] = await User.insertMany([
+    const [asha, ravi, admin, demo] = await User.insertMany([
         { name: 'Asha Rao', email: STUDENT, password: 'x'.repeat(10) },
         { name: 'Ravi', email: OTHER_STUDENT, password: 'x'.repeat(10) },
-        { name: 'Test Admin', email: ADMIN, password: 'x'.repeat(10), role: 'admin' }
+        { name: 'Test Admin', email: ADMIN, password: 'x'.repeat(10), role: 'admin' },
+        { name: 'Funder Demo', email: 'demo@example.com', password: 'x'.repeat(10), role: 'demo' }
     ], { rawResult: false, lean: false });
 
     await forFamily('sat').insertMany([
@@ -57,6 +59,7 @@ async function seed() {
         options: [{ text: '2', correct: true, feedback: 'ok' }, { text: '11', correct: false, feedback: 'no', misconceptionId: 'E-1' }],
         misconceptions: [{ misconceptionId: 'E-1', description: 'Joins the digits', rootCause: 'Digit Joining — treats plus as writing digits side by side', remediation: 'Use a number line.' }]
     });
+    await MathChapter.create({ grade: 'grade-6', gradeLabel: 'Grade 6', chapterSlug: 'ch-1-numbers', chapterName: 'Numbers', level: 1, title: 'Numbers · Core' });
     await MathScore.create({
         username: 'Asha Rao', email: STUDENT,
         attempts: [{
@@ -80,7 +83,7 @@ async function seed() {
         }]
     });
 
-    return { asha, ravi, admin };
+    return { asha, ravi, admin, demo };
 }
 
 async function startTestApp(port = 0) {
@@ -103,6 +106,7 @@ async function startTestApp(port = 0) {
     });
     return {
         app,
+        users,
         baseUrl: `http://127.0.0.1:${server.address().port}/api`,
         async stop() {
             await new Promise((resolve) => server.close(resolve));

@@ -14,13 +14,14 @@ const call = (method, path, user, body) => fetch(`${ctx.baseUrl}${path}`, {
 });
 
 // Every (method, path) the admin router serves, with route params filled by a dummy value.
-const DUMMY_ID = '000000000000000000000000';
+const DUMMY = { studentId: '11111111-1111-4111-8111-111111111111', id: '000000000000000000000000' };
 const adminRoutes = adminRouter.stack
     .filter((layer) => layer.route)
     .flatMap((layer) => Object.keys(layer.route.methods).map((method) => ({
         method: method.toUpperCase(),
-        path: `/admin${layer.route.path.replace(/:[A-Za-z]+/g, DUMMY_ID)}`
+        path: `/admin${layer.route.path.replace(/:([A-Za-z]+)/g, (m, name) => DUMMY[name] || DUMMY.id)}`
     })));
+const WRITE_ROUTES = adminRoutes.filter((r) => r.method !== 'GET' && !r.path.endsWith('/reveal-email'));
 
 before(async () => { ctx = await startTestApp(); });
 after(async () => { await ctx.stop(); });
@@ -42,6 +43,16 @@ describe('admin routes', () => {
             assert.ok(status !== 401 && status !== 403, `admin got ${status}`);
         });
     }
+
+    for (const { method, path } of WRITE_ROUTES) {
+        test(`${method} ${path} → 403 for a demo account (read-only)`, async () => {
+            assert.equal((await call(method, path, 'demo')).status, 403);
+        });
+    }
+
+    test('the audit log is for real admins only', async () => {
+        assert.equal((await call('GET', '/admin/audit-log', 'demo')).status, 403);
+    });
 
     test('admin responses are not cacheable and send no referrer', async () => {
         const res = await call('GET', '/admin/scores', 'admin');

@@ -9,6 +9,7 @@ import { ScoreText } from './AdminCourseDashboard';
 import StudentDiagnosis from './StudentDiagnosis';
 import MistakePatterns from './MistakePatterns';
 import { loadMathCatalog } from './mathGaps';
+import MaskedEmail from './MaskedEmail';
 import './admin.css';
 
 const SECTION_COLORS = ['#15803d', '#1e40af', '#ea580c', '#0891b2', '#be185d'];
@@ -19,7 +20,8 @@ export default function AdminUserDetail() {
   const key = findCourse(requested) ? requested : 'maths';
   const course = findCourse(key);
   const exam = isExamCourse(key);
-  const email = searchParams.get('email') || '';
+  // Opaque student ID (UUID). Emails never appear in this page's URL or its API calls.
+  const studentId = searchParams.get('student') || '';
 
   const [data, setData] = useState(null);
   const [sections, setSections] = useState([]);
@@ -38,8 +40,7 @@ export default function AdminUserDetail() {
       try {
         // Start the topic-name catalog alongside the scores (it's cached for the diagnostic report).
         if (key === 'maths') loadMathCatalog();
-        const path = key === 'maths' ? '/admin/scores/math' : '/admin/scores/exams';
-        const response = await apiFetch(`${path}/${encodeURIComponent(email)}`);
+        const response = await apiFetch(`/admin/students/${encodeURIComponent(studentId)}/${key === 'maths' ? 'math' : 'exams'}`);
         if (response.status === 404) {
           if (!cancelled) setData(null);
           return;
@@ -59,11 +60,12 @@ export default function AdminUserDetail() {
       }
     }
 
-    if (email) load();
+    if (studentId) load();
+    else setLoading(false);
     return () => {
       cancelled = true;
     };
-  }, [key, exam, email]);
+  }, [key, exam, studentId]);
 
   useEffect(() => {
     if (review) reviewRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -89,7 +91,7 @@ export default function AdminUserDetail() {
         {loading && <p>Loading&hellip;</p>}
         {error && <p className="text-danger">{error}</p>}
         {!loading && !error && !entries.length && (
-          <div className="adm-panel adm-panel-pad">No {course.label} attempts recorded for {email} yet.</div>
+          <div className="adm-panel adm-panel-pad">No {course.label} attempts recorded for this student yet.</div>
         )}
 
         {!loading && !error && entries.length > 0 && (
@@ -101,7 +103,7 @@ export default function AdminUserDetail() {
               <div className={`adm-detail-grid${exam ? '' : ' adm-detail-grid-3'}`}>
                 <div>
                   <div className="adm-detail-label">Student Information</div>
-                  <p>Email: <strong>{data.email}</strong></p>
+                  <p>Email: <MaskedEmail studentId={data.studentId} masked={data.emailMasked} /></p>
                   <p>Name: <strong>{data.username}</strong></p>
                 </div>
                 {!exam ? (

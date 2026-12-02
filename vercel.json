@@ -10,6 +10,16 @@
   ],
   "routes": [
     {
+      "src": "/admin(/.*)?",
+      "headers": { "Referrer-Policy": "no-referrer", "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" },
+      "continue": true
+    },
+    {
+      "src": "/(.*)",
+      "headers": { "Referrer-Policy": "strict-origin-when-cross-origin" },
+      "continue": true
+    },
+    {
       "src": "/(assets|img)/(.*)",
       "dest": "/Front/client/$1/$2"
     },

@@ -594,3 +594,50 @@
   cursor: pointer;
 }
 .adm-trend-select:focus { outline: 2px solid #c4b5fd; outline-offset: 1px; }
+
+/* ---------- Privacy: demo bar, masked email, print ---------- */
+
+.adm-demo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.45rem 1.25rem;
+  font: 500 0.85rem/1.4 'Poppins', sans-serif;
+  background: #e8edf3;
+  color: #1e293b;
+  border-bottom: 1px solid #cbd5e1;
+}
+.adm-demo-bar.is-on { background: #fef3c7; color: #713f12; border-bottom-color: #f59e0b; }
+.adm-demo-bar i { margin-right: 0.25rem; }
+.adm-demo-toggle {
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  padding: 0.15rem 0.75rem;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.adm-demo-toggle:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+
+.adm-email { display: inline-flex; align-items: baseline; gap: 0.4rem; flex-wrap: wrap; }
+.adm-email-print { display: none; }
+.adm-link-btn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.adm-link-btn:disabled { color: #475569; cursor: default; }
+
+/* Printouts and "save as PDF" exports always carry the masked email, never a revealed one. */
+@media print {
+  .adm-email-full, .adm-link-btn, .adm-demo-toggle { display: none !important; }
+  .adm-email-print { display: inline !important; }
+}

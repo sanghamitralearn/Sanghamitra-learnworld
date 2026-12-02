@@ -6,7 +6,7 @@ const examsRouter = require('./router/exams');
 const adminRouter = require('./router/admin');
 const meRouter = require('./router/me');
 const authenticate = require('./middleware/authenticate');
-const requireAdmin = require('./middleware/requireAdmin');
+const { requireStaff } = require('./middleware/staff');
 
 // Admin responses carry student data: never cache them, and never send the page URL onward.
 function adminHeaders(req, res, next) {
@@ -19,8 +19,10 @@ function mountRoutes(app) {
     app.use('/api', authRouter);
     app.use('/api/math', mathRouter);
     app.use('/api/exams', examsRouter);
-    // Server-side gate for every admin endpoint: 401 without a session, 403 for non-admins.
-    app.use('/api/admin', adminHeaders, authenticate, requireAdmin, adminRouter);
+    // Server-side gate for every admin endpoint: 401 without a session, 403 for students.
+    // Demo accounts get in read-only and only ever see fictional students; write routes inside
+    // the admin router additionally require the real admin role (requireAdmin).
+    app.use('/api/admin', adminHeaders, authenticate, requireStaff, adminRouter);
     app.use('/api/me', meRouter);
 }
 

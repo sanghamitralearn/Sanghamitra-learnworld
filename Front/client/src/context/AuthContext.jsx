@@ -39,7 +39,14 @@ export function AuthProvider({ children }) {
   }, []);
 
   return (
-    <AuthContext.Provider value={{ authenticated, checked, role, isAdmin: role === 'admin', checkAuth, logout }}>
+    <AuthContext.Provider value={{
+      authenticated, checked, role,
+      isAdmin: role === 'admin',
+      // Staff = may open the admin screens. Demo accounts only ever get fictional data (server-enforced).
+      isStaff: role === 'admin' || role === 'demo',
+      isDemoAccount: role === 'demo',
+      checkAuth, logout
+    }}>
       {children}
     </AuthContext.Provider>
   );

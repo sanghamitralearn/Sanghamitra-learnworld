@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { apiFetch } from '../../api/client';
 import {
-  courseStudents, findCourse, formatDateTime, isExamCourse, latestWhere, loadSections, percentOf, scoreTone
+  courseStudents, findCourse, formatDateTime, isExamCourse, latestWhere, loadSections, percentOf, scoreTone, studentUrl
 } from './adminCourses';
 import './admin.css';
 
@@ -60,7 +60,7 @@ export default function AdminCourseDashboard() {
 
   const allEntries = students.flatMap((s) => s.entries);
   const avg = allEntries.length ? Math.round(allEntries.reduce((sum, a) => sum + a.percent, 0) / allEntries.length) : 0;
-  const openStudent = (email) => navigate(`/admin/user-detail?course=${key}&email=${encodeURIComponent(email)}`);
+  const openStudent = (studentId) => navigate(studentUrl(studentId, key));
 
   return (
     <section className="adm-page">
@@ -137,10 +137,10 @@ export default function AdminCourseDashboard() {
                   const latest = s.entries[s.entries.length - 1];
                   const full = exam ? latestWhere(s.entries, (a) => a.scope === 'full') : null;
                   return (
-                    <tr key={s.email}>
+                    <tr key={s.rowKey}>
                       <td>
                         <div className="adm-student-name">{s.username}</div>
-                        <div className="adm-student-email">{s.email}</div>
+                        <div className="adm-student-email">{s.emailMasked}</div>
                       </td>
                       {exam ? (
                         <>
@@ -163,9 +163,11 @@ export default function AdminCourseDashboard() {
                       )}
                       <td className="adm-muted-cell">{formatDateTime(latest.date)}</td>
                       <td>
-                        <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => openStudent(s.email)}>
-                          View &rarr;
-                        </button>
+                        {s.studentId ? (
+                          <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => openStudent(s.studentId)}>
+                            View &rarr;
+                          </button>
+                        ) : <span className="adm-muted-cell" title="Scores exist but no login account matches them">No account</span>}
                       </td>
                     </tr>
                   );

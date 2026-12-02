@@ -25,7 +25,8 @@ app.use(cors({
     origin: ['http://127.0.0.1:5500','https://sanghamitra-learnworld-mu.vercel.app','https://sanghamitralearning.vercel.app'], // Replace with your frontend URL
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept']
+    allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept', 'X-Demo-Mode'],
+    exposedHeaders: ['X-Demo-Mode']
 }));
 app.use(cookieParser());
 

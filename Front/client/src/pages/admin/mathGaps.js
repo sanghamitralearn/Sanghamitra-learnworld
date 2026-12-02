@@ -368,7 +368,7 @@ export function diagnoseStudent(entries, catalog, threshold = DEFAULT_THRESHOLD)
 }
 
 // Everything the insights page shows, from the students' attempts and the chapter catalog.
-// students: [{ email, username, entries }] with maths entries from entriesFor().
+// students: [{ studentId, rowKey, emailMasked, username, entries }] from courseStudents().
 export function buildInsights(students, catalog, threshold = DEFAULT_THRESHOLD) {
   const catalogByKey = new Map((catalog?.chapters || []).map((c) => [c.key, c]));
 
@@ -377,7 +377,9 @@ export function buildInsights(students, catalog, threshold = DEFAULT_THRESHOLD) 
     const gaps = chapters.flatMap((c) => topicGaps(c, threshold).map((g) => ({ ...g, chapterKey: c.key, chapterName: c.chapterName })));
     const percent = avg(chapters.map((c) => c.percent));
     return {
-      email: s.email,
+      studentId: s.studentId,
+      rowKey: s.rowKey,
+      emailMasked: s.emailMasked,
       username: s.username,
       percent,
       band: bandFor(percent).id,
@@ -400,7 +402,7 @@ export function buildInsights(students, catalog, threshold = DEFAULT_THRESHOLD) 
     rows.forEach(({ person, ch }) => ch.topics.forEach((t) => {
       const e = topicMap.get(t.code) || { code: t.code, name: t.name, scores: [], affected: [] };
       e.scores.push(t.percent);
-      if (t.percent < threshold) e.affected.push({ email: person.email, username: person.username, percent: t.percent });
+      if (t.percent < threshold) e.affected.push({ rowKey: person.rowKey, studentId: person.studentId, username: person.username, percent: t.percent });
       topicMap.set(t.code, e);
     }));
     const topics = [...topicMap.values()].map((t) => ({
