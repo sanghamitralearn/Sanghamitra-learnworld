@@ -10,6 +10,10 @@ import StudentDiagnosis from './StudentDiagnosis';
 import MistakePatterns from './MistakePatterns';
 import { loadMathCatalog } from './mathGaps';
 import MaskedEmail from './MaskedEmail';
+import { PhaseCell, StatusChip } from './attemptUi';
+import {
+  DEFAULT_THRESHOLD, STATUS, isCompleted, pointsDisplay, studentReport
+} from '../../shared/attemptMetrics';
 import './admin.css';
 
 const SECTION_COLORS = ['#15803d', '#1e40af', '#ea580c', '#0891b2', '#be185d'];
@@ -71,14 +75,21 @@ export default function AdminUserDetail() {
     if (review) reviewRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }, [review]);
 
+  const [catalog, setCatalog] = useState(null);
+  useEffect(() => {
+    if (key !== 'maths') return undefined;
+    let cancelled = false;
+    loadMathCatalog().then((c) => { if (!cancelled) setCatalog(c); });
+    return () => { cancelled = true; };
+  }, [key]);
+
   const entries = useMemo(() => (data ? entriesFor(key, data) : []), [data, key]);
   const fulls = useMemo(() => (exam ? fullTests(entries) : entries), [entries, exam]);
   const latestFull = fulls[fulls.length - 1] || null;
   const headline = latestFull || entries[entries.length - 1] || null;
   const headlinePct = headline ? percentOf(headline.correct, headline.total) ?? 0 : 0;
-  const avgPct = entries.length ? Math.round(entries.reduce((s, a) => s + (a.percent || 0), 0) / entries.length) : 0;
-  const bestPct = entries.reduce((m, a) => Math.max(m, a.percent || 0), 0);
-  const prevPct = !exam && entries.length > 1 ? entries[entries.length - 2].percent : null;
+  // Maths: every number on the page comes from this one report (shared/attemptMetrics.js).
+  const report = useMemo(() => (!exam && entries.length ? studentReport(entries, catalog, { threshold: DEFAULT_THRESHOLD }) : null), [exam, entries, catalog]);
 
   return (
     <section className="adm-page">
@@ -108,33 +119,8 @@ export default function AdminUserDetail() {
                 </div>
                 {!exam ? (
                   <>
-                  <div>
-                    <div className="adm-detail-label">Performance Summary</div>
-                    <p>Total Submissions: <strong>{entries.length}</strong></p>
-                    <p>Chapters Attempted: <strong>{new Set(entries.map((a) => `${a.grade}|${a.chapter_slug}`)).size}</strong></p>
-                    <p>Average Score: <strong className={`tone-${scoreTone(avgPct)}`}>{avgPct}%</strong></p>
-                    <p>Best Score: <strong className={`tone-${scoreTone(bestPct)}`}>{bestPct}%</strong></p>
-                  </div>
-                  <div>
-                    <div className="adm-detail-label">Latest Score</div>
-                    <div className={`adm-latest-focus focus-${scoreTone(headlinePct)}`} aria-label={`Latest score ${headline.correct} out of ${headline.total}, ${headlinePct}%`}>
-                      <div className="adm-latest-big">
-                        <strong>{headline.correct}</strong>
-                        <span className="adm-latest-of">/ {headline.total}</span>
-                        <span className={`adm-pct-badge tone-${scoreTone(headlinePct)}`}>{headlinePct}%</span>
-                      </div>
-                      {prevPct !== null && (
-                        <div className={`adm-latest-change ${headlinePct - prevPct < 0 ? 'is-down' : headlinePct - prevPct > 0 ? 'is-up' : ''}`}>
-                          <i className={`bi ${headlinePct - prevPct < 0 ? 'bi-arrow-down-right' : headlinePct - prevPct > 0 ? 'bi-arrow-up-right' : 'bi-dash'}`}></i>
-                          {headlinePct - prevPct === 0 ? 'Same as' : `${Math.abs(headlinePct - prevPct)} pts ${headlinePct - prevPct < 0 ? 'lower than' : 'higher than'}`} previous attempt ({prevPct}%)
-                        </div>
-                      )}
-                      <div className="adm-latest-meta">
-                        <em><strong>{headline.chapter_name}</strong> &middot; Grade {gradeNumber(headline.grade)} &middot; Level {headline.level}</em>
-                        <span>{formatDateTime(headline.date)}</span>
-                      </div>
-                    </div>
-                  </div>
+                  <MathHeadline report={report} />
+                  <LatestScoreCard summary={report.summary} />
                   </>
                 ) : (
                 <div>
@@ -154,7 +140,7 @@ export default function AdminUserDetail() {
               </div>
             </div>
 
-            {!exam ? <MistakePatterns entries={entries} /> : (
+            {!exam ? <MistakePatterns entries={report.entries} /> : (
             <div className="adm-banner">
               <div>
                 <h2>{exam && latestFull ? 'Combined Score' : 'Latest Score'}</h2>
@@ -181,7 +167,7 @@ export default function AdminUserDetail() {
                 onReview={setReview}
               />
             ) : (
-              <MathSections entries={entries} username={data.username} onReview={setReview} />
+              <MathSections report={report} catalog={catalog} username={data.username} onReview={setReview} />
             )}
 
             {review && (
@@ -432,24 +418,122 @@ function ExamSections({ course, entries, fulls, latestFull, sections, onReview }
   );
 }
 
-function MathSections({ entries, username, onReview }) {
-  const latest = entries[entries.length - 1];
-  const best = entries.reduce((b, a) => (a.percent > b.percent ? a : b), entries[0]);
-  const avg = Math.round(entries.reduce((sum, a) => sum + a.percent, 0) / entries.length);
-  const first = entries[0];
+// Headline numbers at the top of the page. Averages and best use completed attempts only; the
+// unfinished count and its caveat sit right beside them.
+function MathHeadline({ report }) {
+  const { summary: s, chapters } = report;
+  return (
+    <div>
+      <div className="adm-detail-label">Performance Summary</div>
+      <p>
+        Attempts: <strong>{s.attempts}</strong>{' '}
+        <small className="adm-muted-cell">({s.completed} completed · {s.partial} partial · {s.abandoned} abandoned)</small>
+      </p>
+      <p>Completion rate: <strong className={`tone-${scoreTone(s.completionRate)}`}>{s.completionRate ?? 0}%</strong> <small className="adm-muted-cell">of attempts completed</small></p>
+      {s.unfinished > 0 && (
+        <p className="adm-caveat" role="note">
+          <i className="bi bi-hourglass-split" aria-hidden="true"></i>{' '}
+          <strong>{s.unfinished} unfinished</strong> attempt{s.unfinished === 1 ? '' : 's'} left out of the scores below. Scores may understate what the student knows.
+        </p>
+      )}
+      <p>Average score: <ScorePct value={s.average} /> <small className="adm-muted-cell">completed attempts</small></p>
+      <p>Best score: <ScorePct value={s.best?.percent ?? null} /> <small className="adm-muted-cell">completed attempts</small></p>
+      <p>
+        Chapters attempted: <strong>{chapters.attempted}</strong>{' '}
+        <small className="adm-muted-cell">({chapters.withDiagnosticData} with diagnostic data)</small>
+      </p>
+    </div>
+  );
+}
 
+const ScorePct = ({ value }) => (value === null || value === undefined
+  ? <strong className="tone-muted">n/a</strong>
+  : <strong className={`tone-${scoreTone(value)}`}>{value}%</strong>);
+
+// Latest attempt. A completed one is compared with the previous completed attempt; an unfinished
+// one says so plainly instead of showing a collapse.
+function LatestScoreCard({ summary: s }) {
+  const latest = s.latest;
+  const meta = (a) => (
+    <div className="adm-latest-meta">
+      <em><strong>{a.chapter_name}</strong> &middot; Grade {gradeNumber(a.grade)} &middot; Level {a.level}</em>
+      <span>{formatDateTime(a.date)}</span>
+    </div>
+  );
+
+  if (!s.latestIsCompleted) {
+    const d = latest.phases.diagnostic;
+    return (
+      <div>
+        <div className="adm-detail-label">Latest Attempt</div>
+        <div className="adm-latest-focus focus-muted" aria-label="Latest attempt not completed">
+          <div className="adm-latest-incomplete">
+            <StatusChip status={latest.status} />
+            <strong>Attempt not completed</strong>
+          </div>
+          <p className="adm-latest-note">
+            Warm-up {latest.phases.warmup.correct}/{latest.phases.warmup.answered} ·{' '}
+            {d.answered ? `Diagnostic ${d.answered} of ${d.offered} answered` : 'Diagnostic not reached'}
+          </p>
+          {meta(latest)}
+          {s.latestCompleted && (
+            <p className="adm-latest-last">
+              Last completed: <ScorePct value={s.latestCompleted.percent} /> · {s.latestCompleted.chapter_name} L{s.latestCompleted.level} · {formatDateTime(s.latestCompleted.date)}
+            </p>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  const change = s.change;
+  return (
+    <div>
+      <div className="adm-detail-label">Latest Score</div>
+      <div className={`adm-latest-focus focus-${scoreTone(latest.percent)}`} aria-label={`Latest score ${latest.correct} out of ${latest.answered} answered, ${latest.percent}%`}>
+        <div className="adm-latest-big">
+          <strong>{latest.correct}</strong>
+          <span className="adm-latest-of">/ {latest.answered}</span>
+          <span className={`adm-pct-badge tone-${scoreTone(latest.percent)}`}>{latest.percent}%</span>
+        </div>
+        {change !== null ? (
+          <div className={`adm-latest-change ${change < 0 ? 'is-down' : change > 0 ? 'is-up' : ''}`}>
+            <i className={`bi ${change < 0 ? 'bi-arrow-down-right' : change > 0 ? 'bi-arrow-up-right' : 'bi-dash'}`}></i>
+            {change === 0 ? 'Same as' : `${Math.abs(change)} pts ${change < 0 ? 'lower than' : 'higher than'}`} the previous completed attempt ({s.previousCompleted.percent}%)
+          </div>
+        ) : <div className="adm-latest-change">First completed attempt</div>}
+        {meta(latest)}
+      </div>
+    </div>
+  );
+}
+
+function MathSections({ report, catalog, username, onReview }) {
+  const { entries, summary: s } = report;
+  const latest = s.latest;
   const [trendMetric, setTrendMetric] = useState('total');
 
+  // Completed attempts form the trend line; unfinished ones are hollow points, not joined.
   const chart = useMemo(() => {
     const m = TREND_METRICS[trendMetric];
+    const value = (a) => m.percent(a);
     return {
       labels: entries.map((_, i) => `A${i + 1}`),
-      datasets: [{
-        label: m.label,
-        data: entries.map((a) => m.percent(a)),
-        color: m.color,
-        details: entries.map((a) => trendDetails(trendMetric, a))
-      }]
+      datasets: [
+        {
+          label: `${m.label} · completed`,
+          data: entries.map((a) => (isCompleted(a) ? value(a) : null)),
+          color: m.color,
+          details: entries.map((a) => trendDetails(trendMetric, a))
+        },
+        {
+          label: 'Not completed',
+          hollow: true,
+          data: entries.map((a) => (isCompleted(a) ? null : value(a))),
+          color: '#64748b',
+          details: entries.map((a) => [`Status: ${STATUS[a.status].label}`, ...trendDetails(trendMetric, a)])
+        }
+      ]
     };
   }, [entries, trendMetric]);
 
@@ -458,36 +542,34 @@ function MathSections({ entries, username, onReview }) {
       <div className="adm-two-col">
         <div className="adm-panel adm-panel-pad">
           <div className="adm-card-head">
-            <h3>Latest Attempt</h3>
-            <ScoreHeader correct={latest.correct} total={latest.total} />
+            <h3>Latest Attempt <StatusChip status={latest.status} /></h3>
+            {latest.percent !== null && <ScoreHeader correct={latest.correct} total={latest.answered} />}
           </div>
-          <div className="adm-section-row"><span className="adm-section-name">Warmup</span><ScoreText correct={latest.warmup_correct} total={latest.warmup_total} /></div>
-          <div className="adm-section-row"><span className="adm-section-name">Diagnostic</span><ScoreText correct={latest.diagnostic_correct} total={latest.diagnostic_total} /></div>
-          <div className="adm-section-row">
-            <span className="adm-section-name">Recheck</span>
-            {latest.recheck_total === 0 && percentOf(latest.diagnostic_correct, latest.diagnostic_total) >= 90
-              ? <span className="adm-score tone-high">Not needed (≥90%)</span>
-              : <ScoreText correct={latest.recheck_correct} total={latest.recheck_total} />}
-          </div>
-          <div className="adm-section-row"><span className="adm-section-name">Points</span><strong>{latest.total_score}</strong></div>
+          <div className="adm-section-row"><span className="adm-section-name">Warmup</span><PhaseCell attempt={latest} phase="warmup" /></div>
+          <div className="adm-section-row"><span className="adm-section-name">Diagnostic</span><PhaseCell attempt={latest} phase="diagnostic" /></div>
+          <div className="adm-section-row"><span className="adm-section-name">Recheck</span><PhaseCell attempt={latest} phase="recheck" /></div>
+          <div className="adm-section-row"><span className="adm-section-name">Points</span><strong>{pointsDisplay(latest)}</strong></div>
           <button type="button" className="adm-btn adm-btn-purple adm-btn-block" onClick={() => onReview(latest)}>
             View Full Analysis &rarr;
           </button>
-          <div className="adm-card-foot">{formatDateTime(latest.date)}</div>
+          <div className="adm-card-foot">{formatDateTime(latest.date)} · scores count answered questions only</div>
         </div>
 
         <div className="adm-panel adm-panel-pad">
-          <div className="adm-card-head"><h3>Progress</h3></div>
-          <div className="adm-section-row"><span className="adm-section-name">Attempts</span><strong>{entries.length}</strong></div>
-          <div className="adm-section-row"><span className="adm-section-name">Best score</span><span className={`adm-score tone-${scoreTone(best.percent)}`}>{best.percent}%</span></div>
-          <div className="adm-section-row"><span className="adm-section-name">Average score</span><span className={`adm-score tone-${scoreTone(avg)}`}>{avg}%</span></div>
+          <div className="adm-card-head"><h3>Progress</h3><small className="adm-muted-cell">completed attempts only</small></div>
+          <div className="adm-section-row">
+            <span className="adm-section-name">Attempts</span>
+            <span><strong>{s.attempts}</strong> <small className="adm-muted-cell">· {s.completed} completed · {s.unfinished} unfinished</small></span>
+          </div>
+          <div className="adm-section-row"><span className="adm-section-name">Best score</span><span className="adm-score"><ScorePct value={s.best?.percent ?? null} /></span></div>
+          <div className="adm-section-row"><span className="adm-section-name">Average score</span><span className="adm-score"><ScorePct value={s.average} /></span></div>
           <div className="adm-section-row">
             <span className="adm-section-name">First &rarr; Latest</span>
-            <span>
-              <span className={`adm-score tone-${scoreTone(first.percent)}`}>{first.percent}%</span>
-              {' '}&rarr;{' '}
-              <span className={`adm-score tone-${scoreTone(latest.percent)}`}>{latest.percent}%</span>
-            </span>
+            {s.first ? (
+              <span>
+                <ScorePct value={s.first.percent} />{' '}&rarr;{' '}<ScorePct value={s.latestCompleted.percent} />
+              </span>
+            ) : <span className="adm-not-reached">No completed attempt yet</span>}
           </div>
         </div>
       </div>
@@ -496,7 +578,7 @@ function MathSections({ entries, username, onReview }) {
       <div className="adm-two-col">
         <div className="adm-panel">
           <div className="adm-panel-head adm-panel-head-sm">
-            <span>Attempt History <small className="adm-muted-cell">({entries.length} attempts)</small></span>
+            <span>Attempt History <small className="adm-muted-cell">({s.attempts} attempts · {s.unfinished} unfinished)</small></span>
           </div>
           <div className="table-responsive adm-scroll">
             <table className="adm-table adm-table-compact">
@@ -506,6 +588,7 @@ function MathSections({ entries, username, onReview }) {
                   <th>Chapter</th>
                   <th>Grade</th>
                   <th>Level</th>
+                  <th>Status</th>
                   <th>Warmup</th>
                   <th>Diagnostic</th>
                   <th>Recheck</th>
@@ -516,15 +599,16 @@ function MathSections({ entries, username, onReview }) {
               </thead>
               <tbody>
                 {[...entries].reverse().map((a, idx) => (
-                  <tr key={a._id || idx}>
+                  <tr key={a._id || idx} className={isCompleted(a) ? '' : 'is-unfinished'}>
                     <td>#{entries.length - idx}</td>
                     <td>{a.chapter_name}</td>
                     <td>{gradeNumber(a.grade)}</td>
                     <td>{a.level}</td>
-                    <td><ScoreText correct={a.warmup_correct} total={a.warmup_total} /></td>
-                    <td><ScoreText correct={a.diagnostic_correct} total={a.diagnostic_total} /></td>
-                    <td><ScoreText correct={a.recheck_correct} total={a.recheck_total} /></td>
-                    <td>{a.total_score}</td>
+                    <td><StatusChip status={a.status} /></td>
+                    <td><PhaseCell attempt={a} phase="warmup" /></td>
+                    <td><PhaseCell attempt={a} phase="diagnostic" /></td>
+                    <td><PhaseCell attempt={a} phase="recheck" /></td>
+                    <td>{pointsDisplay(a)}</td>
                     <td className="adm-muted-cell">{formatDateTime(a.date)}</td>
                     <td>
                       <button type="button" className="adm-icon-btn" onClick={() => onReview(a)} aria-label="Review questions">
@@ -551,12 +635,15 @@ function MathSections({ entries, username, onReview }) {
           </div>
           <div className="adm-panel-pad">
             <TrendChart labels={chart.labels} datasets={chart.datasets} />
+            <p className="adm-chart-note">
+              The line joins completed attempts only. Open circles are unfinished attempts, scored on the questions answered; they are not part of the trend or the averages.
+            </p>
           </div>
         </div>
       </div>
 
       <div className="mt-4">
-        <StudentDiagnosis entries={entries} username={username} />
+        <StudentDiagnosis report={report} catalog={catalog} username={username} />
       </div>
     </>
   );
@@ -572,22 +659,27 @@ function phaseSeconds(a, phase) {
 
 const timeText = (sec) => (sec > 0 ? formatDuration(sec) : 'not recorded');
 
+// Percentages over answered questions (null = nothing answered in that phase, so no point).
 const TREND_METRICS = {
   total: { label: 'Total', color: '#7c3aed', percent: (a) => a.percent },
-  warmup: { label: 'Warmup', color: '#15803d', percent: (a) => percentOf(a.warmup_correct, a.warmup_total) },
-  diagnostic: { label: 'Diagnostic', color: '#ea580c', percent: (a) => percentOf(a.diagnostic_correct, a.diagnostic_total) }
+  warmup: { label: 'Warmup', color: '#15803d', percent: (a) => a.warmupPercent },
+  diagnostic: { label: 'Diagnostic', color: '#c2410c', percent: (a) => a.diagnosticPercent }
 };
 
-// Tooltip lines for one attempt: correct/total and time spent, plus a per-phase breakdown for Total.
+// Tooltip lines for one attempt: correct/answered and time spent, plus a per-phase breakdown for Total.
 function trendDetails(metric, a) {
   const w = phaseSeconds(a, 'warmup');
   const d = phaseSeconds(a, 'diagnostic');
   const r = phaseSeconds(a, 'recheck');
   const date = `Date: ${formatDateTime(a.date)}`;
-  if (metric === 'warmup') return [`Correct: ${a.warmup_correct}/${a.warmup_total}`, `Time: ${timeText(w)}`, date];
-  if (metric === 'diagnostic') return [`Correct: ${a.diagnostic_correct}/${a.diagnostic_total}`, `Time: ${timeText(d)}`, date];
+  const ph = a.phases;
+  if (metric === 'warmup') return [`Correct: ${ph.warmup.correct}/${ph.warmup.answered}`, `Time: ${timeText(w)}`, date];
+  if (metric === 'diagnostic') {
+    return [`Correct: ${ph.diagnostic.correct}/${ph.diagnostic.answered} answered (of ${ph.diagnostic.offered})`, `Time: ${timeText(d)}`, date];
+  }
   return [
-    `Correct: ${a.correct}/${a.total}`,
+    `Correct: ${a.correct}/${a.answered} answered`,
+    ...(ph.diagnostic.answered < ph.diagnostic.offered ? [`Diagnostic: ${ph.diagnostic.answered} of ${ph.diagnostic.offered} answered`] : []),
     `Total time: ${timeText(w + d + r)}`,
     `  Warmup: ${timeText(w)}`,
     `  Diagnostic: ${timeText(d)}`,

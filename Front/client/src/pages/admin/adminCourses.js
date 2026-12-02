@@ -1,4 +1,5 @@
 import { apiFetch } from '../../api/client';
+import { enrichAttempt } from '../../shared/attemptMetrics';
 
 // Courses shown on the admin home, grouped the way the cards are laid out.
 export const COURSE_GROUPS = [
@@ -52,15 +53,13 @@ export const formatDateTime = (date) =>
 export const gradeNumber = (grade) => String(grade ?? '').replace(/^grade-/, '') || '—';
 
 // One student's attempts in a course, oldest first. Every entry carries correct / total / percent
-// so the dashboards can score maths and exam attempts the same way.
+// so the dashboards can score maths and exam attempts the same way. Maths entries also carry a
+// status (completed / partial / abandoned) and are scored over answered questions only, by the
+// shared calculation layer (shared/attemptMetrics.js).
 export function entriesFor(key, doc) {
   let entries;
   if (key === 'maths') {
-    entries = (doc.attempts || []).map((a) => {
-      const correct = a.warmup_correct + a.diagnostic_correct + a.recheck_correct;
-      const total = a.warmup_total + a.diagnostic_total + a.recheck_total;
-      return { ...a, correct, total, percent: percentOf(correct, total) ?? 0 };
-    });
+    entries = (doc.attempts || []).map(enrichAttempt);
   } else {
     entries = (doc.attempts || []).filter((a) => a.family === key);
   }

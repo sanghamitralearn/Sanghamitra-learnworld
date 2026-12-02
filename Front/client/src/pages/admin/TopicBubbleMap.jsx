@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ACTIONS, chapterKey, currentAttempts, studentSeverity } from './mathGaps';
+import { ACTIONS } from './mathGaps';
+import { topicMap } from '../../shared/attemptMetrics';
 
 // "Topic risk map" for one student's diagnostic report.
 // Rows = chapters (weakest first), x = topic score (0–100%) in the chosen phase, bubble area =
@@ -41,50 +42,14 @@ const pct = (c, t) => (t ? Math.round((c / t) * 100) : 0);
 const truncate = (s, n) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 const chapterNo = (key) => Number((/\|ch-(\d+)/.exec(key) || [])[1] || 999);
 
-// Topic scores per chapter for one phase, from the latest attempt at each chapter + level.
+// Topic scores per chapter for one phase. The numbers come from the shared calculation layer
+// (shared/attemptMetrics.js topicMap), the same function behind the page's summary sentence and
+// status, so the map and the text can't disagree.
 function chaptersForPhase(entries, catalog, phase, threshold) {
-  const topicNames = new Map((catalog?.chapters || []).map((c) => [c.key, c.topics || {}]));
-  const byChapter = new Map();
-  currentAttempts(entries).forEach((a) => {
-    const key = chapterKey(a);
-    const ch = byChapter.get(key) || { key, grade: a.grade, chapterName: a.chapter_name, topics: new Map() };
-    (a.answers || []).forEach((x) => {
-      if (x.not_attempted || !x.cluster) return;
-      if (phase !== 'all' && x.phase !== phase) return;
-      // Different levels can use different cluster codes for the same topic, so topics are merged
-      // by their name within a chapter — otherwise "Order of Operations" shows up twice.
-      const name = topicNames.get(key)?.[x.cluster] || x.cluster_name || x.cluster;
-      const nameKey = String(name).trim().toLowerCase();
-      const t = ch.topics.get(nameKey) || { code: nameKey, name, correct: 0, total: 0 };
-      t.total += 1;
-      if (x.is_correct) t.correct += 1;
-      ch.topics.set(nameKey, t);
-    });
-    byChapter.set(key, ch);
-  });
-  return [...byChapter.values()]
-    .map((c) => {
-      const topics = [...c.topics.values()].map((t) => {
-        const percent = pct(t.correct, t.total);
-        const severity = percent < threshold ? studentSeverity(percent, threshold) : null;
-        return {
-          ...t,
-          id: `${c.key}|${t.code}`,
-          chapterKey: c.key,
-          chapterName: c.chapterName,
-          percent,
-          status: !severity ? 'secure' : severity === 'high' ? 'critical' : 'gap',
-          action: severity ? ACTIONS[severity] : null
-        };
-      });
-      const correct = topics.reduce((s, t) => s + t.correct, 0);
-      const total = topics.reduce((s, t) => s + t.total, 0);
-      return {
-        ...c, topics, percent: pct(correct, total), correct, total,
-        gaps: topics.filter((t) => t.status !== 'secure').length
-      };
-    })
-    .filter((c) => c.total > 0);
+  return topicMap(entries, catalog, { phase, threshold }).chapters.map((c) => ({
+    ...c,
+    topics: c.topics.map((t) => ({ ...t, action: t.severity ? ACTIONS[t.severity] : null }))
+  }));
 }
 
 // Packs one row's bubbles: each bubble takes the free spot nearest its true score, searching a
@@ -214,7 +179,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
         <label className="tb-field tb-field-grow">
           <span>Chapter</span>
           <select className="adm-trend-select" value={chapterOn} onChange={(e) => { setChapter(e.target.value); setHover(null); }}>
-            <option value="">All chapters ({chapterOptions.length})</option>
+            <option value="">All chapters with {PHASES[phase].label.toLowerCase()} answers ({chapterOptions.length})</option>
             {chapterOptions.map((c) => (
               <option key={c.key} value={c.key}>{grades.length > 1 && !grade ? `${gradeLabel(c.grade)} · ` : ''}{c.chapterName} — {c.percent}%</option>
             ))}
@@ -238,8 +203,9 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
           foot={`${shown.length} ${shown.length === 1 ? 'chapter' : 'chapters'} · latest attempts`} />
         <Kpi label="Warm-up → diagnostic" value={stats.warmup || null} suffix="%" second={stats.diagnostic || null}
           foot={stats.warmup && stats.diagnostic ? `${stats.diagnostic - stats.warmup >= 0 ? '+' : ''}${stats.diagnostic - stats.warmup} pts on applied questions` : 'basics → applied'} />
-        <Kpi label={`Topics below ${threshold}%`} value={gapsTotal} of={points.length} tone={gapsTotal ? 'bad' : 'ok'} foot={`${counts.critical} critical · ${counts.gap} gap`} />
-        <Kpi label="Unfinished diagnostics" value={incomplete.length} tone={incomplete.length ? 'warn' : 'ok'} foot={incomplete.length ? 'scores may understate' : 'all complete'} />
+        <Kpi label={`${PHASES[phase].label} topics below ${threshold}%`} value={gapsTotal} of={points.length} tone={gapsTotal ? 'bad' : 'ok'}
+          foot={`${counts.critical} critical · ${counts.gap} gap · ${shown.filter((c) => c.gaps).length} of ${shown.length} chapters`} />
+        <Kpi label="Levels with unfinished latest attempt" value={incomplete.length} tone={incomplete.length ? 'warn' : 'ok'} foot={incomplete.length ? 'scores may understate' : 'all complete'} />
       </div>
 
       {!hasChart ? (

@@ -1,23 +1,16 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useState } from 'react';
 import { formatDateTime } from './adminCourses';
-import {
-  DEFAULT_THRESHOLD, DIAGNOSIS_STATUS, diagnoseStudent, loadMathCatalog
-} from './mathGaps';
+import { DIAGNOSIS_STATUS } from './mathGaps';
+import { INTERVENTION_RULE, TREND_RULE } from '../../shared/attemptMetrics';
 import TopicBubbleMap from './TopicBubbleMap';
 import './insights.css';
 
-// Top-of-page report for one student: overall status, what is wrong and where, and what to do next.
-export default function StudentDiagnosis({ entries, username }) {
-  const [catalog, setCatalog] = useState(null);
-  useEffect(() => {
-    let cancelled = false;
-    loadMathCatalog().then((c) => { if (!cancelled) setCatalog(c); });
-    return () => { cancelled = true; };
-  }, []);
-
-  const d = useMemo(() => diagnoseStudent(entries, catalog, DEFAULT_THRESHOLD), [entries, catalog]);
-  const status = DIAGNOSIS_STATUS[d.status];
-  const last = entries[entries.length - 1];
+// Report for one student: overall status (with the rule that produced it), a one-line verdict and
+// the topic risk map. Everything comes from the page's shared report (shared/attemptMetrics.js).
+export default function StudentDiagnosis({ report, catalog, username }) {
+  const status = DIAGNOSIS_STATUS[report.intervention.status];
+  const { summary, chapters, threshold } = report;
+  const last = summary.latest;
   const firstName = (username || 'This student').split(' ')[0];
   // Collapsed by default: the header (title + status) is a button that opens the full report.
   const [open, setOpen] = useState(false);
@@ -29,8 +22,9 @@ export default function StudentDiagnosis({ entries, username }) {
           <div className="dx-eyebrow">Diagnostic report · Mathematics</div>
           <h3 className="dx-title">Where {firstName} needs help</h3>
           <div className="dx-sub">
-            Based on {d.stats.attempts} attempts across {d.chapters.length} {d.chapters.length === 1 ? 'chapter' : 'chapters'}
-            {' · '}last active {formatDateTime(last.date)} · gap = topic below {DEFAULT_THRESHOLD}%
+            Based on {summary.attempts} attempts ({summary.completed} completed) across {chapters.attempted} {chapters.attempted === 1 ? 'chapter' : 'chapters'}
+            {' '}({chapters.withDiagnosticData} with diagnostic data)
+            {' · '}last active {formatDateTime(last.date)} · gap = topic below {threshold}%
           </div>
         </div>
         <span className="dx-head-right">
@@ -46,8 +40,31 @@ export default function StudentDiagnosis({ entries, username }) {
 
       {open && (
         <div id="dx-body" className="dx-body">
-          <p className="dx-verdict"><strong>{firstName}</strong> {d.verdict}</p>
-          <TopicBubbleMap entries={entries} catalog={catalog} stats={d.stats} incomplete={d.incomplete} threshold={DEFAULT_THRESHOLD} />
+          <p className="dx-verdict"><strong>{firstName}</strong> {report.verdict}</p>
+
+          <div className="dx-rule">
+            <div className="dx-rule-head">
+              <strong>Why “{status.label}”</strong>
+              {report.intervention.reasons.length ? (
+                <ul>{report.intervention.reasons.map((r) => <li key={r.text} className={`is-${r.level}`}>{r.text}</li>)}</ul>
+              ) : <p className="mb-0">None of the conditions below apply.</p>}
+            </div>
+            <details>
+              <summary>How this status is decided</summary>
+              <p>{INTERVENTION_RULE.text.critical}</p>
+              <p>{INTERVENTION_RULE.text.attention}</p>
+              <p><strong>Trend:</strong> {TREND_RULE.text}</p>
+              <p className="dx-rule-note">{INTERVENTION_RULE.text.note}</p>
+            </details>
+          </div>
+
+          <TopicBubbleMap
+            entries={report.entries}
+            catalog={catalog}
+            stats={{ warmup: report.warmup, diagnostic: report.diagnostic }}
+            incomplete={report.unfinished}
+            threshold={threshold}
+          />
         </div>
       )}
     </div>

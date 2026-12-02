@@ -85,7 +85,9 @@ export default function RecentActivityBell() {
                   <div className="activity-topic">{item.topic}</div>
                   <div className="activity-time">{relativeTime(item.date)}</div>
                 </div>
-                <div className={`activity-pct ${percentClass(item.percentage)}`}>{item.percentage}%</div>
+                {item.status && item.status !== 'completed'
+                  ? <div className="activity-pct activity-pct-unfinished" title="Diagnostic not finished; not scored">{item.status === 'partial' ? 'Partial' : 'Not finished'}</div>
+                  : <div className={`activity-pct ${percentClass(item.percentage)}`}>{item.percentage}%</div>}
               </div>
             ))}
           </div>

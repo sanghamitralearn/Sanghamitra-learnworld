@@ -4,6 +4,8 @@ import { apiFetch } from '../../api/client';
 import {
   courseStudents, findCourse, formatDateTime, isExamCourse, latestWhere, loadSections, percentOf, scoreTone, studentUrl
 } from './adminCourses';
+import { PhaseCell, StatusChip } from './attemptUi';
+import { isCompleted } from '../../shared/attemptMetrics';
 import './admin.css';
 
 export function ScoreText({ correct, total }) {
@@ -59,7 +61,10 @@ export default function AdminCourseDashboard() {
   }
 
   const allEntries = students.flatMap((s) => s.entries);
-  const avg = allEntries.length ? Math.round(allEntries.reduce((sum, a) => sum + a.percent, 0) / allEntries.length) : 0;
+  // Maths: averages use completed attempts only (shared/attemptMetrics.js); unfinished are counted apart.
+  const scored = exam ? allEntries : allEntries.filter(isCompleted);
+  const unfinished = exam ? 0 : allEntries.length - scored.length;
+  const avg = scored.length ? Math.round(scored.reduce((sum, a) => sum + a.percent, 0) / scored.length) : null;
   const openStudent = (studentId) => navigate(studentUrl(studentId, key));
 
   return (
@@ -93,15 +98,15 @@ export default function AdminCourseDashboard() {
           <div className="adm-stat-card">
             <div className="adm-stat-icon tone-green"><i className="bi bi-bar-chart-fill"></i></div>
             <div>
-              <div className="adm-stat-value">{avg}%</div>
-              <div className="adm-stat-label">Average Score</div>
+              <div className="adm-stat-value">{avg === null ? 'n/a' : `${avg}%`}</div>
+              <div className="adm-stat-label">Average Score{exam ? '' : ' (completed attempts)'}</div>
             </div>
           </div>
           <div className="adm-stat-card">
             <div className="adm-stat-icon tone-orange"><i className="bi bi-journals"></i></div>
             <div>
               <div className="adm-stat-value">{allEntries.length}</div>
-              <div className="adm-stat-label">Total Submissions</div>
+              <div className="adm-stat-label">Total Submissions{unfinished ? ` · ${unfinished} unfinished` : ''}</div>
             </div>
           </div>
         </div>
@@ -123,6 +128,7 @@ export default function AdminCourseDashboard() {
                     </>
                   ) : (
                     <>
+                      <th>Latest status</th>
                       <th>Warmup</th>
                       <th>Diagnostic</th>
                       <th>Recheck</th>
@@ -152,13 +158,10 @@ export default function AdminCourseDashboard() {
                         </>
                       ) : (
                         <>
-                          <td><ScoreText correct={latest.warmup_correct} total={latest.warmup_total} /></td>
-                          <td><ScoreText correct={latest.diagnostic_correct} total={latest.diagnostic_total} /></td>
-                          <td>
-                            {latest.recheck_total === 0 && percentOf(latest.diagnostic_correct, latest.diagnostic_total) >= 90
-                              ? <span className="adm-score tone-high">Not needed</span>
-                              : <ScoreText correct={latest.recheck_correct} total={latest.recheck_total} />}
-                          </td>
+                          <td><StatusChip status={latest.status} /></td>
+                          <td><PhaseCell attempt={latest} phase="warmup" /></td>
+                          <td><PhaseCell attempt={latest} phase="diagnostic" /></td>
+                          <td><PhaseCell attempt={latest} phase="recheck" /></td>
                         </>
                       )}
                       <td className="adm-muted-cell">{formatDateTime(latest.date)}</td>

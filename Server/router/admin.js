@@ -10,7 +10,7 @@ const User = require('../model/userSchema');
 const { FAMILIES } = require('../model/ExamQuestion');
 const { scoresFor } = require('../model/ExamScore');
 const requireAdmin = require('../middleware/requireAdmin');
-const { accuracyForAttempt, accuracyForAssessment } = require('../utils/scoreStats');
+const { accuracyForAttempt, accuracyForAssessment, attemptStatus } = require('../utils/scoreStats');
 const { COURSE_LABELS, examPercent, mathReviewRows, examQuestionsByItem, annotateExamAnswer } = require('../utils/attemptReview');
 const { isStudentId, publicIdsFor, userByPublicId, redactDoc } = require('../utils/privacy');
 const { audit } = require('../utils/audit');
@@ -335,6 +335,7 @@ router.get('/recent-activity', async (req, res) => {
             subject: 'maths',
             ...who(doc),
             topic: `${attempt.chapter_name} — Level ${attempt.level}`,
+            status: attemptStatus(attempt),
             percentage: Math.round(accuracyForAttempt(attempt)),
             date: attempt.date
         })));

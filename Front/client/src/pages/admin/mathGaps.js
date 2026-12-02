@@ -4,8 +4,9 @@
 // chapter. "Cluster" in the UI means a performance band of students (Advanced, Proficient, …).
 import { apiFetch } from '../../api/client';
 import { gradeNumber } from './adminCourses';
+import { DEFAULT_THRESHOLD, currentAttempts, isCompleted } from '../../shared/attemptMetrics';
 
-export const DEFAULT_THRESHOLD = 60;
+export { DEFAULT_THRESHOLD };
 
 // Performance bands, best first. A student's band comes from their average chapter score.
 export const BANDS = [
@@ -71,9 +72,10 @@ export function loadMathCatalog() {
   return catalogPromise;
 }
 
-// One student's results per chapter. Within a chapter, only the latest attempt at each level counts,
-// so a student who retook a level and improved isn't still flagged for the old mistakes.
-// Questions the student never reached (not_attempted) are left out of topic scores.
+// One student's results per chapter (class insights page). Within a chapter, only the latest
+// attempt with diagnostic answers at each level counts (shared currentAttempts rule), so a retake
+// that improved replaces the old mistakes and an abandoned restart doesn't wipe them out.
+// Questions the student never answered are left out of topic scores.
 export function studentChapters(entries, catalogByKey) {
   const byChapter = new Map();
   entries.forEach((a) => {
@@ -83,17 +85,13 @@ export function studentChapters(entries, catalogByKey) {
   });
 
   return [...byChapter.entries()].map(([key, attempts]) => {
-    const latestByLevel = new Map();
-    attempts.forEach((a) => {
-      const prev = latestByLevel.get(a.level);
-      if (!prev || new Date(a.date) >= new Date(prev.date)) latestByLevel.set(a.level, a);
-    });
-    const latest = [...latestByLevel.values()];
+    const latest = currentAttempts(attempts);
+    const latestByLevel = new Map(latest.map((a) => [a.level, a]));
     const catalog = catalogByKey.get(key);
 
     const topics = new Map();
     latest.forEach((a) => (a.answers || []).forEach((ans) => {
-      if (ans.not_attempted || !ans.cluster) return;
+      if (ans.not_attempted || ans.skipped || !ans.cluster) return;
       const t = topics.get(ans.cluster) || {
         code: ans.cluster,
         name: catalog?.topics?.[ans.cluster] || ans.cluster_name || ans.cluster,
@@ -112,8 +110,9 @@ export function studentChapters(entries, catalogByKey) {
       key,
       chapterName: first.chapter_name,
       grade: first.grade,
-      percent: avg(latest.map((a) => a.percent)),
+      percent: avg(latest.map((a) => a.percent).filter((p) => p !== null)),
       attempts: attempts.length,
+      completedAttempts: attempts.filter(isCompleted).length,
       levelsDone: latestByLevel.size,
       levelsTotal,
       completion: Math.min(100, pctOf(latestByLevel.size, levelsTotal)),
@@ -133,22 +132,11 @@ export function topicGaps(chapter, threshold) {
     });
 }
 
-// ---------- One student's diagnosis (student page) ----------
+// ---------- One student's page ----------
+// The student page's numbers (status, verdict, gaps, trend) come from shared/attemptMetrics.js.
 
-const SEV_RANK = { high: 0, medium: 1, low: 2 };
 const LEVEL_NAMES = { 1: 'Core', 2: 'Advanced Core', 3: 'Synthesis', 4: 'Speed Run' };
 export const levelName = (n) => LEVEL_NAMES[n] || `Level ${n}`;
-
-// Diagnostic questions the student actually answered (not skipped, not left unreached).
-function diagnosticAnswered(a) {
-  const rows = (a.answers || []).filter((x) => x.phase === 'diagnostic');
-  if (!rows.length) return a.diagnostic_total - (a.diagnostic_unattempted || 0);
-  return rows.filter((x) => !x.not_attempted && !x.skipped).length;
-}
-
-// A diagnostic where fewer than half the questions were answered — its score says little about
-// what the student knows, so it's flagged as incomplete rather than read as a knowledge gap.
-export const isIncompleteDiagnostic = (a) => a.diagnostic_total > 0 && diagnosticAnswered(a) < a.diagnostic_total * 0.5;
 
 export const DIAGNOSIS_STATUS = {
   critical: { label: 'Needs intervention', tone: 'red', icon: 'bi-exclamation-octagon-fill' },
@@ -156,15 +144,8 @@ export const DIAGNOSIS_STATUS = {
   'on-track': { label: 'On track', tone: 'green', icon: 'bi-check-circle-fill' }
 };
 
-// The latest attempt at each chapter + level (what is still true today).
-export function currentAttempts(entries) {
-  const latest = new Map();
-  entries.forEach((a) => {
-    const k = `${chapterKey(a)}|${a.level}`;
-    if (!latest.has(k) || new Date(a.date) >= new Date(latest.get(k).date)) latest.set(k, a);
-  });
-  return [...latest.values()];
-}
+// The latest attempt with diagnostic answers at each chapter + level (shared rule).
+export { currentAttempts };
 
 // How much one wrong answer says about a real gap. A slip at a lower level is more foundational
 // (Core > Advanced Core > Synthesis > Speed Run), and a mistake made in the recheck, after the
@@ -198,173 +179,6 @@ export function mistakePatterns(attempts, limit = 6, sort = 'frequent') {
   const byCount = (a, b) => b.count - a.count || b.importance - a.importance;
   const byImportance = (a, b) => b.importance - a.importance || b.count - a.count;
   return list.sort(sort === 'important' ? byImportance : byCount).slice(0, limit);
-}
-
-export function diagnoseStudent(entries, catalog, threshold = DEFAULT_THRESHOLD) {
-  const catalogByKey = new Map((catalog?.chapters || []).map((c) => [c.key, c]));
-  const chapters = studentChapters(entries, catalogByKey).map((c) => ({ ...c, gaps: topicGaps(c, threshold) }));
-
-  // Latest attempt at each chapter + level: what's still true today.
-  const latest = new Map();
-  const perLevel = new Map();
-  entries.forEach((a) => {
-    const k = `${chapterKey(a)}|${a.level}`;
-    if (!latest.has(k) || new Date(a.date) >= new Date(latest.get(k).date)) latest.set(k, a);
-    if (!perLevel.has(k)) perLevel.set(k, []);
-    perLevel.get(k).push(a);
-  });
-  const current = [...latest.values()];
-
-  const gaps = chapters
-    .flatMap((c) => c.gaps.map((g) => ({ ...g, chapterKey: c.key, chapterName: c.chapterName })))
-    .sort((a, b) => SEV_RANK[a.severity] - SEV_RANK[b.severity] || a.percent - b.percent);
-  const strengths = chapters
-    .flatMap((c) => c.topics.filter((t) => t.total >= 2 && t.percent >= 85).map((t) => ({ ...t, chapterName: c.chapterName })))
-    .sort((a, b) => b.percent - a.percent || b.total - a.total);
-
-  const incomplete = current.filter(isIncompleteDiagnostic).map((a) => ({
-    chapterKey: chapterKey(a), chapterName: a.chapter_name, level: a.level, date: a.date,
-    answered: Math.max(0, diagnosticAnswered(a)), total: a.diagnostic_total
-  }));
-  const incompleteEver = entries.filter(isIncompleteDiagnostic).length;
-
-  // Warm-up vs diagnostic, on attempts where the diagnostic was actually done.
-  const done = entries.filter((a) => !isIncompleteDiagnostic(a));
-  const warmup = avg(done.filter((a) => a.warmup_total).map((a) => pctOf(a.warmup_correct, a.warmup_total)));
-  const diagnostic = avg(done.filter((a) => a.diagnostic_total).map((a) => pctOf(a.diagnostic_correct, a.diagnostic_total)));
-
-  // Recent trend: last 3 attempts against the ones before.
-  let trend = null;
-  if (entries.length >= 4) {
-    const recent = avg(entries.slice(-3).map((a) => a.percent));
-    const before = avg(entries.slice(-8, -3).map((a) => a.percent));
-    trend = { recent, before, change: recent - before };
-  }
-
-  // Levels retried 3+ times without reaching 70%.
-  const stuck = [...perLevel.values()]
-    .filter((list) => list.length >= 3 && Math.max(...list.map((a) => a.percent)) < 70)
-    .map((list) => ({ chapterName: list[0].chapter_name, level: list[0].level, tries: list.length, best: Math.max(...list.map((a) => a.percent)) }));
-
-  const mistakes = mistakePatterns(current, 4);
-
-  // Per-chapter health.
-  chapters.forEach((c) => {
-    const inc = incomplete.filter((i) => i.chapterKey === c.key);
-    c.incomplete = inc;
-    c.status = c.percent < 50 || c.gaps.some((g) => g.severity === 'high') || inc.length ? 'critical'
-      : c.gaps.length || c.percent < threshold ? 'attention' : 'on-track';
-  });
-  const statusRank = { critical: 0, attention: 1, 'on-track': 2 };
-  chapters.sort((a, b) => statusRank[a.status] - statusRank[b.status] || a.percent - b.percent);
-
-  const high = gaps.filter((g) => g.severity === 'high');
-  const declining = trend && trend.change <= -15;
-  let status = 'on-track';
-  if (high.length >= 2 || incomplete.length || (trend && trend.recent < 50)) status = 'critical';
-  else if (gaps.length || stuck.length || declining) status = 'attention';
-
-  // ---- Findings, most important first ----
-  const findings = [];
-  if (incomplete.length) {
-    findings.push({
-      tone: 'red', icon: 'bi-hourglass-split',
-      title: `${incomplete.length} diagnostic${incomplete.length > 1 ? 's' : ''} left incomplete`,
-      detail: `${incomplete.map((i) => `${i.chapterName} (${levelName(i.level)}: ${i.answered}/${i.total} answered)`).join(', ')}. `
-        + 'These scores reflect unanswered questions, not necessarily missing knowledge.'
-        + (incompleteEver > incomplete.length ? ` This has happened in ${incompleteEver} of ${entries.length} attempts overall.` : '')
-    });
-  }
-  if (high.length) {
-    findings.push({
-      tone: 'red', icon: 'bi-bullseye',
-      title: `${high.length} high-severity topic gap${high.length > 1 ? 's' : ''}`,
-      detail: high.slice(0, 4).map((g) => `${g.name} — ${g.correct}/${g.total} (${g.chapterName})`).join('; ') + '.'
-    });
-  }
-  if (declining) {
-    findings.push({
-      tone: 'red', icon: 'bi-graph-down-arrow',
-      title: `Recent scores dropped ${Math.abs(trend.change)} points`,
-      detail: `The last 3 attempts average ${trend.recent}%, against ${trend.before}% before. Check for fatigue, rushing or a harder new chapter.`
-    });
-  } else if (trend && trend.change >= 15) {
-    findings.push({
-      tone: 'green', icon: 'bi-graph-up-arrow',
-      title: `Improving: up ${trend.change} points recently`,
-      detail: `The last 3 attempts average ${trend.recent}%, against ${trend.before}% before.`
-    });
-  }
-  if (done.length && warmup - diagnostic >= 20) {
-    findings.push({
-      tone: 'amber', icon: 'bi-arrow-down-right',
-      title: 'Strong on warm-up, weaker on diagnostic',
-      detail: `Warm-up averages ${warmup}% but the diagnostic averages ${diagnostic}%. The basics are in place; the difficulty is with applied, multi-step questions.`
-    });
-  }
-  stuck.forEach((s) => findings.push({
-    tone: 'amber', icon: 'bi-arrow-repeat',
-    title: `Stuck on ${s.chapterName} · ${levelName(s.level)}`,
-    detail: `${s.tries} attempts, best score ${s.best}%. Repeating the same level is not working; re-teach before the next try.`
-  }));
-  const medium = gaps.filter((g) => g.severity !== 'high');
-  if (medium.length) {
-    findings.push({
-      tone: 'amber', icon: 'bi-journal-minus',
-      title: `${medium.length} topic${medium.length > 1 ? 's' : ''} below ${threshold}%`,
-      detail: medium.slice(0, 4).map((g) => `${g.name} ${g.percent}%`).join(', ') + (medium.length > 4 ? '…' : '') + '.'
-    });
-  }
-  if (strengths.length) {
-    findings.push({
-      tone: 'green', icon: 'bi-star-fill',
-      title: `Secure in ${strengths.length} topic${strengths.length > 1 ? 's' : ''}`,
-      detail: strengths.slice(0, 4).map((t) => `${t.name} ${t.percent}%`).join(', ') + (strengths.length > 4 ? '…' : '') + '.'
-    });
-  }
-
-  // ---- Recommended next steps ----
-  const plan = [];
-  incomplete.forEach((i) => plan.push({
-    action: 'Retake', icon: 'bi-arrow-clockwise', tone: 'red',
-    text: `Complete the ${i.chapterName} ${levelName(i.level)} diagnostic in one sitting`,
-    why: `Only ${i.answered} of ${i.total} questions were answered, so the real level is unknown.`
-  }));
-  gaps.slice(0, 4).forEach((g) => {
-    const m = mistakes.find((x) => x.chapters.includes(g.chapterName));
-    plan.push({
-      action: g.action.label, icon: g.action.icon, tone: g.severity === 'high' ? 'red' : g.severity === 'medium' ? 'amber' : 'green',
-      text: `${g.name} (${g.chapterName})`,
-      why: `${g.correct}/${g.total} correct.${m?.fix ? ` Focus: ${m.fix}` : ''}`
-    });
-  });
-  stuck.forEach((s) => plan.push({
-    action: 'Hold level', icon: 'bi-pause-circle', tone: 'amber',
-    text: `Don't advance in ${s.chapterName} yet`,
-    why: `${levelName(s.level)} tried ${s.tries} times; best ${s.best}%.`
-  }));
-  if (!plan.length) {
-    plan.push({
-      action: 'Advance', icon: 'bi-arrow-up-right-circle', tone: 'green',
-      text: 'Move on to the next level or chapter',
-      why: `No topic is below ${threshold}% in the latest attempts.`
-    });
-  }
-
-  // ---- One-paragraph verdict ----
-  const parts = [];
-  if (done.length && warmup >= 70) parts.push(`has the basics in place (warm-up ${warmup}%)`);
-  if (gaps.length) parts.push(`has ${gaps.length} topic gap${gaps.length > 1 ? 's' : ''} across ${new Set(gaps.map((g) => g.chapterKey)).size} chapter${new Set(gaps.map((g) => g.chapterKey)).size > 1 ? 's' : ''}`);
-  if (incomplete.length) parts.push(`left ${incomplete.length} diagnostic${incomplete.length > 1 ? 's' : ''} unfinished`);
-  if (declining) parts.push(`has dropped from ${trend.before}% to ${trend.recent}% recently`);
-  const verdict = parts.length
-    ? `${parts.join(', ').replace(/, ([^,]*)$/, ' and $1')}.`
-    : `is performing well, with no topic below ${threshold}% in the latest attempts.`;
-
-  return {
-    status, verdict, findings, plan: plan.slice(0, 6), gaps, strengths, mistakes, chapters, incomplete, stuck,
-    stats: { warmup, diagnostic, trend, attempts: entries.length, high: high.length }
-  };
 }
 
 // Everything the insights page shows, from the students' attempts and the chapter catalog.

@@ -641,3 +641,36 @@
   .adm-email-full, .adm-link-btn, .adm-demo-toggle { display: none !important; }
   .adm-email-print { display: inline !important; }
 }
+
+/* ---------- Attempt status (completed / partial / abandoned) ---------- */
+
+.adm-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  vertical-align: middle;
+  border: 1px solid transparent;
+}
+.adm-status-chip.status-completed { background: #dcfce7; color: #14532d; }
+.adm-status-chip.status-partial { background: #fef3c7; color: #713f12; }
+.adm-status-chip.status-abandoned { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+.adm-not-reached { color: #475569; font-style: italic; font-size: 0.85rem; }
+.adm-answered-of { color: #475569; font-weight: 400; }
+.adm-table tr.is-unfinished td { background: #f8fafc; }
+.adm-caveat {
+  background: #fff7ed;
+  border-left: 3px solid #c2410c;
+  padding: 0.35rem 0.6rem;
+  border-radius: 4px;
+  color: #7c2d12;
+  font-size: 0.85rem;
+}
+.adm-latest-focus.focus-muted { background: #f8fafc; border-color: #cbd5e1; }
+.adm-latest-incomplete { display: flex; align-items: center; gap: 0.5rem; font-size: 1.05rem; }
+.adm-latest-note, .adm-latest-last { margin: 0.4rem 0 0; font-size: 0.85rem; color: #334155; }
+.adm-chart-note { margin: 0.5rem 0 0; font-size: 0.78rem; color: #475569; }
