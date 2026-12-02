@@ -16,16 +16,29 @@
   --mx-green-100: #d8f3e3;
   --mx-green-50: #eefaf3;
 
+  /* Text tokens. Every text colour below meets WCAG AA (4.5:1) on the surfaces it is used on,
+     with headroom (≥5.5:1 for small text) for dim, low-quality phone screens. Ratios are listed
+     in docs/ACCESSIBILITY.md; re-check there before changing a colour. */
   --mx-ink: #0d1713;
-  --mx-body: #4a5b53;
-  --mx-muted: #7b8a83;
+  --mx-body: #3e4e47;   /* was #4a5b53 */
+  --mx-muted: #55655e;  /* was #7b8a83 (3.4:1 on the canvas) */
   --mx-line: #e3ebe6;
   --mx-line-soft: #eff4f1;
   --mx-surface: #ffffff;
   --mx-canvas: #f6f9f7;
 
-  --mx-amber: #b4741a;
+  --mx-amber: #8a5510;  /* was #b4741a (3.5:1 on its chip) */
   --mx-amber-bg: #fdf4e4;
+
+  /* Chapter / level cards (blue-gray). Background lightened, text darkened. */
+  --mx-card-bg: #eaf0f5;          /* was #dce6ee */
+  --mx-card-border: #80a1ba;
+  --mx-card-text-ink: #3f5f77;    /* kicker, icons, buttons; was #4e6f88 */
+  --mx-card-muted: #4b5d6b;       /* small captions on cards; was #7b8a83 (2.9:1) */
+
+  /* Light text on the dark green hero */
+  --mx-on-dark-body: rgba(255, 255, 255, .86);
+  --mx-on-dark-muted: rgba(255, 255, 255, .78);
 
   --mx-r-sm: 10px;
   --mx-r-md: 14px;
@@ -105,7 +118,7 @@
   padding: 28px 0 0;
   font-size: .8125rem;
   font-weight: 500;
-  color: rgba(255, 255, 255, .62);
+  color: var(--mx-on-dark-muted);
 }
 
 .mx-crumbs a {
@@ -175,7 +188,7 @@
   max-width: 54ch;
   font-size: clamp(.98rem, 1.15vw, 1.075rem);
   line-height: 1.65;
-  color: rgba(255, 255, 255, .76);
+  color: var(--mx-on-dark-body);
 }
 
 /* stat rail */
@@ -212,7 +225,7 @@
   font-weight: 600;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, .6);
+  color: var(--mx-on-dark-muted);
 }
 
 /* ============================ HOW IT WORKS =============================== */
@@ -542,8 +555,8 @@
 }
 
 .mx-card {
-  --mx-card-accent: #80A1BA;
-  --mx-card-ink: #4E6F88; /* darker shade of the accent, for readable text */
+  --mx-card-accent: var(--mx-card-border);
+  --mx-card-ink: var(--mx-card-text-ink); /* darker shade of the accent, for readable text */
   --mx-card-tint: #B8CAD8;
   --mx-card-soft: #FFFFFF;
   position: relative;
@@ -551,8 +564,8 @@
   flex-direction: column;
   padding: 22px 22px 20px;
   border-radius: var(--mx-r-lg);
-  background: #DCE6EE;
-  border: 1px solid #80A1BA;
+  background: var(--mx-card-bg);
+  border: 1px solid var(--mx-card-border);
   box-shadow: var(--mx-sh-1);
   transition: transform .26s var(--mx-ease), box-shadow .26s var(--mx-ease), border-color .26s var(--mx-ease);
   overflow: hidden;
@@ -564,7 +577,7 @@
   position: absolute;
   inset: 0 0 auto;
   height: 3px;
-  background: #80A1BA;
+  background: var(--mx-card-border);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform .35s var(--mx-ease);
@@ -572,7 +585,7 @@
 
 .mx-card:hover {
   transform: translateY(-4px);
-  border-color: #80A1BA;
+  border-color: var(--mx-card-border);
   box-shadow: var(--mx-sh-3);
 }
 
@@ -624,7 +637,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-.mx-card-grade { color: var(--mx-muted); }
+.mx-card-grade { color: var(--mx-card-muted); }
 
 .mx-card p {
   margin: 14px 0 0;
@@ -680,7 +693,7 @@
   margin-top: 4px;
   font-size: .76rem;
   font-weight: 500;
-  color: var(--mx-muted);
+  color: var(--mx-card-muted);
 }
 
 .mx-card-chevron {
@@ -817,7 +830,7 @@
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: var(--mx-muted);
+  color: var(--mx-card-muted);
 }
 
 .mx-test-text {
@@ -846,7 +859,7 @@
 }
 
 .mx-chip.hint.timed { background: var(--mx-amber-bg); color: var(--mx-amber); }
-.mx-chip.next { background: var(--mx-card-accent); color: #fff; }
+.mx-chip.next { background: var(--mx-card-ink); color: #fff; }
 .mx-chip.done { background: var(--mx-green-100); color: var(--mx-green-700); }
 
 .mx-test-go {
@@ -857,7 +870,7 @@
   gap: 4px;
   font-size: .75rem;
   font-weight: 600;
-  color: var(--mx-muted);
+  color: var(--mx-card-muted);
   transition: transform .2s var(--mx-ease), color .2s var(--mx-ease);
 }
 
@@ -904,10 +917,10 @@
 
 /* later: visible but quieter, so it previews the path without competing */
 .mx-level-card.is-later h3 { color: var(--mx-body); }
-.mx-level-card.is-later .mx-test-text { color: var(--mx-muted); }
+.mx-level-card.is-later .mx-test-text { color: var(--mx-card-muted); }
 
 .mx-level-card:hover .mx-test-go { color: var(--mx-card-ink); transform: translateX(3px); }
-.mx-level-card:hover .mx-test-cta { background: #3d5a70; }
+.mx-level-card:hover .mx-test-cta { background: #2f4a5e; }
 .mx-level-card:hover .mx-test-cta i { transform: translateX(3px); }
 
 .mx-tests-note {
