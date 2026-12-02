@@ -107,8 +107,12 @@ function mathReviewRows(attempt, bank, { questionMax, withExplanation = false } 
             answer.question_text = plainText(q.question, questionMax);
             answer.chosen_text = chosen ? plainText(chosen.text, 90) : null;
             answer.correct_text = plainText(q.options?.find((o) => o.correct)?.text, 90) || null;
-            if (!answer.is_correct && answer.misconception_id) {
-                applyMisconception(answer, q.misconceptions?.find((m) => m.misconceptionId === answer.misconception_id));
+            // Attempts saved before a bank was tagged have no misconception_id; use the tag now on the
+            // option the student chose (only when we know exactly which option that was).
+            const misconceptionId = answer.misconception_id
+                || (!answer.is_correct && answer.option_index >= 0 && chosen && !chosen.correct ? chosen.misconceptionId : '');
+            if (!answer.is_correct && misconceptionId) {
+                applyMisconception(answer, q.misconceptions?.find((m) => m.misconceptionId === misconceptionId));
             }
             if (withExplanation) {
                 answer.cluster_name = q.clusterName;

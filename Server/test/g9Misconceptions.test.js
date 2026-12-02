@@ -67,6 +67,17 @@ describe('Grade 9 seeds', () => {
     });
 });
 
+describe('attempts saved before Grade 9 was tagged', () => {
+    test('pick up the tag from the chosen option', () => {
+        const q = g9.find((x) => x.phase === 'diagnostic' && x.itemId === 'd1' && x.level === 1 && x.chapterSlug === 'ch-1-real-numbers-indices-surds');
+        const wrongIdx = q.options.findIndex((o) => !o.correct);
+        const rows = mathReviewRows({ answers: [{ item_id: 'd1', phase: 'diagnostic', cluster: q.cluster, chosen_index: 0, option_index: wrongIdx, is_correct: false, misconception_id: '' }] }, [q]);
+        const row = rows.find((r) => r.item_id === 'd1');
+        assert.ok(row.mistake_tag, 'old attempt should still show a mistake type');
+        assert.equal(row.mistake_source, 'designed-option');
+    });
+});
+
 describe('splitting author feedback', () => {
     test('"Chose X, clause. Fix." -> why = clause, fix = the rest', () => {
         assert.deepEqual(
