@@ -2172,7 +2172,7 @@ const recheckItems = [
         "text": "\\(−2\\)",
         "correct": false,
         "feedback": "Chose \\(−2\\), the number in the bracket. The minimum value is the number added at the end, \\(5\\).",
-        "misconceptionId": "G9-OTHER:r8-D"
+        "misconceptionId": "G9-TURNING:r8-D"
       }
     ],
     "backward": "Squares are never negative (Ch1).",
@@ -2191,9 +2191,9 @@ const recheckItems = [
         "remediation": "The completed square has a different constant, \\(5\\), and that is the minimum value."
       },
       {
-        "misconceptionId": "G9-OTHER:r8-D",
+        "misconceptionId": "G9-TURNING:r8-D",
         "description": "Chose \\(−2\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — The number in the bracket.",
+        "rootCause": "Turning Point Misidentified on a Graph — The number in the bracket.",
         "remediation": "The minimum value is the number added at the end, \\(5\\)."
       }
     ]

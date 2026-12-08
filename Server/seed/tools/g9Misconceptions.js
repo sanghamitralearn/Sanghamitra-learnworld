@@ -137,7 +137,40 @@ const ENTRIES = [
     match: [/instead of (dividing|multiplying|adding|subtracting|squaring|taking it away|taking away|halving|doubling)/i, /\b(doubling|halving|adding|multiplying|dividing|subtracting) instead of\b/i, /do the opposite/i] },
   { id: 'G9-ARITH', label: 'Computation Error', family: 'computation-slip',
     fix: 'Check the arithmetic with the inverse operation or a quick estimate.',
-    match: [/slip|arithmetic|works? out|miscalculat|wrong total/i] }
+    match: [/slip|arithmetic|works? out|miscalculat|wrong total/i] },
+
+  // ---- Graphs and rates of change (Ch9, Ch10). Listed last in ORDER so they only pick up feedback
+  // that nothing above matches.
+  { id: 'G9-GRADIENT', late: true, label: 'Gradient of a Graph Misread', family: 'coordinates-graphs',
+    fix: 'The gradient is how steep the graph is (change in y ÷ change in x), not how high it is; uphill left to right is positive.',
+    match: [/gradient/i, /tangent/i, /steep/i, /\bslope\b/i, /\b(rise|run)\b/i, /\bchord\b/i, /slowing down|speeding up/i, /the curve is flat/i] },
+  { id: 'G9-DERIVATIVE', late: true, label: 'Differentiation Rule Misapplied', family: 'rule-misapplied',
+    fix: 'Differentiate term by term: multiply by the power, then lower the power by 1; a constant differentiates to 0. Substitute only after differentiating.',
+    match: [/differentiat/i, /derivative/i, /\\frac\{d/i, /\bdy\/dx\b/i] },
+  { id: 'G9-GRAPHREAD', late: true, label: 'Graph Read at the Wrong Grid Line', family: 'coordinates-graphs',
+    fix: 'Check what one square stands for on each axis, go from the given value to the graph, then straight across to the other axis.',
+    match: [/grid (line|square)/i, /each square (up |across )?is|one square (up |across )?(is|as)|each square as/i, /read (back )?off the other axis/i, /\breads (the graph|one grid|[−\d])/i, /value at the end of (the|that)/i, /end of the graph/i, /then across/i, /is beyond it/i] },
+  { id: 'G9-INTERCEPT', late: true, label: 'Axis Crossing Taken for the Point Asked For', family: 'coordinates-graphs',
+    fix: 'An axis crossing is where the other coordinate is 0; check whether the question wants that point or a different one on the curve.',
+    match: [/(crosses|meets?|crossing) (the |an )?[^.;]{0,25}axis/i, /intercept/i, /\bis a root\b|roots come from|gives a root/i, /where (the )?(sloping |added )?line [^.;]{0,25}(crosses|meets)/i, /where [yh] = 0/i] },
+  { id: 'G9-TURNING', late: true, label: 'Turning Point Misidentified on a Graph', family: 'coordinates-graphs',
+    fix: 'The turning point is the highest or lowest point of the curve, halfway between equal y-values; a positive x² term opens upwards.',
+    match: [/turning point|stationary point|\bturn at\b/i, /\b(maximum|minimum)\b/i, /line of symmetry/i, /halfway between|midpoint of/i, /halves the gap/i, /not the (lowest|highest) point/i, /opens (up|down)wards/i, /curve goes up/i] },
+  { id: 'G9-AREA', late: true, label: 'Area Under a Graph Taken as the Wrong Shape', family: 'shape-geometry',
+    fix: 'Split the area under a speed-time graph into rectangles and triangles (½ × base × height), and stop at the time asked for.',
+    match: [/\b(rectangle|triangles?)\b/i, /distance for the whole/i, /distance in the first/i, /\barea\b/i] },
+  { id: 'G9-REGION', late: true, label: 'Inequality Region Shading Convention Confused', family: 'rule-misapplied',
+    fix: 'Use a broken line for < or >, a solid line for ≤ or ≥, and shade the side that is NOT wanted.',
+    match: [/\bshad(e|es|ed|ing)\b/i, /broken line|solid line|line style/i, /strict boundary/i, /clear side/i] },
+  { id: 'G9-GRAPHSOLVE', late: true, label: 'Missing Solution When Reading a Graph', family: 'missing-step',
+    fix: 'Follow the line all the way across the grid and list every crossing; give the x-values of the meeting points.',
+    match: [/twice/i, /meeting point/i, /give both/i, /row of points is missed|count each column/i, /\bmeets? the (line|curve)\b/i, /drawn line|added line/i, /factor x gives/i] },
+  { id: 'G9-CONSTRAINT', late: true, label: 'Constraint Not Checked (Optimisation)', family: 'guess-no-check',
+    fix: 'Test the chosen plan against every condition (cost, limits, strict or not) before deciding it is the best.',
+    match: [/\bcosts? (exactly )?₹/i, /(more|less) than ₹/i, /same number of items/i, /as large as possible/i, /still behind or level|not yet more than/i] },
+  { id: 'G9-EXPRULE', late: true, label: 'Exponential Growth Rule Misapplied', family: 'percent-ratio',
+    fix: 'Exponential growth multiplies by the same factor each step; the starting value is the number in front and the asymptote gives the constant added.',
+    match: [/asymptote/i, /factor between columns|right factor|right type of rule/i, /scaled by|each step uses the factor|scales by the number of steps/i, /one more step|next step is the first/i, /fits some values of the table/i] }
 ];
 
 // Matching order: specific patterns before broad ones (first match wins).
@@ -146,7 +179,9 @@ const ORDER = [
   'G9-BOUNDS', 'G9-STDFORM', 'G9-ROUND', 'G9-DECIMAL', 'G9-INDEX', 'G9-SURD', 'G9-REVERSE', 'G9-MULTIPLIER', 'G9-GROWTH',
   'G9-PROPORTION', 'G9-RATE', 'G9-TIME', 'G9-UNITS', 'G9-RATIO', 'G9-QUADRATIC', 'G9-SIMULT',
   'G9-INEQUALITY', 'G9-FACTORISE', 'G9-CANCEL', 'G9-PARTIAL', 'G9-REARRANGE',
-  'G9-FRACTION', 'G9-SIGN', 'G9-SWAP', 'G9-COUNT', 'G9-DEGREE', 'G9-COMPARE', 'G9-INCOMPLETE', 'G9-WRONGOP', 'G9-ARITH'
+  'G9-FRACTION', 'G9-SIGN', 'G9-SWAP', 'G9-COUNT', 'G9-DEGREE', 'G9-COMPARE', 'G9-INCOMPLETE', 'G9-WRONGOP', 'G9-ARITH',
+  'G9-GRADIENT', 'G9-DERIVATIVE', 'G9-GRAPHREAD', 'G9-INTERCEPT', 'G9-TURNING', 'G9-AREA', 'G9-REGION', 'G9-GRAPHSOLVE',
+  'G9-CONSTRAINT', 'G9-EXPRULE'
 ];
 const byId = Object.fromEntries(ENTRIES.map((e) => [e.id, e]));
 if (ORDER.length !== ENTRIES.length || ORDER.some((id) => !byId[id])) throw new Error('g9Misconceptions: ORDER must list every entry once');

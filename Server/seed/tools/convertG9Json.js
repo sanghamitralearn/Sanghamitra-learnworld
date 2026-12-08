@@ -4,6 +4,9 @@
 // Usage: node seed/tools/convertG9Json.js <folder with chNN-...-level-N.json files>
 // Each JSON file needs a cluster map entry in seed/tools/g9Clusters.js and its
 // chapter needs an entry in CHAPTERS below.
+//
+// Other grades reuse this converter with their own config (chapters, cluster map,
+// misconception catalog): see convertG4Json.js.
 const fs = require('fs');
 const path = require('path');
 const CLUSTERS = require('./g9Clusters');
@@ -38,6 +41,26 @@ const CHAPTERS = {
     num: 6, slug: 'ch-6-equations-inequalities', name: 'Equations and Inequalities', file: 'EquationsInequalities',
     topics: 'Linear and fractional equations, simultaneous equations, quadratic equations, and inequalities',
     short: 'equations and inequalities', l4Minutes: 35
+  },
+  'ch07-sequences-functions': {
+    num: 7, slug: 'ch-7-sequences-functions', name: 'Sequences and Functions', file: 'SequencesFunctions',
+    topics: 'Term-to-term rules, the nth term of linear, quadratic, cubic and exponential sequences, function notation, domain and range, and inverse and composite functions',
+    short: 'sequences and functions', l4Minutes: 20
+  },
+  'ch08-straight-lines': {
+    num: 8, slug: 'ch-8-straight-lines', name: 'Straight Lines', file: 'StraightLines',
+    topics: 'Coordinates, graphs of linear equations, gradient, the equation of a straight line, parallel and perpendicular lines, and length, midpoint and perpendicular bisector',
+    short: 'straight lines', l4Minutes: 25
+  },
+  'ch09-graphs-of-curves': {
+    num: 9, slug: 'ch-9-graphs-of-curves', name: 'Graphs of Curves', file: 'GraphsOfCurves',
+    topics: 'Quadratic, cubic, reciprocal and exponential graphs, solving equations graphically, sketching curves, and regions defined by inequalities',
+    short: 'graphs of curves', l4Minutes: 25
+  },
+  'ch10-rates-of-change': {
+    num: 10, slug: 'ch-10-rates-of-change', name: 'Rates of Change', file: 'RatesOfChange',
+    topics: 'Distance-time, conversion and speed-time graphs, acceleration, distance as the area under a speed-time graph, the gradient of a curve, derivatives and stationary points',
+    short: 'rates of change', l4Minutes: 25
   }
 };
 
@@ -52,16 +75,22 @@ const sentence = (s) => {
   return /[.!?]$/.test(s) ? s : s + '.';
 };
 
-// Correct-option feedback ends "(bw: X. fw: Y.)": split that off into backward/forward.
+// Correct-option feedback ends "(bw: X. fw: Y.)" or just "(bw: X.)" (Ch7+): split that off into backward/forward.
 function splitLinks(text) {
-  const m = text.match(/\s*\(bw: ([\s\S]*?)\. fw: ([\s\S]*?)\.\)\s*$/);
+  const m = text.match(/\s*\(bw: ([\s\S]*?)\.(?: fw: ([\s\S]*?)\.)?\)\s*$/);
   if (!m) return { text, backward: '', forward: '' };
-  return { text: text.slice(0, m.index).trim(), backward: sentence(m[1]), forward: sentence(m[2]) };
+  return { text: text.slice(0, m.index).trim(), backward: sentence(m[1]), forward: m[2] ? sentence(m[2]) : '' };
 }
 
 // ---- Misconception tags for wrong options (see g9Misconceptions.js) ----
 const MISCONCEPTIONS = require('./g9Misconceptions');
 const tagStats = new Map();
+
+// Everything that differs between grades. Grade 9 is the default.
+const GRADE9 = {
+  grade: 9, prefix: 'G9', tool: 'seed/tools/convertG9Json.js',
+  chapters: CHAPTERS, clusters: CLUSTERS, misconceptions: MISCONCEPTIONS
+};
 
 // Sentences, without splitting inside \( … \) maths.
 function sentences(text) {
@@ -110,12 +139,15 @@ function splitWrongFeedback(feedback, optionText) {
   return { why, fix: rest.join(' ').trim() };
 }
 
-function tagWrongOption(item, label, optionText, feedback) {
+function tagWrongOption(item, label, optionText, feedback, catalog = MISCONCEPTIONS) {
   const { why, fix } = splitWrongFeedback(feedback, optionText);
   // Match on plain text: "\(5\)" -> "5", so patterns like /moves the \d+ across/ work.
   const plain = (s) => s.replace(/\\\(|\\\)/g, '');
-  const find = (text) => MISCONCEPTIONS.find((m) => m.match.some((re) => re.test(plain(text))));
-  const entry = find(why) || find(feedback) || MISCONCEPTIONS.FALLBACK;
+  const find = (list, text) => list.find((m) => m.match.some((re) => re.test(plain(text))));
+  // `late` entries are tried only when no other entry matches the clause or the whole feedback,
+  // so adding one never re-tags an option that was already grouped.
+  const early = catalog.filter((m) => !m.late), late = catalog.filter((m) => m.late);
+  const entry = find(early, why) || find(early, feedback) || find(late, why) || find(late, feedback) || catalog.FALLBACK;
   tagStats.set(entry.id, (tagStats.get(entry.id) || 0) + 1);
   const misconceptionId = `${entry.id}:${item.itemId}-${label}`;
   return {
@@ -136,7 +168,7 @@ function diagramHtml(svg) {
   return `<div class="mb-diagram" style="margin:14px 0;">${clean}</div>`;
 }
 
-function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label) {
+function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label, catalog) {
   if (clusterDigits.length !== list.length) throw new Error(`${label} ${phase}: ${list.length} items but ${clusterDigits.length} cluster digits`);
   return list.map((q, i) => {
     const cluster = 'C' + clusterDigits[i];
@@ -152,7 +184,7 @@ function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label)
       if (correct) ({ text: feedback, backward, forward } = splitLinks(feedback));
       const text = fixText(o.text);
       if (correct) return { text, correct, feedback };
-      const tag = tagWrongOption(itemRef, o.label, text, feedback);
+      const tag = tagWrongOption(itemRef, o.label, text, feedback, catalog);
       misconceptions.push(tag.misconception);
       return { text, correct, feedback, misconceptionId: tag.misconceptionId };
     });
@@ -175,28 +207,31 @@ function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label)
   });
 }
 
-function buildSeed(jsonPath) {
+function buildSeed(jsonPath, cfg = GRADE9) {
   const base = path.basename(jsonPath, '.json');
   const m = base.match(/^(ch\d\d-.+)-level-(\d)$/);
   if (!m) throw new Error(`Unexpected file name: ${base}`);
-  const ch = CHAPTERS[m[1]];
+  const ch = cfg.chapters[m[1]];
   const level = Number(m[2]);
-  const clusters = CLUSTERS[base];
+  const clusters = cfg.clusters[base];
   if (!ch) throw new Error(`No CHAPTERS entry for ${m[1]}`);
   if (!clusters) throw new Error(`No cluster map for ${base}`);
 
   const src = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   const clusterNames = Object.fromEntries(src.clusterNames.map(c => [c.id, c.name]));
   const diagrams = src.diagrams || {};
-  const warmup = convertItems(src.warmupQuestions, 'warmup', clusters.w, clusterNames, diagrams, base);
-  const diagnostic = convertItems(src.diagnosticQuestions, 'diagnostic', clusters.d, clusterNames, diagrams, base);
-  const recheck = convertItems(src.recheckBankOriginal, 'recheck', clusters.r, clusterNames, diagrams, base);
+  // A catalog may pick its entries per chapter (forChapter), so a new chapter's entries never
+  // re-tag the options of chapters that are already seeded.
+  const cat = cfg.misconceptions.forChapter ? cfg.misconceptions.forChapter(m[1]) : cfg.misconceptions;
+  const warmup = convertItems(src.warmupQuestions, 'warmup', clusters.w, clusterNames, diagrams, base, cat);
+  const diagnostic = convertItems(src.diagnosticQuestions, 'diagnostic', clusters.d, clusterNames, diagrams, base, cat);
+  const recheck = convertItems(src.recheckBankOriginal, 'recheck', clusters.r, clusterNames, diagrams, base, cat);
 
   const levelName = LEVELS[level];
   const timedSeconds = level === 4 ? ch.l4Minutes * 60 : 0;
   const chapter = {
     title: `${ch.name} — ${levelName}`,
-    subtitle: `Grade 9 · Level ${level} · ${levelName}${level === 4 ? ' · Olympiad Simulation' : ''}`,
+    subtitle: `Grade ${cfg.grade} · Level ${level} · ${levelName}${level === 4 ? ' · Olympiad Simulation' : ''}`,
     description: level === 4
       ? `A ${ch.l4Minutes}-minute timed diagnostic mixing Speed, Core, Hard and Trap items across every ${ch.short} cluster.`
       : `${ch.topics} — warm-up, diagnostic, and spaced recheck for ${levelName.toLowerCase()}.`,
@@ -205,18 +240,19 @@ function buildSeed(jsonPath) {
   };
 
   const J = (v) => JSON.stringify(v, null, 2);
-  const out = `// ${ch.name} — Grade 9, Level ${level} (${levelName}).
+  const fileName = `mathSeed${cfg.prefix}Ch${ch.num}${ch.file}L${level}.js`;
+  const out = `// ${ch.name} — Grade ${cfg.grade}, Level ${level} (${levelName}).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ${base}.json (v4 text bank) by seed/tools/convertG9Json.js.
-// Run with: node seed/mathSeedG9Ch${ch.num}${ch.file}L${level}.js
+// ${base}.json (v4 text bank) by ${cfg.tool}.
+// Run with: node seed/${fileName}
 const path = require('path');
 const mongoose = require('mongoose');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 const MathChapter = require('../model/MathChapter');
 const MathQuestion = require('../model/MathQuestion');
 
-const GRADE = "grade-9";
-const GRADE_LABEL = "Grade 9";
+const GRADE = "grade-${cfg.grade}";
+const GRADE_LABEL = "Grade ${cfg.grade}";
 const CHAPTER_SLUG = ${J(ch.slug)};
 const CHAPTER_NAME = ${J(ch.name)};
 const LEVEL = ${level};
@@ -270,21 +306,27 @@ if (require.main === module) {
 
 module.exports = { chapterDocs, allQuestions };
 `;
-  const outPath = path.join(__dirname, '..', `mathSeedG9Ch${ch.num}${ch.file}L${level}.js`);
+  const outPath = path.join(__dirname, '..', fileName);
   fs.writeFileSync(outPath, out, 'utf8');
   const noLinks = [...warmup, ...diagnostic, ...recheck].filter(q => !q.backward).map(q => q.itemId);
   console.log(`${path.basename(outPath)}: ${warmup.length}w ${diagnostic.length}d ${recheck.length}r${noLinks.length ? '  (no bw/fw: ' + noLinks.join(',') + ')' : ''}`);
 }
 
-module.exports = { splitWrongFeedback, sentences };
-
-if (require.main === module) {
-  const dir = process.argv[2];
-  if (!dir) { console.error('Usage: node seed/tools/convertG9Json.js <json folder>'); process.exit(1); }
+// Convert every chNN-...-level-N.json file in `dir` with the given grade config.
+function convertFolder(dir, cfg = GRADE9) {
+  tagStats.clear();
   for (const f of fs.readdirSync(dir).filter(f => /^ch\d\d-.+-level-\d\.json$/.test(f)).sort()) {
-    buildSeed(path.join(dir, f));
+    buildSeed(path.join(dir, f), cfg);
   }
   const total = [...tagStats.values()].reduce((s, n) => s + n, 0);
   console.log(`\nMisconception tags on ${total} wrong options:`);
   [...tagStats.entries()].sort((a, b) => b[1] - a[1]).forEach(([id, n]) => console.log(`  ${String(n).padStart(4)}  ${id}`));
+}
+
+module.exports = { splitWrongFeedback, sentences, convertFolder };
+
+if (require.main === module) {
+  const dir = process.argv[2];
+  if (!dir) { console.error('Usage: node seed/tools/convertG9Json.js <json folder>'); process.exit(1); }
+  convertFolder(dir);
 }

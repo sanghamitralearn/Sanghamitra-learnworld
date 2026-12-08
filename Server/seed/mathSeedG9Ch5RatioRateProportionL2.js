@@ -814,7 +814,7 @@ const diagnosticItems = [
         "text": "\\(10\\) kg for ₹\\(570\\)",
         "correct": false,
         "feedback": "Chose \\(10\\) kg for ₹\\(570\\). It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value.",
-        "misconceptionId": "G9-OTHER:d7-C"
+        "misconceptionId": "G9-CONSTRAINT:d7-C"
       },
       {
         "text": "They are equal value",
@@ -838,10 +838,10 @@ const diagnosticItems = [
         "remediation": "Dividing each price by its mass gives the price per kg for both."
       },
       {
-        "misconceptionId": "G9-OTHER:d7-C",
+        "misconceptionId": "G9-CONSTRAINT:d7-C",
         "description": "Chose \\(10\\) kg for ₹\\(570\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Constraint Not Checked (Optimisation) — It costs ₹\\(57\\) per kg, which is no less per unit than the first pack, so it is not the better value.",
+        "remediation": "Test the chosen plan against every condition (cost, limits, strict or not) before deciding it is the best."
       }
     ]
   },

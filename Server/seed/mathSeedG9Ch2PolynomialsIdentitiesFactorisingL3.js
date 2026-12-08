@@ -694,7 +694,7 @@ const diagnosticItems = [
         "text": "\\((x + 3)^{2}\\)",
         "correct": false,
         "feedback": "Chose \\((x + 3)^{2}\\), by taking \\(5\\) off the side before squaring. The cut-out is a whole square of area \\(5^{2} = 25\\) cm², taken off the big square.",
-        "misconceptionId": "G9-OTHER:d5-A"
+        "misconceptionId": "G9-AREA:d5-A"
       },
       {
         "text": "\\((x + 3)(x + 13)\\)",
@@ -705,7 +705,7 @@ const diagnosticItems = [
         "text": "\\((x − 5)(x + 5)\\)",
         "correct": false,
         "feedback": "Chose \\((x − 5)(x + 5)\\), by using \\(x\\) as the side of the card. The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 5^{2}\\).",
-        "misconceptionId": "G9-OTHER:d5-C"
+        "misconceptionId": "G9-AREA:d5-C"
       },
       {
         "text": "\\(x^{2} + 16x + 59\\)",
@@ -718,15 +718,15 @@ const diagnosticItems = [
     "forward": "In a later chapter you factorise like this to simplify algebraic fractions.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:d5-A",
+        "misconceptionId": "G9-AREA:d5-A",
         "description": "Chose \\((x + 3)^{2}\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — Taking \\(5\\) off the side before squaring.",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Taking \\(5\\) off the side before squaring.",
         "remediation": "The cut-out is a whole square of area \\(5^{2} = 25\\) cm², taken off the big square."
       },
       {
-        "misconceptionId": "G9-OTHER:d5-C",
+        "misconceptionId": "G9-AREA:d5-C",
         "description": "Chose \\((x − 5)(x + 5)\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — Using \\(x\\) as the side of the card.",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Using \\(x\\) as the side of the card.",
         "remediation": "The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 5^{2}\\)."
       },
       {
@@ -2047,13 +2047,13 @@ const recheckItems = [
         "text": "\\((x − 2)(x + 2)\\)",
         "correct": false,
         "feedback": "Chose \\((x − 2)(x + 2)\\), by using \\(x\\) as the side of the card. The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 2^{2}\\).",
-        "misconceptionId": "G9-OTHER:r6-A"
+        "misconceptionId": "G9-AREA:r6-A"
       },
       {
         "text": "\\((x + 6)^{2}\\)",
         "correct": false,
         "feedback": "Chose \\((x + 6)^{2}\\), by taking \\(2\\) off the side before squaring. The cut-out is a whole square of area \\(2^{2} = 4\\) cm², taken off the big square.",
-        "misconceptionId": "G9-OTHER:r6-B"
+        "misconceptionId": "G9-AREA:r6-B"
       },
       {
         "text": "\\(x^{2} + 16x + 62\\)",
@@ -2071,15 +2071,15 @@ const recheckItems = [
     "forward": "In a later chapter you factorise like this to simplify algebraic fractions.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:r6-A",
+        "misconceptionId": "G9-AREA:r6-A",
         "description": "Chose \\((x − 2)(x + 2)\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — Using \\(x\\) as the side of the card.",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Using \\(x\\) as the side of the card.",
         "remediation": "The side is \\((x + 8)\\), so the area left is \\((x + 8)^{2} − 2^{2}\\)."
       },
       {
-        "misconceptionId": "G9-OTHER:r6-B",
+        "misconceptionId": "G9-AREA:r6-B",
         "description": "Chose \\((x + 6)^{2}\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — Taking \\(2\\) off the side before squaring.",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Taking \\(2\\) off the side before squaring.",
         "remediation": "The cut-out is a whole square of area \\(2^{2} = 4\\) cm², taken off the big square."
       },
       {

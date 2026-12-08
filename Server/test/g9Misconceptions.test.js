@@ -45,7 +45,7 @@ describe('Grade 9 seeds', () => {
             assert.match(m.rootCause, /^[^—]+ — /);
             assert.ok(m.description && m.remediation);
         }));
-        assert.equal(wrong, 3060);
+        assert.equal(wrong, 5100); // 10 chapters × 510 wrong options
     });
 
     test('at least 90% of wrong options get a named misconception (not "not yet grouped")', () => {

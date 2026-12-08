@@ -1,0 +1,1855 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Coordinates and plotting"
+    },
+    {
+      "id": "C2",
+      "name": "Graphs of linear equations"
+    },
+    {
+      "id": "C3",
+      "name": "Gradient"
+    },
+    {
+      "id": "C4",
+      "name": "The equation of a straight line"
+    },
+    {
+      "id": "C5",
+      "name": "Parallel and perpendicular lines"
+    },
+    {
+      "id": "C6",
+      "name": "Length, midpoint and perpendicular bisector"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The diagnostic that follows is not timed, but most questions now take two steps: for example, rearrange an equation and then read its gradient, or find a gradient and then use it to find a point. Write each step on paper before you choose. Most wrong options come from a common slip, so reading the feedback after each question is part of the work.</p><p>You will meet all six topics, mixed together.</p>",
+  "diagrams": {
+    "W6_coordinateGrid": "<!-- grid: 28 px per unit; x = -7 at px 34, x = 7 at px 426; y = 7 at py 34, y = -7 at py 426 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 460\" width=\"460\" height=\"460\" role=\"img\" aria-label=\"A coordinate grid with x from −7 to 7 and y from −7 to 7; point A at (−4, −2); point B at (−2, 2); segment AB is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −7 to 7 and y from −7 to 7; point A at (−4, −2); point B at (−2, 2); segment AB is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"426\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"398\" x2=\"426\" y2=\"398\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"426\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"426\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"426\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"426\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"426\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"426\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"426\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"426\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"426\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"426\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"426\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"426\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"426\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"230\" x2=\"438\" y2=\"230\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"444,230 435,225 435,235\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"230\" y1=\"436\" x2=\"230\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"230,16 225,25 235,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"442\" y=\"250\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"240\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"62\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"90\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"118\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"146\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"174\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"202\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"258\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"286\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"314\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"342\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"370\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"398\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"426\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"225\" y=\"430\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"yt\" x=\"225\" y=\"402\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"225\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"225\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"225\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"225\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"225\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"225\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"225\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"225\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"225\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"225\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"225\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"225\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"origin\" x=\"225\" y=\"245\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"segment\" x1=\"118\" y1=\"286\" x2=\"174\" y2=\"174\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" id=\"pt-A\" cx=\"118\" cy=\"286\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"111\" y=\"278\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"174\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"181\" y=\"192\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n</svg>",
+    "D23_coordinateGrid": "<!-- grid: 28 px per unit; x = -7 at px 34, x = 7 at px 426; y = 7 at py 34, y = -7 at py 426 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 460\" width=\"460\" height=\"460\" role=\"img\" aria-label=\"A coordinate grid with x from −7 to 7 and y from −7 to 7; a straight line passes through (0, −1) and (1, 1).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −7 to 7 and y from −7 to 7; a straight line passes through (0, −1) and (1, 1).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"426\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"398\" x2=\"426\" y2=\"398\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"426\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"426\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"426\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"426\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"426\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"426\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"426\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"426\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"426\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"426\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"426\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"426\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"426\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"230\" x2=\"438\" y2=\"230\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"444,230 435,225 435,235\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"230\" y1=\"436\" x2=\"230\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"230,16 225,25 235,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"442\" y=\"250\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"240\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"62\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"90\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"118\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"146\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"174\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"202\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"258\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"286\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"314\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"342\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"370\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"398\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"426\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"225\" y=\"430\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"yt\" x=\"225\" y=\"402\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"225\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"225\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"225\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"225\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"225\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"225\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"225\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"225\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"225\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"225\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"225\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"225\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"origin\" x=\"225\" y=\"245\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"146\" y1=\"426\" x2=\"342\" y2=\"34\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n</svg>",
+    "R1_coordinateGrid": "<!-- grid: 28 px per unit; x = -7 at px 34, x = 7 at px 426; y = 7 at py 34, y = -7 at py 426 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 460\" width=\"460\" height=\"460\" role=\"img\" aria-label=\"A coordinate grid with x from −7 to 7 and y from −7 to 7; a straight line passes through (0, −5) and (−1, −2).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −7 to 7 and y from −7 to 7; a straight line passes through (0, −5) and (−1, −2).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"426\" x2=\"426\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"398\" x2=\"426\" y2=\"398\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"426\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"426\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"426\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"426\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"426\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"426\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"426\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"426\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"426\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"426\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"426\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"426\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"426\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"230\" x2=\"438\" y2=\"230\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"444,230 435,225 435,235\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"230\" y1=\"436\" x2=\"230\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"230,16 225,25 235,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"442\" y=\"250\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"240\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"62\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"90\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"118\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"146\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"174\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"202\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"258\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"286\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"314\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"342\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"370\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"398\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"426\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"225\" y=\"430\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"yt\" x=\"225\" y=\"402\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"225\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"225\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"225\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"225\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"225\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"225\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"225\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"225\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"225\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"225\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"225\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"225\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"origin\" x=\"225\" y=\"245\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"118\" y1=\"34\" x2=\"248.67\" y2=\"426\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "A city map puts the town hall at the origin; the \\(y\\)-axis is the north–south line through it. Which of these places lies on that line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(0\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(9\\), \\(9\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(1\\), \\(9\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(0\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Every point on the \\(y\\)-axis has \\(x\\)-coordinate \\(0\\). Only (\\(0\\), \\(3\\)) has \\(x = 0\\). (bw: plotting and reading coordinates in all four quadrants, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(9\\), \\(9\\)). Equal coordinates put a point on the diagonal line \\(y = x\\), not on an axis."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(1\\), \\(9\\)). Its \\(x\\)-coordinate is \\(1\\), which is close to the \\(y\\)-axis but not on it; on the \\(y\\)-axis \\(x\\) is exactly \\(0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(0\\)). Its \\(y\\)-coordinate is \\(0\\), so it is on the \\(x\\)-axis. A point on the \\(y\\)-axis has \\(x\\)-coordinate \\(0\\)."
+        }
+      ],
+      "retry_hint": "A point on the \\(y\\)-axis has \\(x\\)-coordinate \\(0\\); a point on the \\(x\\)-axis has \\(y\\)-coordinate \\(0\\)."
+    },
+    {
+      "id": "W2",
+      "stem": "What is the \\(y\\)-intercept of the line \\(2y = −12x + 20\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{5}{3}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−10\\). A minus sign is put on a constant that does not have one: +\\(20\\) divided by \\(2\\) is +\\(10\\), so the \\(y\\)-intercept is \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Divide every term by \\(2\\): \\(y = −6x + 10\\), so the \\(y\\)-intercept is \\(10\\). (bw: linear functions written as \\(y\\) = mx + c, from Chapter 7 (Ch7).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−6\\). That is the gradient, the number multiplying \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{5}{3}\\). That is where the line crosses the \\(x\\)-axis, found by setting \\(y = 0\\)."
+        }
+      ],
+      "retry_hint": "Make \\(y\\) the subject first, dividing every term, then read the constant."
+    },
+    {
+      "id": "W3",
+      "stem": "The charge C rupees for a delivery of \\(d\\) km is C = \\(12d + 50\\). In a table of charges, the entry for \\(13\\) km is missing. What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(156\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(662\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(206\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(75\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(156\\). It works out \\(12 × 13\\) but leaves out the fixed charge of ₹\\(50\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(662\\). It swaps the rate and the fixed charge: ₹\\(50\\) per km plus ₹\\(12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. C = \\(12 × 13 + 50 = 156 + 50 =\\) ₹\\(206\\). (bw: drawing a straight-line graph from a table of values, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(75\\). It adds \\(12\\) and \\(13\\) instead of multiplying them."
+        }
+      ],
+      "retry_hint": "Put the distance \\(d\\) into the formula, keeping its sign, and work out the charge C."
+    },
+    {
+      "id": "W4",
+      "stem": "What gradient is perpendicular to a gradient of \\(\\frac{3}{4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−\\frac{4}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3}{4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{4}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−\\frac{3}{4}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Turn it upside down and change the sign: \\(−\\frac{4}{3}\\). Check: \\(\\frac{3}{4} × (−\\frac{4}{3}) = −1\\). (bw: calculating with fractions, from earlier years. fw: in a later chapter the angle a line makes with the \\(x\\)-axis is found from its gradient.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{3}{4}\\). That is the same gradient, which gives a parallel line."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{4}{3}\\). It turns the gradient upside down but keeps its sign; the product would be \\(1\\), not \\(−1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−\\frac{3}{4}\\). It changes the sign but does not turn the gradient upside down."
+        }
+      ],
+      "retry_hint": "Flip the gradient upside down and change its sign."
+    },
+    {
+      "id": "W5",
+      "stem": "A table lists four straight lines: gradient \\(\\frac{1}{3}\\), \\(y\\)-intercept \\(−8\\); gradient \\(\\frac{1}{2}\\), \\(y\\)-intercept \\(6\\); gradient \\(2\\), \\(y\\)-intercept \\(−1\\); gradient \\(−5\\), \\(y\\)-intercept \\(−3\\). Which line is the steepest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the line with gradient \\(\\frac{1}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "the line with gradient \\(−5\\)"
+        },
+        {
+          "label": "C",
+          "text": "the line with gradient \\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "the line with gradient \\(\\frac{1}{2}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the line with gradient \\(\\frac{1}{3}\\). It compares the sizes correctly but takes the smallest: the sizes are \\(5\\), \\(2\\), \\(\\frac{1}{2}\\) and \\(\\frac{1}{3}\\), and \\(\\frac{1}{3}\\) is the most gradual of the four; the steepest is the one with the largest size, \\(5\\), so it is the line with gradient \\(−5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Steepness is the size of the gradient, whatever its sign. The sizes are \\(5\\), \\(2\\), \\(\\frac{1}{2}\\), \\(\\frac{1}{3}\\); the largest is \\(5\\), so the steepest line has gradient \\(−5\\). (bw: linear functions written as \\(y\\) = mx + c, from Chapter 7 (Ch7). fw: in a later chapter the angle a line makes with the \\(x\\)-axis is found from its gradient.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the line with gradient \\(2\\). It is the steepest rising line, but a falling line with gradient \\(−5\\) is steeper: compare sizes, not signs."
+        },
+        {
+          "label": "D",
+          "text": "Chose the line with gradient \\(\\frac{1}{2}\\). It has the largest number added on; the \\(y\\)-intercept says where a line crosses the \\(y\\)-axis, not how steep it is."
+        }
+      ],
+      "retry_hint": "Steepness is the size of the gradient: compare the numbers in front of \\(x\\), ignoring their signs."
+    },
+    {
+      "id": "W6",
+      "diagram": "W6_coordinateGrid",
+      "stem": "The diagram shows the segment AB on a grid. What are the coordinates of its midpoint?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−3\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(1\\), \\(2\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(4\\), \\(7\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(−3\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. From the grid, A is (\\(−4\\), \\(−2\\)) and B is (\\(−2\\), \\(2\\)). The midpoint is (\\((−4 + (−2)) ÷ 2\\), \\((−2 + 2) ÷ 2\\)) = (\\(−3\\), \\(0\\)). (bw: plotting and reading coordinates in all four quadrants, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(1\\), \\(2\\)). It halves the differences of the coordinates; the midpoint halves their sums."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(4\\), \\(7\\)). It counts grid lines from the corner of the picture instead of from the axes."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(0\\), \\(−3\\)). The coordinates are the right numbers in the wrong order."
+        }
+      ],
+      "retry_hint": "Read both ends from the grid, then average the \\(x\\)-coordinates and the \\(y\\)-coordinates."
+    },
+    {
+      "id": "W7",
+      "stem": "Find the equation of the line through (\\(0\\), \\(0\\)) and (\\(−1\\), \\(5\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 5x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −5x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −5x + 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −\\frac{x}{5}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 5x\\). The point has a negative \\(x\\)-coordinate and a positive \\(y\\)-coordinate, so the gradient is negative."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A line through the origin is \\(y\\) = mx, with \\(m = 5 ÷ (−1) = −5\\): \\(y = −5x\\). (bw: linear functions written as \\(y\\) = mx + c, from Chapter 7 (Ch7).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −5x + 5\\). It adds the point's \\(y\\)-coordinate as a constant; a line through the origin has no constant term."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = −\\frac{x}{5}\\). Its gradient is \\(x ÷ y\\); the gradient is \\(y ÷ x\\)."
+        }
+      ],
+      "retry_hint": "A line through the origin is \\(y\\) = mx; m is \\(y ÷ x\\) for the given point."
+    },
+    {
+      "id": "W8",
+      "stem": "Two lines are perpendicular. Which could be their gradients?",
+      "options": [
+        {
+          "label": "A",
+          "text": "gradients \\(−\\frac{3}{4}\\) and \\(−\\frac{4}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "gradients \\(−\\frac{3}{4}\\) and \\(\\frac{3}{4}\\)"
+        },
+        {
+          "label": "C",
+          "text": "gradients \\(−\\frac{3}{4}\\) and \\(−\\frac{3}{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "gradients \\(−\\frac{3}{4}\\) and \\(\\frac{4}{3}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose gradients \\(−\\frac{3}{4}\\) and \\(−\\frac{4}{3}\\). One is the other turned upside down, but with the same sign. Their product is \\(1\\), not \\(−1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose gradients \\(−\\frac{3}{4}\\) and \\(\\frac{3}{4}\\). One is the negative of the other, but not also turned upside down. Their product is \\(−\\frac{9}{16}\\), not \\(−1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose gradients \\(−\\frac{3}{4}\\) and \\(−\\frac{3}{4}\\). Equal gradients give parallel lines. Their product is \\(\\frac{9}{16}\\), not \\(−1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Perpendicular gradients multiply to \\(−1\\): \\(−\\frac{3}{4} × \\frac{4}{3} = −1\\). (bw: calculating with fractions, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Multiply each pair: perpendicular gradients give \\(−1\\)."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "A bike-hire charge follows a straight-line rule: \\(2\\) hours cost ₹\\(280\\), \\(4\\) hours cost ₹\\(360\\) and \\(6\\) hours cost ₹\\(440\\). Write C, the charge in rupees, in terms of h, the number of hours.",
+      "options": [
+        {
+          "label": "A",
+          "text": "C = \\(40h + 200\\)"
+        },
+        {
+          "label": "B",
+          "text": "C = \\(140h\\)"
+        },
+        {
+          "label": "C",
+          "text": "C = \\(200h + 40\\)"
+        },
+        {
+          "label": "D",
+          "text": "C = \\(40h + 280\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Gradient = charge step ÷ hour step = \\(80 ÷ 2 = 40\\). Then \\(280 = 40 × 2 + c\\) gives \\(c = 200\\): C = \\(40h + 200\\). (bw: drawing a straight-line graph from a table of values, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose C = \\(140h\\). It treats the charge as proportional to the hours, ₹\\(280 ÷ 2\\) per hour; but there is a fixed charge, so the line does not pass through the origin."
+        },
+        {
+          "label": "C",
+          "text": "Chose C = \\(200h + 40\\). It swaps the gradient and the constant."
+        },
+        {
+          "label": "D",
+          "text": "Chose C = \\(40h + 280\\). It uses the first charge as the constant; the constant is the charge for \\(h = 0\\) hours, and the list does not start at \\(0\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "The rectangle with corners (\\(−2\\), \\(3\\)), (\\(k\\), \\(3\\)), (\\(k\\), \\(7\\)), (\\(−2\\), \\(7\\)) \\((k &gt; −2)\\) has an area of \\(28\\) square units. What is the value of \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\). It divides the area by the top \\(y\\)-coordinate, \\(7\\), instead of the height, \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\). That is the width of the rectangle. The left side is at \\(x = −2\\), so \\(k\\) is the width added to \\(−2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The height is \\(7 − 3 = 4\\), so the width is \\(28 ÷ 4 = 7\\). \\(k = −2 + 7 = 5\\). (bw: the area of rectangles and triangles, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). It treats \\(28\\) as the perimeter instead of the area: \\(28 ÷ 2 = 14\\), then \\(14 − 4 = 10\\) for the width, so \\(k = −2 + 10 = 8\\); \\(28\\) is an area, so the width is \\(28 ÷ 4 = 7\\) and \\(k = −2 + 7 = 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "On a harbour chart, a ferry sails straight from (\\(−2\\), \\(6\\)) and is halfway across at the buoy (\\(−6\\), \\(4\\)). Find its landing point.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−4\\), \\(−2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−10\\), \\(2\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(8\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−14\\), \\(2\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−4\\), \\(−2\\)). That is the step from the known end to the midpoint, not a point; add it to the midpoint."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The step from the known end to the midpoint is (\\(−4\\), \\(−2\\)); the same step again from the midpoint gives (\\(−10\\), \\(2\\)). (Or: other end = twice the midpoint minus the known end.) (bw: the midpoint of a line segment, from earlier years. fw: in a later chapter the step from one point to another is written as a column vector.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(8\\)). It goes the wrong way, doubling the known end and taking the midpoint away."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−14\\), \\(2\\)). A negative coordinate loses its sign when the midpoint is doubled and the known end taken away."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A line is parallel to \\(6x + y = 10\\) and passes through (\\(−4\\), \\(3\\)). What is its equation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −6x − 21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −6x + 10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 6x + 27\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = \\frac{x}{6} + \\frac{11}{3}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(6x + y = 10\\) has gradient \\(−6 ÷ 1 = −6\\). Through (\\(−4\\), \\(3\\)): \\(3 = 24 + c\\), so \\(c = −21\\): \\(y = −6x − 21\\). (bw: substituting values into an equation, from Stage 9 (S9-Ch4).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = −6x + 10\\). It keeps the old line's intercept, so it is the same line, which does not pass through (\\(−4\\), \\(3\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 6x + 27\\). It uses the coefficient of \\(x\\) as the gradient; rearrange to \\(y\\) = mx + c first."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = \\frac{x}{6} + \\frac{11}{3}\\). It uses the perpendicular gradient; a parallel line keeps the same gradient."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Where does the line \\(y = 4x + 28\\) cross the \\(x\\)-axis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−7\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(\\frac{1}{7}\\), \\(0\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−28\\), \\(0\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(7\\), \\(0\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. On the \\(x\\)-axis \\(y = 0\\): \\(4x + 28 = 0\\), so \\(4x = −28\\) and \\(x = −7\\). The point is (\\(−7\\), \\(0\\)). (bw: the gradient and \\(y\\)-intercept of a straight-line graph, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(\\frac{1}{7}\\), \\(0\\)). It divides the gradient by the constant, upside down; \\(x\\) = −\\(c ÷ m\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−28\\), \\(0\\)). It stops at \\(4x = −28\\) and forgets to divide by \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(7\\), \\(0\\)). When \\(28\\) is moved across the equals sign its sign must change."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Find the gradient of the line through (\\(2\\), \\(3\\)) and (\\(−3\\), \\(−4\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{5}{7}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{7}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{4}{3}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−5\\). That is the change in \\(x\\) only; the gradient is the change in \\(y\\) divided by it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{5}{7}\\). It divides the change in \\(x\\) by the change in \\(y\\); the gradient is change in \\(y\\) ÷ change in \\(x\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Gradient = change in \\(y\\) ÷ change in \\(x = (−4 − 3) ÷ (−3 − 2) = −7 ÷ (−5) = \\frac{7}{5}\\). (bw: calculating with negative numbers, from earlier years. fw: in a later chapter the gradient of a straight-line graph is read as a rate of change, such as a speed.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{4}{3}\\). It divides one point's \\(y\\)-coordinate by its \\(x\\)-coordinate; that would only work for a line through the origin."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "The point (\\(k\\), \\(5\\)) lies on the line \\(5x + 5y = 55\\). Find \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\). When the number term is moved across the equals sign its sign is not changed."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−14\\). It undoes the multiplication by \\(5\\) before the addition of \\(25\\); undo the addition first, then the multiplication."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\). It takes the number multiplying \\(k\\) away instead of dividing by it."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Substitute the point into \\(5x + 5y = 55\\): this gives \\(5k + 25 = 55\\), so \\(5k = 30\\) and \\(k = 6\\). (bw: solving a linear equation, from Stage 9 (S9-Ch4).)"
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Write \\(x − 5y = −10\\) in the form \\(y\\) = mx + c.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 2x + \\frac{1}{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −\\frac{x}{5} + 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −x + 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = \\frac{x}{5} + 2\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 2x + \\frac{1}{5}\\). It swaps the gradient and the constant."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = −\\frac{x}{5} + 2\\). The \\(x\\)-term keeps its sign when it moves across the equals sign; it should change."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −x + 2\\). It divides the constant by \\((−5)\\) but leaves the \\(x\\)-term undivided: \\(−5y = −10 − x\\) gives \\(y = 2 − x\\); every term must be divided by \\((−5)\\), giving \\(y = \\frac{x}{5} + 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(−5y = −10 − x\\), then divide every term by \\((−5)\\): \\(y = \\frac{x}{5} + 2\\). (bw: rearranging a formula to change its subject, from Chapter 3 (Ch3).)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Find the distance between (\\(−10\\), \\(2\\)) and (\\(5\\), \\(−6\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{289}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\sqrt{89}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(289\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{289}{2}\\). It halves the sum of the squares instead of taking the square root."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\sqrt{89}\\). One difference is worked out with a sign dropped, so it is too small."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Differences: \\(15\\) across and \\(8\\) up or down. Length² = \\(15^{2} + 8^{2} = 289\\), so the length is \\(17\\). (bw: Pythagoras' theorem, from Stage 9 (S9-Ch5). fw: in a later chapter Pythagoras' theorem is used to find lengths inside three-dimensional shapes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(289\\). That is the length squared; take the square root to get the length."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "These points come from a table for a straight line: \\(x = −5\\) gives \\(y = 16\\), \\(x = −2\\) gives \\(y = 4\\), \\(x = 1\\) gives \\(y = −8\\). Find its gradient.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−\\frac{16}{5}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\). That is the first \\(y\\)-value in the table, not a rate of change."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Between neighbouring columns \\(x\\) changes by \\(3\\) and \\(y\\) by \\(−12\\), so the gradient is \\(−12 ÷ 3 = −4\\). (bw: drawing a straight-line graph from a table of values, from Stage 9 (S9-Ch10). fw: in a later chapter the gradient of a straight-line graph is read as a rate of change, such as a speed.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\). The sign is wrong: \\(y\\) falls as \\(x\\) rises."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−\\frac{16}{5}\\). It divides the first \\(y\\)-value by its \\(x\\)-value; that only works if the line passes through the origin."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Which line, written as ax + by = c, is parallel to \\(y = −2x − 5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + 2y = 14\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x − y = −6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2x + y = −1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x + y = −5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x + 2y = 14\\). Rearranged, its gradient is \\(−\\frac{1}{2}\\), not \\(−2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x − y = −6\\). It matches a coefficient instead of the gradient; rearranged, its gradient is \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Written as \\(y\\) = mx + c, the line has gradient \\(−2\\). Only \\(y = −2x − 1\\) has the same gradient. (bw: rearranging a formula to change its subject, from Chapter 3 (Ch3).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x + y = −5\\). It has the same constant, but a different gradient."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "On a factory floor plan in metres, a rectangular work zone has corners (\\(−5\\), \\(−4\\)), (\\(1\\), \\(−4\\)), (\\(1\\), \\(3\\)), (\\(−5\\), \\(3\\)). How long is the safety tape that goes once round its edge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\) m"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(22\\) m. The width is worked out as \\(1 − 5\\), dropping the minus sign; from \\(−5\\) to \\(1\\) is \\(6\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42\\) m. Width × height gives the area, not the distance round the edge."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Width = \\(1 − (−5) = 6\\), height = \\(3 − (−4) = 7\\), so the perimeter is \\(2 × (6 + 7) = 26\\). (bw: plotting and reading coordinates in all four quadrants, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(19\\) m. It adds only three of the four sides, missing one height."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "On a side-view grid in metres, a drone climbs in a straight line with a gradient of \\(\\frac{3}{4}\\) from (\\(2\\), \\(3\\)) to (\\(14\\), \\(k\\)). Find \\(k\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Change in \\(x = 14 − 2 = 12\\), so change in \\(y = \\frac{3}{4} × 12 = 9\\) and \\(k = 3 + 9 = 12\\). (bw: solving a linear equation, from Stage 9 (S9-Ch4).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\). That is the change in \\(y\\); it still has to be added to the known \\(y\\)-coordinate, \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(19\\). It uses the gradient upside down: the change in \\(y\\) is gradient × change in \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\). It adds the change to the wrong coordinate of the known point."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "On a surveyor's plan a straight railway embankment follows \\(5x + 6y = 6\\). What is its gradient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−\\frac{5}{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{5}{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). That is the \\(y\\)-intercept, the constant divided by the coefficient of \\(y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(6y = −5x + 6\\); dividing every term by \\(6\\) gives \\(y = \\frac{−5x}{6} + 1\\), so the gradient is \\(−\\frac{5}{6}\\). (bw: calculating with fractions, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{5}{6}\\). It keeps the sign of the \\(x\\)-term when moving it across the equals sign; the sign must change."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\). It takes the coefficient of \\(x\\) as the gradient without rearranging."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Four segments are given: segment P joins (\\(−2\\), \\(5\\)) and (\\(3\\), \\(6\\)); segment Q joins (\\(−1\\), \\(1\\)) and (\\(3\\), \\(1\\)); segment R joins (\\(0\\), \\(−1\\)) and (\\(5\\), \\(3\\)); segment S joins (\\(−6\\), \\(−3\\)) and (\\(0\\), \\(−3\\)). Which is the longest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Segment Q"
+        },
+        {
+          "label": "B",
+          "text": "Segment S"
+        },
+        {
+          "label": "C",
+          "text": "Segment P"
+        },
+        {
+          "label": "D",
+          "text": "Segment R"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Segment Q. It picks out the smallest squared length instead of the largest: P \\(26\\), Q \\(16\\), R \\(41\\), S \\(36\\), and \\(16\\) is the least, which makes Q the shortest of the four; the longest has the largest squared length, R at \\(41\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Segment S. It compares only the \\(x\\)-differences; both directions count: P \\(26\\), Q \\(16\\), R \\(41\\), S \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Segment P. It has the biggest coordinates, but length depends on the differences: P \\(26\\), Q \\(16\\), R \\(41\\), S \\(36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Compare the squared lengths, the change in \\(x\\) squared plus the change in \\(y\\) squared: P \\(26\\), Q \\(16\\), R \\(41\\), S \\(36\\). The largest is R. (bw: Pythagoras' theorem, from Stage 9 (S9-Ch5).)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A table of values is being made for \\(3x − 6y = −12\\). The first column is the point where the line meets the \\(y\\)-axis. Which point is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(0\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(0\\), \\(−\\frac{1}{2}\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(0\\), \\(−4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(−12\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. On the \\(y\\)-axis \\(x = 0\\), so \\(−6y = −12\\) and \\(y = 2\\). The point is (\\(0\\), \\(2\\)). (bw: solving a linear equation, from Stage 9 (S9-Ch4).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(0\\), \\(−\\frac{1}{2}\\)). It divides the two coefficients; the intercept comes from the constant divided by one coefficient."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(0\\), \\(−4\\)). Its number, \\(−4\\), is where the line meets the \\(x\\)-axis; for the \\(y\\)-axis set \\(x = 0\\) and solve for \\(y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(0\\), \\(−12\\)). It takes \\(−12\\) itself as the intercept; with the other variable set to \\(0\\), \\(−12\\) still has to be divided by its coefficient."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "On a factory floor plan, pairs of straight walls are given by their equations. Which pair of walls meets at right angles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = \\frac{3x}{5} + 2\\) and \\(3x − 5y = −15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = \\frac{x}{2} + 1\\) and \\(2x − y = 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −4x + 4\\) and \\(x − 4y = −8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −5x + 3\\) and \\(5x − y = 1\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = \\frac{3x}{5} + 2\\) and \\(3x − 5y = −15\\). Rearranged, the gradients are \\(\\frac{3}{5}\\) and \\(\\frac{3}{5}\\). They are equal, so the lines are parallel. Their product is \\(\\frac{9}{25}\\), not \\(−1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = \\frac{x}{2} + 1\\) and \\(2x − y = 2\\). Rearranged, the gradients are \\(\\frac{1}{2}\\) and \\(2\\). One is the other turned upside down, with the same sign. Their product is \\(1\\), not \\(−1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Rewrite the second line of each pair as \\(y\\) = mx + c. In the right pair the gradients are \\(\\frac{1}{4}\\) and \\(−4\\), and \\(\\frac{1}{4} × (−4) = −1\\). (bw: calculating with fractions, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = −5x + 3\\) and \\(5x − y = 1\\). Rearranged, the gradients are \\(−5\\) and \\(5\\). One is the negative of the other but not turned upside down. Their product is \\(−25\\), not \\(−1\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A triangular flower bed on a garden plan (in metres) has corners (\\(−3\\), \\(−5\\)), (\\(5\\), \\(−5\\)) and (\\(−3\\), \\(−3\\)). What is its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) m²"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) m²"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) m²"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{27}{2}\\) m²"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) m². It uses a coordinate of a vertex as a side length; a side length is the difference of two coordinates."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two short sides lie on grid lines: base \\(8\\) and height \\(2\\). Area = ½ × \\(8 × 2 = 8\\). (bw: the area of rectangles and triangles, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) m². One side is worked out with a sign dropped, so it comes out the wrong length."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{27}{2}\\) m². It counts grid points along each side (one more than the number of units)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A skate-park ramp rises \\(100\\) cm over a horizontal distance of \\(1.2\\) m. What is its gradient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{5}{11}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{6}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{5}{6}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{5}{11}\\). It divides the rise by the rise plus the run; the run is the horizontal distance alone."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{6}{5}\\). It divides the horizontal distance by the height change; the gradient is rise ÷ run."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\). That is just the rise in metres; it has to be divided by the run."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Use the same unit: \\(100\\) cm = \\(1\\) m. Gradient = rise ÷ run = \\(1 ÷ \\frac{6}{5} = \\frac{5}{6}\\). (bw: converting between metric units, from earlier years. fw: in a later chapter the angle a line makes with the \\(x\\)-axis is found from its gradient.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Write the condition on \\(k\\) that puts (\\(k + 1\\), \\(3 − k\\)) strictly inside the first quadrant.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−1 &lt; k &lt; 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−1 ≤ k ≤ 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(k &gt; 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1 &lt; k &lt; 3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In the first quadrant the \\(x\\)-coordinate is positive and the \\(y\\)-coordinate is positive: \\(k + 1 &gt; 0\\) and \\(3 − k &gt; 0\\). Both hold for \\(−1 &lt; k &lt; 3\\). (bw: solving a linear inequality, from Stage 9 (S9-Ch4). fw: in a later chapter conditions such as \\(x &gt; 0\\) and \\(y &gt; 0\\) describe regions bounded by lines.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−1 ≤ k ≤ 3\\). At the end values one coordinate is \\(0\\), so the point is on an axis, not in the quadrant."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(k &gt; 3\\). The inequality from the \\(y\\)-coordinate points the wrong way."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1 &lt; k &lt; 3\\). When the constant is moved across the inequality its sign is not changed."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "The distance from (\\(2\\), \\(−3\\)) to (\\(6\\), \\(k\\)) is \\(5\\), and \\(k &gt; −3\\). What is the value of \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). It uses the known difference again for the unknown one."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\). That is the difference between the coordinates; add it to the known coordinate to get \\(k\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Let \\(d\\) be the missing change in \\(y\\). \\(5^{2} = 4^{2} + d^{2}\\), so \\(d^{2} = 25 − 16 = 9\\) and \\(d = 3\\). With the condition, \\(k = −3 + 3 = 0\\). (bw: Pythagoras' theorem, from Stage 9 (S9-Ch5).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\). It adds the whole length to the known coordinate; the length is along the slant, not straight up."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "On a factory floor plan a straight wall follows \\(y = \\frac{x}{2} + 1\\). A corridor runs at right angles to the wall through the door at (\\(−6\\), \\(−2\\)). What is the equation of the corridor's centre line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −2x − 14\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −\\frac{x}{2} − 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −2x − 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 2x + 10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The given line has gradient \\(\\frac{1}{2}\\), so the perpendicular gradient is \\(−2\\). Through (\\(−6\\), \\(−2\\)): \\(−2 = 12 + c\\), so \\(c = −14\\): \\(y = −2x − 14\\). (bw: calculating with fractions, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = −\\frac{x}{2} − 5\\). Its gradient is \\(−\\frac{1}{2}\\): the sign is changed but the gradient is not turned upside down."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −2x − 2\\). The gradient is right, but c is taken as the point's \\(y\\)-coordinate."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 2x + 10\\). Its gradient is \\(2\\): turned upside down but with the same sign."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "diagram": "D23_coordinateGrid",
+      "stem": "Which equation matches the straight line drawn on the grid in the diagram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −2x − 1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 2x + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 2x + \\frac{1}{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 2x − 1\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −2x − 1\\). Its gradient has the wrong sign: the line rises from left to right."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 2x + 1\\). Its constant has the wrong sign: the line crosses the \\(y\\)-axis at \\(−1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 2x + \\frac{1}{2}\\). Its constant is where the line crosses the \\(x\\)-axis; c is where it crosses the \\(y\\)-axis."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The line crosses the \\(y\\)-axis at \\(−1\\), so \\(c = −1\\). Moving \\(1\\) across it goes \\(2\\) up, so \\(m = 2\\): \\(y = 2x − 1\\). (bw: the gradient and \\(y\\)-intercept of a straight-line graph, from Stage 9 (S9-Ch10).)"
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "A zip line is a straight cable from (\\(1\\), \\(12\\)) to (\\(7\\), \\(10\\)) on a side-view plan. Find its equation.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −\\frac{x}{3} + 12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = \\frac{x}{3} + \\frac{35}{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −\\frac{x}{3} + \\frac{37}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −\\frac{x}{3} + \\frac{35}{3}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −\\frac{x}{3} + 12\\). The gradient is right, but it takes the first point's \\(y\\)-coordinate as c; c is the \\(y\\)-value where \\(x = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = \\frac{x}{3} + \\frac{35}{3}\\). The gradient has the wrong sign; subtract in the same order on the top and the bottom."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Gradient = \\((10 − 12) ÷ (7 − 1) = −\\frac{1}{3}\\). Put (\\(1\\), \\(12\\)) into \\(y = −\\frac{x}{3} + c\\): \\(c = 12 − (−\\frac{1}{3}) = \\frac{37}{3}\\). The line is \\(y = −\\frac{x}{3} + \\frac{37}{3}\\). (bw: the gradient and \\(y\\)-intercept of a straight-line graph, from Stage 9 (S9-Ch10).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = −\\frac{x}{3} + \\frac{35}{3}\\). The gradient is right, but it adds \\((−\\frac{1}{3})\\) to \\(12\\) instead of taking it away: \\(c = y\\) − mx."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "diagram": "R1_coordinateGrid",
+      "stem": "The diagram shows a straight line. Which is its equation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −5x − 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −\\frac{x}{3} − 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 3x − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −3x − 5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −5x − 3\\). It swaps the gradient and the \\(y\\)-intercept."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = −\\frac{x}{3} − 5\\). Its gradient is across ÷ up; the gradient is up ÷ across."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 3x − 5\\). Its gradient has the wrong sign: the line falls from left to right."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The line crosses the \\(y\\)-axis at \\(−5\\), so \\(c = −5\\). Moving \\(1\\) across it goes \\(3\\) down, so \\(m = −3\\): \\(y = −3x − 5\\). (bw: earlier in this chapter the same skill was used for matching a drawn line to its equation.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A line with gradient \\(3\\) passes through (\\(−4\\), \\(8\\)) and (\\(2\\), \\(k\\)). What is the value of \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(26\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\). That is the change in \\(y\\); it still has to be added to the known \\(y\\)-coordinate, \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−10\\). It goes the wrong way from the known point: the line rises, so \\(y\\) goes up."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\). It multiplies the gradient by the new \\(x\\)-coordinate instead of the change between the two points."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Change in \\(x = 2 − (−4) = 6\\), so change in \\(y = 3 × 6 = 18\\) and \\(k = 8 + 18 = 26\\). (bw: earlier in this chapter the same skill was used for finding a missing coordinate from the gradient.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "The point (\\(a − 4\\), \\(3a + 6\\)) lies in the second quadrant, not on an axis. Which values of a are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a &lt; 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−2 &lt; a &lt; 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(a &gt; 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "no values of a"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(a &lt; 4\\). It uses only the \\(x\\)-coordinate. The \\(y\\)-coordinate must have the right sign as well, which gives a second inequality."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In the second quadrant the \\(x\\)-coordinate is negative and the \\(y\\)-coordinate is positive: \\(a − 4 &lt; 0\\) and \\(3a + 6 &gt; 0\\). Both hold for \\(−2 &lt; a &lt; 4\\). (bw: earlier in this chapter the same skill was used for finding the values that keep a point in a given quadrant. fw: in a later chapter conditions such as \\(x &gt; 0\\) and \\(y &gt; 0\\) describe regions bounded by lines.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a &gt; 4\\). It uses the wrong sign for the \\(x\\)-coordinate, as if the point were in the neighbouring quadrant."
+        },
+        {
+          "label": "D",
+          "text": "Chose no values of a. When the constant is moved across the inequality its sign is not changed."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "From a hand at (\\(0\\), \\(0\\)), a straight kite string \\(17\\) m long reaches the kite at (\\(15\\), \\(k\\)), where \\(k &gt; 0\\). How high is the kite, \\(k\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt{514}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(64\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\sqrt{514}\\). It adds the squares instead of subtracting: the missing difference squared is the length squared minus the known difference squared."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Let \\(d\\) be the missing change in \\(y\\). \\(17^{2} = 15^{2} + d^{2}\\), so \\(d^{2} = 289 − 225 = 64\\) and \\(d = 8\\). With the condition, \\(k = 0 + 8 = 8\\). (bw: earlier in this chapter the same skill was used for finding a coordinate from a known length.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). It treats the length as the sum of the differences; Pythagoras uses the squares."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(64\\). It stops one step short, at the square of the height: \\(17^{2} − 15^{2} = 289 − 225 = 64\\), which is \\(k^{2}\\), not \\(k\\); take the square root, so \\(k = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A line passes through (\\(6\\), \\(0\\)) and is perpendicular to \\(y = 4x + 4\\). What is its equation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −\\frac{x}{4} + \\frac{3}{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −4x + 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −\\frac{x}{4} + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 4x − 24\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The given line has gradient \\(4\\), so the perpendicular gradient is \\(−\\frac{1}{4}\\). Through (\\(6\\), \\(0\\)): \\(0 = −\\frac{3}{2} + c\\), so \\(c = \\frac{3}{2}\\): \\(y = −\\frac{x}{4} + \\frac{3}{2}\\). (bw: earlier in this chapter the same skill was used for finding a perpendicular line through a point.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = −4x + 24\\). Its gradient is \\(−4\\): the sign is changed but the gradient is not turned upside down."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −\\frac{x}{4} + 4\\). The gradient is right, but it keeps the old line's intercept, so it misses the point."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 4x − 24\\). It keeps the same gradient, which gives the parallel line through the point."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Where does the line \\(−2x − 6y = 12\\) cross the \\(y\\)-axis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(0\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(0\\), \\(−\\frac{3}{2}\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(0\\), \\(−2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(−6\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(0\\), \\(2\\)). The sign is wrong: a negative coefficient changes the sign of the intercept."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(0\\), \\(−\\frac{3}{2}\\)). It divides \\(12\\) by the sum of the coefficients; set the other variable to \\(0\\) and divide by just one coefficient."
+        },
+        {
+          "label": "C",
+          "text": "Correct. On the \\(y\\)-axis \\(x = 0\\), so \\(−6y = 12\\) and \\(y = −2\\). The point is (\\(0\\), \\(−2\\)). (bw: earlier in this chapter the same skill was used for finding where ax + by = c crosses an axis.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(0\\), \\(−6\\)). Its number, \\(−6\\), is where the line meets the \\(x\\)-axis; for the \\(y\\)-axis set \\(x = 0\\) and solve for \\(y\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Two radio masts stand at (\\(−7\\), \\(−4\\)) and (\\(5\\), \\(5\\)) on a regional map grid in km. How far apart are they in a straight line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{225}{2}\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) km"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\) km. It adds the two differences; the straight-line distance uses Pythagoras."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) km. That is only the larger difference; the straight-line distance combines both differences with Pythagoras."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{225}{2}\\) km. It halves the sum of the squares instead of taking the square root."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Differences: \\(12\\) across and \\(9\\) up or down. Length² = \\(12^{2} + 9^{2} = 225\\), so the length is \\(15\\). (bw: earlier in this chapter the same skill was used for finding the length of a segment from its endpoints. fw: in a later chapter Pythagoras' theorem is used to find lengths inside three-dimensional shapes.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A steep black ski run drops \\(360\\) m over a horizontal distance of \\(0.6\\) km. Taking \\(x\\) as horizontal distance and \\(y\\) as height, what is its gradient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−\\frac{3}{8}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{3}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−\\frac{3}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−\\frac{3}{8}\\). It divides the rise by the rise plus the run; the run is the horizontal distance alone."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{3}{5}\\). The height goes down as \\(x\\) increases, so the gradient is negative."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Use the same unit: \\(0.6\\) km = \\(600\\) m. The height falls, so the gradient is negative: \\(−360 ÷ 600 = −\\frac{3}{5}\\). (bw: earlier in this chapter the same skill was used for finding a gradient in a real setting with a unit change. fw: in a later chapter the gradient of a straight-line graph is read as a rate of change, such as a speed.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−6\\). The unit change is wrong: \\(1000\\) m make \\(1\\) km, not \\(100\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A triangle has vertices (\\(−5\\), \\(−4\\)), (\\(−3\\), \\(−4\\)) and (\\(−5\\), \\(0\\)). What is its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) square units"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) square units"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) square units"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) square units"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) square units. One side is worked out with a sign dropped, so it comes out the wrong length."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two short sides lie on grid lines: base \\(2\\) and height \\(4\\). Area = ½ × \\(2 × 4 = 4\\). (bw: earlier in this chapter the same skill was used for finding the area of a right-angled triangle from its vertices.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) square units. Base × height gives the rectangle around the triangle; the triangle is half of it."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) square units. It adds the two short sides instead of multiplying them and halving."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "What is the equation of the straight line through (\\(−5\\), \\(−6\\)) and (\\(−2\\), \\(−15\\))?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −3x − 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = −3x − 21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −9x − 51\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −\\frac{x}{3} − \\frac{23}{3}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −3x − 6\\). The gradient is right, but it takes the first point's \\(y\\)-coordinate as c; c is the \\(y\\)-value where \\(x = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Gradient = \\((−15 − (−6)) ÷ (−2 − (−5)) = −3\\). Put (\\(−5\\), \\(−6\\)) into \\(y = −3x + c\\): \\(c = −6 − 15 = −21\\). The line is \\(y = −3x − 21\\). (bw: earlier in this chapter the same skill was used for finding the equation of the line through two points.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −9x − 51\\). It uses the change in \\(y\\) as the gradient without dividing by the change in \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = −\\frac{x}{3} − \\frac{23}{3}\\). Its gradient is the change in \\(x\\) divided by the change in \\(y\\), upside down."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "On a garden plan a straight fence follows \\(x + 2y = 4\\). A new hedge is to be planted parallel to the fence, through a tree at (\\(2\\), \\(5\\)). What is the equation of the hedge line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −\\frac{x}{2} + 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 2x + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −\\frac{x}{2} + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −\\frac{x}{2} + 6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −\\frac{x}{2} + 5\\). It uses the point's \\(y\\)-coordinate as c."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 2x + 1\\). It uses the perpendicular gradient; a parallel line keeps the same gradient."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = −\\frac{x}{2} + 4\\). The \\(x\\)-term is added instead of taken away when c is found."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(x + 2y = 4\\) has gradient \\(−1 ÷ 2 = −\\frac{1}{2}\\). Through (\\(2\\), \\(5\\)): \\(5 = −1 + c\\), so \\(c = 6\\): \\(y = −\\frac{x}{2} + 6\\). (bw: earlier in this chapter the same skill was used for finding a parallel line through a point from ax + by = c.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Find the gradient of \\(3x + 2y = 1\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−\\frac{2}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−\\frac{3}{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−3\\). It moves the \\(x\\)-term but forgets to divide by the coefficient of \\(y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\). It takes the coefficient of \\(x\\) as the gradient without rearranging."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−\\frac{2}{3}\\). The fraction is upside down: the gradient is minus the coefficient of \\(x\\) divided by the coefficient of \\(y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(2y = −3x + 1\\); dividing every term by \\(2\\) gives \\(y = \\frac{−3x}{2} + \\frac{1}{2}\\), so the gradient is \\(−\\frac{3}{2}\\). (bw: earlier in this chapter the same skill was used for finding the gradient of ax + by = c.)"
+        }
+      ]
+    }
+  ]
+}

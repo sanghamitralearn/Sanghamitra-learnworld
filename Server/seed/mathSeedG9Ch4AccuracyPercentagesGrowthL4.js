@@ -1049,7 +1049,7 @@ const diagnosticItems = [
         "text": "\\(195.5\\) cm²",
         "correct": false,
         "feedback": "Chose \\(195.5\\) cm². It takes \\(0.5\\) away from the area \\(196\\) cm². Take \\(0.5\\) cm from the side, then square.",
-        "misconceptionId": "G9-OTHER:d11-C"
+        "misconceptionId": "G9-AREA:d11-C"
       },
       {
         "text": "\\(182.25\\) cm²",
@@ -1073,9 +1073,9 @@ const diagnosticItems = [
         "remediation": "Both sides are at their smallest for the lower bound."
       },
       {
-        "misconceptionId": "G9-OTHER:d11-C",
+        "misconceptionId": "G9-AREA:d11-C",
         "description": "Chose \\(195.5\\) cm²",
-        "rootCause": "Not Yet Grouped (Grade 9) — It takes \\(0.5\\) away from the area \\(196\\) cm².",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — It takes \\(0.5\\) away from the area \\(196\\) cm².",
         "remediation": "Take \\(0.5\\) cm from the side, then square."
       }
     ]
@@ -1822,7 +1822,7 @@ const recheckItems = [
         "text": "\\(63.5\\) cm²",
         "correct": false,
         "feedback": "Chose \\(63.5\\) cm². It takes \\(0.5\\) away from the area \\(64\\) cm². Take \\(0.5\\) cm from the side, then square.",
-        "misconceptionId": "G9-OTHER:r5-D"
+        "misconceptionId": "G9-AREA:r5-D"
       }
     ],
     "backward": "Upper and lower bounds, earlier in this chapter.",
@@ -1841,9 +1841,9 @@ const recheckItems = [
         "remediation": "A length correct to the nearest centimetre can be at most \\(0.5\\) cm less."
       },
       {
-        "misconceptionId": "G9-OTHER:r5-D",
+        "misconceptionId": "G9-AREA:r5-D",
         "description": "Chose \\(63.5\\) cm²",
-        "rootCause": "Not Yet Grouped (Grade 9) — It takes \\(0.5\\) away from the area \\(64\\) cm².",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — It takes \\(0.5\\) away from the area \\(64\\) cm².",
         "remediation": "Take \\(0.5\\) cm from the side, then square."
       }
     ]

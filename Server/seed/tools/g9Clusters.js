@@ -36,5 +36,29 @@ module.exports = {
   'ch06-equations-inequalities-level-1': { w: '14253645', d: '435216261345346152143265', r: '423651452631' },
   'ch06-equations-inequalities-level-2': { w: '14253645', d: '416521246351346251316524', r: '231652611454' },
   'ch06-equations-inequalities-level-3': { w: '14253614', d: '235416461523165243435621', r: '124543626351' },
-  'ch06-equations-inequalities-level-4': { w: '14253614', d: '34365421651215643624', r: '3415432565' }
+  'ch06-equations-inequalities-level-4': { w: '14253614', d: '34365421651215643624', r: '3415432565' },
+
+  // Ch7 Sequences and Functions — L1-L3 follow the Ch5/Ch6 shuffle (checked by content); L4 by content.
+  'ch07-sequences-functions-level-1': { w: '14253645', d: '435216261345346152143265', r: '423651452631' },
+  'ch07-sequences-functions-level-2': { w: '14253645', d: '416523246351346251316524', r: '231652631454' },
+  'ch07-sequences-functions-level-3': { w: '14253614', d: '235416461523165243435621', r: '124543626351' },
+  'ch07-sequences-functions-level-4': { w: '14253614', d: '42545361212146323155', r: '6132342525' },
+
+  // Ch8 Straight Lines — L1-L3 follow the same shuffle (checked by content); L4 by content.
+  'ch08-straight-lines-level-1': { w: '14253645', d: '435216261345346152143265', r: '423651452631' },
+  'ch08-straight-lines-level-2': { w: '14253645', d: '416523246351346251316524', r: '231652631454' },
+  'ch08-straight-lines-level-3': { w: '14253614', d: '235416461523165243435621', r: '124543626351' },
+  'ch08-straight-lines-level-4': { w: '14253614', d: '15362345123643651625', r: '5521646363' },
+
+  // Ch9 Graphs of Curves — L1-L3 follow the same shuffle (checked by content); L4 by content.
+  'ch09-graphs-of-curves-level-1': { w: '14253645', d: '435216261345346152143265', r: '423651452631' },
+  'ch09-graphs-of-curves-level-2': { w: '14253645', d: '416523246351346251316524', r: '231652631454' },
+  'ch09-graphs-of-curves-level-3': { w: '14253614', d: '235416461523165243435621', r: '124543626351' },
+  'ch09-graphs-of-curves-level-4': { w: '14253614', d: '26435656312315126424', r: '2132446152' },
+
+  // Ch10 Rates of Change — L1-L3 follow the same shuffle (checked by content); L4 by content.
+  'ch10-rates-of-change-level-1': { w: '14253645', d: '435216261345346152143265', r: '423651452631' },
+  'ch10-rates-of-change-level-2': { w: '14253645', d: '416523246351346251316524', r: '231652631454' },
+  'ch10-rates-of-change-level-3': { w: '14253614', d: '235416461523165243435621', r: '124543626351' },
+  'ch10-rates-of-change-level-4': { w: '14253614', d: '61652535426123413564', r: '6362345146' }
 };

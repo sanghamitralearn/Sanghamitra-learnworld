@@ -434,7 +434,7 @@ const warmupItems = [
         "text": "\\(12{:}30\\)",
         "correct": false,
         "feedback": "Chose \\(12{:}30\\). It applies the time difference twice.",
-        "misconceptionId": "G9-OTHER:w8-B"
+        "misconceptionId": "G9-GRAPHSOLVE:w8-B"
       },
       {
         "text": "\\(15{:}30\\)",
@@ -459,10 +459,10 @@ const warmupItems = [
         "remediation": "The two places are in different time zones."
       },
       {
-        "misconceptionId": "G9-OTHER:w8-B",
+        "misconceptionId": "G9-GRAPHSOLVE:w8-B",
         "description": "Chose \\(12{:}30\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — It applies the time difference twice.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Missing Solution When Reading a Graph — It applies the time difference twice.",
+        "remediation": "Follow the line all the way across the grid and list every crossing; give the x-values of the meeting points."
       },
       {
         "misconceptionId": "G9-TIME:w8-C",

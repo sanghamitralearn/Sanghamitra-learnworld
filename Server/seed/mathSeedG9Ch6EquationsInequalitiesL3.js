@@ -964,7 +964,7 @@ const diagnosticItems = [
         "text": "\\(b = 4\\), \\(q = −1\\)",
         "correct": false,
         "feedback": "Chose \\(b = 4\\), \\(q = −1\\). It takes b as \\(4\\), the number in the bracket; b is twice it.",
-        "misconceptionId": "G9-OTHER:d10-A"
+        "misconceptionId": "G9-GRAPHSOLVE:d10-A"
       },
       {
         "text": "\\(b = 8\\), \\(q = 7\\)",
@@ -988,10 +988,10 @@ const diagnosticItems = [
     "forward": "In a later chapter the numbers in \\((x + p)^{2} + q\\) give the lowest point of a quadratic graph.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:d10-A",
+        "misconceptionId": "G9-GRAPHSOLVE:d10-A",
         "description": "Chose \\(b = 4\\), \\(q = −1\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — It takes b as \\(4\\), the number in the bracket; b is twice it.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Missing Solution When Reading a Graph — It takes b as \\(4\\), the number in the bracket; b is twice it.",
+        "remediation": "Follow the line all the way across the grid and list every crossing; give the x-values of the meeting points."
       },
       {
         "misconceptionId": "G9-WRONGOP:d10-B",

@@ -1564,7 +1564,7 @@ const diagnosticItems = [
         "text": "\\(175\\) cm",
         "correct": false,
         "feedback": "Chose \\(175\\) cm, working out the area \\((5\\sqrt{7})^{2} = 175\\). The perimeter is four sides laid end to end: \\(4 × 5\\sqrt{7}\\).",
-        "misconceptionId": "G9-OTHER:d21-B"
+        "misconceptionId": "G9-AREA:d21-B"
       },
       {
         "text": "\\(20\\sqrt{7}\\) cm",
@@ -1588,9 +1588,9 @@ const diagnosticItems = [
         "remediation": "Every side is \\(5\\sqrt{7}\\), so the perimeter is \\(4 × 5\\sqrt{7}\\)."
       },
       {
-        "misconceptionId": "G9-OTHER:d21-B",
+        "misconceptionId": "G9-AREA:d21-B",
         "description": "Chose \\(175\\) cm",
-        "rootCause": "Not Yet Grouped (Grade 9) — Working out the area \\((5\\sqrt{7})^{2} = 175\\).",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Working out the area \\((5\\sqrt{7})^{2} = 175\\).",
         "remediation": "The perimeter is four sides laid end to end: \\(4 × 5\\sqrt{7}\\)."
       },
       {
@@ -1950,7 +1950,7 @@ const recheckItems = [
         "text": "\\(12\\) cm",
         "correct": false,
         "feedback": "Chose \\(12\\) cm, working out the area \\((2\\sqrt{3})^{2} = 12\\). The perimeter is four sides laid end to end: \\(4 × 2\\sqrt{3}\\).",
-        "misconceptionId": "G9-OTHER:r4-C"
+        "misconceptionId": "G9-AREA:r4-C"
       },
       {
         "text": "\\(6\\sqrt{3}\\) cm",
@@ -1969,9 +1969,9 @@ const recheckItems = [
         "remediation": "Every side is \\(2\\sqrt{3}\\), so the perimeter is \\(4 × 2\\sqrt{3}\\)."
       },
       {
-        "misconceptionId": "G9-OTHER:r4-C",
+        "misconceptionId": "G9-AREA:r4-C",
         "description": "Chose \\(12\\) cm",
-        "rootCause": "Not Yet Grouped (Grade 9) — Working out the area \\((2\\sqrt{3})^{2} = 12\\).",
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — Working out the area \\((2\\sqrt{3})^{2} = 12\\).",
         "remediation": "The perimeter is four sides laid end to end: \\(4 × 2\\sqrt{3}\\)."
       },
       {

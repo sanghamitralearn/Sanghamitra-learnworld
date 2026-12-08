@@ -640,7 +640,7 @@ const diagnosticItems = [
         "text": "\\(4\\) h",
         "correct": false,
         "feedback": "Chose \\(4\\) h. It takes the break away twice.",
-        "misconceptionId": "G9-OTHER:d4-A"
+        "misconceptionId": "G9-GRAPHSOLVE:d4-A"
       },
       {
         "text": "\\(6\\) h \\(15\\) min",
@@ -664,10 +664,10 @@ const diagnosticItems = [
     "forward": "In a later chapter the difference between two times on a graph axis gives the time taken for one stage of a journey.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:d4-A",
+        "misconceptionId": "G9-GRAPHSOLVE:d4-A",
         "description": "Chose \\(4\\) h",
-        "rootCause": "Not Yet Grouped (Grade 9) — It takes the break away twice.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Missing Solution When Reading a Graph — It takes the break away twice.",
+        "remediation": "Follow the line all the way across the grid and list every crossing; give the x-values of the meeting points."
       },
       {
         "misconceptionId": "G9-WRONGOP:d4-B",

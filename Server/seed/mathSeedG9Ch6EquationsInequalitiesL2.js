@@ -748,7 +748,7 @@ const diagnosticItems = [
         "text": "\\(13\\) cm",
         "correct": false,
         "feedback": "Chose \\(13\\) cm. It treats the rectangle as a square: \\(52 ÷ 4 = 13\\).",
-        "misconceptionId": "G9-OTHER:d6-A"
+        "misconceptionId": "G9-AREA:d6-A"
       },
       {
         "text": "\\(11\\) cm",
@@ -772,10 +772,10 @@ const diagnosticItems = [
     "forward": "Later in this chapter you use the same skill again for writing a situation with two related quantities as an equation and solving it.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:d6-A",
+        "misconceptionId": "G9-AREA:d6-A",
         "description": "Chose \\(13\\) cm",
-        "rootCause": "Not Yet Grouped (Grade 9) — It treats the rectangle as a square: \\(52 ÷ 4 = 13\\).",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — It treats the rectangle as a square: \\(52 ÷ 4 = 13\\).",
+        "remediation": "Split the area under a speed-time graph into rectangles and triangles (½ × base × height), and stop at the time asked for."
       },
       {
         "misconceptionId": "G9-INCOMPLETE:d6-B",
@@ -2155,7 +2155,7 @@ const recheckItems = [
         "text": "\\(19\\) cm",
         "correct": false,
         "feedback": "Chose \\(19\\) cm. It treats the rectangle as a square: \\(76 ÷ 4 = 19\\).",
-        "misconceptionId": "G9-OTHER:r8-A"
+        "misconceptionId": "G9-AREA:r8-A"
       },
       {
         "text": "\\(23\\) cm",
@@ -2179,10 +2179,10 @@ const recheckItems = [
     "forward": "In a later chapter the point where two straight lines cross is found by solving their equations together.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:r8-A",
+        "misconceptionId": "G9-AREA:r8-A",
         "description": "Chose \\(19\\) cm",
-        "rootCause": "Not Yet Grouped (Grade 9) — It treats the rectangle as a square: \\(76 ÷ 4 = 19\\).",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Area Under a Graph Taken as the Wrong Shape — It treats the rectangle as a square: \\(76 ÷ 4 = 19\\).",
+        "remediation": "Split the area under a speed-time graph into rectangles and triangles (½ × base × height), and stop at the time asked for."
       },
       {
         "misconceptionId": "G9-WRONGOP:r8-B",

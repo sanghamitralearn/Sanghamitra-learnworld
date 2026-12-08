@@ -1,0 +1,554 @@
+{
+  "clusterNames": [
+    {"id": "C1", "name": "Continuing sequences and term-to-term rules"},
+    {"id": "C2", "name": "The nth term of linear sequences"},
+    {"id": "C3", "name": "Quadratic, cubic and exponential sequences"},
+    {"id": "C4", "name": "Function notation, domain and range"},
+    {"id": "C5", "name": "Inverse and composite functions"},
+    {"id": "C6", "name": "Relationships between sequences, and sequences as functions"}
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The diagnostic that follows is not timed, but most questions now take two steps: for example, find the nth term and then solve an equation with it, or undo a function's steps in the right order. Write each step on paper before you choose. Most wrong options come from a common slip, so reading the feedback after each question is part of the work.</p><p>You will meet all six topics, mixed together.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "A table pairs each term of a sequence with the next one: \\(3\\) → \\(10\\), \\(10\\) → \\(24\\), \\(24\\) → \\(52\\). Which rule takes each term to the next?",
+      "options": [{"label": "A", "text": "multiply by \\(2\\), then add \\(4\\)"}, {"label": "B", "text": "subtract \\(4\\), then divide by \\(2\\)"}, {"label": "C", "text": "add \\(4\\), then multiply by \\(2\\)"}, {"label": "D", "text": "multiply by \\(2\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. Check every pair: \\(3 × 2 + 4 = 10\\), \\(10 × 2 + 4 = 24\\) and \\(24 × 2 + 4 = 52\\). (bw: describing a term-to-term rule, from Stage 9 (S9-Ch9).)"},
+        {"label": "B", "text": "Chose subtract \\(4\\), then divide by \\(2\\). That rule goes backwards, from each term to the one before it."},
+        {"label": "C", "text": "Chose add \\(4\\), then multiply by \\(2\\). Doing the steps in that order turns \\(3\\) into \\(14\\), not \\(10\\)."},
+        {"label": "D", "text": "Chose multiply by \\(2\\). \\(3 × 2 = 6\\), not \\(10\\): the rule must also add \\(4\\)."}
+      ],
+      "retry_hint": "Test each rule on every pair of neighbouring terms, not just the first pair."
+    },
+    {
+      "id": "W2",
+      "stem": "Given \\(f(x) = 5x − 2\\), work out \\(f(−0.5)\\).",
+      "options": [{"label": "A", "text": "\\(0.5\\)"}, {"label": "B", "text": "\\(−4.5\\)"}, {"label": "C", "text": "\\(−2.5\\)"}, {"label": "D", "text": "\\(−12.5\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(0.5\\). It uses \\(0.5\\) instead of \\(−0.5\\), losing the minus sign of the input."},
+        {"label": "B", "text": "Correct. Replace \\(x\\) by \\(−0.5\\): \\(5 × (−0.5) = −2.5\\), and \\(−2.5 − 2 = −4.5\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2). fw: in a later chapter a linear function is drawn as a straight line, and its range is read from the graph.)"},
+        {"label": "C", "text": "Chose \\(−2.5\\). It works out \\(5 × (−0.5)\\) and leaves out the \\(−2\\)."},
+        {"label": "D", "text": "Chose \\(−12.5\\). Adding \\(−2\\) to \\(−0.5\\) first gives \\(−2.5\\), and multiplying that by \\(5\\) gives \\(−12.5\\); the multiplication comes first."}
+      ],
+      "retry_hint": "Replace \\(x\\) by the number, keeping its sign, then multiply before adding."
+    },
+    {
+      "id": "W3",
+      "stem": "A sequence has nth term \\(8n − 3\\). What is term number \\(23\\)?",
+      "options": [{"label": "A", "text": "\\(160\\)"}, {"label": "B", "text": "\\(184\\)"}, {"label": "C", "text": "\\(181\\)"}, {"label": "D", "text": "\\(173\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(160\\). Adding \\(−3\\) to \\(23\\) first gives \\(20\\), and multiplying that by \\(8\\) gives \\(160\\); the multiplication comes first."},
+        {"label": "B", "text": "Chose \\(184\\). It works out \\(8 × 23\\) and leaves out the \\(−3\\)."},
+        {"label": "C", "text": "Correct. Substitute \\(n = 23\\): \\(8 × 23 − 3 = 181\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2).)"},
+        {"label": "D", "text": "Chose \\(173\\). It puts in \\(n = 22\\), the number of steps after the first term, but \\(n\\) is the position itself, so \\(n = 23\\) goes in."}
+      ],
+      "retry_hint": "Put the position number in place of \\(n\\) and work it out, multiplying before adding."
+    },
+    {
+      "id": "W4",
+      "stem": "Which input to \\(f(x) = 3x + 3\\) gives the output \\(−9\\)? This number is \\(f\\)⁻¹\\((−9)\\).",
+      "options": [{"label": "A", "text": "\\(−4\\)"}, {"label": "B", "text": "\\(−12\\)"}, {"label": "C", "text": "\\(−24\\)"}, {"label": "D", "text": "\\(−6\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. Undo \\(f\\) in reverse order: take away \\(3\\), then divide by \\(3\\). \\(−9 − 3 = −12\\) and \\(−12 ÷ 3 = −4\\). (bw: solving a linear equation, from Chapter 6 (Ch6).)"},
+        {"label": "B", "text": "Chose \\(−12\\). It undoes the + \\(3\\) but not the × \\(3\\)."},
+        {"label": "C", "text": "Chose \\(−24\\). It works out \\(f(−9)\\) instead of \\(f\\)⁻¹\\((−9)\\)."},
+        {"label": "D", "text": "Chose \\(−6\\). Dividing \\(−9\\) by \\(3\\) first gives \\(−3\\), and then taking away \\(3\\) gives \\(−6\\); the inverse undoes the last step first."}
+      ],
+      "retry_hint": "Undo the steps of \\(f\\) in reverse order, starting from the output."
+    },
+    {
+      "id": "W5",
+      "stem": "A table of the sequence \\(n^{3} + 10\\) starts \\(n = 1\\), term \\(11\\); \\(n = 2\\), term \\(18\\). What is its entry for \\(n = 4\\)?",
+      "options": [{"label": "A", "text": "\\(22\\)"}, {"label": "B", "text": "\\(74\\)"}, {"label": "C", "text": "\\(64\\)"}, {"label": "D", "text": "\\(26\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(22\\). It reads \\(n^{3}\\) as \\(3 × n\\), so it uses \\(12\\) instead of \\(64\\)."},
+        {"label": "B", "text": "Correct. \\(4^{3} = 64\\), so the term is \\(64 + 10 = 74\\). (bw: powers and the index laws, from Chapter 1 (Ch1).)"},
+        {"label": "C", "text": "Chose \\(64\\). It works out \\(4^{3}\\) and leaves out the \\(10\\)."},
+        {"label": "D", "text": "Chose \\(26\\). It squares \\(4\\) instead of cubing it."}
+      ],
+      "retry_hint": "Work out the power of the position first (\\(n^{3}\\) means \\(n × n × n\\)), then do the rest of the rule."
+    },
+    {
+      "id": "W6",
+      "stem": "Pattern B is built from pattern A, where shape \\(n\\) of A has \\(2n + 3\\) squares: each shape of B has \\(2\\) times the squares of the same shape of A, plus \\(9\\). How many squares does shape \\(8\\) of B have?",
+      "options": [{"label": "A", "text": "\\(47\\)"}, {"label": "B", "text": "\\(56\\)"}, {"label": "C", "text": "\\(19\\)"}, {"label": "D", "text": "\\(51\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. Term \\(8\\) of A is \\(2 × 8 + 3 = 19\\). So term \\(8\\) of B is \\(2 × 19 + 9 = 47\\). (bw: finding the nth term of a linear sequence, from Stage 9 (S9-Ch9).)"},
+        {"label": "B", "text": "Chose \\(56\\). Adding \\(9\\) first gives \\(28\\), and multiplying that by \\(2\\) gives \\(56\\); the multiplication comes first."},
+        {"label": "C", "text": "Chose \\(19\\). That is the 8th term of A, not of B."},
+        {"label": "D", "text": "Chose \\(51\\). It uses term \\(9\\) of A, \\(21\\), instead of term \\(8\\)."}
+      ],
+      "retry_hint": "Find the matching term of the first sequence, then apply the rule that makes the second."
+    },
+    {
+      "id": "W7",
+      "stem": "A table of \\(f(x) = 4x^{2} + 2\\) has \\(f(0) = 2\\) and \\(f(1) = 6\\). What is the missing entry \\(f(−6)\\)?",
+      "options": [{"label": "A", "text": "\\(144\\)"}, {"label": "B", "text": "\\(146\\)"}, {"label": "C", "text": "\\(−46\\)"}, {"label": "D", "text": "\\(−142\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(144\\). It works out \\(4 × (−6)^{2}\\) and leaves out the \\(2\\)."},
+        {"label": "B", "text": "Correct. \\((−6)^{2} = 36\\), so \\(f(−6) = 4 × 36 + 2 = 146\\). (bw: squares, cubes and their roots, from Stage 9 (S9-Ch1). fw: in a later chapter quadratic functions are drawn as parabolas with a line of symmetry through the turning point.)"},
+        {"label": "C", "text": "Chose \\(−46\\). It reads \\(x^{2}\\) as \\(2 × x\\)."},
+        {"label": "D", "text": "Chose \\(−142\\). It squares \\(−6\\) to get \\(−36\\); a negative number squared is positive, \\(36\\)."}
+      ],
+      "retry_hint": "Square the input first (a negative number squared is positive), then multiply and add."
+    },
+    {
+      "id": "W8",
+      "stem": "\\(f(x) = 4x + 1\\) and \\(g(x) = 4x + 2\\). Find fg(\\(5\\)).",
+      "options": [{"label": "A", "text": "\\(86\\)"}, {"label": "B", "text": "\\(43\\)"}, {"label": "C", "text": "\\(462\\)"}, {"label": "D", "text": "\\(89\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(86\\). It works out gf(\\(5\\)), using \\(f\\) first; in fg(\\(5\\)) the function next to the input, g, is used first."},
+        {"label": "B", "text": "Chose \\(43\\). It adds \\(f(5) = 21\\) and \\(g(5) = 22\\) instead of putting g(\\(5\\)) into \\(f\\)."},
+        {"label": "C", "text": "Chose \\(462\\). It multiplies \\(f(5) = 21\\) by \\(g(5) = 22\\); fg means \"\\(f\\) of g\", not a product."},
+        {"label": "D", "text": "Correct. g first: \\(g(5) = 22\\). Then \\(f(22) = 4 × 22 + 1 = 89\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2).)"}
+      ],
+      "retry_hint": "In fg(\\(x\\)) the function next to \\(x\\) is used first: work out g of the number, then put that into \\(f\\)."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "\\(f(x) = 2x − 3\\). Find \\(x\\) when \\(f(x) = −7\\).",
+      "options": [{"label": "A", "text": "\\(−2\\)"}, {"label": "B", "text": "\\(−5\\)"}, {"label": "C", "text": "\\(−4\\)"}, {"label": "D", "text": "\\(−17\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. \\(2x − 3 = −7\\), so \\(2x = −4\\) and \\(x = −2\\). (bw: solving a linear equation, from Chapter 6 (Ch6). fw: in a later chapter equations such as \\(f(x) = k\\) are solved by reading where a graph meets a horizontal line.)"},
+        {"label": "B", "text": "Chose \\(−5\\). Taking away \\(3\\) instead of adding it gives \\(−10\\), and dividing that by \\(2\\) gives \\(−5\\)."},
+        {"label": "C", "text": "Chose \\(−4\\). It undoes the − \\(3\\) but forgets to divide by \\(2\\)."},
+        {"label": "D", "text": "Chose \\(−17\\). It works out \\(f(−7)\\), putting \\(−7\\) in as the input instead of the output."}
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Bhavna thinks of a number, multiplies it by \\(2\\) and then subtracts \\(4\\). Doing the same two steps again to the answer gives \\(36\\). What was the starting number?",
+      "options": [{"label": "A", "text": "\\(6\\)"}, {"label": "B", "text": "\\(15\\)"}, {"label": "C", "text": "\\(12\\)"}, {"label": "D", "text": "\\(20\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(6\\). It undoes \"subtract \\(4\\)\" by subtracting \\(4\\) again instead of adding it: it gets \\(16\\) after one step, then \\(6\\)."},
+        {"label": "B", "text": "Chose \\(15\\). It undoes each step but keeps the original order, dividing by \\(2\\) before adding \\(4\\): it gets \\(22\\) after one step, then \\(15\\)."},
+        {"label": "C", "text": "Correct. Undo the steps in reverse order, twice: add \\(4\\), then divide by \\(2\\). \\(36 + 4 = 40\\) and \\(40 ÷ 2 = 20\\); then \\(20 + 4 = 24\\) and \\(24 ÷ 2 = 12\\). (bw: using inverse operations to undo a calculation, from Stage 9 (S9-Ch4).)"},
+        {"label": "D", "text": "Chose \\(20\\). It undoes the rule only once, so it stops at the middle value."}
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Two water tanks fill at steady rates: tank A has \\(32\\) litres after hour \\(1\\) and gains \\(3\\) litres an hour; tank B has \\(21\\) litres after hour \\(1\\) and gains \\(5\\) litres an hour. In which hour does tank B first hold more?",
+      "options": [{"label": "A", "text": "\\(6\\)"}, {"label": "B", "text": "\\(7\\)"}, {"label": "C", "text": "\\(51\\)"}, {"label": "D", "text": "\\(11\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(6\\). It solves \\(A = B\\), gets about \\(6.5\\), and rounds down; at \\(6\\) B has only \\(46\\) against A's \\(47\\), so the first whole number past the crossing is the one above."},
+        {"label": "B", "text": "Correct. The nth terms are \\(A = 3n + 29\\) and \\(B = 5n + 16\\). B gains \\(2\\) on A each step and starts \\(11\\) behind. At \\(n = 7\\), \\(B = 51\\) and \\(A = 50\\), and B is bigger for the first time. (bw: solving a linear inequality, from Chapter 6 (Ch6). fw: in a later chapter the point where two sequences or functions are equal is found where their graphs cross.)"},
+        {"label": "C", "text": "Chose \\(51\\). That is B's value when it first passes A, not the term number."},
+        {"label": "D", "text": "Chose \\(11\\). That is how far B starts behind A; B closes the gap by \\(2\\) each step, and the question asks when it has closed it."}
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A function \\(f\\) multiplies its input by \\(6\\) and then subtracts \\(9\\), so \\(f(x) = 6x − 9\\). Which expression gives the inverse function, \\(f\\)⁻¹\\((x)\\)?",
+      "options": [{"label": "A", "text": "\\(f\\)⁻¹\\((x) = \\frac{x}{6} + \\frac{3}{2}\\)"}, {"label": "B", "text": "\\(f\\)⁻¹\\((x) = x + 9\\)"}, {"label": "C", "text": "\\(f\\)⁻¹\\((x) = \\frac{x}{6} + 9\\)"}, {"label": "D", "text": "\\(f\\)⁻¹\\((x) = \\frac{1}{(6x − 9)}\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. \\(f\\) multiplies by \\(6\\), then subtracts \\(9\\). The inverse undoes these in reverse order: add \\(9\\), then divide by \\(6\\). So \\(f\\)⁻¹\\((x) = \\frac{x}{6} + \\frac{3}{2}\\). (bw: representing a function with a mapping or a machine, from Stage 9 (S9-Ch9). fw: in a later chapter the graph of an inverse function is the reflection of the graph of \\(f\\) in the line \\(y = x\\).)"},
+        {"label": "B", "text": "Chose \\(f\\)⁻¹\\((x) = x + 9\\). It undoes only one of the two steps."},
+        {"label": "C", "text": "Chose \\(f\\)⁻¹\\((x) = \\frac{x}{6} + 9\\). It undoes each step but keeps the original order of the steps; the inverse must undo the last step first."},
+        {"label": "D", "text": "Chose \\(f\\)⁻¹\\((x) = \\frac{1}{(6x − 9)}\\). It reads \\(f\\)⁻¹ as \\(1 ÷ f(x)\\); the \\(−1\\) means \"the inverse function\", not a power."}
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "A jar holds \\(4n + 22\\) rupees after \\(n\\) weeks. What is the first week in which it holds more than ₹\\(215\\)?",
+      "options": [{"label": "A", "text": "\\(49\\)"}, {"label": "B", "text": "\\(54\\)"}, {"label": "C", "text": "\\(60\\)"}, {"label": "D", "text": "\\(218\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. \\(4n + 22 = 215\\) gives \\(n = \\frac{193}{4}\\), about \\(48.3\\). The first whole number past that is \\(49\\), and term \\(49\\) is \\(218\\), which is greater than \\(215\\). (bw: solving a linear inequality, from Chapter 6 (Ch6).)"},
+        {"label": "B", "text": "Chose \\(54\\). It leaves out the \\(22\\) in the nth term and solves \\(4n &gt; 215\\): \\(215 ÷ 4\\) is \\(53.75\\), so it takes \\(n = 54\\)."},
+        {"label": "C", "text": "Chose \\(60\\). It adds \\(22\\) to \\(215\\) instead of taking it away: \\((215 + 22) ÷ 4\\) is about \\(59.3\\), so it takes \\(n = 60\\). Take the \\(22\\) away first: \\(4n &gt; 193\\)."},
+        {"label": "D", "text": "Chose \\(218\\). That is the value of the term, not its position."}
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Find the nth term of the quadratic sequence \\(6\\), \\(16\\), \\(30\\), \\(48\\), ….",
+      "options": [{"label": "A", "text": "\\(2n^{2} + 4n + 6\\)"}, {"label": "B", "text": "\\(4n^{2} + 2\\)"}, {"label": "C", "text": "\\(2n^{2} + 4n\\)"}, {"label": "D", "text": "\\(2n^{2} + 10n − 6\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(2n^{2} + 4n + 6\\). It takes the first term, \\(6\\), as the number at the end; when \\(n = 1\\) this gives \\(12\\), not \\(6\\)."},
+        {"label": "B", "text": "Chose \\(4n^{2} + 2\\). It takes the second difference, \\(4\\), as the number in front of \\(n^{2}\\); that number is half the second difference, \\(2\\)."},
+        {"label": "C", "text": "Correct. The second differences are all \\(4\\), so the nth term starts \\(2n^{2}\\). Taking \\(2n^{2}\\) away from each term leaves \\(4\\), \\(8\\), \\(12\\), \\(16\\), which is \\(4n\\). The nth term is \\(2n^{2} + 4n\\). (bw: squares, cubes and their roots, from Stage 9 (S9-Ch1). fw: in a later chapter quadratic functions are drawn as curves and their lowest or highest point is found.)"},
+        {"label": "D", "text": "Chose \\(2n^{2} + 10n − 6\\). It uses the first difference, \\(10\\), as the number in front of \\(n\\)."}
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A linear sequence has \\(25\\) as its 5th term and \\(49\\) as its 13th term. Which expression is its nth term?",
+      "options": [{"label": "A", "text": "\\(3n + 22\\)"}, {"label": "B", "text": "\\(13n\\)"}, {"label": "C", "text": "\\(3n + 25\\)"}, {"label": "D", "text": "\\(3n + 10\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(3n + 22\\). It treats \\(25\\) as the first term, so \\(n = 1\\) gives \\(25\\); \\(25\\) is the 5th term."},
+        {"label": "B", "text": "Chose \\(13n\\). It finds the first term, \\(13\\), and multiplies \\(n\\) by it; that is right at \\(n = 1\\) but the terms go up by \\(3\\), not \\(13\\)."},
+        {"label": "C", "text": "Chose \\(3n + 25\\). It adds the 5th term, \\(25\\), to \\(3n\\) without adjusting; when \\(n = 5\\) this gives \\(40\\), not \\(25\\)."},
+        {"label": "D", "text": "Correct. From term \\(5\\) to term \\(13\\) is \\(8\\) steps and the value changes by \\(24\\), so the difference is \\(3\\). The nth term is \\(3n + c\\), and term \\(5\\) gives \\(3 × 5 + c = 25\\), so \\(c = 10\\): the nth term is \\(3n + 10\\). (bw: solving simultaneous linear equations, from Chapter 6 (Ch6). fw: in a later chapter the gradient of a straight-line graph is read as a rate of change.)"}
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "The function \\(f(x) = x^{2} − 6\\) has domain \\(−1 ≤ x ≤ 2\\). Which describes its range?",
+      "options": [{"label": "A", "text": "\\(−6 &lt; f(x) &lt; −2\\)"}, {"label": "B", "text": "\\(−5 ≤ f(x) ≤ −2\\)"}, {"label": "C", "text": "\\(−1 ≤ f(x) ≤ 2\\)"}, {"label": "D", "text": "\\(−6 ≤ f(x) ≤ −2\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(−6 &lt; f(x) &lt; −2\\). The ends of the domain are included, so the end values of the range are included too (\\(≤\\), not \\(&lt;\\))."},
+        {"label": "B", "text": "Chose \\(−5 ≤ f(x) ≤ −2\\). It works out \\(f\\) at the two ends only; \\(x = 0\\) lies inside the domain and gives the smallest value, \\(−6\\)."},
+        {"label": "C", "text": "Chose \\(−1 ≤ f(x) ≤ 2\\). That describes the inputs, the domain; the range is the set of outputs."},
+        {"label": "D", "text": "Correct. The smallest value is at \\(x = 0\\), \\(f(0) = −6\\); the largest is at \\(x = 2\\), which gives \\(−2\\). The range is \\(−6 ≤ f(x) ≤ −2\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2). fw: in a later chapter the range of a function is read from its graph.)"}
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Sequence A is \\(12\\), \\(17\\), \\(22\\), \\(27\\), … and sequence B is \\(8\\), \\(14\\), \\(20\\), \\(26\\), …. What is the smallest number that is in both sequences?",
+      "options": [{"label": "A", "text": "\\(37\\)"}, {"label": "B", "text": "\\(62\\)"}, {"label": "C", "text": "\\(32\\)"}, {"label": "D", "text": "\\(30\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(37\\). It adds A's constant to \\(5 × 6\\); check whether \\(37\\) is in B's list."},
+        {"label": "B", "text": "Chose \\(62\\). That is in both sequences, but \\(32\\) comes earlier in both lists."},
+        {"label": "C", "text": "Correct. Listing: \\(A = 12\\), \\(17\\), \\(22\\), \\(27\\), \\(32\\); \\(B = 8\\), \\(14\\), \\(20\\), \\(26\\), \\(32\\). The first shared number is \\(32\\). (bw: finding the nth term of a linear sequence, from Stage 9 (S9-Ch9).)"},
+        {"label": "D", "text": "Chose \\(30\\). It multiplies the steps \\(5\\) and \\(6\\); that is how often the shared numbers repeat, not where they start."}
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A display of models built from unit cubes uses \\(3\\), \\(24\\), \\(81\\), \\(192\\) cubes for models \\(1\\) to \\(4\\), and the third differences are constant. How many unit cubes does model \\(n\\) use?",
+      "options": [{"label": "A", "text": "\\(3n^{2}\\)"}, {"label": "B", "text": "\\(3n^{3}\\)"}, {"label": "C", "text": "\\(3n\\)"}, {"label": "D", "text": "\\(3(n + 1)^{3}\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(3n^{2}\\). It uses \\(n^{2}\\), but the second differences of the terms are not equal, so the sequence is not quadratic; check \\(3n^{2}\\) at \\(n = 2\\)."},
+        {"label": "B", "text": "Correct. The second differences are not equal, and the third difference is \\(18\\), which points to a cubic. \\(3n^{3}\\) gives \\(3\\), \\(24\\), \\(81\\), \\(192\\), which are the terms. The nth term is \\(3n^{3}\\). (bw: squares, cubes and their roots, from Stage 9 (S9-Ch1). fw: in a later chapter cubic functions are drawn as curves with up to two turning points.)"},
+        {"label": "C", "text": "Chose \\(3n\\). It reads \\(n^{3}\\) as \\(3n\\); the terms then go up by \\(3\\) each time, which they do not."},
+        {"label": "D", "text": "Chose \\(3(n + 1)^{3}\\). It starts from \\((n + 1)^{3}\\); when \\(n = 1\\) this gives \\(24\\), not \\(3\\)."}
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Varun puts \\(2\\) into \\(f(x) = 2x − 6\\) and then puts the result into \\(f\\) a second time. What comes out?",
+      "options": [{"label": "A", "text": "\\(−4\\)"}, {"label": "B", "text": "\\(4\\)"}, {"label": "C", "text": "\\(−10\\)"}, {"label": "D", "text": "\\(−2\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(−4\\). It doubles \\(f(2) = −2\\); the second step puts \\(−2\\) back into \\(f\\)."},
+        {"label": "B", "text": "Chose \\(4\\). It squares \\(f(2) = −2\\); ff means \\(f\\) applied twice, not \\(f\\) times \\(f\\)."},
+        {"label": "C", "text": "Correct. \\(f(2) = −2\\), then \\(f(−2) = 2 × (−2) − 6 = −10\\). (bw: substituting a number into an expression, from Stage 9 (S9-Ch2).)"},
+        {"label": "D", "text": "Chose \\(−2\\). That is \\(f(2)\\), \\(f\\) applied once; apply \\(f\\) again to \\(−2\\)."}
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Two terms are missing from the linear sequence \\(26\\), ☐, ☐, \\(38\\). Find the 2nd term.",
+      "options": [{"label": "A", "text": "\\(34\\)"}, {"label": "B", "text": "\\(32\\)"}, {"label": "C", "text": "\\(30\\)"}, {"label": "D", "text": "\\(29\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(34\\). That is the 3rd term, one step before \\(38\\); the question asks for the 2nd term."},
+        {"label": "B", "text": "Chose \\(32\\). That is the average of \\(26\\) and \\(38\\), which would sit halfway; the 2nd term is only one step along, and from \\(26\\) to \\(38\\) there are \\(3\\) equal steps, so each step is \\(12 ÷ 3 = 4\\)."},
+        {"label": "C", "text": "Correct. From \\(26\\) to \\(38\\) there are \\(3\\) equal steps, so each step is \\(12 ÷ 3 = 4\\). The 2nd term is \\(26 + 4 = 30\\). (bw: differences between consecutive terms, from Stage 9 (S9-Ch9).)"},
+        {"label": "D", "text": "Chose \\(29\\). It splits the jump \\(12\\) into \\(4\\) parts, counting the terms instead of the gaps, so it adds \\(3\\) to \\(26\\); from \\(26\\) to \\(38\\) there are \\(3\\) equal steps, so each step is \\(12 ÷ 3 = 4\\)."}
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Find the number a when u(\\(n\\)) = \\(a × n^{2} + 8\\) and u(\\(4\\)) = \\(168\\).",
+      "options": [{"label": "A", "text": "\\(10\\)"}, {"label": "B", "text": "\\(20\\)"}, {"label": "C", "text": "\\(11\\)"}, {"label": "D", "text": "\\(40\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. \\(a × 4^{2} + 8 = 168\\), so \\(16a = 160\\) and \\(a = 160 ÷ 16 = 10\\). (bw: solving a linear equation, from Chapter 6 (Ch6).)"},
+        {"label": "B", "text": "Chose \\(20\\). It reads \\(n^{2}\\) as \\(2n\\) and divides \\(160\\) by \\(8\\); \\(n^{2} = 4^{2} = 16\\)."},
+        {"label": "C", "text": "Chose \\(11\\). It moves the \\(8\\) across with the wrong sign: \\(176 ÷ 16 = 11\\)."},
+        {"label": "D", "text": "Chose \\(40\\). It divides \\(160\\) by \\(4\\) instead of by \\(4^{2} = 16\\)."}
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "\\(f(x) = 5x − 5\\). Find \\(f(x + 2)\\) in its simplest form.",
+      "options": [{"label": "A", "text": "\\(5x + 10\\)"}, {"label": "B", "text": "\\(5x + 5\\)"}, {"label": "C", "text": "\\(10x − 5\\)"}, {"label": "D", "text": "\\(5x − 3\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(5x + 10\\). It replaces \\(x\\) correctly but leaves out the \\(−5\\) of \\(f\\)."},
+        {"label": "B", "text": "Correct. Replace \\(x\\) by \\((x + 2)\\): \\(5(x + 2) − 5 = 5x + 5\\). (bw: expanding brackets, from Chapter 2 (Ch2).)"},
+        {"label": "C", "text": "Chose \\(10x − 5\\). It works out \\(f(2x)\\), multiplying \\(x\\) by \\(2\\); \\(f(x + 2)\\) puts \\(x + 2\\) in place of \\(x\\), so it is \\(5(x + 2) − 5\\)."},
+        {"label": "D", "text": "Chose \\(5x − 3\\). It adds \\(2\\) to \\(f(x)\\) instead of putting \\(x + 2\\) in place of \\(x\\)."}
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Multiply matching terms of \\(2\\), \\(3\\), \\(4\\), … and \\(4\\), \\(6\\), \\(8\\), … to make a new sequence C. What is C's nth term?",
+      "options": [{"label": "A", "text": "\\(2n^{2} + 2n + 2\\)"}, {"label": "B", "text": "\\(3n + 3\\)"}, {"label": "C", "text": "\\(2n^{2} + 2\\)"}, {"label": "D", "text": "\\(2n^{2} + 4n + 2\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(2n^{2} + 2n + 2\\). It keeps \\(n × 2\\) but loses \\(1 × 2n = 2n\\) from the middle term."},
+        {"label": "B", "text": "Chose \\(3n + 3\\). It adds the two nth terms; the question multiplies matching terms, which gives an \\(n^{2}\\) term."},
+        {"label": "C", "text": "Chose \\(2n^{2} + 2\\). It multiplies \\(n\\) by \\(2n\\) and \\(1\\) by \\(2\\) only; the two middle products, \\(2n\\) and \\(2n\\), are missing."},
+        {"label": "D", "text": "Correct. \\((n + 1)(2n + 2) = 2n^{2} + 2n + 2n + 2 = 2n^{2} + 4n + 2\\). (bw: finding the nth term of a linear sequence, from Stage 9 (S9-Ch9). fw: in a later chapter quadratic functions are drawn as curves and their lowest or highest point is found.)"}
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Given u(\\(n\\)) = an + \\(8\\) and u(\\(8\\)) = \\(120\\), find the number a.",
+      "options": [{"label": "A", "text": "\\(14\\)"}, {"label": "B", "text": "\\(112\\)"}, {"label": "C", "text": "\\(16\\)"}, {"label": "D", "text": "\\(15\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. \\(8a + 8 = 120\\), so \\(8a = 112\\) and \\(a = 112 ÷ 8 = 14\\). (bw: solving a linear equation, from Chapter 6 (Ch6). fw: in a later chapter the nth term an + b becomes the straight line \\(y\\) = ax + b, with gradient a.)"},
+        {"label": "B", "text": "Chose \\(112\\). It removes the constant to get \\(8a = 112\\) but stops there; divide by \\(8\\)."},
+        {"label": "C", "text": "Chose \\(16\\). It adds \\(8\\) instead of taking it away: \\(128 ÷ 8 = 16\\)."},
+        {"label": "D", "text": "Chose \\(15\\). It divides \\(120\\) by \\(8\\) and ignores the \\(8\\); take away the constant first."}
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "First \\(g(x) = x^{2} + 6\\) is applied, and then \\(f(x) = 5x + 5\\) is applied to its answer. Write fg(\\(x\\)) expanded and simplified.",
+      "options": [{"label": "A", "text": "\\(5x^{2} + 30\\)"}, {"label": "B", "text": "\\(5x^{2} + 11\\)"}, {"label": "C", "text": "\\(5x^{2} + 35\\)"}, {"label": "D", "text": "\\(25x^{2} + 50x + 31\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(5x^{2} + 30\\). It puts g(\\(x\\)) into \\(f\\) but then forgets \\(f\\)'s own \\(5\\); every part of \\(f(x)\\) stays, with \\(x\\) replaced by g(\\(x\\))."},
+        {"label": "B", "text": "Chose \\(5x^{2} + 11\\). It puts g(\\(x\\)) into \\(f\\) without a bracket, so only the \\(x^{2}\\) term gets the × \\(5\\)."},
+        {"label": "C", "text": "Correct. fg(\\(x\\)) = \\(f(x^{2} + 6) = 5(x^{2} + 6) + 5 = 5x^{2} + 35\\). (bw: expanding brackets, from Chapter 2 (Ch2). fw: in a later chapter quadratic functions are drawn as parabolas with a line of symmetry through the turning point.)"},
+        {"label": "D", "text": "Chose \\(25x^{2} + 50x + 31\\). That is gf(\\(x\\)), the other order; in fg(\\(x\\)), g is used first."}
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "How many terms are in the sequence \\(18\\), \\(24\\), \\(30\\), …, \\(372\\)?",
+      "options": [{"label": "A", "text": "\\(59\\)"}, {"label": "B", "text": "\\(60\\)"}, {"label": "C", "text": "\\(65\\)"}, {"label": "D", "text": "\\(62\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(59\\). That counts the gaps: from \\(18\\) to \\(372\\) is \\(354\\), which is \\(59\\) steps of \\(6\\). The first term comes before the first gap, so add \\(1\\)."},
+        {"label": "B", "text": "Correct. From \\(18\\) to \\(372\\) is \\(354\\), which is \\(59\\) steps of \\(6\\). Adding the first one gives \\(59 + 1 = 60\\). (bw: differences between consecutive terms, from Stage 9 (S9-Ch9).)"},
+        {"label": "C", "text": "Chose \\(65\\). It works with the largest number plus the smallest, in place of the largest minus the smallest, so the count comes out too big."},
+        {"label": "D", "text": "Chose \\(62\\). It divides \\(372\\) by \\(6\\), which counts from \\(0\\), not from \\(18\\); from \\(18\\) to \\(372\\) is \\(354\\), which is \\(59\\) steps of \\(6\\)."}
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Steps \\(1\\) to \\(4\\) of a growing staircase use \\(12\\), \\(23\\), \\(38\\), \\(57\\) blocks. The second difference is constant. How many blocks are in step \\(6\\)?",
+      "options": [{"label": "A", "text": "\\(65\\)"}, {"label": "B", "text": "\\(171\\)"}, {"label": "C", "text": "\\(79\\)"}, {"label": "D", "text": "\\(107\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(65\\). It adds the second difference, \\(4\\), to the terms; the second difference is added to the first differences."},
+        {"label": "B", "text": "Chose \\(171\\). It treats the differences as geometric, each one twice the one before; they go up by \\(4\\) each time."},
+        {"label": "C", "text": "Chose \\(79\\). It repeats the first difference, \\(11\\); the differences grow by \\(4\\) each time."},
+        {"label": "D", "text": "Correct. The first differences are \\(11\\), \\(15\\), \\(19\\), going up by \\(4\\) each time, so the next differences are \\(23\\), \\(27\\) and the terms are \\(80\\), \\(107\\). (bw: differences between consecutive terms, from Stage 9 (S9-Ch9). fw: in a later chapter quadratic functions are drawn as parabolas with a line of symmetry through the turning point.)"}
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A plant has \\(2\\), \\(4\\), \\(6\\) and \\(10\\) shoots in months \\(1\\) to \\(4\\). Each month its number of shoots is the sum of the two months before. How many shoots will it have in month \\(7\\)?",
+      "options": [{"label": "A", "text": "\\(42\\)"}, {"label": "B", "text": "\\(22\\)"}, {"label": "C", "text": "\\(16\\)"}, {"label": "D", "text": "\\(80\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. 5th = \\(6 + 10 = 16\\), 6th = \\(10 + 16 = 26\\), 7th = \\(16 + 26 = 42\\). (bw: continuing a sequence from its term-to-term rule, from Stage 9 (S9-Ch9).)"},
+        {"label": "B", "text": "Chose \\(22\\). It keeps adding the last difference, \\(4\\), as if the sequence were linear; here each new term is the sum of the two before."},
+        {"label": "C", "text": "Chose \\(16\\). It adds the first term, \\(2\\), each time; the number added changes, because it is always the term before the last."},
+        {"label": "D", "text": "Chose \\(80\\). It treats each term as twice the one before, going \\(10\\), \\(20\\), \\(40\\), \\(80\\); each term is the sum of the two before, which is less than double."}
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Comparing the sequences \\(n^{2}\\) and \\(5n + 56\\) term by term, what is the smallest \\(n\\) for which \\(n^{2}\\) is greater?",
+      "options": [{"label": "A", "text": "\\(6\\)"}, {"label": "B", "text": "\\(8\\)"}, {"label": "C", "text": "\\(11\\)"}, {"label": "D", "text": "\\(10\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(6\\). It compares \\(n^{2}\\) with \\(5n\\) only and leaves out the + \\(56\\), so it finds where \\(n\\) passes \\(5\\)."},
+        {"label": "B", "text": "Chose \\(8\\). It compares \\(n^{2}\\) with \\(56\\) only and leaves out the \\(5n\\)."},
+        {"label": "C", "text": "Correct. Compare term by term: at \\(n = 10\\), \\(100\\) is not more than \\(106\\); at \\(n = 11\\), \\(121\\) is more than \\(111\\). So \\(n = 11\\). (bw: finding the nth term of a linear sequence, from Stage 9 (S9-Ch9). fw: in a later chapter the point where two sequences or functions are equal is found where their graphs cross.)"},
+        {"label": "D", "text": "Chose \\(10\\). That is the last \\(n\\) where \\(5n + 56\\) is still ahead (\\(106\\) against \\(n^{2} = 100\\)): it gives the value before \\(n^{2}\\) passes, instead of the first \\(n\\) where \\(n^{2}\\) is bigger."}
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "An input \\(x\\) goes through the steps of function g, \"× \\(2\\), then − \\(2\\)\", and then the steps of function \\(f\\), \"× \\(3\\), then + \\(2\\)\". The final output is \\(−16\\). What was the input?",
+      "options": [{"label": "A", "text": "\\(−2\\)"}, {"label": "B", "text": "\\(−6\\)"}, {"label": "C", "text": "\\(−3\\)"}, {"label": "D", "text": "\\(−7\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. Undo \\(f\\) first: \\(f\\)(g(\\(x\\))) = \\(−16\\) gives \\(g(x) = −6\\). Then undo g: \\(2x − 2 = −6\\) gives \\(x = −2\\). (bw: solving a linear equation, from Chapter 6 (Ch6).)"},
+        {"label": "B", "text": "Chose \\(−6\\). It undoes only \\(f\\), which gives g(\\(x\\)), not \\(x\\)."},
+        {"label": "C", "text": "Chose \\(−3\\). It solves the other order, gf(\\(x\\)) = \\(−16\\)."},
+        {"label": "D", "text": "Chose \\(−7\\). It undoes g only and never undoes \\(f\\)."}
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "The linear sequence \\(21\\), \\(24\\), \\(27\\), \\(30\\), … continues in the same way. By how much does the 27th term exceed the 16th term?",
+      "options": [{"label": "A", "text": "\\(36\\)"}, {"label": "B", "text": "\\(51\\)"}, {"label": "C", "text": "\\(11\\)"}, {"label": "D", "text": "\\(33\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(36\\). It counts \\(12\\) terms from the 16th to the 27th, but there are \\(11\\) steps between them."},
+        {"label": "B", "text": "Chose \\(51\\). It takes \\(18\\) (the number in the nth term \\(3n + 18\\)) off only one of the terms; the constant is in both, so it cancels and only \\(3 × (27 − 16)\\) is left."},
+        {"label": "C", "text": "Chose \\(11\\). That is \\(27 − 16\\), the change in position; each step adds \\(3\\), so multiply by \\(3\\)."},
+        {"label": "D", "text": "Correct. The nth term is \\(3n + 18\\). The constant \\(18\\) is in both terms and cancels: the difference is \\(3 × (27 − 16) = 3 × 11 = 33\\). (bw: finding the nth term of a linear sequence, from Stage 9 (S9-Ch9).)"}
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Find \\(x\\) when \\(f(x) = g(x)\\), given \\(f(x) = 8x − 10\\) and \\(g(x) = 7x − 13\\).",
+      "options": [{"label": "A", "text": "\\(−23\\)"}, {"label": "B", "text": "\\(−34\\)"}, {"label": "C", "text": "\\(−3\\)"}, {"label": "D", "text": "\\(3\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(−23\\). It moves the \\(−10\\) across with the wrong sign, getting \\(x = −23\\)."},
+        {"label": "B", "text": "Chose \\(−34\\). That is the value both expressions give when \\(x = −3\\); the question asks for \\(x\\)."},
+        {"label": "C", "text": "Correct. \\(8x − 10 = 7x − 13\\), so \\(x = −3\\). Check: both give \\(−34\\). (bw: solving a linear equation, from Chapter 6 (Ch6). fw: in a later chapter the point where two sequences or functions are equal is found where their graphs cross.)"},
+        {"label": "D", "text": "Chose \\(3\\). It subtracts the wrong way round in one step, so the sign of \\(x\\) is flipped; check: \\(x = 3\\) gives \\(14\\) from the first expression but \\(8\\) from the second."}
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Only two entries of a linear sequence are known: \\(n = 5\\) gives \\(42\\) and \\(n = 8\\) gives \\(66\\). Find an expression for the nth term.",
+      "options": [{"label": "A", "text": "\\(8n + 42\\)"}, {"label": "B", "text": "\\(6n + 12\\)"}, {"label": "C", "text": "\\(10n\\)"}, {"label": "D", "text": "\\(8n + 2\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(8n + 42\\). It adds the 5th term, \\(42\\), to \\(8n\\) without adjusting; when \\(n = 5\\) this gives \\(82\\), not \\(42\\)."},
+        {"label": "B", "text": "Chose \\(6n + 12\\). It divides \\(24\\) by \\(4\\), the number of terms from the 5th to the 8th; the change happens over \\(3\\) steps."},
+        {"label": "C", "text": "Chose \\(10n\\). It finds the first term, \\(10\\), and multiplies \\(n\\) by it; that is right at \\(n = 1\\) but the terms go up by \\(8\\), not \\(10\\)."},
+        {"label": "D", "text": "Correct. From term \\(5\\) to term \\(8\\) is \\(3\\) steps and the value changes by \\(24\\), so the difference is \\(8\\). The nth term is \\(8n + c\\), and term \\(5\\) gives \\(8 × 5 + c = 42\\), so \\(c = 2\\): the nth term is \\(8n + 2\\). (bw: earlier in this chapter the same skill was used for finding the nth term from two terms that are not next to each other. fw: in a later chapter the nth term an + b becomes the straight line \\(y\\) = ax + b, with gradient a.)"}
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "The quadratic sequence \\(11\\), \\(23\\), \\(41\\), \\(65\\), … continues in the same way. What is its 7th term?",
+      "options": [{"label": "A", "text": "\\(83\\)"}, {"label": "B", "text": "\\(401\\)"}, {"label": "C", "text": "\\(137\\)"}, {"label": "D", "text": "\\(173\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(83\\). It adds the second difference, \\(6\\), to the terms; the second difference is added to the first differences."},
+        {"label": "B", "text": "Chose \\(401\\). It treats the differences as geometric, each one twice the one before; they go up by \\(6\\) each time."},
+        {"label": "C", "text": "Chose \\(137\\). It keeps adding the last difference, \\(24\\); the differences go up by \\(6\\) each time."},
+        {"label": "D", "text": "Correct. The first differences are \\(12\\), \\(18\\), \\(24\\), going up by \\(6\\) each time, so the next differences are \\(30\\), \\(36\\), \\(42\\) and the terms are \\(95\\), \\(131\\), \\(173\\). (bw: earlier in this chapter the same skill was used for continuing a quadratic sequence with its difference table. fw: in a later chapter quadratic functions are drawn as parabolas with a line of symmetry through the turning point.)"}
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Every term of a sequence equals the two previous terms added together. If the 5th term is \\(36\\) and the 6th is \\(58\\), find the 4th term.",
+      "options": [{"label": "A", "text": "\\(14\\)"}, {"label": "B", "text": "\\(22\\)"}, {"label": "C", "text": "\\(−22\\)"}, {"label": "D", "text": "\\(18\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(14\\). It steps back by the difference \\(22\\), as if the sequence were linear; here the 6th term is the 4th plus the 5th."},
+        {"label": "B", "text": "Correct. The 6th term is the 4th plus the 5th, so the 4th is \\(58 − 36 = 22\\). (bw: earlier in this chapter the same skill was used for continuing a sequence in which each term is the sum of the two before.)"},
+        {"label": "C", "text": "Chose \\(−22\\). It works out 5th − 6th, subtracting the wrong way round; the 4th term is 6th − 5th."},
+        {"label": "D", "text": "Chose \\(18\\). It halves the 5th term, as if each term were double the one before; the 4th term is the 6th minus the 5th."}
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "In month \\(n\\) one club has \\(8n + 50\\) members and another has \\(n^{2}\\). In which month does the second club first have more?",
+      "options": [{"label": "A", "text": "\\(154\\)"}, {"label": "B", "text": "\\(13\\)"}, {"label": "C", "text": "\\(12\\)"}, {"label": "D", "text": "\\(9\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(154\\). That is the value of \\(8n + 50\\) at the crossing, not the value of \\(n\\)."},
+        {"label": "B", "text": "Correct. Compare term by term: at \\(n = 12\\), \\(144\\) is not more than \\(146\\); at \\(n = 13\\), \\(169\\) is more than \\(154\\). So \\(n = 13\\). (bw: earlier in this chapter the same skill was used for finding where \\(n^{2}\\) first passes a linear sequence. fw: in a later chapter the point where two sequences or functions are equal is found where their graphs cross.)"},
+        {"label": "C", "text": "Chose \\(12\\). That is the last \\(n\\) where \\(8n + 50\\) is still ahead (\\(146\\) against \\(n^{2} = 144\\)): it gives the value before \\(n^{2}\\) passes, instead of the first \\(n\\) where \\(n^{2}\\) is bigger."},
+        {"label": "D", "text": "Chose \\(9\\). It compares \\(n^{2}\\) with \\(8n\\) only and leaves out the + \\(50\\), so it finds where \\(n\\) passes \\(8\\)."}
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A number \\(x\\) is put into g, and the result is put into \\(f\\). With \\(f(x) = 4x + 7\\) and \\(g(x) = 2x − 5\\), the final answer is \\(−13\\). What is \\(x\\)?",
+      "options": [{"label": "A", "text": "\\(0\\)"}, {"label": "B", "text": "\\(−5\\)"}, {"label": "C", "text": "\\(−117\\)"}, {"label": "D", "text": "\\(−4\\)"}],
+      "correct": "A",
+      "feedback": [
+        {"label": "A", "text": "Correct. Undo \\(f\\) first: \\(f\\)(g(\\(x\\))) = \\(−13\\) gives \\(g(x) = −5\\). Then undo g: \\(2x − 5 = −5\\) gives \\(x = 0\\). (bw: earlier in this chapter the same skill was used for solving fg(\\(x\\)) = \\(k\\) for two linear functions.)"},
+        {"label": "B", "text": "Chose \\(−5\\). It undoes only \\(f\\), which gives g(\\(x\\)), not \\(x\\)."},
+        {"label": "C", "text": "Chose \\(−117\\). It puts \\(−13\\) in as the input instead of solving for the input."},
+        {"label": "D", "text": "Chose \\(−4\\). It undoes g only and never undoes \\(f\\)."}
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "For the nth term \\(4n + 10\\), work out term \\(38\\) minus term \\(26\\).",
+      "options": [{"label": "A", "text": "\\(12\\)"}, {"label": "B", "text": "\\(52\\)"}, {"label": "C", "text": "\\(48\\)"}, {"label": "D", "text": "\\(162\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(12\\). That is \\(38 − 26\\), the change in position; each step adds \\(4\\), so multiply by \\(4\\)."},
+        {"label": "B", "text": "Chose \\(52\\). It counts \\(13\\) terms from the 26th to the 38th, but there are \\(12\\) steps between them."},
+        {"label": "C", "text": "Correct. The constant \\(10\\) is in both terms and cancels: the difference is \\(4 × (38 − 26) = 4 × 12 = 48\\). (bw: earlier in this chapter the same skill was used for comparing two terms of a linear sequence through its nth term.)"},
+        {"label": "D", "text": "Chose \\(162\\). That is the 38th term itself; the question asks how much bigger it is than the 26th."}
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Sequence A has nth term \\(n + 4\\) and sequence B has nth term \\(2n + 7\\). Sequence C multiplies matching terms, \\(A × B\\). What is the nth term of C?",
+      "options": [{"label": "A", "text": "\\(2n^{2} − n − 28\\)"}, {"label": "B", "text": "\\(2n^{2} + 7n + 28\\)"}, {"label": "C", "text": "\\(3n + 11\\)"}, {"label": "D", "text": "\\(2n^{2} + 15n + 28\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(2n^{2} − n − 28\\). It uses \\(n − 4\\) for A; A's nth term is \\(n + 4\\)."},
+        {"label": "B", "text": "Chose \\(2n^{2} + 7n + 28\\). It keeps \\(n × 7\\) but loses \\(4 × 2n = 8n\\) from the middle term."},
+        {"label": "C", "text": "Chose \\(3n + 11\\). It adds the two nth terms; the question multiplies matching terms, which gives an \\(n^{2}\\) term."},
+        {"label": "D", "text": "Correct. \\((n + 4)(2n + 7) = 2n^{2} + 7n + 8n + 28 = 2n^{2} + 15n + 28\\). (bw: earlier in this chapter the same skill was used for multiplying two linear sequences term by term. fw: in a later chapter quadratic functions are drawn as curves and their lowest or highest point is found.)"}
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Dots are arranged in rectangles. Rectangle \\(1\\) has \\(3\\) dots, rectangle \\(2\\) has \\(8\\), rectangle \\(3\\) has \\(15\\) and rectangle \\(4\\) has \\(24\\). Which expression gives the number of dots in rectangle \\(n\\)?",
+      "options": [{"label": "A", "text": "\\(n^{2} + 2\\)"}, {"label": "B", "text": "\\(n^{2} + 2n + 3\\)"}, {"label": "C", "text": "\\(n^{2} + 2n\\)"}, {"label": "D", "text": "\\(2n^{2} + 1\\)"}],
+      "correct": "C",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(n^{2} + 2\\). It ignores the \\(n\\) term: after taking \\(n^{2}\\) away, the rest is \\(2\\), \\(4\\), \\(6\\), \\(8\\), which goes up by \\(2\\)."},
+        {"label": "B", "text": "Chose \\(n^{2} + 2n + 3\\). It takes the first term, \\(3\\), as the number at the end; when \\(n = 1\\) this gives \\(6\\), not \\(3\\)."},
+        {"label": "C", "text": "Correct. The second differences are all \\(2\\), so the nth term starts \\(n^{2}\\). Taking \\(n^{2}\\) away from each term leaves \\(2\\), \\(4\\), \\(6\\), \\(8\\), which is \\(2n\\). The nth term is \\(n^{2} + 2n\\). (bw: earlier in this chapter the same skill was used for finding the nth term of a quadratic sequence with one extra term.)"},
+        {"label": "D", "text": "Chose \\(2n^{2} + 1\\). It takes the second difference, \\(2\\), as the number in front of \\(n^{2}\\); that number is half the second difference, \\(1\\)."}
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Lockers in a corridor are numbered \\(35\\), \\(42\\), \\(49\\), …, \\(329\\), every number in the pattern being used once. How many lockers are there?",
+      "options": [{"label": "A", "text": "\\(44\\)"}, {"label": "B", "text": "\\(43\\)"}, {"label": "C", "text": "\\(41\\)"}, {"label": "D", "text": "\\(52\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(44\\). It adds \\(1\\) for each end. But from \\(35\\) to \\(329\\) is \\(294\\), which is \\(42\\) steps of \\(7\\), and those steps already reach the last one from the first, so only the first is added: \\(42 + 1\\)."},
+        {"label": "B", "text": "Correct. From \\(35\\) to \\(329\\) is \\(294\\), which is \\(42\\) steps of \\(7\\). Adding the first one gives \\(42 + 1 = 43\\). (bw: earlier in this chapter the same skill was used for counting how many terms a finite sequence has.)"},
+        {"label": "C", "text": "Chose \\(41\\). It leaves out both the first and the last; from \\(35\\) to \\(329\\) is \\(294\\), which is \\(42\\) steps of \\(7\\), and both ends are counted, so the count is one more than the number of gaps."},
+        {"label": "D", "text": "Chose \\(52\\). It works with the largest number plus the smallest, in place of the largest minus the smallest, so the count comes out too big."}
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Plan A costs ₹\\((5x + 8)\\) for \\(x\\) months and plan B costs ₹\\((x + 20)\\) for \\(x\\) months. After how many months do the plans cost the same?",
+      "options": [{"label": "A", "text": "\\(7\\)"}, {"label": "B", "text": "\\(3\\)"}, {"label": "C", "text": "\\(2\\)"}, {"label": "D", "text": "\\(23\\)"}],
+      "correct": "B",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(7\\). It moves the \\(8\\) across with the wrong sign, getting \\(4x = 28\\)."},
+        {"label": "B", "text": "Correct. \\(5x + 8 = x + 20\\), so \\(4x = 12\\) and \\(x = 3\\). Check: both give \\(23\\). (bw: earlier in this chapter the same skill was used for finding where two linear functions give the same output.)"},
+        {"label": "C", "text": "Chose \\(2\\). It puts \\(5x\\) and \\(x\\) together as \\(6x\\); to collect \\(x\\) on one side, take \\(x\\) from both sides, leaving \\(4x\\)."},
+        {"label": "D", "text": "Chose \\(23\\). That is the value both expressions give when \\(x = 3\\); the question asks for \\(x\\)."}
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "\\(f(x) = 2x + 5\\) and \\(g(x) = x^{2} − 6\\). Find fg(\\(x\\)) in its simplest form.",
+      "options": [{"label": "A", "text": "\\(4x^{2} + 20x + 19\\)"}, {"label": "B", "text": "\\(2x^{3} + 5x^{2} − 12x − 30\\)"}, {"label": "C", "text": "\\(2x^{2} − 12\\)"}, {"label": "D", "text": "\\(2x^{2} − 7\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(4x^{2} + 20x + 19\\). That is gf(\\(x\\)), the other order; in fg(\\(x\\)), g is used first."},
+        {"label": "B", "text": "Chose \\(2x^{3} + 5x^{2} − 12x − 30\\). It multiplies \\(f(x)\\) by g(\\(x\\)); fg(\\(x\\)) means \\(f\\) of g(\\(x\\)), not a product."},
+        {"label": "C", "text": "Chose \\(2x^{2} − 12\\). It puts g(\\(x\\)) into \\(f\\) but then forgets \\(f\\)'s own \\(5\\); every part of \\(f(x)\\) stays, with \\(x\\) replaced by g(\\(x\\))."},
+        {"label": "D", "text": "Correct. fg(\\(x\\)) = \\(f(x^{2} − 6) = 2(x^{2} − 6) + 5 = 2x^{2} − 7\\). (bw: earlier in this chapter the same skill was used for writing a composite of a linear and a quadratic function.)"}
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "The rule \\(x\\) → \\(3x − 6\\) gives an output of \\(21\\). What was the input?",
+      "options": [{"label": "A", "text": "\\(57\\)"}, {"label": "B", "text": "\\(13\\)"}, {"label": "C", "text": "\\(5\\)"}, {"label": "D", "text": "\\(9\\)"}],
+      "correct": "D",
+      "feedback": [
+        {"label": "A", "text": "Chose \\(57\\). It works out the output for input \\(21\\), putting \\(21\\) in as the input instead of the output."},
+        {"label": "B", "text": "Chose \\(13\\). Dividing \\(21\\) by \\(3\\) first gives \\(7\\), and then adding \\(6\\) gives \\(13\\); undo the last step, the − \\(6\\), first."},
+        {"label": "C", "text": "Chose \\(5\\). Taking away \\(6\\) instead of adding it gives \\(15\\), and dividing that by \\(3\\) gives \\(5\\)."},
+        {"label": "D", "text": "Correct. \\(3x − 6 = 21\\), so \\(3x = 27\\) and \\(x = 9\\). (bw: earlier in this chapter the same skill was used for finding the input of a linear function from its output. fw: in a later chapter equations such as \\(f(x) = k\\) are solved by reading where a graph meets a horizontal line.)"}
+      ]
+    }
+  ]
+}

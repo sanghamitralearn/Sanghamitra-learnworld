@@ -964,7 +964,7 @@ const diagnosticItems = [
         "text": "\\(−3\\)",
         "correct": false,
         "feedback": "Chose \\(−3\\), the number in the bracket exactly as it is written. The minimum is where the bracket equals \\(0\\): \\(x − 3 = 0\\), so \\(x = 3\\).",
-        "misconceptionId": "G9-OTHER:d10-A"
+        "misconceptionId": "G9-TURNING:d10-A"
       },
       {
         "text": "\\(3\\)",
@@ -988,9 +988,9 @@ const diagnosticItems = [
     "forward": "In a later chapter you give the coordinates of a turning point from a completed square.",
     "misconceptions": [
       {
-        "misconceptionId": "G9-OTHER:d10-A",
+        "misconceptionId": "G9-TURNING:d10-A",
         "description": "Chose \\(−3\\)",
-        "rootCause": "Not Yet Grouped (Grade 9) — The number in the bracket exactly as it is written.",
+        "rootCause": "Turning Point Misidentified on a Graph — The number in the bracket exactly as it is written.",
         "remediation": "The minimum is where the bracket equals \\(0\\): \\(x − 3 = 0\\), so \\(x = 3\\)."
       },
       {
