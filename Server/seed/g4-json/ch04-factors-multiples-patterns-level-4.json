@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Odd and even numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Multiples"
+    },
+    {
+      "id": "C3",
+      "name": "Divisibility rules"
+    },
+    {
+      "id": "C4",
+      "name": "Factors and square numbers"
+    },
+    {
+      "id": "C5",
+      "name": "Number sequences"
+    },
+    {
+      "id": "C6",
+      "name": "Patterns and testing statements"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 40 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "S",
+      "stem": "□ stands for one missing digit. The number \\(47\\)□ is even. Which digit could □ be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A number is even when its ones digit is even, so □ must be \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\); of these choices only \\(6\\) works, giving \\(476\\). (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\). Counted \\(5\\) as an even digit because counting in fives gives round numbers like \\(10\\); the even digits are \\(0\\), \\(2\\), \\(4\\), \\(6\\) and \\(8\\), and \\(475\\) is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). Decided \\(47\\)□ is even already because it starts with \\(4\\), so any digit fits; only the ones digit decides, and \\(473\\) ends in \\(3\\), which is odd."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\). Added the digits \\(4 + 7 + 9 = 20\\) and called the number even because \\(20\\) is even; parity comes from the ones digit alone, and \\(479\\) is odd."
+        }
+      ],
+      "retry_hint": "A number is even when its ones digit is \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\)."
+    },
+    {
+      "id": "W2",
+      "tier": "S",
+      "stem": "□ stands for the missing number. The square numbers make a pattern: \\(1\\); \\(4\\); \\(9\\); \\(16\\); \\(25\\); □. What is □?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(34\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(49\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(34\\). Added \\(9\\) again, the last gap, but the gaps grow: \\(3\\); \\(5\\); \\(7\\); \\(9\\); then \\(11\\). \\(25 + 11 = 36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(35\\). Added \\(10\\) to \\(25\\), but the gaps are odd numbers, and after \\(9\\) comes \\(11\\). \\(25 + 11 = 36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The next square is \\(6 × 6 = 36\\); the gaps are the growing odd numbers, and \\(25 + 11 = 36\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(49\\). Jumped ahead to \\(7 × 7 = 49\\) and skipped \\(6 × 6\\). The next square after \\(25\\) is \\(36\\)."
+        }
+      ],
+      "retry_hint": "Look at the gaps between the numbers: \\(3\\); \\(5\\); \\(7\\); \\(9\\). What gap comes next?"
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "The numbers go up in sevens: \\(42\\); \\(49\\); □; \\(63\\). The box □ stands for the missing number. What is □?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(54\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(57\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50\\). Rounded \\(49\\) up to the next ten instead of adding \\(7\\); \\(49 + 7 = 56\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(49 + 7 = 56\\), and \\(56 + 7 = 63\\), so the pattern holds. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(54\\). Stepped back \\(9\\) from \\(63\\) instead of \\(7\\); the step down is \\(63 − 7 = 56\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(57\\). Added \\(8\\) to \\(49\\) instead of \\(7\\), overshooting the sevens pattern by one."
+        }
+      ],
+      "retry_hint": "Add \\(7\\) to \\(49\\), then check that adding \\(7\\) again lands on \\(63\\)."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "Vijay rests on steps \\(12\\); \\(24\\); \\(36\\); \\(48\\) of a long staircase. If the pattern continues, on which step does he rest next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(96\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(72\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(36\\). Subtracted \\(12\\), stepping back down the staircase; the rests move upward, so \\(48 + 12 = 60\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(96\\). Multiplied \\(48\\) by \\(2\\), copying the jump from \\(12\\) to \\(24\\); the later gaps add \\(12\\), so \\(48 + 12 = 60\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(72\\). Added \\(24\\), two gaps at once, to \\(48\\); one gap is \\(12\\), so \\(48 + 12 = 60\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The rests go up in twelves: \\(24 − 12 = 12\\), so the next rest is \\(48 + 12 = 60\\). (bw: the multiplication tables, from Chapter 3.)"
+        }
+      ],
+      "retry_hint": "Count the steps between two rests, then count that many on from step \\(48\\)."
+    },
+    {
+      "id": "W5",
+      "tier": "S",
+      "stem": "Which is the largest three-digit number divisible by \\(10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(990\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(999\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(980\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(900\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Count down from \\(999\\) to the first number whose ones digit is \\(0\\): \\(990 = 99 × 10\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(999\\). Took the largest three-digit number of all; \\(999\\) ends in \\(9\\), so it fails the test for \\(10\\). Counting down, \\(990\\) is the first number ending in \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(980\\). Stepped down one ten too many; \\(990\\) also ends in \\(0\\), is larger, and still has three digits."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(900\\). Jumped to the largest full hundred; a multiple of \\(10\\) only needs the ending \\(0\\), and \\(990\\) is larger than \\(900\\)."
+        }
+      ],
+      "retry_hint": "Start at \\(999\\) and count down until the ones digit fits the test for \\(10\\)."
+    },
+    {
+      "id": "W6",
+      "tier": "S",
+      "stem": "A chain uses two kinds of bead, P and Q. One group is repeated from the first bead: P; Q; P; P; Q; P; P; Q; P. Which group is repeated?",
+      "options": [
+        {
+          "label": "A",
+          "text": "P; Q"
+        },
+        {
+          "label": "B",
+          "text": "Q; P"
+        },
+        {
+          "label": "C",
+          "text": "P; Q; P"
+        },
+        {
+          "label": "D",
+          "text": "P; P; Q"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose P; Q. Shortened the group to two beads; repeating P; Q puts Q at the 4th bead, but the chain's 4th bead is P."
+        },
+        {
+          "label": "B",
+          "text": "Chose Q; P. Started the group with Q, but the chain's 1st bead is P, so this group breaks at the very first bead."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Reading the chain in threes gives the same group three times exactly, so the repeated group is P; Q; P. (bw: repeating patterns, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose P; P; Q. Reordered the beads; this group puts P at the 2nd bead, but the chain's 2nd bead is Q."
+        }
+      ],
+      "retry_hint": "Cut the chain into equal groups and check that every group says the same thing."
+    },
+    {
+      "id": "W7",
+      "tier": "S",
+      "stem": "What is the next odd number after \\(897\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(898\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(907\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(901\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(899\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(898\\). Added \\(1\\) to \\(897\\) without checking parity; \\(898\\) ends in \\(8\\), which is even, so the next odd number is \\(899\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(907\\). Kept the ones digit \\(7\\) and moved to the next number ending in \\(7\\); odd numbers end in \\(1\\), \\(3\\), \\(5\\), \\(7\\) or \\(9\\), so \\(899\\) comes first."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(901\\). Jumped to the first odd number after \\(900\\); \\(899\\) comes before \\(900\\) and is odd, so it is next."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Odd and even numbers take turns, so after \\(897\\) comes even \\(898\\), then odd \\(899\\). (bw: odd and even numbers, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Count on from \\(897\\): say \\(898\\), then \\(899\\), and check each ones digit."
+    },
+    {
+      "id": "W8",
+      "tier": "S",
+      "stem": "Lakshmi's necklace repeats one group of beads over and over: moon; leaf; leaf; moon; leaf; leaf; moon. How many beads make the smallest group that repeats?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\). Counted the kinds of bead, moon and leaf, instead of the beads in one group; the group is moon; leaf; leaf."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The necklace reads moon; leaf; leaf and then starts again at moon, so one group holds \\(3\\) beads. (bw: repeating patterns, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\). Counted from the first moon up to the next moon and included both moons; the second moon starts a new group."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Counted two groups as one; moon; leaf; leaf; moon; leaf; leaf does repeat correctly, but it is the smaller group of \\(3\\) said twice."
+        }
+      ],
+      "retry_hint": "Find the first bead where the necklace starts to repeat, and count the beads before it."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "How many odd numbers are there between \\(20\\) and \\(30\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). Left out \\(21\\) and counted only \\(23\\); \\(25\\); \\(27\\); \\(29\\); between \\(20\\) and \\(30\\) the odd numbers are \\(21\\); \\(23\\); \\(25\\); \\(27\\); \\(29\\) — five numbers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\). Counted every number from \\(21\\) to \\(30\\), even numbers included; only \\(21\\); \\(23\\); \\(25\\); \\(27\\); \\(29\\) are odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Counted on past \\(30\\) and included \\(31\\); \\(31\\) is not between \\(20\\) and \\(30\\), so only five odd numbers remain."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Between \\(20\\) and \\(30\\) the odd numbers are \\(21\\); \\(23\\); \\(25\\); \\(27\\); \\(29\\), which is \\(5\\) numbers. (bw: odd and even numbers, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "Vijay plants \\(63\\) plants in \\(7\\) equal rows in his garden plot. How many plants are in each row?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Divide the plants by the rows: \\(63 ÷ 7 = 9\\), and check back that \\(7 × 9 = 63\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(56\\). Subtracted \\(7\\) from \\(63\\) instead of dividing by \\(7\\). \\(63 ÷ 7 = 9\\) plants in each row."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\). Counted eight sevens as reaching \\(63\\), but \\(7 × 8 = 56\\), and nine sevens make \\(63\\). \\(63 ÷ 7 = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\). Copied the number of rows instead of dividing the plants by the rows. \\(63 ÷ 7 = 9\\) plants in each row."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "What is the largest multiple of \\(25\\) that is smaller than \\(540\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(540\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(550\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(525\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(500\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(540\\). Took the limit \\(540\\) itself, but \\(540\\) is not in the twenty-fives count, which goes \\(525\\); \\(550\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(550\\). Went up to the first multiple of \\(25\\) past \\(540\\), but the answer must be smaller than \\(540\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Count in twenty-fives: \\(500\\); \\(525\\); \\(550\\). The last one smaller than \\(540\\) is \\(525\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(500\\). Stopped one step early; \\(500 + 25 = 525\\), and \\(525\\) is still smaller than \\(540\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "A sequence follows the rule subtract \\(6\\). Its 4th term is \\(7\\). What is its 7th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(11\\). Subtracted \\(7\\) from \\(18\\) instead of \\(18\\) from \\(7\\), dropping the minus sign; \\(7 − 18 = −11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. From the 4th term to the 7th is three steps down: \\(7 − 6 − 6 − 6 = −11\\). (bw: negative numbers on the number line, from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−5\\). Subtracted \\(6\\) only twice: \\(7 − 12 = −5\\); the 7th term is three steps on, \\(7 − 18 = −11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(25\\). Added \\(6\\) three times instead of subtracting: \\(7 + 18 = 25\\); the rule subtracts, so \\(7 − 18 = −11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Three of these claims about divisibility are correct. Which claim is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A number ending in \\(0\\) is divisible by \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "A number ending in \\(00\\) is divisible by \\(100\\)."
+        },
+        {
+          "label": "C",
+          "text": "A number ending in \\(0\\) is divisible by \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "A number ending in \\(5\\) is divisible by \\(10\\)."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"A number ending in \\(0\\) is divisible by \\(2\\)\". Treated \\(0\\) as not even; \\(0\\) is an even digit, and \\(30 = 15 × 2\\), so this claim is correct. The wrong claim links the ending \\(5\\) to \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"A number ending in \\(00\\) is divisible by \\(100\\)\". Looked for three zeros as in \\(1000\\); two final zeros are enough, since \\(400 = 4 × 100\\), so this claim is correct. The wrong claim links the ending \\(5\\) to \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"A number ending in \\(0\\) is divisible by \\(5\\)\". Expected multiples of \\(5\\) to end only in \\(5\\); the ending \\(0\\) works too, since \\(40 = 8 × 5\\), so this claim is correct. The wrong claim links the ending \\(5\\) to \\(10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The claim is wrong: \\(35\\) ends in \\(5\\), but a multiple of \\(10\\) must end in \\(0\\), so \\(35\\) is not divisible by \\(10\\). (bw: multiples, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "Festival lights repeat the group: bell; drum; kite; flower. What is the 40th light?",
+      "options": [
+        {
+          "label": "A",
+          "text": "bell"
+        },
+        {
+          "label": "B",
+          "text": "flower"
+        },
+        {
+          "label": "C",
+          "text": "kite"
+        },
+        {
+          "label": "D",
+          "text": "drum"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose bell. Treated remainder \\(0\\) as pointing to the start of a group; \\(40 ÷ 4 = 10\\) remainder \\(0\\) means the 40th light finishes a group, so it is the last light of the group."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(40 ÷ 4 = 10\\) remainder \\(0\\), so \\(40\\) lights make exactly \\(10\\) full groups; the 40th light ends a group, so it is flower. (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose kite. Stopped at the 39th light, one before \\(40\\); \\(39\\) is \\(3\\) lights into the tenth group, but the question asks for the 40th."
+        },
+        {
+          "label": "D",
+          "text": "Chose drum. Divided twice, taking the quotient \\(10\\) from \\(40 ÷ 4\\) and then using the remainder of \\(10 ÷ 4\\), which is \\(2\\); divide the position \\(40\\) only once."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Ravi sorts numbers into an ODD box and an EVEN box. Which number goes in the same box as \\(76\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(39\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(67\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(58\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(85\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(39\\). Added the digits \\(3 + 9 = 12\\), which is even like \\(76\\); parity comes from the ones digit, and \\(39\\) ends in \\(9\\), so it is odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(67\\). Matched \\(67\\) with \\(76\\) because they have the same digits; parity comes from the ones digit — \\(67\\) ends in odd \\(7\\), but \\(76\\) ends in even \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(76\\) ends in \\(6\\), so it is even; \\(58\\) ends in \\(8\\), so it is even too — both go in the EVEN box. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(85\\). Judged \\(85\\) by its tens digit \\(8\\), which is even like \\(76\\); the ones digit \\(5\\) makes \\(85\\) odd."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "Asha's garden plot has \\(4\\) rows of \\(9\\) plants. She replants them all into rows of \\(6\\). How many rows does she make?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(54\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. First find the plants: \\(4 × 9 = 36\\). Then divide into rows of \\(6\\): \\(36 ÷ 6 = 6\\) rows. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13\\). Added \\(4 + 9\\) instead of multiplying to find the total number of plants. The total is \\(4 × 9 = 36\\), and \\(36 ÷ 6 = 6\\) rows."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24\\). Multiplied the old row count \\(4\\) by the new row size \\(6\\) instead of using the total. \\(4 × 9 = 36\\) and \\(36 ÷ 6 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(54\\). Multiplied \\(9 × 6\\), mixing the plants per row with the new row size. The total is \\(4 × 9 = 36\\), and \\(36 ÷ 6 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "How many multiples of \\(50\\) bigger than \\(100\\) and smaller than \\(900\\) are not multiples of \\(100\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\). Counted every multiple of \\(50\\) between \\(100\\) and \\(900\\), forgetting to drop \\(200\\); \\(300\\); … the multiples of \\(100\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The ones left end in \\(50\\): \\(150\\); \\(250\\); \\(350\\); \\(450\\); \\(550\\); \\(650\\); \\(750\\); \\(850\\) — eight numbers. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\). Counted the multiples of \\(100\\) — \\(200\\); \\(300\\); …; \\(800\\) — instead of the multiples of \\(50\\) that are not."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\). Counted \\(50\\) itself as well, but \\(50\\) is not bigger than \\(100\\), so it is outside the range."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "A sequence begins \\(2\\); \\(4\\); \\(8\\); \\(16\\). What is its 5th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\). Added \\(2\\), copying the first jump from \\(2\\) to \\(4\\); the gaps \\(2\\); \\(4\\); \\(8\\) are not equal — each term doubles, so \\(16 × 2 = 32\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\). Added \\(4\\), the jump from \\(4\\) to \\(8\\), to \\(16\\); each term is double the one before, so \\(16 × 2 = 32\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each term is double the one before: \\(2 × 2 = 4\\), \\(4 × 2 = 8\\), \\(8 × 2 = 16\\), so the 5th term is \\(16 × 2 = 32\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\). Added \\(8\\), the last gap, to \\(16\\); the rule is multiply by \\(2\\), so \\(16 × 2 = 32\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Which of these numbers is divisible by \\(2\\) and by \\(5\\) but not by \\(100\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4302\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4300\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4305\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4350\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4302\\). Matched the test for \\(2\\) and the not-\\(100\\) part; \\(4302\\) ends in \\(2\\), not \\(0\\) or \\(5\\), so the test for \\(5\\) fails. \\(4350\\) ends in \\(0\\), passing \\(2\\) and \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4300\\). Checked the tests for \\(2\\) and \\(5\\) and stopped; \\(4300\\) ends in \\(00\\), so it is divisible by \\(100\\), which the question rules out. \\(4350\\) ends in \\(50\\) instead."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4305\\). Matched the test for \\(5\\) and the not-\\(100\\) part; \\(4305\\) ends in \\(5\\), so it is odd and fails the test for \\(2\\). \\(4350\\) ends in \\(0\\), passing \\(2\\) and \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(4350\\) ends in \\(0\\), so it passes the tests for \\(2\\) and for \\(5\\); its last two digits are \\(50\\), not \\(00\\), so it is not divisible by \\(100\\). (bw: multiples, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "The numbers \\(5\\); \\(0\\); \\(8\\); \\(3\\) are written again and again: \\(5\\); \\(0\\); \\(8\\); \\(3\\); \\(5\\); \\(0\\); and so on. Which number is written in the 29th place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(29 ÷ 4 = 7\\) remainder \\(1\\), so after \\(7\\) full groups the 29th place holds the 1st number of the group: \\(5\\). (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\). Took the last number of a full group; \\(28\\) places make \\(7\\) full groups, so place \\(29\\) starts a new one with \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0\\). Read the remainder \\(1\\) as the 2nd place in the group; remainder \\(1\\) points to the 1st number, which is \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). Counted the remainder as \\(3\\) instead of \\(1\\); \\(29 ÷ 4\\) leaves remainder \\(1\\), so the 29th place holds \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Padma adds three numbers in a row, such as \\(7\\); \\(8\\); \\(9\\). Her first number is odd. Is her total odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Odd, because two of the three numbers are odd, and the odd ones win."
+        },
+        {
+          "label": "B",
+          "text": "Even, because adding three numbers in a row always gives an even total."
+        },
+        {
+          "label": "C",
+          "text": "Odd, because the first number decides, and it is odd."
+        },
+        {
+          "label": "D",
+          "text": "Even, because the numbers go odd, even, odd, and odd + even + odd is even."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"the odd ones win\". Counted two odds against one even and let the majority decide; the two odds pair up to make an even sum — \\(7 + 9 = 16\\) — and \\(16 + 8 = 24\\) is even."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"always even\". Assumed every such total is even; start at even \\(8\\) and \\(8 + 9 + 10 = 27\\) is odd — the total is even here only because the first number is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"the first number decides\". Took the parity from \\(7\\) alone; follow all three — \\(7 + 8 = 15\\) is odd, then \\(15 + 9 = 24\\) is even."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The numbers are odd, even, odd; odd + even is odd, then odd + odd is even — for example \\(7 + 8 + 9 = 24\\). (bw: odd and even numbers, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "How many factors does \\(20\\) have altogether?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). Counted only \\(2\\); \\(4\\); \\(5\\); \\(10\\) and left out \\(1\\) and \\(20\\), but \\(1 × 20 = 20\\), so both are factors. Altogether \\(1\\); \\(2\\); \\(4\\); \\(5\\); \\(10\\); \\(20\\) — six."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Pair them: \\(1 × 20\\); \\(2 × 10\\); \\(4 × 5\\). That lists \\(1\\); \\(2\\); \\(4\\); \\(5\\); \\(10\\); \\(20\\) — six factors. (bw: the multiplication tables, from Chapter 3. fw: in Chapter 5 factors are used for equivalent fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\). Counted \\(1\\); \\(2\\); \\(4\\); \\(5\\); \\(10\\) but left out \\(20\\) itself, and every number is a factor of itself. Six altogether."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\). Counted the factor pairs — \\(1 × 20\\); \\(2 × 10\\); \\(4 × 5\\) — instead of the single factors. Six factors altogether."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "The number \\(437\\) lies between two multiples of \\(25\\) that follow one another in the twenty-fives count. Which pair?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(425\\); \\(450\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(450\\); \\(475\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(430\\); \\(440\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(400\\); \\(425\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Count in twenty-fives: \\(425\\); \\(450\\). The number \\(437\\) comes after \\(425\\) and before \\(450\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(450\\); \\(475\\). Jumped to the pair above; \\(437\\) is smaller than \\(450\\), so it has not reached this pair."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(430\\); \\(440\\). Counted in tens around \\(437\\) instead of twenty-fives; \\(430\\) and \\(440\\) are not multiples of \\(25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(400\\); \\(425\\). Stopped at the pair below; \\(437\\) is bigger than \\(425\\), so it is past this pair."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "Padma's savings grow by the same amount each week: ₹ \\(35\\); ₹ \\(50\\); ₹ \\(65\\); ₹ \\(80\\). How much will she have next week?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(90\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(100\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(95\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(110\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(90\\). Added ₹ \\(10\\), rounding the step down to a ten; the step is ₹ \\(50\\) − ₹ \\(35\\) = ₹ \\(15\\), so ₹ \\(80\\) + ₹ \\(15\\) = ₹ \\(95\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(100\\). Added ₹ \\(20\\), rounding the step ₹ \\(15\\) up; the exact step gives ₹ \\(80\\) + ₹ \\(15\\) = ₹ \\(95\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each week adds ₹ \\(50\\) − ₹ \\(35\\) = ₹ \\(15\\), so next week she has ₹ \\(80\\) + ₹ \\(15\\) = ₹ \\(95\\). (bw: counting on in equal steps, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(110\\). Added ₹ \\(30\\), two weekly steps, to ₹ \\(80\\); one week adds ₹ \\(15\\), so ₹ \\(80\\) + ₹ \\(15\\) = ₹ \\(95\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "Vijay uses the digits \\(2\\); \\(5\\); \\(7\\) once each to make three-digit numbers. Which is the largest one divisible by \\(5\\) but not by \\(10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(752\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(725\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(572\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(275\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(752\\). Arranged the digits from largest to smallest; \\(752\\) is the biggest number he can make, but it ends in \\(2\\), so \\(5\\) does not divide it. The largest that ends in \\(5\\) is \\(725\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The number must end in \\(5\\), since an ending of \\(0\\) would make it divisible by \\(10\\); that leaves \\(275\\) and \\(725\\), and \\(725\\) is the larger. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(572\\). Put the \\(5\\) in the middle to show divisibility by \\(5\\); only the ones digit decides, and \\(572\\) ends in \\(2\\). The answer must end in \\(5\\): \\(725\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(275\\). Found a number that ends in \\(5\\) but took the smaller one; \\(725\\) also ends in \\(5\\) and \\(725\\) is bigger than \\(275\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Children sit boy; girl; boy; girl, starting with a boy. Boys' caps repeat red; yellow; blue; green. What colour cap is at seat \\(21\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "yellow"
+        },
+        {
+          "label": "B",
+          "text": "red"
+        },
+        {
+          "label": "C",
+          "text": "blue"
+        },
+        {
+          "label": "D",
+          "text": "green"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose yellow. Halved \\(21\\) to call him the 10th boy, and \\(10 ÷ 4\\) leaves remainder \\(2\\); counting the odd seats \\(1\\); \\(3\\); \\(5\\) and so on makes seat \\(21\\) the 11th boy."
+        },
+        {
+          "label": "B",
+          "text": "Chose red. Used the seat number in the cap pattern, \\(21 ÷ 4 = 5\\) remainder \\(1\\); but caps go only to boys, and seat \\(21\\) is the 11th boy, not the 21st."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Odd seats hold boys, so seat \\(21\\) is the 11th boy. \\(11 ÷ 4 = 2\\) remainder \\(3\\), so his cap is the 3rd colour, blue. (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose green. Counted one cap past the remainder; remainder \\(3\\) means the 3rd colour, blue, not the 4th."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "A number is a multiple of \\(8\\) and also a multiple of \\(6\\). It is bigger than \\(30\\) and smaller than \\(60\\). Which number is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(48\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\). Ignored the clue bigger than \\(30\\); \\(24\\) is a multiple of \\(8\\) and of \\(6\\), but it is too small."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(40\\). Checked only the multiple of \\(8\\) clue; counting in sixes goes \\(36\\); \\(42\\), skipping \\(40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(42\\). Checked only the multiple of \\(6\\) clue; counting in eights goes \\(40\\); \\(48\\), skipping \\(42\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Multiples of \\(8\\) between \\(30\\) and \\(60\\) are \\(32\\); \\(40\\); \\(48\\); \\(56\\), and only \\(48 = 6 × 8\\) is also in the sixes count. (bw: the multiplication tables, from Chapter 3.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "A sequence adds the same number each time. Its 3rd term is \\(22\\) and its 6th term is \\(43\\). What is its 1st term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(43 − 22 = 21\\) covers three steps, so one step is \\(21 ÷ 3 = 7\\); the 1st term is \\(22 − 7 − 7 = 8\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\). Found the step, \\(21 ÷ 3 = 7\\), and gave it as the answer; the question asks for the 1st term, \\(22 − 14 = 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\). Subtracted only one step of \\(7\\) from \\(22\\), reaching the 2nd term; the 1st term is \\(22 − 7 − 7 = 8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\). Subtracted three steps, \\(21\\), from \\(22\\), going one term past the 1st; the 3rd term is two steps from the 1st, so \\(22 − 14 = 8\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Meena has only ₹ \\(50\\) notes. What is the largest amount smaller than ₹ \\(720\\) that she can pay exactly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(700\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(750\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(720\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(710\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Count in fifties: \\(650\\); \\(700\\); \\(750\\). The last amount smaller than \\(720\\) is \\(700\\). (bw: earlier in this chapter the same skill was used for finding the largest multiple of \\(25\\) below a number.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(750\\). Went up to the first amount past ₹ \\(720\\), but the amount must be smaller than ₹ \\(720\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(720\\). Took the limit ₹ \\(720\\) itself, but ₹ \\(50\\) notes cannot make \\(720\\); their count goes \\(700\\); \\(750\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(710\\). Counted down in tens from \\(720\\), but ₹ \\(50\\) notes only make amounts in the fifties count: \\(700\\); \\(750\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "The temperature falls \\(8\\) °C every hour. At \\(3\\) o'clock it was \\(10\\) °C. What will it be at \\(6\\) o'clock, in degrees Celsius?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−22\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−14\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\). Subtracted \\(10\\) from \\(24\\) instead of \\(24\\) from \\(10\\), dropping the minus sign; \\(10 − 24 = −14\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−6\\). Counted only two hours of falling: \\(10 − 16 = −6\\); from \\(3\\) to \\(6\\) o'clock is three hours, so \\(10 − 24 = −14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−22\\). Counted four hours of falling: \\(10 − 32 = −22\\); only three hours pass, so \\(10 − 24 = −14\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. From \\(3\\) to \\(6\\) o'clock is three hours, each one \\(8\\) °C lower: \\(10 − 8 − 8 − 8 = −14\\). (bw: earlier in this chapter the same skill was used for stepping a subtraction rule across zero.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Nikhil writes four rules about divisibility, but one rule is wrong. Which one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A number ending in \\(00\\) is divisible by \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "A number ending in \\(50\\) is divisible by \\(100\\)."
+        },
+        {
+          "label": "C",
+          "text": "A number ending in \\(8\\) is divisible by \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "A number ending in \\(5\\) is divisible by \\(5\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"A number ending in \\(00\\) is divisible by \\(10\\)\". Expected exactly one final zero for the test for \\(10\\); \\(400\\) ends in \\(0\\) as well, and \\(400 = 40 × 10\\), so this rule is correct. The wrong rule links the ending \\(50\\) to \\(100\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The rule is wrong: \\(150\\) ends in \\(50\\), but a multiple of \\(100\\) must end in \\(00\\), and \\(150\\) is not one. (bw: earlier in this chapter the same skill was used for spotting the wrong claim about a divisibility rule.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"A number ending in \\(8\\) is divisible by \\(2\\)\". Expected the ones digit to be \\(2\\) for divisibility by \\(2\\); any even digit works, and \\(48 = 24 × 2\\), so this rule is correct. The wrong rule links the ending \\(50\\) to \\(100\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"A number ending in \\(5\\) is divisible by \\(5\\)\". Expected multiples of \\(5\\) to end only in \\(0\\); the ending \\(5\\) works too, since \\(35 = 7 × 5\\), so this rule is correct. The wrong rule links the ending \\(50\\) to \\(100\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A shawl border repeats leaf; vine; flower; moon; dot, starting from the first place. Which shape sits at the 45th place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "leaf"
+        },
+        {
+          "label": "B",
+          "text": "flower"
+        },
+        {
+          "label": "C",
+          "text": "dot"
+        },
+        {
+          "label": "D",
+          "text": "moon"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose leaf. Treated remainder \\(0\\) as the start of a new group, but \\(45 ÷ 5 = 9\\) remainder \\(0\\) means the 45th shape ends a group: dot."
+        },
+        {
+          "label": "B",
+          "text": "Chose flower. Divided \\(45\\) by \\(6\\), counting the group as six shapes; the group leaf; vine; flower; moon; dot has \\(5\\) shapes, and \\(45 ÷ 5 = 9\\) remainder \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(45 ÷ 5 = 9\\) remainder \\(0\\), so the 45th shape ends the ninth full group; the last shape of the group is dot. (bw: earlier in this chapter the same skill was used for finding the 40th light when the remainder is \\(0\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose moon. Stopped at the 44th shape; \\(44\\) is \\(4\\) shapes into the ninth group, one short of \\(45\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Kiran's marbles make \\(3\\) equal rows with \\(8\\) marbles in each row. He rearranges them all into rows of \\(6\\). How many rows now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(11\\). Added \\(3 + 8\\) instead of multiplying to find the total number of marbles. The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\) rows."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\). Divided \\(24\\) by \\(3\\), the old row count, instead of by the new row size \\(6\\). \\(24 ÷ 6 = 4\\) rows."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\). Multiplied \\(8 × 6\\), mixing the marbles per row with the new row size. The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. First the total: \\(3 × 8 = 24\\) marbles. Then divide: \\(24 ÷ 6 = 4\\) rows. (bw: earlier in this chapter the same skill was used for replanting Asha's garden rows.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Asha lists amounts from ₹ \\(100\\) to ₹ \\(600\\) that ₹ \\(50\\) notes can pay but ₹ \\(100\\) notes cannot. How many amounts are on her list?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The amounts end in \\(50\\): \\(150\\); \\(250\\); \\(350\\); \\(450\\); \\(550\\) — five amounts that ₹ \\(100\\) notes cannot make. (bw: earlier in this chapter the same skill was used for counting multiples of \\(50\\) that are not multiples of \\(100\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\). Counted every amount ₹ \\(50\\) notes can pay from \\(100\\) to \\(600\\), forgetting to drop \\(100\\); \\(200\\); … which ₹ \\(100\\) notes also pay."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Counted the amounts ₹ \\(100\\) notes can pay — \\(100\\); \\(200\\); …; \\(600\\) — instead of the ones they cannot."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\). Started the list at ₹ \\(250\\) and missed ₹ \\(150\\), which ₹ \\(50\\) notes pay and ₹ \\(100\\) notes cannot."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Kiran writes his savings total each week: ₹ \\(6\\); ₹ \\(12\\); ₹ \\(24\\); ₹ \\(48\\). The totals follow one rule. What is the next total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(54\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(96\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(72\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(192\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(54\\). Added ₹ \\(6\\), copying the first jump; the gaps ₹ \\(6\\); ₹ \\(12\\); ₹ \\(24\\) are not equal — each total doubles, so ₹ \\(48 × 2\\) = ₹ \\(96\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each total is double the one before: ₹ \\(6 × 2\\) = ₹ \\(12\\), ₹ \\(12 × 2\\) = ₹ \\(24\\), ₹ \\(24 × 2\\) = ₹ \\(48\\), so the next is ₹ \\(48 × 2\\) = ₹ \\(96\\). (bw: earlier in this chapter the same skill was used for continuing a doubling sequence.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(72\\). Added ₹ \\(24\\), the last gap, to ₹ \\(48\\); the totals double, so ₹ \\(48 × 2\\) = ₹ \\(96\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(192\\). Doubled twice, applying the rule for two weeks: ₹ \\(48 × 2 × 2\\) = ₹ \\(192\\); one week gives ₹ \\(48 × 2\\) = ₹ \\(96\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Three house numbers follow one after another, such as \\(32\\); \\(33\\); \\(34\\). The first is even. Is their sum odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Even, because the first and last numbers are even, and even + even is even."
+        },
+        {
+          "label": "B",
+          "text": "Even, because two of the three numbers are even, and the even ones win."
+        },
+        {
+          "label": "C",
+          "text": "Odd, because the numbers go even, odd, even, and even + odd + even is odd."
+        },
+        {
+          "label": "D",
+          "text": "Even, because the first number decides, and it is even."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"even + even, first and last\". Added only \\(32\\) and \\(34\\) to get \\(66\\) and left out the middle \\(33\\); \\(66 + 33 = 99\\), so the sum is odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"the even ones win\". Counted two evens against one odd and let the majority decide; the odd middle number keeps the sum odd — \\(32 + 33 + 34 = 99\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The numbers are even, odd, even; even + odd is odd, then odd + even is odd — for example \\(32 + 33 + 34 = 99\\). (bw: earlier in this chapter the same skill was used for the sum of three numbers in a row starting at an odd number.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"the first number decides\". Took the parity from \\(32\\) alone; follow all three steps — \\(32 + 33 = 65\\) is odd, and \\(65 + 34 = 99\\) stays odd."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Sita lists every factor of \\(27\\), with none missing. How many numbers are on her list?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\). Counted only \\(3\\) and \\(9\\) and left out \\(1\\) and \\(27\\), but \\(1 × 27 = 27\\), so both are factors. The list is \\(1\\); \\(3\\); \\(9\\); \\(27\\) — four numbers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\). Added \\(6\\) to the list after dividing \\(27\\) by \\(6\\) and ignoring the remainder, but \\(27 ÷ 6\\) is \\(4\\) remainder \\(3\\). Four factors only."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). Counted \\(1\\); \\(3\\); \\(9\\) but left out \\(27\\) itself, and every number is a factor of itself. Four altogether."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Pair them: \\(1 × 27\\) and \\(3 × 9\\). The list is \\(1\\); \\(3\\); \\(9\\); \\(27\\) — four factors. (bw: earlier in this chapter the same skill was used for counting all the factors of \\(20\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Sheets hold \\(50\\) stamps each. Vijay has \\(283\\) stamps. His count lies between which two full-sheet totals, one after the other?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(250\\); \\(300\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(300\\); \\(350\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(200\\); \\(250\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(275\\); \\(300\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Full sheets give \\(250\\); \\(300\\), and \\(283\\) comes after \\(250\\) and before \\(300\\). (bw: earlier in this chapter the same skill was used for finding the pair of multiples of \\(25\\) around a number.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(300\\); \\(350\\). Jumped to the pair above; \\(283\\) is smaller than \\(300\\), so it has not reached \\(300\\) yet."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(200\\); \\(250\\). Stopped at the pair below; \\(283\\) is bigger than \\(250\\), so it is past this pair."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(275\\); \\(300\\). Counted in twenty-fives for the lower total, but full sheets of \\(50\\) give \\(250\\); \\(300\\), never \\(275\\)."
+        }
+      ]
+    }
+  ]
+}

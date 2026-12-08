@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Decimal place value"
+    },
+    {
+      "id": "C2",
+      "name": "Comparing, ordering and rounding"
+    },
+    {
+      "id": "C3",
+      "name": "Adding and subtracting decimals"
+    },
+    {
+      "id": "C4",
+      "name": "Multiplying and dividing by 10 and 100, doubling, halving"
+    },
+    {
+      "id": "C5",
+      "name": "Percentages and equivalence"
+    },
+    {
+      "id": "C6",
+      "name": "Ratio and mixed problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from a part to the whole, ordering a value given as a decimal, a percentage and a fraction, and testing whether a statement is true. Many questions join two ideas, so write your working before you choose. It is untimed. A decimal is written like 3.6 or 4.05: the digits after the point are tenths, then hundredths. A percentage like 45% means 45 in every 100. A ratio is written like 2 : 3.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Four bus tickets each show a \\(0\\) in the distance. On which ticket can the \\(0\\) be rubbed out without changing the distance?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60.4\\) kilometres"
+        },
+        {
+          "label": "B",
+          "text": "\\(6.04\\) kilometres"
+        },
+        {
+          "label": "C",
+          "text": "\\(6.40\\) kilometres"
+        },
+        {
+          "label": "D",
+          "text": "\\(4.05\\) kilometres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(60.4\\) kilometres. Picked a zero from among the whole-number digits, where it looked like a mere filler; it holds the ones column, and the trip shrinks to \\(6.4\\) kilometres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6.04\\) kilometres. Judged that a zero written after the point can always go; this one holds the tenths column, so the ticket would become \\(6.4\\) kilometres."
+        },
+        {
+          "label": "C",
+          "text": "Correct. This zero stands after the last digit that counts, so rubbing it out leaves \\(6.4\\) kilometres, the same distance. (bw: place value in whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4.05\\) kilometres. Checked only that the \\(4\\) and the \\(5\\) kept their order once the zero went, not which column each landed in; \\(4.5\\) kilometres is the longer trip."
+        }
+      ],
+      "retry_hint": "Rub out each zero in turn, read the new number aloud, and check whether the other digits keep their own columns."
+    },
+    {
+      "id": "W2",
+      "stem": "The stall pours \\(2.7\\) litres into each of \\(4\\) bottles for the morning round. How much juice is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8.8\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.08\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(6.7\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(10.8\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8.8\\) litres. Multiplied \\(27\\) by \\(4\\) but left out the \\(2\\) tens carried from \\(28\\), writing \\(88\\) in place of \\(108\\), which reads as \\(8.8\\) litres. With the carry the four bottles take \\(10.8\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1.08\\) litres. Multiplied \\(27\\) by \\(4\\) to get \\(108\\) and then put the point two places from the right. Only one digit stands after the point in \\(2.7\\), so the answer is \\(10.8\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6.7\\) litres. Added the \\(4\\) bottles to one bottle's \\(2.7\\) litres, \\(2.7 + 4 = 6.7\\), instead of taking four lots of \\(2.7\\) litres. Four lots make \\(10.8\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Four lots of \\(2\\) litres make \\(8\\), and four lots of \\(7\\) tenths make \\(28\\) tenths, which is \\(2.8\\), so \\(2.7 × 4 = 10.8\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        }
+      ],
+      "retry_hint": "Multiply \\(27\\) by \\(4\\) first, then put the point back so that one digit stands after it."
+    },
+    {
+      "id": "W3",
+      "stem": "Four parcels weigh \\(6.4\\) kg, \\(7.6\\) kg, \\(7.4\\) kg and \\(8.2\\) kg. Which parcel rounds to \\(7\\) whole kilograms?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7.4\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(6.4\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(7.6\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(8.2\\) kilograms"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The digit after the point is \\(4\\), which is less than \\(5\\), so \\(7.4\\) kg rounds down to \\(7\\) whole kilograms. (bw: rounding to the nearest ten, from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6.4\\) kilograms. Rounded every mass up to the next whole kilogram, which lifts \\(6.4\\) kg to \\(7\\) kg. Four tenths is under a half, so \\(6.4\\) kg rounds down to \\(6\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7.6\\) kilograms. Kept the whole kilograms standing in front of the point and threw the rest away, so \\(7.6\\) kg looked like \\(7\\) kg. Six tenths is more than a half, so \\(7.6\\) kg rounds up to \\(8\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8.2\\) kilograms. Took a mass down by a whole kilogram whenever the digit after the point is under \\(5\\), so \\(8.2\\) kg became \\(7\\) kg. Rounding down means keeping the \\(8\\) that is already there, so \\(8.2\\) kg rounds to \\(8\\) kg."
+        }
+      ],
+      "retry_hint": "Round each mass to the nearest whole kilogram in turn until one of them gives \\(7\\)."
+    },
+    {
+      "id": "W4",
+      "stem": "A school garden is marked in \\(100\\) equal squares, and beans fill \\(70\\) of them. Which row describes the beans' part of the garden?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.07\\), \\(\\frac{7}{100}\\) and \\(7\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.7\\), \\(\\frac{7}{10}\\) and \\(70\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.3\\), \\(\\frac{3}{10}\\) and \\(30\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.7\\), \\(\\frac{7}{10}\\) and \\(7\\%\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.07\\), \\(\\frac{7}{100}\\) and \\(7\\%\\). Counted each row of ten squares as one square and so turned the \\(70\\) squares into \\(7\\) hundredths; \\(70\\) squares in \\(100\\) are \\(7\\) tenths."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(70\\) of the \\(100\\) squares is \\(\\frac{70}{100}\\), which is \\(\\frac{7}{10}\\), and \\(7\\) tenths is \\(0.7\\) and \\(70\\%\\). (bw: equivalence, from Chapter 5.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.3\\), \\(\\frac{3}{10}\\) and \\(30\\%\\). Gave the \\(30\\) squares that have no beans, written in all three forms; the beans fill the other \\(70\\) squares."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.7\\), \\(\\frac{7}{10}\\) and \\(7\\%\\). Wrote the numerator \\(7\\) with a percent sign after changing the \\(70\\) squares into \\(0.7\\) and \\(\\frac{7}{10}\\) correctly; \\(7\\) tenths is \\(70\\) hundredths."
+        }
+      ],
+      "retry_hint": "Write the beans' squares as a fraction out of \\(100\\) first, then say how many tenths that is."
+    },
+    {
+      "id": "W5",
+      "stem": "One plank is \\(3.2\\) metres long and another is \\(2.6\\) metres long. How much longer is the first plank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.4\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.42\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.6\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.4\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.4\\) metres. Counted on from \\(2.6\\) to \\(3\\) and stopped at the whole metre, leaving out the last \\(0.2\\) that reaches \\(3.2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.42\\) metres. Counted both jumps, \\(0.4\\) and then \\(0.2\\), but joined them as \\(4\\) tenths and \\(2\\) hundredths instead of adding them into \\(6\\) tenths."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Count on from \\(2.6\\), where \\(0.4\\) reaches \\(3\\) and \\(0.2\\) more reaches \\(3.2\\), so the first plank is \\(0.4 + 0.2 = 0.6\\) metres longer. (bw: the number line, from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.4\\) metres. Took the smaller digit from the larger in each column, \\(6 − 2 = 4\\) tenths and \\(3 − 2 = 1\\) whole, in place of exchanging a whole metre."
+        }
+      ],
+      "retry_hint": "Count on from \\(2.6\\) to the next whole metre first, then carry on to \\(3.2\\) and add your two jumps."
+    },
+    {
+      "id": "W6",
+      "stem": "A tin is \\(0.4\\) full. Another is \\(4\\%\\) full. A third is \\(\\frac{2}{5}\\) full. Which two hold the same amount?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The \\(0.4\\) tin and the \\(4\\%\\) tin"
+        },
+        {
+          "label": "B",
+          "text": "The \\(4\\%\\) tin and the \\(\\frac{2}{5}\\) tin"
+        },
+        {
+          "label": "C",
+          "text": "All three hold the same amount"
+        },
+        {
+          "label": "D",
+          "text": "The \\(0.4\\) tin and the \\(\\frac{2}{5}\\) tin"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the \\(0.4\\) tin and the \\(4\\%\\) tin. Read \\(0.4\\) as \\(4\\%\\), matching the single digit \\(4\\) in each, instead of as \\(40\\%\\). \\(0.4\\) is \\(40\\) hundredths, ten times as much as \\(4\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose the \\(4\\%\\) tin and the \\(\\frac{2}{5}\\) tin. Used the denominator \\(5\\) as the percentage, calling \\(\\frac{2}{5}\\) \\(5\\%\\), then paired it with the nearby \\(4\\%\\) tin. \\(\\frac{2}{5}\\) is \\(40\\) hundredths."
+        },
+        {
+          "label": "C",
+          "text": "Chose all three. Read \\(4\\%\\) as \\(4\\) tenths and \\(\\frac{2}{5}\\) as \\(4\\) tenths too, so every tin looked like \\(0.4\\). Only the \\(0.4\\) tin and the \\(\\frac{2}{5}\\) tin are \\(40\\) hundredths; \\(4\\%\\) is \\(4\\) hundredths."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(0.4\\) is \\(40\\) hundredths and \\(\\frac{2}{5}\\) is also \\(40\\) hundredths, while \\(4\\%\\) is only \\(4\\) hundredths. (bw: equivalence, from Chapter 5.)"
+        }
+      ],
+      "retry_hint": "Write each of the three amounts as hundredths of a tin, then look for the pair that matches."
+    },
+    {
+      "id": "W7",
+      "stem": "Latha weighs two bags of rice, \\(1.6\\) kg and \\(0.9\\) kg, and a bag of dal, \\(2.45\\) kg. What is the total mass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4.95\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.14\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.05\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(5.0\\) kilograms"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Add the rice first, \\(1.6 + 0.9 = 2.5\\), then the dal, \\(2.5 + 2.45 = 4.95\\) kilograms. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.14\\) kilograms. Read the second rice bag as \\(0.09\\) kg, nine hundredths where nine tenths belong, so \\(1.6 + 0.09 + 2.45\\) was added."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4.05\\) kilograms. Added the dal to the first bag of rice only, \\(1.6 + 2.45\\), and left the \\(0.9\\) kg bag out of the weighing."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5.0\\) kilograms. Rounded the dal up to \\(2.5\\) kg before adding, so the total came out \\(5\\) hundredths of a kilogram above the true mass."
+        }
+      ],
+      "retry_hint": "Add the two rice bags first, then add the dal, keeping all three points in one column."
+    },
+    {
+      "id": "W8",
+      "stem": "Each nursery bed needs \\(9\\) saplings. Asha plants \\(4\\) beds from her \\(56\\) saplings. She gives away \\(25\\%\\) of the rest. How many is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) saplings"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) saplings"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) saplings"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) saplings"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) saplings. Took \\(25\\%\\) of the whole \\(56\\) saplings instead of \\(25\\%\\) of the \\(20\\) that are left after planting. A quarter of \\(20\\) is \\(5\\) saplings."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(4\\) beds take \\(9 × 4 = 36\\) saplings, leaving \\(56 − 36 = 20\\). A quarter of \\(20\\) is \\(5\\) saplings. (bw: a fraction of a quantity, from Chapter 5.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) saplings. Worked out the three quarters she keeps rather than the quarter she gives away. The quarter given away is \\(5\\) saplings."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\) saplings. Subtracted the \\(36\\) planted from \\(56\\) and offered the whole remainder as the gift, with the \\(25\\%\\) step still to do. A quarter of \\(20\\) is \\(5\\) saplings."
+        }
+      ],
+      "retry_hint": "Work out how many saplings are left once the beds are planted, then find a quarter of that number."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Monday's rain-gauge card reads \\(3.05\\) millimetres. On Tuesday's card the \\(5\\) is worth ten times as much, the \\(3\\) unchanged. What does Tuesday read?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.55\\) millimetres of rain"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.5\\) millimetres of rain"
+        },
+        {
+          "label": "C",
+          "text": "\\(3.15\\) millimetres of rain"
+        },
+        {
+          "label": "D",
+          "text": "\\(30.5\\) millimetres of rain"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3.55\\) millimetres of rain. Wrote a \\(5\\) into the tenths column and left the old \\(5\\) standing in the hundredths column, counting it twice."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(5\\) is five hundredths; ten times five hundredths is five tenths, so with three whole millimetres Tuesday reads \\(3.5\\) millimetres of rain. (bw: multiplying and dividing by \\(10\\), from Chapter 1.) (fw: in Chapter 11 a value like this is read off a graph.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3.15\\) millimetres of rain. Added ten hundredths to Monday's reading instead of making the \\(5\\) worth ten times as much."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30.5\\) millimetres of rain. Moved every digit one column to the left, which makes the whole reading ten times bigger, not just the \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "A tailor shared \\(25.2\\) metres of thread equally between \\(7\\) cushion covers and wrote \\(3.6\\) metres for each. Which multiplication checks her answer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.6 × 7 = 25.2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.36 × 7 = 2.52\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25.2 × 3.6 = 90.72\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(36 × 7 = 252\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Multiplication undoes division, so \\(7\\) covers of \\(3.6\\) metres must give back the thread she started with: \\(3.6 × 7 = 25.2\\). (bw: checking by the inverse, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.36 × 7 = 2.52\\). Slid the digits of \\(3.6\\) one place to the right before multiplying, which checks a share of \\(0.36\\) metres. Her share is \\(3.6\\) metres, so the check is \\(3.6 × 7 = 25.2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25.2 × 3.6 = 90.72\\). Multiplied the two lengths together, pairing the whole thread with one cover's share instead of pairing the share with the \\(7\\) covers. The check is \\(3.6 × 7 = 25.2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36 × 7 = 252\\). Dropped the point from \\(3.6\\) and multiplied whole numbers, which checks a share of \\(36\\) metres. One cover has \\(3.6\\) metres, so \\(3.6 × 7 = 25.2\\) is the check."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "A parcel weighs \\(7.5\\) kg. The post office rounds every mass to the nearest whole kilogram. What mass is charged, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\) kilograms, because \\(7.5\\) kg is closer to \\(7\\) kg than to \\(8\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) kilograms, because a mass is rounded up only when the digit after the point is more than \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) kilograms, because any mass above \\(7\\) kg is charged as \\(8\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) kilograms, because \\(7.5\\) kg sits exactly halfway and a halfway mass is rounded up."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\) kilograms with the nearer-to-\\(7\\) reason. Measured the gap down to the whole number in front of the point and called it the shorter one. The gaps are equal, \\(5\\) tenths each way, so nearness cannot decide and the halfway rule sends it up to \\(8\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\) kilograms with the more-than-\\(5\\) reason. Applied a rule that rounds up only above \\(5\\) tenths, which leaves the exact half going down. The rule is \\(5\\) tenths or more goes up, so \\(7.5\\) kg is charged as \\(8\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) kilograms with the above-\\(7\\) reason. Sent every mass past \\(7\\) kg up to the next whole kilogram, which would also charge \\(7.2\\) kg as \\(8\\) kg. Only masses of \\(7.5\\) kg or more are charged as \\(8\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7.5\\) kg lies exactly halfway between \\(7\\) kg and \\(8\\) kg, and a halfway mass is rounded up, so \\(8\\) kg is charged. (bw: rounding to the nearest ten, from Chapter 1.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "\\(20\\%\\) of the books on a library shelf are atlases, and the shelf holds \\(15\\) atlases. How many books are on the shelf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(150\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(75\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) books"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(35\\) books. Added the \\(20\\) of \\(20\\%\\) to the \\(15\\) atlases; the \\(20\\%\\) says the atlases are one fifth of the shelf, so five fifths have to be built up."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(150\\) books. Read \\(20\\%\\) as a tenth and multiplied the \\(15\\) atlases by \\(10\\); \\(20\\%\\) is \\(20\\) in every \\(100\\), which is one fifth."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(20\\%\\) is \\(20\\) in every \\(100\\), which is one fifth, so the \\(15\\) atlases are a fifth of the shelf and the shelf holds \\(5 × 15 = 75\\) books. (bw: a fraction of a quantity, from Chapter 5.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) books. Multiplied the \\(15\\) atlases by \\(4\\) to count the four fifths that are not atlases and gave that as the whole shelf; all five fifths make the shelf."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Hema's bag takes \\(3\\) kg. She puts in \\(1.35\\) kg of rice and \\(0.8\\) kg of dal, then removes \\(0.45\\) kg. How much more fits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.4\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.85\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.3\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.25\\) kilograms"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.4\\) kilograms. Added the \\(0.45\\) kg instead of removing it, putting \\(2.6\\) kg in the bag, so the space came out as \\(3 − 2.6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.85\\) kilograms. Added the rice and the dal to make \\(2.15\\) kg and measured the space from there, so the \\(0.45\\) kg taken back out was never credited."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(1.35 + 0.8 = 2.15\\), then \\(2.15 − 0.45 = 1.7\\) kg is in the bag, so \\(3 − 1.7 = 1.3\\) kilograms more fits. (bw: column addition and subtraction, from Chapter 2. fw: in Chapter 7 a reading like this is converted into grams.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.25\\) kilograms. Took away only \\(0.4\\) kg of the \\(0.45\\) kg removed, leaving \\(1.75\\) kg in the bag instead of \\(1.7\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "For \\(6\\) guests upma takes \\(3\\) cups of rava and \\(12\\) cashews. Latha has \\(8\\) cups and \\(28\\) cashews for \\(15\\) guests. Which runs short?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cashews, by \\(2\\) cashews"
+        },
+        {
+          "label": "B",
+          "text": "Neither runs short"
+        },
+        {
+          "label": "C",
+          "text": "The rava, by \\(4\\) cups"
+        },
+        {
+          "label": "D",
+          "text": "Both run short"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(15\\) guests is \\(2.5\\) times \\(6\\) guests, so she needs \\(7.5\\) cups of rava and \\(30\\) cashews. The \\(8\\) cups are enough; the cashews are \\(2\\) short. (bw: simple ratio, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose neither. Doubled both amounts, reading \\(15\\) guests as twice \\(6\\) guests, which asks for \\(6\\) cups and \\(24\\) cashews and fits the store. The factor is \\(2.5\\), so \\(30\\) cashews are wanted and only \\(28\\) are there."
+        },
+        {
+          "label": "C",
+          "text": "Chose the rava. Added \\(9\\) to each amount because \\(15\\) guests is \\(9\\) more than \\(6\\) guests, which makes the rava \\(12\\) cups against the \\(8\\) she has. Scaling by \\(2.5\\) needs only \\(7.5\\) cups."
+        },
+        {
+          "label": "D",
+          "text": "Chose both. Rounded the factor \\(2.5\\) up to \\(3\\), asking for \\(9\\) cups and \\(36\\) cashews, so both looked short. At the true factor the rava fits and only the cashews fall \\(2\\) behind."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A shop label reads \\(4.44\\) litres. Which statement about the three fours on the label is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "All three fours are worth the same, because the digit is the same."
+        },
+        {
+          "label": "B",
+          "text": "Each \\(4\\) is worth ten times the \\(4\\) on its right."
+        },
+        {
+          "label": "C",
+          "text": "Each \\(4\\) is worth ten times the \\(4\\) on its left."
+        },
+        {
+          "label": "D",
+          "text": "Each \\(4\\) is worth one hundred times the \\(4\\) on its right."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose that all three fours are worth the same. Judged worth by the digit alone, but worth comes from the column: here \\(4\\) litres, \\(0.4\\) litres and \\(0.04\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The fours fill the ones, tenths and hundredths columns, worth \\(4\\), \\(0.4\\) and \\(0.04\\) litres, and each column is ten times the one on its right. (bw: place value in whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose that each \\(4\\) is worth ten times the \\(4\\) on its left. Read the columns as growing towards the right, which makes the last \\(4\\) the largest; columns grow towards the left."
+        },
+        {
+          "label": "D",
+          "text": "Chose that each \\(4\\) is worth one hundred times the \\(4\\) on its right. Counted two column steps between neighbours, but ones, tenths and hundredths are one step apart."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "One brick weighs \\(2.4\\) kilograms. A row takes \\(8\\) bricks and the wall has \\(10\\) rows. What does the wall weigh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19.2\\) kilograms of bricks"
+        },
+        {
+          "label": "B",
+          "text": "\\(162\\) kilograms of bricks"
+        },
+        {
+          "label": "C",
+          "text": "\\(1920\\) kilograms of bricks"
+        },
+        {
+          "label": "D",
+          "text": "\\(192\\) kilograms of bricks"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19.2\\) kilograms of bricks. Weighed one row of \\(8\\) bricks, \\(2.4 × 8 = 19.2\\), and stopped before the \\(10\\) rows. Ten rows weigh ten times as much: \\(192\\) kilograms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(162\\) kilograms of bricks. Multiplied \\(24\\) by \\(8\\) but left out the \\(3\\) tens carried from \\(32\\), so a row came to \\(16.2\\) kilograms and ten rows to \\(162\\). With the carry the wall weighs \\(192\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1920\\) kilograms of bricks. Moved the row's \\(19.2\\) kilograms two places to the left, multiplying by \\(100\\), which builds a hundred rows. Ten rows need one place: \\(192\\) kilograms."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One row weighs \\(2.4 × 8 = 19.2\\) kilograms, and for ten rows each digit moves one place to the left: \\(19.2 × 10 = 192\\). (bw: multiplying by a single digit, from Chapter 3.) (fw: in Chapter 7 a reading like this is converted into grams.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "The weather chart shows \\(9.45\\) mm, \\(8.25\\) mm, \\(9.5\\) mm and \\(9.6\\) mm of rain. Which reading rounds to \\(9\\) whole millimetres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8.25\\) millimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(9.6\\) millimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(9.5\\) millimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(9.45\\) millimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8.25\\) millimetres. Carried every reading up to the next whole millimetre whatever followed the point, so \\(8.25\\) mm became \\(9\\) mm. Two tenths and five hundredths is well under a half, so \\(8.25\\) mm rounds to \\(8\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9.6\\) millimetres. Kept only the whole millimetres written before the point, so \\(9.6\\) mm was read as \\(9\\) mm. Six tenths is past the halfway mark, so \\(9.6\\) mm rounds up to \\(10\\) mm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9.5\\) millimetres. Sent the halfway reading down to the smaller whole number, so \\(9.5\\) mm was taken to \\(9\\) mm. A reading exactly halfway rounds up, which makes \\(9.5\\) mm into \\(10\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(9.45\\) mm has \\(4\\) tenths, which is less than \\(5\\) tenths, so it rounds down to \\(9\\) whole millimetres. (bw: rounding to the nearest ten, from Chapter 1. fw: in Chapter 11 a value like this is read off a graph.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A stall's record shows that \\(0.6\\) of one day's takings came before noon. Which fraction and percentage describe the same part?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{6}{10}\\) and \\(6\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{6}{100}\\) and \\(6\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{6}{10}\\) and \\(60\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{4}{10}\\) and \\(40\\%\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{6}{10}\\) and \\(6\\%\\). Kept the fraction as six tenths but wrote its numerator \\(6\\) with a percent sign; six tenths is \\(60\\) parts in every hundred."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{6}{100}\\) and \\(6\\%\\). Put the \\(6\\) in the hundredths place because a percentage counts hundredths, which gives six hundredths; \\(0.6\\) is six tenths."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(0.6\\) is \\(6\\) tenths, so \\(\\frac{6}{10}\\), and \\(6\\) tenths is \\(60\\) hundredths, so \\(60\\%\\). (bw: equivalence, from Chapter 5.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{4}{10}\\) and \\(40\\%\\). Gave the part of the takings that came after noon; the \\(0.6\\) in the record is the part that came before noon."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "The rice bags weigh \\(1.6\\) kg and \\(2.45\\) kg, the dal bags \\(1.75\\) kg and \\(1.5\\) kg. How much heavier is all the rice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.8\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.7\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.2\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.25\\) kilograms"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Rice: \\(1.6 + 2.45 = 4.05\\). Dal: \\(1.75 + 1.5 = 3.25\\). The rice is \\(4.05 − 3.25 = 0.8\\) kilograms heavier. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.7\\) kilograms. Compared the heaviest rice bag with the heaviest dal bag, \\(2.45 − 1.75\\), rather than comparing the two totals."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1.2\\) kilograms. Subtracted \\(3.25\\) from \\(4.05\\) by taking the smaller tenths digit from the larger, \\(2 − 0 = 2\\), with no exchange of a whole kilogram."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.25\\) kilograms. Added the second dal bag as \\(1.05\\) kg, its \\(5\\) read as hundredths, so the dal weighed \\(2.8\\) kg and the gap looked wider."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Three paint tins are left \\(0.6\\) full, \\(50\\%\\) full and \\(\\frac{7}{10}\\) full. Which order puts them from least full to most full?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.6\\), \\(50\\%\\), \\(\\frac{7}{10}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(50\\%\\), \\(0.6\\), \\(\\frac{7}{10}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.6\\), \\(\\frac{7}{10}\\), \\(50\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{7}{10}\\), \\(50\\%\\), \\(0.6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.6\\), \\(50\\%\\), \\(\\frac{7}{10}\\). Read \\(0.6\\) as \\(6\\) hundredths, which sits below \\(50\\) hundredths, so that tin was put first. \\(0.6\\) is \\(60\\) hundredths, between \\(50\\%\\) and \\(\\frac{7}{10}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(0.6\\) is \\(60\\) hundredths and \\(\\frac{7}{10}\\) is \\(70\\) hundredths, so \\(50\\%\\) comes first, then \\(0.6\\), then \\(\\frac{7}{10}\\). (bw: equivalence, from Chapter 5.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.6\\), \\(\\frac{7}{10}\\), \\(50\\%\\). Put \\(50\\%\\) last because \\(50\\) is the largest numeral printed on the three tins. \\(50\\%\\) is \\(50\\) hundredths, the smallest of the three amounts."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{7}{10}\\), \\(50\\%\\), \\(0.6\\). Read \\(\\frac{7}{10}\\) as \\(7\\%\\), which dropped it below \\(50\\%\\), and left \\(0.6\\) at the top as \\(60\\%\\). \\(\\frac{7}{10}\\) is \\(70\\) hundredths, so it is the fullest tin."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "A seed packet's mass has \\(4\\) in the tenths place and \\(7\\) in the hundredths place, and is under \\(1\\) gram. What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.07\\) grams of seeds"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.74\\) grams of seeds"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.47\\) grams of seeds"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.4\\) grams of seeds"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.07\\) grams of seeds. Filled the hundredths column with the \\(7\\) and left a zero in the tenths column, so the four tenths were never written."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.74\\) grams of seeds. Exchanged the two clues, setting the \\(7\\) in the tenths column and the \\(4\\) in the hundredths column."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Under one gram puts a zero in the ones column, the \\(4\\) goes into the tenths column and the \\(7\\) into the hundredths: \\(0.47\\) grams of seeds. (bw: place value in whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.4\\) grams of seeds. Stopped at the tenths clue and left the hundredths column unfilled, so the \\(7\\) never reached the packet."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "The drum fills \\(4\\) bottles, each holding \\(2.9\\) litres. The stall sells half this juice before noon. How much does it sell?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5.3\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.8\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(11.6\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(4.3\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5.3\\) litres. Halved the \\(11.6\\) litres by halving the \\(11\\) to \\(5\\), dropping the leftover litre, and halving the \\(6\\) tenths, \\(5 + 0.3 = 5.3\\). That litre adds \\(0.5\\), so the stall sells \\(5.8\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The four bottles hold \\(2.9 × 4 = 11.6\\) litres, and half of \\(11.6\\) is \\(5.8\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11.6\\) litres. Multiplied \\(2.9\\) by the \\(4\\) bottles, \\(2.9 × 4 = 11.6\\), and sold all of it rather than half of it. Half of \\(11.6\\) litres is \\(5.8\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4.3\\) litres. Multiplied \\(29\\) by \\(4\\) but left out the \\(3\\) tens carried from \\(36\\), taking the juice as \\(8.6\\) litres in place of \\(11.6\\), and then halved it. With the carry, half the juice is \\(5.8\\) litres."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Mira's long jump rounds to \\(3\\) whole metres and is shorter than Vikram's jump of \\(2.8\\) m. How long could Mira's jump be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.6\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(2.45\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.9\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.4\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Jumps from \\(2.5\\) m up to \\(3.49\\) m round to \\(3\\) m, and \\(2.6\\) m is the only option in that band that is also under \\(2.8\\) m. (bw: comparing whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2.45\\) metres. Rounded \\(2.45\\) m twice over, lifting it to \\(2.5\\) m and then on to \\(3\\) m. Rounded once to the nearest whole metre, \\(2.45\\) m has \\(4\\) tenths and goes down to \\(2\\) m, so it fails the first condition."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2.9\\) metres. Checked only that \\(2.9\\) m rounds to \\(3\\) m and stopped there, leaving out the condition that Mira jumped less than \\(2.8\\) m. Nine tenths is more than \\(8\\) tenths, so \\(2.9\\) m is too long."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3.4\\) metres. Took any jump that already begins with \\(3\\) whole metres, reading the \\(3\\) in \\(3.4\\) m as the rounded answer. A jump of \\(3.4\\) m is longer than Vikram's \\(2.8\\) m, so it breaks the second condition."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A school garden has \\(100\\) squares. Beans fill \\(0.4\\) of it, tomatoes \\(24\\%\\), chillies \\(\\frac{1}{10}\\) and onions \\(\\frac{1}{4}\\). Which crop fills the most squares?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the tomatoes"
+        },
+        {
+          "label": "B",
+          "text": "the chillies"
+        },
+        {
+          "label": "C",
+          "text": "the onions"
+        },
+        {
+          "label": "D",
+          "text": "the beans"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the tomatoes. Picked \\(24\\%\\) because \\(24\\) is the biggest number among the four parts; written as squares the crops are \\(40\\), \\(24\\), \\(10\\) and \\(25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose the chillies. Picked \\(\\frac{1}{10}\\) because \\(10\\) is the biggest number under a line; \\(\\frac{1}{10}\\) of the garden is \\(10\\) squares, while \\(0.4\\) of it is \\(40\\) squares."
+        },
+        {
+          "label": "C",
+          "text": "Chose the onions. Used the rule that the smaller the number under the line the bigger the part, which picks \\(\\frac{1}{4}\\); a quarter of the garden is \\(25\\) squares."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In squares out of \\(100\\) the crops are beans \\(40\\), tomatoes \\(24\\), chillies \\(10\\) and onions \\(25\\), so the beans fill the most. (bw: equivalence, from Chapter 5. fw: in Chapter 11 a value like this is read off a graph.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Meera cut \\(2.6\\) metres of cloth from a roll, then a piece \\(0.8\\) metres longer. \\(4.15\\) metres is left. How long was the roll?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10.15\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(7.55\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(6.75\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(10.95\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The second piece is \\(2.6 + 0.8 = 3.4\\), the two cuts make \\(2.6 + 3.4 = 6\\), and the roll was \\(6 + 4.15 = 10.15\\) metres. (bw: checking by the inverse, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7.55\\) metres. Took the second piece to be \\(0.8\\) metres, when \\(0.8\\) is only how much longer it is, giving \\(2.6 + 0.8 + 4.15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6.75\\) metres. Added the first cut to what is left, \\(2.6 + 4.15\\), so the second piece of cloth never went back onto the roll."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10.95\\) metres. Counted the \\(0.8\\) metres twice, once to lengthen the second piece and once more at the end, so the roll came out \\(0.8\\) too long."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Nita mixes \\(3\\) litres blue with \\(2\\) litres white, doubles it, then adds \\(3\\) litres of white. What is the ratio of blue to white?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 : 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6 : 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7 : 6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6 : 7\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3 : 5\\). Poured the extra \\(3\\) litres of white into the first mix without doubling anything, giving \\(3\\) litres of blue to \\(5\\) of white. After doubling there are \\(6\\) litres of blue."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6 : 4\\). Doubled both amounts correctly but left the extra \\(3\\) litres of white out of the ratio. With them the white reaches \\(7\\) litres, so the ratio is \\(6 : 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7 : 6\\). Wrote the white amount before the blue amount, so the two parts of the ratio changed places. Blue first gives \\(6 : 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Doubling gives \\(6\\) litres of blue and \\(4\\) of white, and the extra \\(3\\) litres take the white to \\(7\\), so blue to white is \\(6 : 7\\). (bw: simple ratio, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "One bus ticket shows \\(0.6\\) kilometres and another shows \\(0.06\\) kilometres. Which statement about the two sixes is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The \\(6\\) on the second ticket is worth ten times the \\(6\\) on the first."
+        },
+        {
+          "label": "B",
+          "text": "The \\(6\\) on the first ticket is worth ten times the \\(6\\) on the second."
+        },
+        {
+          "label": "C",
+          "text": "Both sixes are worth six tenths of a kilometre."
+        },
+        {
+          "label": "D",
+          "text": "The \\(6\\) on the first ticket is worth one hundred times the \\(6\\) on the second."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose that the second ticket's \\(6\\) is worth ten times the first. Took the longer numeral for the bigger number, but \\(0.06\\) has an empty tenths column and is the shorter trip."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The first \\(6\\) is in the tenths column, worth \\(0.6\\) kilometres, and the second is in the hundredths column, worth \\(0.06\\), a tenth as much. (bw: comparing whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose that both sixes are worth six tenths of a kilometre. Named the column beside the point on both tickets, which holds for the first but passes over the zero filling the tenths on the second."
+        },
+        {
+          "label": "D",
+          "text": "Chose that the first ticket's \\(6\\) is worth one hundred times the second. Counted two column steps from tenths to hundredths, yet those two columns are neighbours."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Nine bricks from one stack weigh \\(22.5\\) kilograms, so the mason says each brick weighs \\(2.5\\) kilograms. Which multiplication checks this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25 × 9 = 225\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(22.5 × 9 = 202.5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.5 × 9 = 22.5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2.5 × 10 = 25\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25 × 9 = 225\\). Dropped the point from \\(2.5\\) and multiplied whole numbers, which checks bricks of \\(25\\) kilograms each. A brick of \\(2.5\\) kilograms needs \\(2.5 × 9 = 22.5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(22.5 × 9 = 202.5\\). Multiplied the stack's \\(22.5\\) kilograms by the \\(9\\) bricks, which weighs nine such stacks instead of testing one brick. The check is \\(2.5 × 9 = 22.5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Nine bricks of \\(2.5\\) kilograms must give back the weight he started from, because multiplying undoes dividing: \\(2.5 × 9 = 22.5\\). (bw: checking by the inverse, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2.5 × 10 = 25\\). Multiplied the brick's weight by \\(10\\) out of habit, but it was \\(9\\) bricks that were weighed, so the check multiplies \\(2.5\\) by \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Saturday's rain was \\(4.5\\) mm and Sunday's \\(4.45\\) mm. Neha says both days round to \\(5\\) whole millimetres. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(4.5\\) mm rounds to \\(4\\) mm while \\(4.45\\) mm rounds to \\(5\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(4.45\\) mm rounds to \\(4\\) mm while \\(4.5\\) mm rounds to \\(5\\) mm."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(4.45\\) mm rounds up to \\(4.5\\) mm and then to \\(5\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because both readings are nearer \\(5\\) mm than \\(4\\) mm."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the answer swapping the two readings. Sent the halfway reading \\(4.5\\) mm down to \\(4\\) mm and read Sunday's \\(45\\) hundredths as past a half, lifting \\(4.45\\) mm to \\(5\\) mm. A halfway reading goes up and \\(4\\) tenths goes down, which is the other way round."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4.5\\) mm is exactly halfway and rounds up to \\(5\\) mm, but \\(4.45\\) mm has \\(4\\) tenths and rounds down to \\(4\\) mm, so Neha is wrong. (bw: rounding to the nearest ten, from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose yes on the rounded-twice reason. Rounded \\(4.45\\) mm to one place first, reaching \\(4.5\\) mm, and then rounded that up to \\(5\\) mm. Rounding in two goes turns \\(4\\) tenths into \\(5\\) tenths; one go from \\(4.45\\) mm gives \\(4\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Chose yes on the nearer-to-\\(5\\) reason. Judged Sunday's rain by how large its digits after the point look, counting \\(4.45\\) mm as near enough to \\(5\\) mm. It is \\(45\\) hundredths above \\(4\\) mm and \\(55\\) hundredths below \\(5\\) mm, so it is nearer \\(4\\) mm."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A school shop took ₹ \\(50\\) at break. Pencils brought ₹ \\(15\\) and erasers \\(\\frac{3}{10}\\) of the takings. What percentage came from the two together?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(33\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\%\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ₹ \\(15\\) in every ₹ \\(50\\) doubles to \\(30\\) in every \\(100\\), so pencils are \\(30\\%\\); \\(\\frac{3}{10}\\) is \\(30\\%\\); together they are \\(60\\%\\). (bw: equivalence, from Chapter 5.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\%\\). Added the ₹ \\(15\\) to the \\(30\\) hundredths of \\(\\frac{3}{10}\\) without first changing ₹ \\(15\\) into a percentage; ₹ \\(15\\) in every ₹ \\(50\\) is \\(30\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(33\\%\\). Wrote \\(\\frac{3}{10}\\) as \\(3\\%\\) and added it to the pencils' \\(30\\%\\); \\(\\frac{3}{10}\\) is \\(30\\) hundredths, which is \\(30\\%\\), so the two shares make \\(60\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\%\\). Worked out that each of the two shares is \\(30\\%\\) and then gave one share instead of the two together; the question asks for the two together."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Two planks together measure \\(10\\) metres. One is \\(4.6\\) metres. A third plank is \\(0.85\\) m shorter than the longer plank. How long is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.75\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.5\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.55\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(5.45\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3.75\\) metres. Took the \\(0.85\\) m off the \\(4.6\\) m plank, the shorter of the pair, so \\(4.6 − 0.85\\) was worked out in place of \\(5.4 − 0.85\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.5\\) metres. Rounded the \\(0.85\\) m up to \\(0.9\\) m before subtracting, which makes the third plank \\(5\\) hundredths of a metre too short."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The longer plank is \\(10 − 4.6 = 5.4\\), and the third is \\(5.4 − 0.85 = 4.55\\) metres. (bw: pairs that make \\(10\\), from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5.45\\) metres. Subtracted \\(0.85\\) from \\(5.4\\) by taking the smaller digit from the larger in each column, \\(8 − 4 = 4\\) tenths and \\(5 − 0 = 5\\) hundredths."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Each of \\(6\\) nursery beds takes \\(1.5\\) kilograms of compost. Sand is \\(20\\%\\) of the compost and leaf mould \\(10\\%\\). How many kilograms are neither?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.7\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.4\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(7.2\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(6.3\\) kilograms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.7\\) kilograms. Put the two percentages together as \\(30\\%\\) and gave that share of the \\(9\\) kilograms, which is the sand and leaf mould rather than what is left. The rest is \\(6.3\\) kilograms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5.4\\) kilograms. Took \\(20\\%\\) away twice, once for the sand and once again for the leaf mould, which is only \\(10\\%\\). Taking \\(1.8\\) and then \\(0.9\\) leaves \\(6.3\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7.2\\) kilograms. Took the \\(20\\%\\) of sand off the \\(9\\) kilograms and left the leaf mould sitting in the answer. The leaf mould is another \\(0.9\\) kilograms, leaving \\(6.3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6\\) beds take \\(1.5 × 6 = 9\\) kilograms. Sand is \\(1.8\\) and leaf mould \\(0.9\\), so \\(9 − 1.8 − 0.9 = 6.3\\) kilograms. (bw: a fraction of a quantity, from Chapter 5. fw: in Chapter 7 a reading like this is converted into grams.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "An oil bottle's label has \\(9\\) hundredths and \\(3\\) tenths, and the reading lies between \\(2\\) and \\(3\\) litres. What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.93\\) litres of oil"
+        },
+        {
+          "label": "B",
+          "text": "\\(2.3\\) litres of oil"
+        },
+        {
+          "label": "C",
+          "text": "\\(3.39\\) litres of oil"
+        },
+        {
+          "label": "D",
+          "text": "\\(2.39\\) litres of oil"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.93\\) litres of oil. Wrote the clues in the order they were read, which puts the \\(9\\) beside the point even though it counts hundredths."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2.3\\) litres of oil. Used the tenths clue only and stopped, leaving the hundredths column off the label altogether."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3.39\\) litres of oil. Took \\(3\\), the litres the reading stays below, for the whole-number part, keeping the tenths and hundredths clues."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Between \\(2\\) and \\(3\\) litres puts \\(2\\) in the ones column, the \\(3\\) goes into the tenths column and the \\(9\\) into the hundredths: \\(2.39\\) litres of oil. (bw: earlier in this chapter the same skill was used for a seed packet's two place-value clues.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Each reel holds \\(3.5\\) metres of ribbon. One bunting string needs \\(6\\) reels and the shop is making \\(10\\) strings. How much ribbon is needed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(180\\) metres of ribbon"
+        },
+        {
+          "label": "B",
+          "text": "\\(210\\) metres of ribbon"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.1\\) metres of ribbon"
+        },
+        {
+          "label": "D",
+          "text": "\\(95\\) metres of ribbon"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(180\\) metres of ribbon. Multiplied \\(35\\) by \\(6\\) but left out the \\(3\\) tens carried from \\(30\\), taking a string as \\(18\\) metres and ten strings as \\(180\\). With the carry the shop needs \\(210\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. One string needs \\(3.5 × 6 = 21\\) metres, and for ten strings that moves one place to the left: \\(21 × 10 = 210\\). (bw: earlier in this chapter the same skill was used for the weight of a wall of bricks.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2.1\\) metres of ribbon. Divided one string's \\(21\\) metres by \\(10\\) instead of multiplying, moving the digits the wrong way for the \\(10\\) strings. Ten strings need \\(21 × 10 = 210\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(95\\) metres of ribbon. Added the \\(6\\) reels to one reel's \\(3.5\\) metres, \\(3.5 + 6 = 9.5\\), and took ten strings of that. Six lots of \\(3.5\\) metres are \\(21\\) metres, so ten strings need \\(210\\) metres."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Geeta's long jump measured \\(3.5\\) m. The sports-day sheet records jumps to the nearest whole metre. What is recorded, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) metres, because the \\(3\\) in front of the point is kept and the half is dropped."
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) metres, because every jump with a part after the point is recorded as the next whole metre."
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) metres, because \\(3.5\\) m is exactly halfway and a halfway jump is rounded up."
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) metres, because the \\(3\\) whole metres and the \\(5\\) tenths are added together."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) metres with the keep-the-whole reason. Kept the whole metres already written and let everything after the point fall away, which is not rounding at all. Half a metre reaches the halfway mark, so the jump is recorded as \\(4\\) m."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) metres with the next-whole-metre reason. Recorded every jump as the whole metre above it, which would also turn \\(3.2\\) m into \\(4\\) m. Only jumps of \\(3.5\\) m or more are recorded as \\(4\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3.5\\) m sits exactly halfway between \\(3\\) m and \\(4\\) m, and a halfway jump is rounded up, so \\(4\\) m is recorded. (bw: earlier in this chapter the same skill was used for charging a parcel's mass to the nearest whole kilogram.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) metres. Added the \\(3\\) whole metres to the \\(5\\) that follows the point, making a sum instead of a rounded length. Rounding keeps a length close to where it started, so \\(3.5\\) m becomes \\(4\\) m."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "On a library shelf, \\(0.3\\) of the books are poetry, \\(24\\%\\) atlases, \\(\\frac{1}{4}\\) maps and \\(\\frac{1}{5}\\) songbooks. Which kind has most books?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the poetry books"
+        },
+        {
+          "label": "B",
+          "text": "the songbooks"
+        },
+        {
+          "label": "C",
+          "text": "the maps"
+        },
+        {
+          "label": "D",
+          "text": "the atlases"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In books out of every \\(100\\) the kinds are poetry \\(30\\), atlases \\(24\\), maps \\(25\\) and songbooks \\(20\\), so poetry has the most. (bw: earlier in this chapter the same skill was used for ordering four crops in a school garden.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the songbooks. Used the rule that a smaller number under the line makes a bigger share, which picks \\(\\frac{1}{5}\\); a fifth is \\(20\\) books in every hundred."
+        },
+        {
+          "label": "C",
+          "text": "Chose the maps. Read a quarter as four tenths and then as \\(40\\%\\); a quarter is \\(0.25\\), which is \\(25\\) books in every hundred."
+        },
+        {
+          "label": "D",
+          "text": "Chose the atlases. Picked \\(24\\%\\) because a percentage counts out of \\(100\\) and \\(100\\) is bigger than the \\(4\\) and the \\(5\\) under the lines; \\(24\\) books in every hundred is fewer than \\(30\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Two ribbons measure \\(1.45\\) m and \\(0.9\\) m. Cloth strips measure \\(1.2\\) m and \\(0.8\\) m. How much longer is the ribbon than the cloth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.35\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.3\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.46\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.55\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Ribbon: \\(1.45 + 0.9 = 2.35\\). Cloth: \\(1.2 + 0.8 = 2\\). The ribbon is \\(2.35 − 2 = 0.35\\) metres longer. (bw: earlier in this chapter the same skill was used for comparing two totals of rice and dal.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.3\\) metres. Left the \\(5\\) hundredths of the \\(1.45\\) m ribbon out, so the ribbons were totalled as \\(2.3\\) m and the gap taken from there."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.46\\) metres. Treated the \\(0.9\\) m ribbon as \\(0.09\\) m, so the ribbons came to only \\(1.54\\) m and the cloth seemed to be the longer of the two."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.55\\) metres. Measured the cloth total against the first ribbon alone, \\(2 − 1.45\\), so the \\(0.9\\) m ribbon played no part in the comparison."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A wall needs \\(2\\) litres blue and \\(3\\) litres white. Nita has \\(9\\) litres of blue, \\(11\\) of white, and \\(4\\) walls. Which runs short?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither runs short"
+        },
+        {
+          "label": "B",
+          "text": "The white, by \\(1\\) litre"
+        },
+        {
+          "label": "C",
+          "text": "The blue, by \\(3\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "Both run short"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose neither. Added \\(3\\) litres to each colour because there are \\(3\\) more walls than one, asking for \\(5\\) litres of blue and \\(6\\) of white, both in store. Four walls want \\(8\\) litres of blue and \\(12\\) of white."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4\\) walls need \\(2 × 4 = 8\\) litres of blue and \\(3 × 4 = 12\\) of white. The \\(9\\) litres of blue are enough, and the white is \\(1\\) litre short. (bw: earlier in this chapter the same skill was used for checking a scaled recipe against the store cupboard.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the blue. Took \\(3\\) litres a wall as the blue and \\(2\\) litres a wall as the white, swapping the two colours over. Blue is \\(2\\) litres a wall, so \\(8\\) litres are wanted and \\(9\\) are there."
+        },
+        {
+          "label": "D",
+          "text": "Chose both. Scaled to \\(4\\) walls and then added one more wall's paint on top, asking for \\(10\\) litres of blue and \\(15\\) of white. Four walls need \\(8\\) and \\(12\\), so only the white is short."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A May rain-gauge card reads \\(0.08\\) millimetres; a June card reads \\(0.8\\) millimetres. Which statement about their eights is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "May's \\(8\\) is worth one hundredth of June's \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Both eights are worth eight hundredths of a millimetre."
+        },
+        {
+          "label": "C",
+          "text": "May's \\(8\\) is worth one tenth of June's \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "June's \\(8\\) is worth one tenth of May's \\(8\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose that May's \\(8\\) is worth one hundredth of June's \\(8\\). Counted two steps between the tenths and hundredths columns, which are next to each other."
+        },
+        {
+          "label": "B",
+          "text": "Chose that both eights are worth eight hundredths of a millimetre. Named the hundredths column on both cards, but June's \\(8\\) stands beside the point, in the tenths."
+        },
+        {
+          "label": "C",
+          "text": "Correct. May's \\(8\\) is in the hundredths column, worth \\(0.08\\), and June's is in the tenths column, worth \\(0.8\\), so May's is one tenth of June's. (bw: earlier in this chapter the same skill was used for the two sixes on a pair of bus tickets.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose that June's \\(8\\) is worth one tenth of May's \\(8\\). Took the shorter reading for the smaller one, yet \\(0.8\\) millimetres is the heavier fall of rain."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A brick weighs \\(2.7\\) kilograms and a barrow holds \\(5\\) bricks. The mason tips out half a barrow load. What weight is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6.25\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.4\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.35\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(6.75\\) kilograms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6.25\\) kilograms. Halved the barrow's \\(13.5\\) kilograms by halving the \\(13\\) to \\(6\\), dropping the leftover kilogram, and halving the \\(5\\) tenths, \\(6 + 0.25 = 6.25\\). That kilogram adds another \\(0.5\\), so he tips out \\(6.75\\) kilograms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5.4\\) kilograms. Halved the \\(5\\) bricks to \\(2\\) whole bricks and weighed those, \\(2.7 × 2 = 5.4\\), rather than halving the load itself. Half of \\(13.5\\) kilograms is \\(6.75\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1.35\\) kilograms. Divided the barrow's \\(13.5\\) kilograms by \\(10\\) instead of by \\(2\\), moving the digits one place to the right. Halving \\(13.5\\) gives \\(6.75\\) kilograms."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The barrow holds \\(2.7 × 5 = 13.5\\) kilograms, and half of \\(13.5\\) is \\(6.75\\). (bw: earlier in this chapter the same skill was used for half of four bottles of juice.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Vijay jumped \\(2.5\\) m and Latha \\(2.52\\) m. Vijay says both jumps round to \\(3\\) whole metres. Is he right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(2.5\\) m is exactly halfway and rounds up, and \\(2.52\\) m is past halfway."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(2.52\\) m rounds to \\(2.5\\) m, which is not a whole number of metres."
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(2.5\\) m is exactly halfway, so it cannot be rounded either way."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because both jumps are between \\(2\\) m and \\(3\\) m, so both are recorded as \\(3\\) m."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2.5\\) m is exactly halfway and so rounds up to \\(3\\) m, and \\(2.52\\) m is beyond halfway, so both give \\(3\\) m and Vijay is right. (bw: earlier in this chapter the same skill was used for testing a claim about two rainfall readings.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose no on the rounds-to-\\(2.5\\) reason. Rounded \\(2.52\\) m to one digit after the point rather than to a whole metre, then judged the claim against \\(2.5\\) m. Rounded to a whole metre, \\(2.52\\) m is past halfway and becomes \\(3\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Chose no on the cannot-be-rounded reason. Treated an exactly halfway jump as having no rounded value, so \\(2.5\\) m was left out of the count. The rule covers that case: a halfway jump is rounded up, giving \\(3\\) m."
+        },
+        {
+          "label": "D",
+          "text": "Chose yes on the between-\\(2\\)-and-\\(3\\) reason. Recorded every jump lying between \\(2\\) m and \\(3\\) m as \\(3\\) m, which would also turn \\(2.1\\) m into \\(3\\) m. Only jumps of \\(2.5\\) m or more reach \\(3\\) m."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A school garden has \\(100\\) squares. Beans fill \\(22\\) squares and tomatoes fill \\(0.26\\) of the garden. What percentage holds beans or tomatoes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(52\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(24.6\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\%\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(28\\%\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(52\\%\\). Gave the squares that hold neither crop; the two crops themselves fill \\(22\\) squares and \\(26\\) squares of the hundred."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24.6\\%\\). Changed \\(0.26\\) into \\(2.6\\%\\) by moving its digits one place instead of two, then added the beans' \\(22\\%\\); \\(0.26\\) is \\(26\\) hundredths."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(22\\) squares of \\(100\\) is \\(22\\%\\), and \\(0.26\\) is \\(26\\%\\), so together they are \\(22\\% + 26\\% = 48\\%\\). (bw: earlier in this chapter the same skill was used for adding a school shop's two differently written shares.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28\\%\\). Used only the \\(6\\) of \\(0.26\\) as the tomatoes' percentage and added the beans' \\(22\\%\\); the whole of \\(0.26\\) is \\(26\\) hundredths, so \\(26\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Ravi cut \\(1.75\\) m from a plank, then a piece \\(0.6\\) m longer. \\(3.4\\) m of plank is left. How long was the plank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4.1\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(7.5\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(6.3\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(8.65\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4.1\\) metres. Added the two sawn pieces, \\(1.75 + 2.35\\), and gave that as the plank, so the \\(3.4\\) m still uncut was not counted in."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The second piece is \\(1.75 + 0.6 = 2.35\\), the cuts total \\(1.75 + 2.35 = 4.1\\), so the plank was \\(4.1 + 3.4 = 7.5\\) metres. (bw: earlier in this chapter the same skill was used for finding a cloth roll's length before any cuts.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6.3\\) metres. Made the second piece \\(0.6\\) m shorter than the first, \\(1.15\\) m, when the question says it is longer, giving \\(1.75 + 1.15 + 3.4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8.65\\) metres. Took the second piece as twice the first, \\(3.5\\) m, instead of \\(0.6\\) m longer, giving \\(1.75 + 3.5 + 3.4\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Nita mixes \\(1.2\\) kilograms of putty for each of \\(5\\) walls. Sand is \\(25\\%\\) and lime \\(10\\%\\) of that putty. What mass is neither?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.1\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.3\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.05\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.9\\) kilograms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.1\\) kilograms. Reported the sand and lime together, \\(1.5 + 0.6 = 2.1\\) kilograms, when the question asks for the putty that is neither. That leaves \\(3.9\\) kilograms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.3\\) kilograms. Read the lime's \\(10\\%\\) as \\(20\\%\\), so \\(1.2\\) kilograms came off instead of \\(0.6\\), giving \\(6 − 1.5 − 1.2 = 3.3\\). Lime is a tenth of the putty, \\(0.6\\) kilograms, which leaves \\(3.9\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4.05\\) kilograms. Took \\(25\\%\\) off the \\(6\\) kilograms to reach \\(4.5\\), then took \\(10\\%\\) off that \\(4.5\\) as well. Both percentages belong to the original \\(6\\) kilograms, leaving \\(3.9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5\\) walls take \\(1.2 × 5 = 6\\) kilograms. Sand is \\(1.5\\) and lime \\(0.6\\), so \\(6 − 1.5 − 0.6 = 3.9\\) kilograms. (bw: earlier in this chapter the same skill was used for taking two percentages off a compost mix.)"
+        }
+      ]
+    }
+  ]
+}

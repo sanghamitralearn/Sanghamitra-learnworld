@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Odd and even numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Multiples"
+    },
+    {
+      "id": "C3",
+      "name": "Divisibility rules"
+    },
+    {
+      "id": "C4",
+      "name": "Factors and square numbers"
+    },
+    {
+      "id": "C5",
+      "name": "Number sequences"
+    },
+    {
+      "id": "C6",
+      "name": "Patterns and testing statements"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from clues, testing whether a statement is true, and using division to find places in a repeating pattern. Many questions join two ideas, so write your working before you choose. It is untimed. A box like □ stands for a missing digit.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which of these statements about odd and even numbers is always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The sum of two odd numbers is always odd."
+        },
+        {
+          "label": "B",
+          "text": "The difference of two even numbers is always even."
+        },
+        {
+          "label": "C",
+          "text": "The sum of an odd number and an even number is always even."
+        },
+        {
+          "label": "D",
+          "text": "The difference of two odd numbers is always odd."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"odd + odd is odd\". Assumed two odd numbers keep their oddness when added; \\(3 + 5 = 8\\) shows odd + odd is even."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Try \\(10 − 4 = 6\\) and \\(20 − 8 = 12\\): even − even is always even, because taking pairs away from pairs leaves pairs. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"odd + even is even\". Assumed the even number makes the whole sum even; \\(3 + 4 = 7\\) shows odd + even is odd."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"odd − odd is odd\". Assumed subtracting odd numbers leaves an odd answer; \\(9 − 5 = 4\\) shows odd − odd is even."
+        }
+      ],
+      "retry_hint": "Test each statement with small numbers such as \\(3\\), \\(4\\), \\(5\\) and \\(6\\)."
+    },
+    {
+      "id": "W2",
+      "stem": "Which number is both a square number and an even number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\). Checked only the square part, since \\(25 = 5 × 5\\), but \\(25\\) is odd. \\(36 = 6 × 6\\) and \\(36\\) is even."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\). Checked only the even part, but no number times itself gives \\(18\\), so \\(18\\) is not square. \\(36 = 6 × 6\\) is."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(36 = 6 × 6\\), so it is a square, and \\(36\\) ends in \\(6\\), so it is even. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27\\). Multiplied \\(3 × 3 × 3\\) to get \\(27\\), but a square uses two equal factors, and \\(27\\) is odd anyway. \\(36 = 6 × 6\\) and even."
+        }
+      ],
+      "retry_hint": "First list the square numbers up to \\(100\\), then pick out the even ones."
+    },
+    {
+      "id": "W3",
+      "stem": "Meena lists every multiple of \\(100\\) bigger than \\(250\\) and smaller than \\(650\\). Which list is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(300\\); \\(400\\); \\(500\\); \\(600\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(300\\); \\(400\\); \\(500\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(250\\); \\(350\\); \\(450\\); \\(550\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(300\\); \\(400\\); \\(500\\); \\(600\\); \\(700\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Count in hundreds and keep those between \\(250\\) and \\(650\\): \\(300\\); \\(400\\); \\(500\\); \\(600\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(300\\); \\(400\\); \\(500\\). Stopped at \\(500\\) and missed \\(600\\), which is also smaller than \\(650\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(250\\); \\(350\\); \\(450\\); \\(550\\). Counted on in hundreds from \\(250\\) itself, but multiples of \\(100\\) end in \\(00\\): \\(300\\); \\(400\\); …"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(300\\); \\(400\\); \\(500\\); \\(600\\); \\(700\\). Included \\(700\\), but \\(700\\) is bigger than \\(650\\), so it is outside."
+        }
+      ],
+      "retry_hint": "Count in hundreds — \\(100\\); \\(200\\); \\(300\\); … — and keep only the numbers between \\(250\\) and \\(650\\)."
+    },
+    {
+      "id": "W4",
+      "stem": "The pattern \\(8\\); \\(6\\); \\(4\\); \\(2\\); \\(0\\) keeps subtracting \\(2\\). Which number comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−2\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\). Added \\(2\\), turning the pattern upward at zero; the number line continues downward: \\(0 − 2 = −2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0\\). Repeated the last term, stopping at zero; subtracting \\(2\\) again gives \\(0 − 2 = −2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−4\\). Subtracted \\(4\\), two steps at once: \\(0 − 2 − 2 = −4\\); one step gives \\(0 − 2 = −2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Subtracting \\(2\\) from \\(0\\) goes below zero: \\(0 − 2 = −2\\). (bw: negative numbers on the number line, from Chapter 1.)"
+        }
+      ],
+      "retry_hint": "Picture the number line and continue the same-sized step past zero."
+    },
+    {
+      "id": "W5",
+      "stem": "Padma needs a number that is divisible by \\(2\\) but not by \\(5\\). Which of these can she choose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(370\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(377\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(374\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(375\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(370\\). Checked the test for \\(2\\) and stopped; \\(370\\) ends in \\(0\\), so it is also divisible by \\(5\\), which Padma must avoid. \\(374\\) is even and misses \\(0\\) and \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(377\\). Avoided the endings \\(0\\) and \\(5\\) to escape the test for \\(5\\); that part works, but \\(377\\) ends in \\(7\\), an odd digit. \\(374\\) is even and misses \\(0\\) and \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(374\\) ends in \\(4\\), an even digit, so it is divisible by \\(2\\); it does not end in \\(0\\) or \\(5\\), so it is not divisible by \\(5\\). (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(375\\). Swapped the two conditions; \\(375\\) ends in \\(5\\), so it is divisible by \\(5\\) and is odd, the opposite of what Padma needs. \\(374\\) is even and misses \\(0\\) and \\(5\\)."
+        }
+      ],
+      "retry_hint": "First keep the options that pass the test for \\(2\\), then drop any that also pass the test for \\(5\\)."
+    },
+    {
+      "id": "W6",
+      "stem": "Sita strings beads marked \\(9\\); \\(2\\); \\(6\\); \\(4\\) over and over. What number is on the 25th bead?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(25 ÷ 4 = 6\\) remainder \\(1\\), so after \\(6\\) full groups the 25th bead is \\(1\\) bead into the next group: \\(9\\). (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\). Took the last bead of a full group; \\(24\\) beads make \\(6\\) full groups, so bead \\(25\\) starts a new group with \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). Counted one bead past the remainder; remainder \\(1\\) means the 1st number of the group, which is \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Read the remainder \\(1\\) as the 3rd place in the group; remainder \\(1\\) points to the 1st number, which is \\(9\\)."
+        }
+      ],
+      "retry_hint": "Divide \\(25\\) by \\(4\\) and use the remainder to count into the group \\(9\\); \\(2\\); \\(6\\); \\(4\\)."
+    },
+    {
+      "id": "W7",
+      "stem": "□ stands for the missing digit. How many different digits can □ be so that \\(54\\)□ is divisible by \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). Remembered only the ending \\(5\\); the ending \\(0\\) works too, so \\(540\\) and \\(545\\) are both multiples of \\(5\\), giving \\(2\\) digits."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A multiple of \\(5\\) ends in \\(0\\) or \\(5\\), so □ can be \\(0\\) or \\(5\\): \\(2\\) different digits. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\). Gave the digit \\(5\\) itself instead of counting the choices; the question asks how many digits work, and \\(0\\) and \\(5\\) both do, so the count is \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\). Counted all ten digits from \\(0\\) to \\(9\\); only the endings \\(0\\) and \\(5\\) pass the test for \\(5\\), so just \\(2\\) digits work."
+        }
+      ],
+      "retry_hint": "Try each digit from \\(0\\) to \\(9\\) in □, test the number for divisibility by \\(5\\), and count the digits that work."
+    },
+    {
+      "id": "W8",
+      "stem": "Festival lights follow the group red; red; green again and again. How many of the first \\(20\\) lights are green?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\). Added a green for the leftover lights, but the \\(2\\) lights after the full groups are red; red, so no green is added."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\). Counted the red lights; \\(6\\) groups of \\(2\\) reds plus \\(2\\) leftover reds makes \\(14\\), but the question asks for green."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). Gave the remainder from \\(20 ÷ 3\\) instead of counting greens; the remainder only describes the leftover lights."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(20 ÷ 3 = 6\\) remainder \\(2\\), so \\(6\\) full groups hold one green each, and the \\(2\\) leftover lights are both red: \\(6\\) greens. (bw: division with remainders, from Chapter 3.)"
+        }
+      ],
+      "retry_hint": "Divide \\(20\\) by \\(3\\); count one green for every full group, then check what the leftover lights are."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Vijay adds \\(15\\) and \\(9\\), and then adds \\(6\\) more. Without working it out, is his total odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Even, because odd + odd is even, and adding even \\(6\\) keeps it even."
+        },
+        {
+          "label": "B",
+          "text": "Odd, because a total of three numbers is always odd."
+        },
+        {
+          "label": "C",
+          "text": "Even, because the last number added is \\(6\\), and the last number decides."
+        },
+        {
+          "label": "D",
+          "text": "Odd, because adding odd numbers always gives an odd total."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(15 + 9\\) is odd + odd, so it makes even \\(24\\); then \\(24 + 6\\) is even + even, which is even — the total is \\(30\\). (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"three numbers make odd\". Counted the three numbers and took the parity from that count; parity comes from the numbers themselves — \\(15 + 9 + 6 = 30\\), which is even."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"the last number decides\". Took the parity from \\(6\\) alone; you must follow every step — \\(15 + 9 = 24\\) is even, and \\(24 + 6 = 30\\) stays even, which is the real reason."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"odd numbers give odd totals\". Assumed \\(15\\) and \\(9\\) keep the total odd; odd + odd is even — \\(15 + 9 = 24\\) — and \\(24 + 6 = 30\\) is even."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "I am a square number. I am bigger than \\(20\\) and smaller than \\(50\\). \\(6\\) is one of my factors. Which number am I?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(30\\). Matched the size and factor clues, since \\(30\\) is bigger than \\(20\\) and \\(6 × 5 = 30\\), but skipped the square clue: no number times itself gives \\(30\\). \\(36 = 6 × 6\\) fits all three."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(36 = 6 × 6\\), so it is square, it is bigger than \\(20\\), and \\(6\\) is one of its factors. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Took the first square that came to mind, \\(16 = 4 × 4\\), but \\(16\\) is below \\(20\\) and \\(6\\) is not a factor of \\(16\\). The answer is \\(36 = 6 × 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(25\\). Checked the square and size clues, since \\(25 = 5 × 5\\) and \\(25\\) is bigger than \\(20\\), but \\(6\\) is not a factor of \\(25\\). \\(36 = 6 × 6\\) has \\(6\\) as a factor."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "I am a multiple of \\(50\\). I am bigger than \\(410\\) and smaller than \\(490\\). Which number am I?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(400\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(500\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(450\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(470\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(400\\). Stopped at the multiple of \\(50\\) just below \\(410\\), but the number must be bigger than \\(410\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(500\\). Went past the top; \\(500\\) is bigger than \\(490\\), not smaller, so it cannot be the number."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Count in fifties: \\(400\\); \\(450\\); \\(500\\). Only \\(450\\) is bigger than \\(410\\) and smaller than \\(490\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(470\\). Picked a multiple of \\(10\\) inside the range, but counting in fifties goes \\(450\\); \\(500\\), skipping \\(470\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "The temperature was recorded every hour: \\(10\\); \\(6\\); \\(2\\); \\(−2\\). It falls by the same amount each hour. What is the next reading?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−10\\). Subtracted \\(8\\), two hours of falling at once; one hour falls \\(4\\), so \\(−2 − 4 = −6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\). Added \\(4\\), turning the readings upward after zero; the fall continues, so \\(−2 − 4 = −6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−5\\). Counted back \\(4\\) from \\(−2\\) with \\(−2\\) itself as the first count; four whole steps below \\(−2\\) is \\(−6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The fall is \\(10 − 6 = 4\\) each hour, so the next reading is \\(−2 − 4 = −6\\). (bw: negative numbers on the number line, from Chapter 1.)"
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "□ stands for the missing digit. The number \\(47\\)□ is divisible by \\(5\\) but not by \\(10\\). What is □?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0\\). Made \\(470\\) to pass the test for \\(5\\); \\(470\\) ends in \\(0\\), so it is also divisible by \\(10\\), which is not allowed. The ending \\(5\\) passes \\(5\\) and misses \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\). Avoided the ending \\(0\\) so the number misses \\(10\\); but \\(471\\) does not end in \\(0\\) or \\(5\\), so the test for \\(5\\) fails. Only the ending \\(5\\) does both jobs."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). Applied the test for \\(2\\) and made \\(472\\) even; the question asks about \\(5\\) and \\(10\\), and \\(472\\) fails both. The ending must be \\(5\\), giving \\(475\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A multiple of \\(5\\) ends in \\(0\\) or \\(5\\); the ending \\(0\\) would also make it divisible by \\(10\\), so □ = \\(5\\), giving \\(475\\). (bw: multiples, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Ravi's bead chain repeats silver; pink; black; gold, starting from the first bead. Which colour of bead sits at place \\(23\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "silver"
+        },
+        {
+          "label": "B",
+          "text": "pink"
+        },
+        {
+          "label": "C",
+          "text": "black"
+        },
+        {
+          "label": "D",
+          "text": "gold"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose silver. Ignored the remainder and gave the bead that starts a new group; the remainder \\(3\\) says to count \\(3\\) beads in."
+        },
+        {
+          "label": "B",
+          "text": "Chose pink. Counted the remainder \\(3\\) backwards from the end of the group; count forwards from silver instead: silver; pink; black."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(23 ÷ 4 = 5\\) remainder \\(3\\), so after \\(5\\) full groups the 23rd bead is \\(3\\) beads into the next group: black. (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose gold. Counted one bead past the remainder; remainder \\(3\\) means the 3rd bead of the group, black, not the 4th."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Arjun says the sum of two even numbers is always even. Sita says the sum of two odd numbers is always odd. Who is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only Arjun"
+        },
+        {
+          "label": "B",
+          "text": "Only Sita"
+        },
+        {
+          "label": "C",
+          "text": "Both of them"
+        },
+        {
+          "label": "D",
+          "text": "Neither of them"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(4 + 6 = 10\\) and \\(20 + 8 = 28\\) are even, and even + even is always even; Sita fails the test \\(3 + 5 = 8\\), which is even. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"only Sita\". Assumed odd + odd stays odd and doubted the even rule; \\(3 + 5 = 8\\) is even, so Sita is wrong, while \\(4 + 6 = 10\\) shows Arjun is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"both of them\". Accepted Sita's rule without testing it; \\(7 + 9 = 16\\) is even, so odd + odd is even and Sita is wrong."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"neither of them\". Rejected Arjun's rule along with Sita's; \\(4 + 6 = 10\\) is even, so Arjun's rule works every time."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Kiran says every square number is an even number. Which number shows that Kiran is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(36\\). Picked a square that IS even, since \\(36 = 6 × 6\\), so it agrees with Kiran instead of showing him wrong. \\(25 = 5 × 5\\) is a square that is odd."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(25 = 5 × 5\\) is a square number, and \\(25\\) is odd, so one square is not even and Kiran is wrong. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\). Reversed the claim and found an even number that is not square, but Kiran talks about squares being even, so you need an odd SQUARE. \\(25 = 5 × 5\\) is one."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(21\\). Picked an odd number, but \\(21\\) is not a square, since no number times itself gives \\(21\\), so it says nothing about squares. \\(25 = 5 × 5\\) is odd and square."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Ravi stacks crates of \\(25\\) bottles and writes the totals: \\(25\\); \\(50\\); \\(75\\); … How many totals are bigger than \\(300\\) and smaller than \\(500\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\). Counted \\(500\\) as one of them, but \\(500\\) is not smaller than \\(500\\); the last total is \\(475\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The totals are \\(325\\); \\(350\\); \\(375\\); \\(400\\); \\(425\\); \\(450\\); \\(475\\) — seven of them. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Started counting at \\(350\\) and missed \\(325\\), which is also bigger than \\(300\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\). Included both \\(300\\) and \\(500\\), but the totals must be bigger than \\(300\\) and smaller than \\(500\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A pattern goes down by the same amount each time: \\(25\\); \\(18\\); \\(11\\); \\(4\\). What term follows \\(4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). Subtracted \\(4\\) from \\(7\\) instead of \\(7\\) from \\(4\\), swapping to stay above zero; \\(4 − 7 = −3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−2\\). Counted back \\(7\\) from \\(4\\) with \\(4\\) itself as the first count; seven whole steps below \\(4\\) is \\(−3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−10\\). Subtracted \\(14\\), two steps at once, from \\(4\\); one step of \\(7\\) gives \\(4 − 7 = −3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The step is \\(25 − 18 = 7\\) down, so the term after \\(4\\) is \\(4 − 7 = −3\\). (bw: negative numbers on the number line, from Chapter 1.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Meena says every number ending in \\(0\\) is divisible by \\(100\\). Which number shows that she is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(253\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(500\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(530\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(100\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(253\\). Picked a number that fails the test for \\(100\\); but \\(253\\) does not end in \\(0\\), so her claim says nothing about it. The counterexample must end in \\(0\\), like \\(530\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(500\\). Picked a number ending in \\(0\\) without testing it; \\(500 = 5 × 100\\), so it obeys her claim and cannot show she is wrong. \\(530\\) ends in \\(0\\) and fails the test for \\(100\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(530\\) ends in \\(0\\), but its last two digits are \\(30\\), not \\(00\\), so \\(530\\) is not divisible by \\(100\\); one such number defeats her claim. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(100\\). Offered the number from the claim itself; \\(100\\) ends in \\(0\\) and \\(100 = 1 × 100\\), so it fits her claim. \\(530\\) ends in \\(0\\) yet is not a multiple of \\(100\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "A row of festival lights repeats star; lamp; lamp. Vijay hangs \\(23\\) lights. How many stars does he hang?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(23 ÷ 3 = 7\\) remainder \\(2\\), giving \\(7\\) full groups with one star each; the leftover pair star; lamp adds one more. \\(7 + 1 = 8\\). (bw: division with remainders, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\). Dropped the \\(2\\) leftover lights after the \\(7\\) full groups, but those leftovers begin star; lamp, so one more star hangs there."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\). Added both leftover lights as stars, but of the leftover pair star; lamp only the first is a star."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\). Counted the lamps; \\(7\\) groups of \\(2\\) lamps plus \\(1\\) leftover lamp makes \\(15\\), but the question asks for stars."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Nikhil counts in eights: \\(8\\); \\(16\\); \\(24\\); and more. He says the 57th number will be even. Is he right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because every number you say counting in eights is even."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(57\\) is odd, so the 57th number is odd."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because the numbers go even, odd, even, odd, and the 57th lands on even."
+        },
+        {
+          "label": "D",
+          "text": "No, because an odd number of eights must add up to an odd total."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Counting in eights adds even \\(8\\) each time, and even + even is even, so every number said is even — the 57th is \\(57 × 8 = 456\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"no, \\(57\\) is odd\". Took the parity from the position \\(57\\) instead of the number said; the 57th number is \\(456\\), which ends in even \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"yes, the pattern alternates\". Assumed counting in eights gives odd and even numbers in turn; it gives \\(8\\); \\(16\\); \\(24\\); \\(32\\) — all even, with no odd numbers at all."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"no, an odd number of eights is odd\". Took the parity from the count \\(57\\) instead of from the eights being added; adding even numbers always gives an even total, and \\(57 × 8 = 456\\) ends in \\(6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) is a square number and a factor of \\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\) is a square number and a factor of \\(40\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) is a square number and a factor of \\(40\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\) is a square number and a factor of \\(50\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the statement about \\(9\\). Added \\(9 + 9 + 9 = 27\\) and counted \\(30\\) as the next nine, but \\(30 ÷ 9\\) leaves remainder \\(3\\). \\(9 = 3 × 3\\) is square, but not a factor of \\(30\\); the statement about \\(25\\) is true."
+        },
+        {
+          "label": "B",
+          "text": "Chose the statement about \\(16\\). Divided \\(40\\) by \\(16\\), got \\(2\\) remainder \\(8\\), and ignored the remainder, so \\(16\\) is not a factor of \\(40\\) even though \\(16 = 4 × 4\\) is square. Only the statement about \\(25\\) has both parts true."
+        },
+        {
+          "label": "C",
+          "text": "Chose the statement about \\(20\\). Took \\(20\\) as a square because \\(4 × 5 = 20\\), but the two factors must be equal. \\(20\\) is a factor of \\(40\\), yet both parts must be true, and \\(25 = 5 × 5\\) with \\(25 × 2 = 50\\) works."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(25 = 5 × 5\\), so it is square, and \\(25 × 2 = 50\\), so \\(25\\) is a factor of \\(50\\). Both parts are true. (bw: the multiplication tables, from Chapter 3.)"
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "A number of bottles fills crates of \\(25\\) exactly. The same bottles also fill crates of \\(10\\) exactly. Which number of bottles works?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(375\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(340\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(350\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(505\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(375\\). Checked only the crates of \\(25\\) — \\(375 = 25 × 15\\) — and skipped the crates of \\(10\\); \\(375\\) does not end in \\(0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(340\\). Checked only the crates of \\(10\\) and skipped the crates of \\(25\\); counting in twenty-fives goes \\(325\\); \\(350\\), missing \\(340\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(350\\) is in the twenty-fives count — \\(325\\); \\(350\\) — and ends in \\(0\\), so crates of \\(10\\) also fill exactly. (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(505\\). Treated the fives and the \\(0\\) in \\(505\\) as enough, but \\(505\\) ends in \\(5\\), so crates of \\(10\\) leave \\(5\\) bottles over."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A sequence has two hidden terms: \\(5\\); \\(12\\); ?; ?; \\(33\\). Which pair fills the gaps in order?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\); \\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\); \\(26\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\); \\(28\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(26\\); \\(33\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\); \\(24\\). Counted the six numbers between \\(5\\) and \\(12\\) as the step; the step is \\(12 − 5 = 7\\), so the terms are \\(12 + 7 = 19\\) and \\(19 + 7 = 26\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The step is \\(12 − 5 = 7\\): \\(12 + 7 = 19\\), \\(19 + 7 = 26\\), and the check \\(26 + 7 = 33\\) works. (bw: counting on in equal steps, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\); \\(28\\). Counted from \\(5\\) up to \\(12\\) with both ends included, getting a step of \\(8\\); the step is \\(7\\), so the terms are \\(19\\) and \\(26\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(26\\); \\(33\\). Added \\(14\\), two steps at once, to \\(12\\) and then one step of \\(7\\); one step each time gives \\(12 + 7 = 19\\), then \\(19 + 7 = 26\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Asha has between \\(395\\) and \\(405\\) sweets. She can fill boxes of \\(2\\) exactly and boxes of \\(5\\) exactly. How many sweets does she have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(390\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(395\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(400\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(398\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(390\\). Dropped the range; \\(390\\) passes both tests, but it is less than \\(395\\). Between \\(395\\) and \\(405\\) the only number ending in \\(0\\) is \\(400\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(395\\). Applied only the test for \\(5\\); \\(395\\) ends in \\(5\\), so it is odd and boxes of \\(2\\) would not fill exactly. \\(400\\) ends in \\(0\\), passing both tests."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Passing the tests for \\(2\\) and \\(5\\) together means the ones digit is \\(0\\), and the only such number between \\(395\\) and \\(405\\) is \\(400\\). (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(398\\). Applied only the test for \\(2\\); \\(398\\) is even but does not end in \\(0\\) or \\(5\\), so boxes of \\(5\\) fail. \\(400\\) ends in \\(0\\), passing both tests."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Meena says, \"Every multiple of \\(6\\) is also a multiple of \\(4\\).\" Which number shows she is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(30 = 6 × 5\\) is a multiple of \\(6\\), but \\(30 ÷ 4 = 7\\) remainder \\(2\\), so \\(30\\) is not a multiple of \\(4\\); one such number proves her wrong. (bw: multiples, from earlier in this chapter.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Tested \\(36 = 6 × 6\\), but \\(36 = 4 × 9\\) as well, so \\(36\\) fits her statement instead of breaking it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\). Picked a number that is not a multiple of \\(6\\) at all; her statement says nothing about \\(25\\), so it cannot prove her wrong."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\). Picked a number in both tables; \\(24 = 6 × 4\\) is a multiple of \\(6\\) and of \\(4\\), so it agrees with her statement."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Meena adds two numbers and gets \\(744\\). One of her numbers is \\(379\\). Is her other number odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Even, because the even total \\(744\\) must come from two even numbers."
+        },
+        {
+          "label": "B",
+          "text": "Odd, because any number added to \\(379\\) gives an odd total."
+        },
+        {
+          "label": "C",
+          "text": "Even, because odd + even is even."
+        },
+        {
+          "label": "D",
+          "text": "Odd, because an odd number needs another odd number to make an even total."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"even, both must be even\". Assumed an even total needs two even numbers; \\(379\\) is odd, and odd + odd also makes even — \\(379 + 365 = 744\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"odd, \\(379\\) forces odd totals\". Assumed \\(379\\) makes every total odd; \\(379 + 5 = 384\\) is even — the total depends on both numbers, and the even \\(744\\) needs odd + odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"even, odd + even is even\". Applied a wrong rule; odd + even is odd, so an even number added to \\(379\\) could never give the even total \\(744\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(744\\) is even and \\(379\\) is odd; only odd + odd gives an even total, so the other number is odd — in fact \\(744 − 379 = 365\\). (bw: odd and even numbers, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "How many square numbers are there between \\(10\\) and \\(90\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\). Stopped counting at \\(8 × 8 = 64\\) and missed that \\(9 × 9 = 81\\) is still below \\(90\\). The list is \\(16\\); \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\) — six numbers."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The squares from \\(4 × 4 = 16\\) up to \\(9 × 9 = 81\\) all lie between \\(10\\) and \\(90\\): \\(16\\); \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\) — six of them. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\). Counted \\(9 = 3 × 3\\) as well, but \\(9\\) is less than \\(10\\), so it is outside. Between \\(10\\) and \\(90\\) there are six: \\(16\\); \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). Counted \\(9 = 3 × 3\\) and \\(100 = 10 × 10\\) too, but \\(9\\) is below \\(10\\) and \\(100\\) is above \\(90\\). Six squares lie between them."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Asha says every multiple of \\(10\\) is a multiple of \\(5\\). Ravi says every multiple of \\(5\\) is a multiple of \\(10\\). Who is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither of them"
+        },
+        {
+          "label": "B",
+          "text": "Only Ravi"
+        },
+        {
+          "label": "C",
+          "text": "Both of them"
+        },
+        {
+          "label": "D",
+          "text": "Only Asha"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Neither of them. Rejected Asha's true claim, but every multiple of \\(10\\) ends in \\(0\\), and every number ending in \\(0\\) is in the fives count."
+        },
+        {
+          "label": "B",
+          "text": "Chose Only Ravi. Swapped the two claims; \\(15\\) is a multiple of \\(5\\) but not of \\(10\\), while every number ending in \\(0\\) is in the fives count."
+        },
+        {
+          "label": "C",
+          "text": "Chose Both of them. Accepted Ravi's claim without testing it; \\(15\\) is in the fives count but the tens count skips it."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Every multiple of \\(10\\) ends in \\(0\\), so the fives count says it too; but \\(15\\) is a multiple of \\(5\\) and not of \\(10\\), so Ravi is wrong. (bw: multiples, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A sequence doubles each time. Its 6th term is \\(96\\). What is its 2nd term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. From the 6th term take four halvings: \\(96\\); \\(48\\); \\(24\\); \\(12\\); \\(6\\) — the 2nd term is \\(6\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(16\\). Divided \\(96\\) by \\(6\\), the position of the term; undoing the rule needs four halvings, which give \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24\\). Halved only two times, stopping at the 4th term; the 2nd term needs four halvings: \\(96 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\). Halved five times instead of four, landing on the 1st term; four halvings back from \\(96\\) give \\(48\\); \\(24\\); \\(12\\); \\(6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "How many of the numbers \\(240\\); \\(405\\); \\(530\\); \\(600\\); \\(702\\) are divisible by \\(10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). Counted only \\(600\\), keeping just the ending \\(00\\); the test for \\(10\\) needs only the ones digit \\(0\\), so \\(240\\) and \\(530\\) count too, making \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\). Counted the numbers ending in \\(0\\) or \\(5\\); that is the test for \\(5\\), and \\(405\\) ends in \\(5\\), not \\(0\\), so only \\(3\\) numbers pass the test for \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Check the ones digits: \\(240\\); \\(530\\) and \\(600\\) end in \\(0\\), so \\(3\\) of the numbers are divisible by \\(10\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\). Counted every number with a \\(0\\) somewhere; \\(405\\) and \\(702\\) have a \\(0\\) inside but do not end in \\(0\\), so only \\(3\\) numbers pass the test for \\(10\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Vijay says, \"Every square number is bigger than \\(10\\).\" Which of these numbers can be used to test the claim?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\). Doubled \\(3\\) to make \\(6\\) and treated it as a square, but a square multiplies a number by itself; \\(6\\) is not a square, so it cannot test a claim about squares."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(9 = 3 × 3\\) is a square number, so it can test the claim; and \\(9\\) is smaller than \\(10\\), so it even shows the claim is false. (bw: square numbers, from earlier in this chapter.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\). Took \\(12 = 3 × 4\\) from the tables as a square, but a square uses the same number twice; \\(12\\) is not a square, so it cannot test the claim."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\). Picked a number bigger than \\(10\\) to match the claim, but the claim is about square numbers; \\(20\\) is not a square, so it cannot test it."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "At assembly, \\(17\\) children of Class \\(3\\) join \\(13\\) of Class \\(4\\), then \\(10\\) more come. Is the total odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Odd, because \\(17\\) and \\(13\\) are odd, and odd numbers give odd totals."
+        },
+        {
+          "label": "B",
+          "text": "Odd, because the biggest number \\(17\\) is odd, and the biggest number decides."
+        },
+        {
+          "label": "C",
+          "text": "Odd, because a total of three groups is always odd."
+        },
+        {
+          "label": "D",
+          "text": "Even, because \\(17 + 13\\) is odd + odd, which is even, and even + \\(10\\) stays even."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"odd numbers give odd totals\". Assumed the two odd numbers keep the total odd; odd + odd is even — \\(17 + 13 = 30\\) — and \\(30 + 10 = 40\\) is even."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"the biggest number decides\". Took the parity from \\(17\\) alone; every number counts — \\(17 + 13 = 30\\), then \\(30 + 10 = 40\\), both even."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"three groups make odd\". Counted the three groups and took the parity from that count; parity comes from the numbers — \\(17 + 13 + 10 = 40\\), which is even."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(17\\) and \\(13\\) are odd, so \\(17 + 13 = 30\\) is even; \\(30 + 10\\) is even + even, so the total \\(40\\) is even. (bw: earlier in this chapter the same skill was used for deciding if a total added in steps is odd or even.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Lakshmi says every multiple of \\(4\\) is a square number. Which number shows that she is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\). Picked a multiple of \\(4\\) that IS a square, since \\(16 = 4 × 4\\), so it agrees with Lakshmi instead of showing her wrong. \\(12\\) is a multiple of \\(4\\) but not a square."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\). Reversed the claim and found a square, \\(25 = 5 × 5\\), that is not a multiple of \\(4\\), but her claim starts from multiples of \\(4\\), so the example must be one. \\(12\\) is."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(12 = 4 × 3\\) is a multiple of \\(4\\), and no number times itself gives \\(12\\), so \\(12\\) is not square and Lakshmi is wrong. (bw: earlier in this chapter the same skill was used for finding the number that shows Kiran's claim about squares is wrong.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\). Picked an even number, but counting \\(4\\); \\(8\\); \\(12\\); \\(16\\) skips \\(14\\), so \\(14\\) is not a multiple of \\(4\\) and cannot test the claim. \\(12\\) is a multiple of \\(4\\) and not square."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Lakshmi pays a price exactly with only ₹ \\(50\\) notes. The price is more than ₹ \\(560\\) and less than ₹ \\(640\\). What is the price?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(600\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(550\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(650\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(575\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Count in fifties: \\(550\\); \\(600\\); \\(650\\). Only \\(600\\) is more than \\(560\\) and less than \\(640\\). (bw: earlier in this chapter the same skill was used for finding a multiple of \\(50\\) between two bounds.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(550\\). Stopped below the range; \\(550\\) is less than \\(560\\), so it cannot be the price."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(650\\). Went past the range; \\(650\\) is more than \\(640\\), so it cannot be the price."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(575\\). Counted in twenty-fives instead of fifties; ₹ \\(50\\) notes cannot make \\(575\\), because \\(575\\) ends in \\(75\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "The temperature fell by the same amount each hour: \\(17\\); \\(11\\); \\(5\\); \\(−1\\). What will the next reading be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\). Subtracted \\(1\\) from \\(6\\) instead of \\(6\\) from \\(−1\\), swapping to stay above zero; \\(−1 − 6 = −7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The fall is \\(17 − 11 = 6\\) each hour, so the next reading is \\(−1 − 6 = −7\\). (bw: earlier in this chapter the same skill was used for continuing a pattern across zero.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0\\). Stopped at zero, treating it as the lowest reading; the scale continues below zero, so \\(−1 − 6 = −7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−6\\). Counted back \\(6\\) from \\(−1\\) with \\(−1\\) itself as the first count; six whole steps below \\(−1\\) is \\(−7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "□ stands for the missing digit. Arjun's number \\(83\\)□ must pass both the test for \\(2\\) and the test for \\(5\\). What is □?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\). Added the divisors \\(2\\) and \\(5\\) to get a digit; \\(837\\) ends in \\(7\\), which is odd and not \\(0\\) or \\(5\\), so both tests fail. Only the ending \\(0\\) works."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\). Applied only the test for \\(2\\); \\(832\\) is even but does not end in \\(0\\) or \\(5\\), so the test for \\(5\\) fails. Only the ending \\(0\\) passes both."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\). Applied only the test for \\(5\\); \\(835\\) ends in \\(5\\), so it is odd and fails the test for \\(2\\). Only the ending \\(0\\) passes both."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The test for \\(5\\) needs the ending \\(0\\) or \\(5\\), and the test for \\(2\\) needs an even ending; only \\(0\\) does both, giving \\(830\\). (bw: earlier in this chapter the same skill was used for choosing a ones digit that satisfies two divisibility tests at once.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Padma strings \\(26\\) beads in the repeating group gold; silver; silver; silver. How many gold beads does she use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\). Dropped the \\(2\\) leftover beads after the \\(6\\) full groups, but they begin with a gold bead, so one more gold is strung."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(26 ÷ 4 = 6\\) remainder \\(2\\), so \\(6\\) full groups hold one gold each; the leftover pair gold; silver adds one more. \\(6 + 1 = 7\\). (bw: earlier in this chapter the same skill was used for counting stars in the first \\(23\\) festival lights.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\). Divided \\(26\\) by \\(3\\), missing one silver bead in the group of four; \\(26 ÷ 4 = 6\\) remainder \\(2\\) is the right division."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(19\\). Counted the silver beads; \\(6\\) groups of \\(3\\) silvers plus \\(1\\) leftover silver makes \\(19\\), but the question asks for gold."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Two train coaches have numbers that add up to \\(431\\). One coach is numbered \\(258\\). Is the other coach number odd or even, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Odd, because an even number needs an odd number to make an odd total."
+        },
+        {
+          "label": "B",
+          "text": "Even, because the other number must match even \\(258\\)."
+        },
+        {
+          "label": "C",
+          "text": "Odd, because an odd total comes from two odd numbers."
+        },
+        {
+          "label": "D",
+          "text": "Even, because the other number is \\(431 − 258\\), and odd − even is even."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(431\\) is odd and \\(258\\) is even; even + odd is odd, so the other number must be odd — in fact \\(431 − 258 = 173\\). (bw: earlier in this chapter the same skill was used for deciding if a missing number in an addition is odd or even.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"even, to match \\(258\\)\". Assumed the two numbers must share their parity; even + even gives an even total, not \\(431\\) — the other number is \\(173\\), which is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"odd, two odds needed\". Assumed an odd total comes from odd + odd; odd + odd is even, so two odd numbers could never make \\(431\\) — it is even + odd that is odd."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"even, odd − even is even\". Applied a wrong rule to \\(431 − 258\\); odd − even is odd, because one is left unpaired — \\(431 − 258 = 173\\), which is odd."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Nikhil writes four statements about numbers. Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\) is a square number and a factor of \\(60\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\) is a square number and a factor of \\(60\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) is a square number and a factor of \\(72\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) is a square number and a factor of \\(36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the statement about \\(30\\). Took \\(30\\) as a square because \\(5 × 6 = 30\\), but the two factors must be equal. \\(30\\) is a factor of \\(60\\), yet both parts must be true; the statement about \\(36\\) is."
+        },
+        {
+          "label": "B",
+          "text": "Chose the statement about \\(25\\). Divided \\(60\\) by \\(25\\), got \\(2\\) remainder \\(10\\), and ignored the remainder, so \\(25\\) is not a factor of \\(60\\) even though \\(25 = 5 × 5\\) is square. The statement about \\(36\\) is true."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(36 = 6 × 6\\), so it is square, and \\(36 × 2 = 72\\), so \\(36\\) is a factor of \\(72\\). Both parts are true. (bw: earlier in this chapter the same skill was used for testing statements about \\(25\\) and \\(50\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the statement about \\(18\\). Took \\(18\\) as a square because \\(9 + 9 = 18\\), but adding equal numbers makes a double, and squares multiply: \\(9 × 9 = 81\\). \\(18\\) is a factor of \\(36\\), yet both parts must be true."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Sita can pay an amount exactly with only ₹ \\(50\\) notes, and also exactly with only ₹ \\(100\\) notes. Which could be the amount?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(800\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(810\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(750\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(850\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(800\\) is eight ₹ \\(100\\) notes, and it ends in \\(00\\), so sixteen ₹ \\(50\\) notes also make it. (bw: earlier in this chapter the same skill was used for finding a number that fits two multiple conditions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(810\\). Treated ending in \\(0\\) as enough for both notes, but \\(810\\) is not in the fifties count: \\(800\\); \\(850\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(750\\). Counted in steps of \\(150\\), one note of each kind — \\(150\\); \\(300\\); \\(450\\); \\(600\\); \\(750\\) — but ₹ \\(100\\) notes alone cannot make \\(750\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(850\\). Checked only the ₹ \\(50\\) notes; \\(850\\) ends in \\(50\\), so ₹ \\(100\\) notes would leave ₹ \\(50\\) unpaid."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Asha writes a doubling pattern. Her 5th term is \\(128\\). What was her 1st term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(120\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). Halved five times instead of four, going past the 1st term; four halvings back give \\(64\\); \\(32\\); \\(16\\); \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. From the 5th term take four halvings: \\(128\\); \\(64\\); \\(32\\); \\(16\\); \\(8\\) — the 1st term is \\(8\\). (bw: earlier in this chapter the same skill was used for working backwards along a doubling sequence.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(32\\). Halved only two times, stopping at the 3rd term; four halvings are needed: \\(128 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(120\\). Subtracted \\(2\\) four times instead of halving four times: \\(128 − 8 = 120\\); halving undoes doubling, giving \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A hall's chairs make rows of \\(2\\) exactly and rows of \\(5\\) exactly. There are between \\(591\\) and \\(602\\) chairs. How many are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(595\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(598\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(601\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(600\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(595\\). Applied only the test for \\(5\\); \\(595\\) ends in \\(5\\), so it is odd and rows of \\(2\\) cannot be equal. \\(600\\) ends in \\(0\\), passing both tests."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(598\\). Applied only the test for \\(2\\); \\(598\\) is even but ends in \\(8\\), not \\(0\\) or \\(5\\), so rows of \\(5\\) fail. \\(600\\) ends in \\(0\\), passing both tests."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(601\\). Took the largest number in the range; \\(601\\) ends in \\(1\\), so it fails both tests. \\(600\\) is the number ending in \\(0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Both tests together need the ones digit \\(0\\); between \\(591\\) and \\(602\\) only \\(600\\) ends in \\(0\\), and \\(600 = 300 × 2 = 120 × 5\\). (bw: earlier in this chapter the same skill was used for finding a number in a range that passes the tests for \\(2\\) and \\(5\\) together.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Nikhil says, \"Every multiple of \\(7\\) is an odd number.\" To check his claim, which number is useful to try?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\). Picked a number with the digit \\(7\\) in it, but \\(17\\) is not in the \\(7\\) times table, so it cannot test a claim about multiples of \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\). Took a number from a different table; \\(24 = 6 × 4\\) is not a multiple of \\(7\\), so it says nothing about the claim."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(14 = 7 × 2\\) is a multiple of \\(7\\), so it can test the claim; \\(14\\) is even, so the claim is false. (bw: earlier in this chapter the same skill was used for testing a claim about square numbers.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27\\). Matched the word odd and picked an odd number, but \\(27\\) is not a multiple of \\(7\\), since \\(7 × 4 = 28\\); it cannot test the claim."
+        }
+      ]
+    }
+  ]
+}

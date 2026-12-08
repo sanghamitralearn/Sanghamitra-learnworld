@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Odd and even numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Multiples"
+    },
+    {
+      "id": "C3",
+      "name": "Divisibility rules"
+    },
+    {
+      "id": "C4",
+      "name": "Factors and square numbers"
+    },
+    {
+      "id": "C5",
+      "name": "Number sequences"
+    },
+    {
+      "id": "C6",
+      "name": "Patterns and testing statements"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: odd and even numbers, multiples, divisibility rules, factors and square numbers, number sequences, and patterns. Write your working on paper before you choose. A box like □ stands for a missing digit: work out what belongs there.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which of these numbers is even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(63\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(51\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(34\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27\\). Judged \\(27\\) by its tens digit \\(2\\), which is even; parity comes from the ones digit, and \\(7\\) makes \\(27\\) odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(63\\). Called \\(63\\) even because it contains the even digit \\(6\\); only the ones digit decides, and \\(3\\) is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(51\\). Added the digits \\(5 + 1 = 6\\) and called \\(51\\) even because \\(6\\) is even; only the ones digit decides, and \\(1\\) is odd."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The ones digit of \\(34\\) is \\(4\\), and \\(4\\) is even, so \\(34\\) is even. (bw: odd and even numbers, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Look only at the ones digit: \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\) means even."
+    },
+    {
+      "id": "W2",
+      "stem": "What is \\(7 × 7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(56\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(42\\). Multiplied \\(7 × 6\\) instead of \\(7 × 7\\), which is one seven short. \\(7 × 7 = 49\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\). Added \\(7 + 7\\) instead of multiplying, but \\(7 × 7\\) means seven sevens. \\(7 × 7 = 49\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Count seven sevens: \\(7 × 7 = 49\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(56\\). Multiplied \\(7 × 8\\) instead of \\(7 × 7\\), which is one seven too many. \\(7 × 7 = 49\\)."
+        }
+      ],
+      "retry_hint": "Count in sevens seven times: \\(7\\); \\(14\\); \\(21\\); and keep going."
+    },
+    {
+      "id": "W3",
+      "stem": "Asha counts by \\(5\\): \\(35\\); \\(40\\); \\(45\\). What number comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(46\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(55\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(45 + 5 = 50\\); the fives count goes \\(35\\); \\(40\\); \\(45\\); \\(50\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(46\\). Added \\(1\\) instead of \\(5\\) to \\(45\\); counting in fives, the step is \\(45 + 5 = 50\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(55\\). Added \\(10\\), taking two steps of \\(5\\) at once; one step from \\(45\\) is \\(50\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\). Counted back \\(5\\) instead of on \\(5\\); the pattern goes up, so after \\(45\\) comes \\(50\\)."
+        }
+      ],
+      "retry_hint": "Add \\(5\\) to \\(45\\). Counting in fives, the endings go \\(5\\); \\(0\\); \\(5\\); \\(0\\)."
+    },
+    {
+      "id": "W4",
+      "stem": "The pattern \\(6\\); \\(11\\); \\(16\\); \\(21\\) grows by the same amount each time. What is the next term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(31\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\). Subtracted the step \\(5\\) from \\(21\\) instead of adding it; the pattern grows, so \\(21 + 5 = 26\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The step is \\(11 − 6 = 5\\), so the next term is \\(21 + 5 = 26\\). (bw: counting on in equal steps, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(27\\). Added \\(6\\), the first term, instead of the step \\(5\\); the gap between terms is \\(5\\), so \\(21 + 5 = 26\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(31\\). Added the step twice: \\(21 + 5 + 5 = 31\\); one new term needs one step, \\(21 + 5 = 26\\)."
+        }
+      ],
+      "retry_hint": "Work out the gap between two neighbouring terms, then add that gap once to the last term."
+    },
+    {
+      "id": "W5",
+      "stem": "Which of these numbers is divisible by \\(2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(468\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(237\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(381\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(283\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The ones digit of \\(468\\) is \\(8\\), an even digit, so \\(468\\) is divisible by \\(2\\): \\(468 = 234 × 2\\). (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(237\\). Judged by the first digit \\(2\\); the test for \\(2\\) uses only the ones digit, and \\(237\\) ends in \\(7\\), an odd digit. \\(468\\) ends in \\(8\\), which is even."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(381\\). Looked at the even tens digit \\(8\\); the ones digit decides, and \\(381\\) ends in \\(1\\), an odd digit. \\(468\\) ends in \\(8\\), which is even."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(283\\). Spotted the even digits \\(2\\) and \\(8\\) inside the number; only the ones digit decides, and \\(283\\) ends in \\(3\\). \\(468\\) ends in \\(8\\), which is even."
+        }
+      ],
+      "retry_hint": "Check the ones digit of each option; the test for \\(2\\) uses only that digit."
+    },
+    {
+      "id": "W6",
+      "stem": "A bead chain is strung: red; blue; green; yellow; red; blue; green. Which bead comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "red"
+        },
+        {
+          "label": "B",
+          "text": "blue"
+        },
+        {
+          "label": "C",
+          "text": "green"
+        },
+        {
+          "label": "D",
+          "text": "yellow"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose red. Started the group again after green, treating the group as three beads; yellow still ends the group."
+        },
+        {
+          "label": "B",
+          "text": "Chose blue. Moved one bead backwards in the group; the chain moves forwards, from green to yellow."
+        },
+        {
+          "label": "C",
+          "text": "Chose green. Repeated the bead just strung instead of moving one bead on in the group."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The group red; blue; green; yellow repeats; after green the group finishes with yellow. (bw: repeating patterns, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Say the chain aloud and find the group of four that repeats; then continue that group."
+    },
+    {
+      "id": "W7",
+      "stem": "The four coaches of Lakshmi's train show these numbers. Which coach number is odd?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(56\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\). Added the digits \\(1 + 2 = 3\\) and called \\(12\\) odd because \\(3\\) is odd; the ones digit \\(2\\) makes \\(12\\) even."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The ones digit of \\(25\\) is \\(5\\), and \\(5\\) is odd, so \\(25\\) is odd. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). Treated the ones digit \\(0\\) as odd; \\(0\\) is an even digit, so \\(30\\) is even."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(56\\). Judged \\(56\\) by its tens digit \\(5\\), which is odd; the ones digit \\(6\\) makes \\(56\\) even."
+        }
+      ],
+      "retry_hint": "Odd numbers end in \\(1\\), \\(3\\), \\(5\\), \\(7\\) or \\(9\\) — check each ones digit."
+    },
+    {
+      "id": "W8",
+      "stem": "Which multiplication shows a factor pair of \\(24\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4 × 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 × 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4 × 6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5 × 5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4 × 5\\). Multiplied \\(4\\) by \\(5\\) and got \\(20\\), not \\(24\\), so \\(4\\) and \\(5\\) do not make \\(24\\). \\(4 × 6 = 24\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3 × 9\\). Multiplied \\(3\\) by \\(9\\) and got \\(27\\), which passes \\(24\\). A factor pair must make exactly \\(24\\): \\(4 × 6 = 24\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Multiply the pair: \\(4 × 6 = 24\\), so \\(4\\) and \\(6\\) are a factor pair of \\(24\\). (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5 × 5\\). Multiplied \\(5\\) by \\(5\\) and got \\(25\\), one more than \\(24\\). \\(4 × 6 = 24\\) exactly."
+        }
+      ],
+      "retry_hint": "Multiply each pair and see which one makes exactly \\(24\\)."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "At morning assembly, four classes sit in rows with these numbers. Which row number is even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(37\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(52\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\). Judged \\(21\\) by its tens digit \\(2\\), which is even; the ones digit \\(1\\) makes \\(21\\) odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(37\\). Added the digits \\(3 + 7 = 10\\) and called \\(37\\) even because \\(10\\) is even; the ones digit \\(7\\) is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(49\\). Called \\(49\\) even because it contains the even digit \\(4\\); only the ones digit decides, and \\(9\\) is odd."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The ones digit of \\(52\\) is \\(2\\), and \\(2\\) is even, so \\(52\\) is even. (bw: odd and even numbers, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Which of these is a square number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\). Multiplied \\(4 × 6\\) to get \\(24\\), but the two factors must be equal, and no number times itself gives \\(24\\). \\(25 = 5 × 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(25 = 5 × 5\\), the same number times itself, so \\(25\\) is a square number. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\). Multiplied \\(3 × 5\\) to get \\(15\\), but the factors are not equal, and no number times itself gives \\(15\\). \\(25 = 5 × 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\). Counted in fives — \\(5\\); \\(10\\); \\(15\\); \\(20\\) — but being in the fives count does not make \\(20\\) a square. \\(25 = 5 × 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Nikhil counts in tens: \\(10\\); \\(20\\); \\(30\\); … Which of these numbers will he say?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(305\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(103\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(370\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(708\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(305\\). Treated ending in \\(5\\) as enough, but the tens count lands only on numbers ending in \\(0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(103\\). Saw the digits \\(1\\) and \\(0\\) at the front and judged it in the tens count, but \\(103\\) ends in \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(370\\) ends in \\(0\\), so the tens count lands on it: \\(350\\); \\(360\\); \\(370\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(708\\). Spotted the \\(0\\) in the middle of \\(708\\), but the count needs a \\(0\\) at the end; \\(708\\) ends in \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A sequence goes \\(15\\); \\(22\\); ?; \\(36\\); \\(43\\). Which number is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(29\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The step is \\(22 − 15 = 7\\), so the missing term is \\(22 + 7 = 29\\). (bw: counting on in equal steps, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\). Added \\(6\\) to \\(22\\) instead of the step \\(7\\); the step is \\(22 − 15 = 7\\), so \\(22 + 7 = 29\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31\\). Counted back \\(5\\) from \\(36\\) instead of the step \\(7\\); \\(36 − 7 = 29\\), which matches \\(22 + 7 = 29\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\). Added \\(8\\) to \\(22\\), counting \\(22\\) itself as part of the step; the step is \\(7\\), so \\(22 + 7 = 29\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Which of these numbers leaves nothing over when it is divided by \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(453\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(486\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(535\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(504\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(453\\). Looked at the tens digit \\(5\\); only the ones digit decides, and \\(453\\) ends in \\(3\\). \\(535\\) ends in \\(5\\), so \\(535\\) is divisible by \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(486\\). Applied the test for \\(2\\); the even ending \\(6\\) shows divisibility by \\(2\\), not by \\(5\\). \\(535\\) ends in \\(5\\), so \\(535\\) is divisible by \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The ones digit of \\(535\\) is \\(5\\), so \\(535\\) is divisible by \\(5\\): \\(535 = 107 × 5\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(504\\). Saw the \\(5\\) at the front of the number; the test for \\(5\\) uses the ones digit, and \\(504\\) ends in \\(4\\). \\(535\\) ends in \\(5\\), so \\(535\\) is divisible by \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "A number pattern goes: \\(6\\); \\(1\\); \\(8\\); \\(3\\); \\(6\\); \\(1\\); \\(8\\); \\(3\\); \\(6\\); \\(1\\). What number comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). Repeated the number just written instead of moving on; the group carries on from \\(1\\) to \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\). Went back to the start of the group instead of moving on; the group runs \\(6\\); \\(1\\); \\(8\\); \\(3\\), so after \\(1\\) comes \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). Skipped \\(8\\) and took the last number of the group; after \\(1\\) the group gives \\(8\\), and only then \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The group \\(6\\); \\(1\\); \\(8\\); \\(3\\) repeats, and the last numbers shown are \\(6\\); \\(1\\), so \\(8\\) comes next. (bw: repeating patterns, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Ravi writes four numbers on his slate. Which of Ravi's numbers is odd?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(29\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(58\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The ones digit of \\(29\\) is \\(9\\), and \\(9\\) is odd, so \\(29\\) is odd. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\). Added the digits \\(1 + 8 = 9\\) and called \\(18\\) odd because \\(9\\) is odd; the ones digit \\(8\\) makes \\(18\\) even."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\). Judged \\(36\\) by its tens digit \\(3\\), which is odd; the ones digit \\(6\\) makes \\(36\\) even."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(58\\). Called \\(58\\) odd because it contains the odd digit \\(5\\); only the ones digit decides, and \\(8\\) is even."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Which number is a factor of \\(20\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). Divided \\(20\\) by \\(3\\), got \\(6\\) remainder \\(2\\), and ignored the remainder. A factor divides exactly: \\(4 × 5 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4 × 5 = 20\\), so \\(4\\) divides \\(20\\) exactly and is a factor. (bw: the multiplication tables, from Chapter 3. fw: in Chapter 5 factors are used for equivalent fractions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\). Doubled the factor \\(4\\) to get \\(8\\), but \\(8 × 2 = 16\\) and \\(8 × 3 = 24\\), so the eights count skips \\(20\\). \\(4 × 5 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Counted in sixes — \\(6\\); \\(12\\); \\(18\\); \\(24\\) — and stopped at \\(18\\), expecting \\(20\\) to come next. The count skips \\(20\\); \\(4 × 5 = 20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Which of these numbers is a multiple of \\(7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(54\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(48\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(57\\). Thought multiples of \\(7\\) end in \\(7\\), the way multiples of \\(5\\) end in \\(5\\), but the sevens count goes \\(49\\); \\(56\\); \\(63\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(56 = 7 × 8\\), so counting in sevens — \\(7\\); \\(14\\); \\(21\\); \\(28\\); \\(35\\); \\(42\\); \\(49\\); \\(56\\) — says it. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(54\\). Counted in sixes — \\(6\\); \\(12\\); …; \\(54\\) — instead of sevens; \\(54\\) is in the six times table, not the seven."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(48\\). Counted in eights — \\(8\\); \\(16\\); …; \\(48\\) — the wrong table; the sevens count jumps from \\(42\\) to \\(49\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "The sequence \\(94\\); \\(87\\); \\(80\\); \\(73\\) follows one rule. Which term comes after \\(73\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(66\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(80\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(63\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(59\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each term falls by \\(94 − 87 = 7\\), so the next is \\(73 − 7 = 66\\). (bw: counting on in equal steps, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(80\\). Added the step \\(7\\) to \\(73\\), going up; the sequence falls by \\(7\\) each time, so \\(73 − 7 = 66\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(63\\). Subtracted \\(10\\), treating the step as a round ten; the step is \\(7\\), so \\(73 − 7 = 66\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(59\\). Subtracted \\(14\\), two steps at once: \\(73 − 14 = 59\\); one term on needs one step, \\(73 − 7 = 66\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Which part of a number decides whether it is divisible by \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the hundreds digit"
+        },
+        {
+          "label": "B",
+          "text": "the tens digit"
+        },
+        {
+          "label": "C",
+          "text": "the ones digit"
+        },
+        {
+          "label": "D",
+          "text": "the number of digits"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the hundreds digit. Looked at the place with the biggest value; \\(547\\) has hundreds digit \\(5\\) yet ends in \\(7\\) and is not a multiple of \\(5\\). Only the ones digit decides."
+        },
+        {
+          "label": "B",
+          "text": "Chose the tens digit. Moved one place too far left; \\(253\\) has tens digit \\(5\\) yet ends in \\(3\\) and is not a multiple of \\(5\\). Only the ones digit decides."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A number is divisible by \\(5\\) exactly when its ones digit is \\(0\\) or \\(5\\); \\(535\\) ends in \\(5\\) and \\(535 = 107 × 5\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the number of digits. Judged by the length of the number; \\(55\\) and \\(505\\) are both multiples of \\(5\\), one short and one long, so length decides nothing. Only the ones digit decides."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "A number pattern repeats \\(4\\); \\(0\\); \\(9\\); \\(6\\) again and again: \\(4\\); \\(0\\); \\(9\\); \\(6\\); \\(4\\); \\(0\\); and so on. What is the 7th number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). Took the start of the second group at the 5th place; counting on two more places reaches \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0\\). Stopped at the 6th place, which holds \\(0\\); one place further on is the 7th, which holds \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Took the 4th place, where the first group ends; the 7th place sits three places later and holds \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Count along the places: \\(4\\); \\(0\\); \\(9\\); \\(6\\); \\(4\\); \\(0\\); \\(9\\) — the 7th number is \\(9\\). (bw: repeating patterns, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Four sentences about numbers are on the board. Which sentence is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(47\\) is even."
+        },
+        {
+          "label": "B",
+          "text": "\\(52\\) is odd."
+        },
+        {
+          "label": "C",
+          "text": "\\(86\\) is even."
+        },
+        {
+          "label": "D",
+          "text": "\\(70\\) is odd."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"\\(47\\) is even\". Judged \\(47\\) by its tens digit \\(4\\), which is even; the ones digit \\(7\\) makes \\(47\\) odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"\\(52\\) is odd\". Called \\(52\\) odd because it contains the odd digit \\(5\\); the ones digit \\(2\\) makes \\(52\\) even."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(86\\) ends in \\(6\\), and \\(6\\) is even, so \\(86\\) is even. (bw: odd and even numbers, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"\\(70\\) is odd\". Treated the ones digit \\(0\\) as odd; \\(0\\) is an even digit, so \\(70\\) is even."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Which number times itself gives \\(64\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(8 × 8 = 64\\), the same number multiplied by itself. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\). Multiplied \\(7 × 7\\), which gives \\(49\\), not \\(64\\), so \\(7\\) is one too small. \\(8 × 8 = 64\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(32\\). Divided \\(64\\) by \\(2\\), but halving uses the pair \\(2 × 32\\), and the two factors must be equal. \\(8 × 8 = 64\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Multiplied \\(6 × 6\\), which gives \\(36\\), not \\(64\\), so \\(6\\) is too small. \\(8 × 8 = 64\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Meena packs water bottles into crates of \\(8\\), with none left over. Which could be the total number of bottles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(78\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(72\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(44\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(63\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(78\\). Treated ending in \\(8\\) as enough, but counting in eights goes \\(72\\); \\(80\\), skipping \\(78\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(72 = 8 × 9\\), so \\(9\\) crates of \\(8\\) hold exactly \\(72\\) bottles. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(44\\). Counted in eights but started at \\(4\\) — \\(4\\); \\(12\\); \\(20\\); \\(28\\); \\(36\\); \\(44\\) — instead of starting at \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(63\\). Counted in sevens — \\(7\\); \\(14\\); …; \\(63\\) — instead of eights; \\(63\\) bottles would leave \\(7\\) over."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "One number is hidden in the pattern \\(70\\); \\(64\\); ?; \\(52\\); \\(46\\). What is the hidden number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(59\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(58\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(56\\). Took the step as \\(8\\) instead of \\(6\\); the pattern falls by \\(70 − 64 = 6\\), so \\(64 − 6 = 58\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(59\\). Took the step as \\(5\\) instead of \\(6\\); the step is \\(70 − 64 = 6\\), so \\(64 − 6 = 58\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(57\\). Took the step as \\(7\\) instead of \\(6\\); counting \\(70\\); \\(64\\) shows a fall of \\(6\\), so \\(64 − 6 = 58\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The pattern falls by \\(70 − 64 = 6\\), so the hidden number is \\(64 − 6 = 58\\). (bw: counting on in equal steps, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Asha writes four numbers. Which one is divisible by \\(100\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4300\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4003\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4030\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3040\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The last two digits of \\(4300\\) are \\(00\\), so \\(4300\\) is divisible by \\(100\\): \\(4300 = 43 × 100\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4003\\). Treated the \\(00\\) in the middle as an ending; the last two digits of \\(4003\\) are \\(03\\). \\(4300\\) ends in \\(00\\), so it is the multiple of \\(100\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4030\\). Stopped after seeing the final \\(0\\); one ending zero gives a multiple of \\(10\\), but \\(100\\) needs the last two digits to be \\(00\\), and \\(4030\\) ends in \\(30\\). \\(4300\\) ends in \\(00\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3040\\). Counted two zeros anywhere in the number as enough; the zeros must be the last two digits, and \\(3040\\) ends in \\(40\\). \\(4300\\) ends in \\(00\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A shawl border shows: star; moon; sun; flower; star; moon; sun; flower; star. Which shape comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "sun"
+        },
+        {
+          "label": "B",
+          "text": "moon"
+        },
+        {
+          "label": "C",
+          "text": "star"
+        },
+        {
+          "label": "D",
+          "text": "flower"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose sun. Skipped the moon that follows each star and jumped two shapes along the group."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The group star; moon; sun; flower repeats; the row ends on star, so moon follows. (bw: repeating patterns, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose star. Stitched the same shape again instead of moving one step along the group."
+        },
+        {
+          "label": "D",
+          "text": "Chose flower. Moved one shape backwards in the group; flower comes before each star, not after it."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Exactly one of these numbers is even. Which is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(53\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(61\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(85\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(90\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(53\\). Added the digits \\(5 + 3 = 8\\) and called \\(53\\) even because \\(8\\) is even; the ones digit \\(3\\) is odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(61\\). Judged \\(61\\) by its tens digit \\(6\\), which is even; the ones digit \\(1\\) makes \\(61\\) odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(85\\). Called \\(85\\) even because it contains the even digit \\(8\\); only the ones digit decides, and \\(5\\) is odd."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(90\\) ends in \\(0\\), and \\(0\\) is an even digit, so \\(90\\) is even. (bw: odd and even numbers, from earlier years.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Meena puts her marbles in \\(5\\) equal rows with \\(5\\) marbles in each row. How many marbles does she have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\). Added \\(5 + 5\\) instead of multiplying the rows by the marbles in each row. \\(5 × 5 = 25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\). Multiplied \\(5 × 4\\), counting one row short, but there are \\(5\\) full rows. \\(5 × 5 = 25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Multiply rows by marbles in each row: \\(5 × 5 = 25\\), a square number. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\). Multiplied \\(5 × 6\\), counting one row too many, but there are only \\(5\\) rows. \\(5 × 5 = 25\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Lakshmi has only ₹ \\(100\\) notes. Which amount can she pay exactly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(800\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(810\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(850\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(406\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Eight ₹ \\(100\\) notes make exactly \\(800\\): count \\(100\\); \\(200\\); …; \\(800\\). (bw: multiples, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(810\\). Treated ending in \\(0\\) as enough, but ₹ \\(100\\) notes make only full hundreds: \\(800\\); \\(900\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(850\\). Mixed in a ₹ \\(50\\) note to reach \\(850\\), but Lakshmi has only ₹ \\(100\\) notes."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(406\\). Spotted the \\(0\\) in the middle of \\(406\\), but counting in hundreds goes \\(400\\); \\(500\\), never \\(406\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Lakshmi writes the pattern \\(312\\); \\(304\\); \\(296\\); \\(288\\). What is her next number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(296\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(272\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(278\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(280\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(296\\). Added the step \\(8\\) to \\(288\\), going back up; the pattern falls by \\(8\\), so \\(288 − 8 = 280\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(272\\). Subtracted \\(16\\), two steps at once: \\(288 − 16 = 272\\); one step gives \\(288 − 8 = 280\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(278\\). Subtracted \\(10\\), treating the step as a round ten; the step is \\(8\\), so \\(288 − 8 = 280\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The pattern falls by \\(312 − 304 = 8\\), so the next number is \\(288 − 8 = 280\\). (bw: multiples, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "For a function, Vijay puts all the chairs into equal rows of \\(10\\) with none left over. Which number of chairs lets him do this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(604\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(456\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(640\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(465\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(604\\). Counted the \\(0\\) in the tens place as the final \\(0\\); the ones digit decides, and \\(604\\) ends in \\(4\\). \\(640\\) ends in \\(0\\), giving \\(64\\) full rows."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(456\\). Settled for an even number; the test for \\(2\\) accepts the ending \\(6\\), but rows of \\(10\\) need the ending \\(0\\). \\(640\\) ends in \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(640\\) ends in \\(0\\), so \\(640 = 64 × 10\\): exactly \\(64\\) full rows of \\(10\\) chairs. (bw: the multiplication tables, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(465\\). Used the test for \\(5\\); the ending \\(5\\) makes a multiple of \\(5\\), but rows of \\(10\\) need the ending \\(0\\). \\(640\\) ends in \\(0\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Festival lights hang in the order red; orange; blue; white; red; orange; blue; white; and so on. Asha looks at the 10th light. What colour does she see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "red"
+        },
+        {
+          "label": "B",
+          "text": "orange"
+        },
+        {
+          "label": "C",
+          "text": "blue"
+        },
+        {
+          "label": "D",
+          "text": "white"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose red. Stopped at the 9th light, where the third group begins, one light short of \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Two full groups cover \\(8\\) lights, and \\(2\\) more reach the 10th: red, then orange. The 10th light is orange. (bw: repeating patterns, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose blue. Counted one light too many, reaching the 11th light instead of the 10th."
+        },
+        {
+          "label": "D",
+          "text": "Chose white. Finished the whole third group at the 12th light instead of stopping at the 10th."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Four coaches of the evening train still need cleaning. Which of their numbers is even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(46\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\). Added the digits \\(1 + 9 = 10\\) and called \\(19\\) even because \\(10\\) is even; the ones digit \\(9\\) is odd."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(23\\). Judged \\(23\\) by its tens digit \\(2\\), which is even; the ones digit \\(3\\) makes \\(23\\) odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(35\\). Called \\(35\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(35\\) ends in \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The ones digit of \\(46\\) is \\(6\\), and \\(6\\) is even, so \\(46\\) is even. (bw: earlier in this chapter the same skill was used for finding the even assembly row number.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A kolam design uses \\(28\\) dots in equal rows. How many dots could each row have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\). Divided \\(28\\) by \\(5\\), got \\(5\\) remainder \\(3\\), and ignored the remainder. Rows of \\(7\\) work exactly: \\(4 × 7 = 28\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\). Counted in sixes — \\(6\\); \\(12\\); \\(18\\); \\(24\\); \\(30\\) — and stopped at \\(24\\), expecting \\(28\\) to come next. The count skips \\(28\\); \\(4 × 7 = 28\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(4 × 7 = 28\\), so \\(28\\) dots make \\(4\\) equal rows of \\(7\\) with none left over. (bw: earlier in this chapter the same skill was used for finding a factor of \\(20\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). Took \\(8\\) because the digit \\(8\\) appears in \\(28\\), but \\(8 × 3 = 24\\) and \\(8 × 4 = 32\\), so the count skips \\(28\\). \\(4 × 7 = 28\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Stamps come in full sheets of \\(10\\). Ravi buys only full sheets. Which could be his number of stamps?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(545\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(540\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(304\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(548\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(545\\). Treated ending in \\(5\\) as enough, but full sheets of \\(10\\) give totals ending in \\(0\\): \\(540\\); \\(550\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(540\\) ends in \\(0\\), so \\(54\\) full sheets of \\(10\\) give exactly \\(540\\). (bw: earlier in this chapter the same skill was used for spotting numbers in the tens count.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(304\\). Spotted the \\(0\\) inside \\(304\\), but the ones digit is \\(4\\), so \\(4\\) stamps would be loose."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(548\\). Picked an even number, but sheets of \\(10\\) need a \\(0\\) at the end; \\(548\\) leaves \\(8\\) loose stamps."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Arjun's pattern is \\(85\\); \\(76\\); \\(67\\); \\(58\\). Which number should he write next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(67\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(58\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The pattern falls by \\(85 − 76 = 9\\), so the next number is \\(58 − 9 = 49\\). (bw: earlier in this chapter the same skill was used for continuing a falling sequence.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(67\\). Added the step \\(9\\) to \\(58\\), going back up; the pattern falls, so \\(58 − 9 = 49\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(58\\). Repeated the last given term instead of stepping on; one more step of \\(9\\) down gives \\(58 − 9 = 49\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\). Subtracted \\(18\\), two steps at once: \\(58 − 18 = 40\\); one step gives \\(58 − 9 = 49\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Meena fills library shelves that hold \\(5\\) books each, with every shelf full and no book left over. How many books could she have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(84\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(254\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(420\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(452\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(84\\). Divided \\(420\\) by \\(5\\) and answered with the number of shelves; the question asks for the number of books, and \\(84\\) ends in \\(4\\), not \\(0\\) or \\(5\\). \\(420\\) works."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(254\\). Looked at the tens digit \\(5\\); only the ones digit matters, and \\(254\\) ends in \\(4\\). \\(420\\) ends in \\(0\\), so full shelves of \\(5\\) fit."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(420\\) ends in \\(0\\), so it is a multiple of \\(5\\): \\(420 = 84 × 5\\), which fills \\(84\\) shelves. (bw: earlier in this chapter the same skill was used for picking out multiples of \\(5\\) by their ones digit.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(452\\). Applied the test for \\(2\\); the even ending \\(2\\) shows divisibility by \\(2\\), but shelves of \\(5\\) need the ending \\(0\\) or \\(5\\). \\(420\\) ends in \\(0\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A shawl border is stitched by repeating dot; cross; leaf; ring. Which shape sits at the 7th place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "ring"
+        },
+        {
+          "label": "B",
+          "text": "cross"
+        },
+        {
+          "label": "C",
+          "text": "dot"
+        },
+        {
+          "label": "D",
+          "text": "leaf"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ring. Counted one place too many, to the 8th shape, which ends the second group."
+        },
+        {
+          "label": "B",
+          "text": "Chose cross. Stopped counting one place early, at the 6th shape; one more step reaches leaf."
+        },
+        {
+          "label": "C",
+          "text": "Chose dot. Counted the group as three shapes, making \\(7 = 3 + 3 + 1\\) land on dot; the group dot; cross; leaf; ring has \\(4\\) shapes."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One full group covers \\(4\\) places, and \\(3\\) more places reach the 7th: dot, cross, leaf. The 7th shape is leaf. (bw: earlier in this chapter the same skill was used for finding the 7th number of a repeating number pattern.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Padma's lane has four houses with these numbers. Which of the house numbers is even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(63\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(81\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(57\\). Added the digits \\(5 + 7 = 12\\) and called \\(57\\) even because \\(12\\) is even; the ones digit \\(7\\) is odd."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(60\\) ends in \\(0\\), and \\(0\\) is an even digit, so \\(60\\) is even. (bw: earlier in this chapter the same skill was used for finding the even number ending in \\(0\\) in a list.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(63\\). Called \\(63\\) even because it contains the even digit \\(6\\); only the ones digit decides, and \\(3\\) is odd."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(81\\). Took the parity from the \\(80\\) inside \\(81\\); the extra \\(1\\) makes the ones digit \\(1\\), so \\(81\\) is odd."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A square room floor has \\(81\\) tiles, with the same number of rows as tiles in each row. How many tiles are in each row?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(9 × 9 = 81\\), so there are \\(9\\) rows with \\(9\\) tiles in each row. (bw: earlier in this chapter the same skill was used for finding the number that times itself gives \\(64\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\). Divided \\(81\\) by \\(3\\) to get \\(27\\), but \\(3\\) rows of \\(27\\) is not square, since the rows must equal the tiles per row. \\(9 × 9 = 81\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\). Multiplied \\(8 × 8\\), which gives \\(64\\), not \\(81\\), so \\(8\\) is one too small. \\(9 × 9 = 81\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\). Multiplied \\(10 × 10\\), which gives \\(100\\), not \\(81\\), so \\(10\\) is one too big. \\(9 × 9 = 81\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Exactly one of these numbers is a multiple of \\(8\\). Which one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(54\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(68\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(64\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(66\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(54\\). Counted in sixes — \\(6\\); \\(12\\); …; \\(54\\) — instead of eights; \\(54\\) is not in the eights count."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(68\\). Treated ending in \\(8\\) as enough, but the eights count goes \\(64\\); \\(72\\), skipping \\(68\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(64 = 8 × 8\\), so counting in eights lands on \\(64\\). (bw: earlier in this chapter the same skill was used for totals that fill crates of \\(8\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(66\\). Picked an even number, but not every even number is in the eights count, which goes \\(64\\); \\(72\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The numbers \\(509\\); \\(503\\); \\(497\\); \\(491\\) fall by the same amount. What is the next number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(497\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(485\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(491\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(479\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(497\\). Added the step \\(6\\) to \\(491\\), going back up; the numbers fall by \\(6\\), so \\(491 − 6 = 485\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The fall is \\(509 − 503 = 6\\), so the next number is \\(491 − 6 = 485\\). (bw: earlier in this chapter the same skill was used for continuing a falling pattern with three-digit numbers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(491\\). Repeated the last given number instead of stepping on; one more step of \\(6\\) down gives \\(491 − 6 = 485\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(479\\). Subtracted \\(12\\), two steps at once: \\(491 − 12 = 479\\); one step gives \\(491 − 6 = 485\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A sweet shop sells sweets only in full boxes of \\(100\\). Which total number of sweets makes full boxes exactly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2600\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2006\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1002\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2650\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2600\\) ends in \\(00\\), so \\(2600 = 26 × 100\\): exactly \\(26\\) full boxes. (bw: earlier in this chapter the same skill was used for picking out multiples of \\(100\\) by their last two digits.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2006\\). Treated the \\(00\\) in the middle as the ending; the last two digits of \\(2006\\) are \\(06\\). \\(2600\\) ends in \\(00\\), so \\(26\\) full boxes fit."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1002\\). Read the \\(100\\) at the start as making a multiple of \\(100\\); the last two digits decide, and \\(1002\\) ends in \\(02\\). \\(2600\\) ends in \\(00\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2650\\). Checked only the final \\(0\\); one ending zero passes the test for \\(10\\), but boxes of \\(100\\) need the ending \\(00\\), and \\(2650\\) ends in \\(50\\). \\(2600\\) ends in \\(00\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Meena strings beads over and over in the order green; pink; yellow; black. What colour does she string 11th?",
+      "options": [
+        {
+          "label": "A",
+          "text": "green"
+        },
+        {
+          "label": "B",
+          "text": "pink"
+        },
+        {
+          "label": "C",
+          "text": "black"
+        },
+        {
+          "label": "D",
+          "text": "yellow"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose green. Gave the 9th bead, where the third group begins, instead of counting \\(3\\) beads into that group."
+        },
+        {
+          "label": "B",
+          "text": "Chose pink. Divided \\(11\\) by \\(4\\) and used the quotient \\(2\\) to pick the 2nd colour; counting the beads gives yellow."
+        },
+        {
+          "label": "C",
+          "text": "Chose black. Counted one bead too far, to the 12th bead, which ends the third group."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Two full groups cover \\(8\\) beads; three more, green, pink, yellow, reach the 11th bead, so it is yellow. (bw: earlier in this chapter the same skill was used for finding the colour of the 10th festival light.)"
+        }
+      ]
+    }
+  ]
+}
