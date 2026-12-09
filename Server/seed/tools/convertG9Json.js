@@ -61,6 +61,16 @@ const CHAPTERS = {
     num: 10, slug: 'ch-10-rates-of-change', name: 'Rates of Change', file: 'RatesOfChange',
     topics: 'Distance-time, conversion and speed-time graphs, acceleration, distance as the area under a speed-time graph, the gradient of a curve, derivatives and stationary points',
     short: 'rates of change', l4Minutes: 25
+  },
+  'ch11-euclid-reasoning-proof': {
+    num: 11, slug: 'ch-11-euclid-reasoning-proof', name: 'Euclid, Reasoning and Proof', file: 'EuclidReasoningProof',
+    topics: "Euclid's definitions, postulates and common notions, the fifth postulate and its equivalents, statements, quantifiers, converse and contrapositive, verifying and counterexamples, inductive and deductive reasoning, checking a short proof",
+    short: 'euclid, reasoning and proof', l4Minutes: 45
+  },
+  'ch12-lines-angles': {
+    num: 12, slug: 'ch-12-lines-angles', name: 'Lines and Angles', file: 'LinesAngles',
+    topics: 'Terms and classification, angle pairs at a point and on a line, transversal relations, converses and parallelism tests, triangle angle sum and exterior angle, angle chases with reasons',
+    short: 'lines and angles', l4Minutes: 35
   }
 };
 
