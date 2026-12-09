@@ -106,6 +106,32 @@ router.get('/scores', async (req, res) => {
     }
 });
 
+// Admin home: how many students have attempted each course. Counted inside MongoDB, so no
+// student documents are loaded; holds no personal data, so it is not written to the audit log.
+// Each exam family's attempts live in that family's own collection (addExamAttempt), and email is
+// unique per collection, so a document count is a student count.
+router.get('/summary', async (req, res) => {
+    try {
+        const counts = {};
+        if (req.demo) {
+            counts.maths = (await demoMathDocs()).filter((d) => (d.attempts || []).length > 0).length;
+            FAMILIES.forEach((f) => { counts[f] = 0; });
+        } else {
+            const hasAttempts = { 'attempts.0': { $exists: true } };
+            const [maths, ...exams] = await Promise.all([
+                MathScore.countDocuments(hasAttempts),
+                ...FAMILIES.map((f) => scoresFor(f).countDocuments(hasAttempts))
+            ]);
+            counts.maths = maths;
+            FAMILIES.forEach((f, i) => { counts[f] = exams[i]; });
+        }
+        res.status(200).json({ counts, demo: !!req.demo });
+    } catch (err) {
+        console.error('[admin/summary] failed:', err.message);
+        res.status(500).json({ error: 'Server error' });
+    }
+});
+
 // Maths chapters with their levels and topic (cluster) names, for the chapter / gap dashboards.
 // Curriculum only, no student data, so the same in demo mode.
 router.get('/math/catalog', async (req, res) => {
@@ -358,41 +384,78 @@ router.get('/exam-performance', async (req, res) => {
     }
 });
 
+// Fields of each attempt that the activity feed reads (the status / accuracy rules in scoreStats
+// need only the counters, never the answers).
+const MATH_ACTIVITY_FIELDS = ['_id', 'date', 'chapter_name', 'level', 'warmup_correct', 'warmup_total',
+    'diagnostic_correct', 'diagnostic_total', 'diagnostic_unattempted', 'recheck_correct', 'recheck_total'];
+const EXAM_ACTIVITY_FIELDS = ['_id', 'date', 'exam', 'exam_label', 'section_name', 'percent', 'correct', 'total'];
+const VOCAB_ACTIVITY_FIELDS = ['_id', 'date', 'questions.is_correct'];
+
+// The newest `limit` entries of one score collection's attempt array, newest first, as
+// [{ username, email, item }]. Sorting and limiting happen inside MongoDB, so only `limit` small
+// rows come back instead of every student's every attempt.
+async function latestEntries(Model, arrayField, fields, limit) {
+    const project = { username: 1, email: 1 };
+    fields.forEach((f) => { project[`${arrayField}.${f}`] = 1; });
+    const rows = await Model.aggregate([
+        { $project: project },
+        { $unwind: `$${arrayField}` },
+        { $sort: { [`${arrayField}.date`]: -1 } },
+        { $limit: limit }
+    ]);
+    return rows.map((r) => ({ username: r.username, email: r.email, item: r[arrayField] }));
+}
+
+// { maths, english, exams } lists of { username, studentId, item, family? } for the activity feed.
+async function activityEntries(req, limit) {
+    if (req.demo) {
+        const docs = await mathDocs(req);
+        const maths = docs.flatMap((doc) => (doc.attempts || []).map((item) => ({ username: doc.username, studentId: doc.studentId, item })));
+        return { maths, english: [], exams: [] };
+    }
+    const [maths, english, ...perFamily] = await Promise.all([
+        latestEntries(MathScore, 'attempts', MATH_ACTIVITY_FIELDS, limit),
+        latestEntries(VocabScore, 'assessments', VOCAB_ACTIVITY_FIELDS, limit),
+        ...FAMILIES.map((f) => latestEntries(scoresFor(f), 'attempts', EXAM_ACTIVITY_FIELDS, limit)
+            .then((rows) => rows.map((r) => ({ ...r, family: f }))))
+    ]);
+    const exams = perFamily.flat();
+    const ids = await publicIdsFor([...maths, ...english, ...exams].map((r) => r.email));
+    const withId = ({ email, ...r }) => ({ ...r, studentId: ids.get(email) || null });
+    return { maths: maths.map(withId), english: english.map(withId), exams: exams.map(withId) };
+}
+
 router.get('/recent-activity', async (req, res) => {
     try {
         const limit = Math.min(parseInt(req.query.limit, 10) || 15, 50);
-        const [mathRows, vocabRows, exams] = await Promise.all([
-            mathDocs(req),
-            vocabDocs(req, 'username email assessments._id assessments.date assessments.questions.is_correct'),
-            examRows(req)
-        ]);
-        const who = (doc) => ({ username: doc.username, studentId: doc.studentId });
+        const entries = await activityEntries(req, limit);
+        const who = (row) => ({ username: row.username, studentId: row.studentId });
 
-        const examActivity = exams.flatMap((row) => row.attempts.map((attempt) => ({
-            id: String(attempt._id),
+        const examActivity = entries.exams.map((row) => ({
+            id: String(row.item._id),
             subject: 'exams',
             ...who(row),
-            topic: `${attempt.exam_label || attempt.exam}${attempt.section_name ? ` — ${attempt.section_name}` : ''}`,
-            percentage: attempt.percent,
-            date: attempt.date
-        })));
-        const mathActivity = mathRows.flatMap((doc) => (doc.attempts || []).map((attempt) => ({
-            id: String(attempt._id),
+            topic: `${row.item.exam_label || row.item.exam}${row.item.section_name ? ` — ${row.item.section_name}` : ''}`,
+            percentage: examPercent(row.item),
+            date: row.item.date
+        }));
+        const mathActivity = entries.maths.map((row) => ({
+            id: String(row.item._id),
             subject: 'maths',
-            ...who(doc),
-            topic: `${attempt.chapter_name} — Level ${attempt.level}`,
-            status: attemptStatus(attempt),
-            percentage: Math.round(accuracyForAttempt(attempt)),
-            date: attempt.date
-        })));
-        const vocabActivity = vocabRows.flatMap((doc) => (doc.assessments || []).map((assessment) => ({
-            id: String(assessment._id),
+            ...who(row),
+            topic: `${row.item.chapter_name} — Level ${row.item.level}`,
+            status: attemptStatus(row.item),
+            percentage: Math.round(accuracyForAttempt(row.item)),
+            date: row.item.date
+        }));
+        const vocabActivity = entries.english.map((row) => ({
+            id: String(row.item._id),
             subject: 'english',
-            ...who(doc),
+            ...who(row),
             topic: 'Vocabulary Assessment',
-            percentage: Math.round(accuracyForAssessment(assessment)),
-            date: assessment.date
-        })));
+            percentage: Math.round(accuracyForAssessment({ questions: row.item.questions || [] })),
+            date: row.item.date
+        }));
 
         const activity = [...mathActivity, ...vocabActivity, ...examActivity]
             .sort((a, b) => new Date(b.date) - new Date(a.date))

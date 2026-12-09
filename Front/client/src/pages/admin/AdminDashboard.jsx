@@ -2,21 +2,22 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { apiFetch } from '../../api/client';
 import RecentActivityBell from '../../components/admin/RecentActivityBell';
-import { COURSE_GROUPS, courseStudents } from './adminCourses';
+import { COURSE_GROUPS } from './adminCourses';
 import './admin.css';
 
 export default function AdminDashboard() {
-  const [scores, setScores] = useState(null);
+  // Only the per-course student counts are shown here, so only those are fetched (not every attempt).
+  const [counts, setCounts] = useState(null);
   const [error, setError] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const response = await apiFetch('/admin/scores');
+        const response = await apiFetch('/admin/summary');
         if (!response.ok) throw new Error('Failed to load admin data');
         const data = await response.json();
-        if (!cancelled) setScores({ math: [], exams: [], ...data });
+        if (!cancelled) setCounts(data.counts || {});
       } catch (err) {
         console.error('Error loading admin dashboard:', err);
         if (!cancelled) setError('Failed to load admin dashboard data.');
@@ -27,7 +28,7 @@ export default function AdminDashboard() {
     };
   }, []);
 
-  const studentCount = (key) => (scores ? courseStudents(scores, key).length : null);
+  const studentCount = (key) => (counts ? counts[key] ?? 0 : null);
 
   return (
     <section className="adm-page">

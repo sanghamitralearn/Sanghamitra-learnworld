@@ -58,7 +58,7 @@ describe('opaque student ids', () => {
 });
 
 describe('no full email in any admin response', () => {
-    for (const path of ['/admin/scores', '/admin/scores?answers=1', '/admin/recent-activity', '/admin/exam-performance', '/admin/notifications']) {
+    for (const path of ['/admin/scores', '/admin/scores?answers=1', '/admin/summary', '/admin/recent-activity', '/admin/exam-performance', '/admin/notifications']) {
         test(`GET ${path}`, async () => {
             const { body } = await json('GET', path, 'admin');
             assertNoRealEmail(body, path);
@@ -80,6 +80,40 @@ describe('no full email in any admin response', () => {
         const row = body.math.find((d) => d.username === 'Asha Rao');
         assert.equal(row.studentId, ctx.users.asha.publicId);
         assert.equal(row.email, undefined);
+    });
+});
+
+describe('admin home summary and activity feed', () => {
+    test('summary counts the students per course, matching the full list', async () => {
+        const { body } = await json('GET', '/admin/summary', 'admin');
+        const { body: scores } = await json('GET', '/admin/scores', 'admin');
+        assert.equal(body.counts.maths, scores.math.filter((d) => d.attempts.length > 0).length);
+        assert.equal(body.counts.maths, 1);
+        assert.equal(body.counts.sat, 2);
+        assert.equal(body.counts.gre, 0);
+        assert.equal(body.demo, false);
+    });
+
+    test('summary in demo mode counts only fictional students', async () => {
+        const { body } = await json('GET', '/admin/summary', 'demo');
+        const { body: scores } = await json('GET', '/admin/scores', 'demo');
+        assert.equal(body.demo, true);
+        assert.equal(body.counts.maths, scores.math.length);
+        assert.equal(body.counts.sat, 0);
+    });
+
+    test('activity feed lists every subject newest first, linked by studentId', async () => {
+        const { body } = await json('GET', '/admin/recent-activity', 'admin');
+        assert.deepEqual(body.map((a) => a.subject), ['exams', 'exams', 'maths', 'english']);
+        const dates = body.map((a) => new Date(a.date).getTime());
+        assert.deepEqual(dates, [...dates].sort((a, b) => b - a));
+        const maths = body.find((a) => a.subject === 'maths');
+        assert.equal(maths.studentId, ctx.users.asha.publicId);
+        assert.equal(maths.topic, 'Numbers — Level 1');
+        assert.equal(maths.percentage, 0);
+        assert.equal(body.find((a) => a.subject === 'english').percentage, 0);
+        assert.equal(body.find((a) => a.subject === 'exams').percentage, 25);
+        assert.equal((await json('GET', '/admin/recent-activity?limit=2', 'admin')).body.length, 2);
     });
 });
 
