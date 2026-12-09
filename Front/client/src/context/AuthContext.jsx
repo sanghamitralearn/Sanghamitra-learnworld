@@ -15,10 +15,12 @@ export function AuthProvider({ children }) {
       const data = await response.json();
       setAuthenticated(Boolean(data.authenticated));
       setRole(data.role || null);
+      return data.authenticated ? (data.role || null) : null;
     } catch (error) {
       console.error('Error checking authentication:', error);
       setAuthenticated(false);
       setRole(null);
+      return null;
     } finally {
       setChecked(true);
     }

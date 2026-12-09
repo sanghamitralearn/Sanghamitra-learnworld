@@ -65,7 +65,8 @@ export default function Login() {
   const navigate = useNavigate();
   const { checkAuth } = useAuth();
   const [searchParams] = useSearchParams();
-  const redirectPath = searchParams.get('redirectPath') || '/dashboard';
+  const requestedPath = searchParams.get('redirectPath');
+  const redirectPath = requestedPath || '/dashboard';
   const infoMessage = searchParams.get('message');
 
   const [email, setEmail] = useState('');
@@ -86,8 +87,10 @@ export default function Login() {
       const data = await response.json();
 
       if (response.ok) {
-        await checkAuth();
-        navigate(redirectPath);
+        const role = await checkAuth();
+        // Staff accounts land on the admin panel unless a specific page was requested.
+        const isStaffRole = role === 'admin' || role === 'demo';
+        navigate(!requestedPath && isStaffRole ? '/admin' : redirectPath);
       } else {
         setMessage(`Login failed: ${data.error}`);
       }
