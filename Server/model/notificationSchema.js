@@ -8,6 +8,8 @@ const notificationSchema = new mongoose.Schema({
     createdAt: { type: Date, default: Date.now },
     dismissedBy: [{ type: mongoose.Schema.Types.ObjectId }]
 });
+// The admin bell lists notifications newest first.
+notificationSchema.index({ createdAt: -1 });
 
 const Notification = mongoose.model('Notification', notificationSchema, 'notifications');
 

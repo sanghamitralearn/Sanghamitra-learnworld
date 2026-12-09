@@ -63,6 +63,8 @@ const mathScoreSchema = new mongoose.Schema({
   email: { type: String, required: true },
   attempts: { type: [attemptSchema], default: [] }
 });
+// One document per student. Every dashboard load, attempt save and in-test autosave filters by email.
+mathScoreSchema.index({ email: 1 }, { unique: true });
 
 const MathScore = mongoose.model('MathScore', mathScoreSchema, 'math_scores');
 

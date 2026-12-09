@@ -17,7 +17,10 @@ const userSchema = new mongoose.Schema({
     },
     email: {
         type: String,
-        required: true
+        required: true,
+        // Sign-in, register and the admin's email -> studentId lookup all filter by email.
+        // Not unique yet: the live data still has duplicate accounts for a few emails.
+        index: true
     },
     password: {
         type: String,

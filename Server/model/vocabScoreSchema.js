@@ -26,6 +26,8 @@ const vocabScoreSchema = new mongoose.Schema({
   registered_date: { type: Date, default: Date.now },
   assessments: { type: [assessmentSchema], required: true }
 });
+// Not unique: addOrUpdateAssessment keys on username + email, so one email can own more than one doc.
+vocabScoreSchema.index({ email: 1 });
 
 const VocabScore = mongoose.model('VocabScore', vocabScoreSchema, 'vocab_scores');
 

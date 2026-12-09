@@ -24,6 +24,7 @@ const writingResponseSchema = new mongoose.Schema({
   email: { type: String, required: true },
   responses: { type: [essaySchema], default: [] }
 });
+writingResponseSchema.index({ email: 1 });
 
 const WritingResponse = mongoose.model('WritingResponse', writingResponseSchema, 'gre_writing_response');
 
