@@ -11,7 +11,7 @@ const { notifyNewMathAttempt } = require('../utils/notify');
 // Public: catalog of every grade/chapter/level combination, used by the Math hub page.
 router.get('/catalog', async (req, res) => {
   try {
-    const chapters = await MathChapter.find({}).sort({ grade: 1, chapterName: 1, level: 1 });
+    const chapters = await MathChapter.find({ hidden: { $ne: true } }).sort({ grade: 1, chapterName: 1, level: 1 });
     res.json(chapters);
   } catch (err) {
     res.status(500).json({ error: 'Server error' });

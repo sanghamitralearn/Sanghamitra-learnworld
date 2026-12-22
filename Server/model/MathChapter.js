@@ -13,7 +13,10 @@ const mathChapterSchema = new mongoose.Schema({
   description: { type: String, default: '' },
   clusterNames: { type: Map, of: String, default: {} },
   gateReviewHTML: { type: String, default: '' },
-  timedSeconds: { type: Number, default: 0 }          // 0 = untimed (levels 1-3), > 0 for level 4
+  timedSeconds: { type: Number, default: 0 },         // 0 = untimed (levels 1-3), > 0 for level 4
+  // Retired chapter: kept (with its questions) so old attempts still resolve, but left out of the
+  // public catalog. See seed/hideOldG8Chapters.js.
+  hidden: { type: Boolean, default: false }
 });
 
 mathChapterSchema.index({ grade: 1, chapterSlug: 1, level: 1 }, { unique: true });

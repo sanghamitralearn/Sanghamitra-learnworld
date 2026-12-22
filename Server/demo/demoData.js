@@ -46,7 +46,7 @@ const hexId = (rand) => Array.from({ length: 24 }, () => Math.floor(rand() * 16)
 // chapters whose wrong options carry misconception tags, so mistake patterns show.
 // { 'grade-5': { levels, questions } }
 async function loadBanks() {
-    const catalog = await MathChapter.find({ level: { $lte: 3 } }).select('grade chapterSlug chapterName level').lean();
+    const catalog = await MathChapter.find({ level: { $lte: 3 }, hidden: { $ne: true } }).select('grade chapterSlug chapterName level').lean();
     const byGrade = new Map();
     catalog.forEach((c) => {
         if (!byGrade.has(c.grade)) byGrade.set(c.grade, []);
