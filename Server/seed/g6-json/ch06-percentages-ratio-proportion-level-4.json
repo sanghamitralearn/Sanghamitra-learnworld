@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Percent: meaning and equivalence"
+    },
+    {
+      "id": "C2",
+      "name": "Percentages of quantities and shapes"
+    },
+    {
+      "id": "C3",
+      "name": "Ratio: meaning, simplifying and comparing"
+    },
+    {
+      "id": "C4",
+      "name": "Dividing in a given ratio"
+    },
+    {
+      "id": "C5",
+      "name": "Proportion and the unitary method"
+    },
+    {
+      "id": "C6",
+      "name": "Mixed and multi-step percentage, ratio and proportion problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 30 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are longer questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "Tanks: P \\(0.4\\) full, Q \\(\\frac{3}{5}\\) full, R \\(65\\%\\) empty. Least full is how full?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\%\\) of the tank"
+        },
+        {
+          "label": "B",
+          "text": "\\(65\\%\\) of the tank"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\%\\) of the tank"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\%\\) of the tank"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. P = \\(0.4 = 40\\%\\), Q = \\(\\frac{3}{5} = 60\\%\\) and R = \\(100\\% − 65\\% = 35\\%\\) full. The least full is \\(35\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(65\\%\\) of the tank. Gave R's empty percentage as how full it is. R is \\(100\\% − 65\\% = 35\\%\\) full."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\%\\) of the tank. Took \\(65\\%\\) empty as \\(65\\%\\) full, so P at \\(0.4 = 40\\%\\) looked least. R is \\(100\\% − 65\\% = 35\\%\\) full, which is less."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\%\\) of the tank. Picked the fullest tank, Q at \\(\\frac{3}{5} = 60\\%\\), not the least full. The least full is R at \\(35\\%\\)."
+        }
+      ],
+      "retry_hint": "Change each tank into how full it is, as a percentage, before comparing."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "Share \\(540\\) paise in the ratio \\(2 : 7\\). How many rupees is the larger share?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(42\\) (larger share)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(4.20\\) (larger share)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(1.20\\) (larger share)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(2.70\\) (larger share)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(42\\) (larger share). Turned \\(420\\) paise into rupees by dividing by \\(10\\): \\(420 ÷ 10 = 42\\). A rupee is \\(100\\) paise: \\(420 ÷ 100 = 4.20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A part is \\(540 ÷ 9 = 60\\) paise, the larger share is \\(60 × 7 = 420\\) paise, and \\(420\\) paise is ₹\\(4.20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(1.20\\) (larger share). Gave the smaller share, \\(2\\) parts of \\(60\\) paise: \\(60 × 2 = 120\\), which is ₹\\(1.20\\). The larger share is \\(60 × 7 = 420\\) paise."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(2.70\\) (larger share). Halved the money as if the shares were equal: \\(540 ÷ 2 = 270\\) paise. The parts total \\(2 + 7 = 9\\): \\(540 ÷ 9 = 60\\), then \\(60 × 7 = 420\\)."
+        }
+      ],
+      "retry_hint": "Add the terms, split the paise over the parts, take the larger share, then change paise to rupees."
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "A ₹\\(280\\) jacket is \\(25\\%\\) off. How many rupees is taken off?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(210\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(70\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(25\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(210\\). Subtracted the discount from the price: \\(280 − 70 = 210\\), but that is the sale price, not the amount taken off."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(56\\). Divided by \\(5\\): \\(280 ÷ 5 = 56\\), but \\(25\\%\\) is a quarter, so divide by \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(25\\%\\) is a quarter: \\(280 ÷ 4 = 70\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(25\\). Took \\(25\\%\\) to mean ₹\\(25\\) and ignored the ₹\\(280\\), but \\(25\\%\\) is a quarter of the price."
+        }
+      ],
+      "retry_hint": "\\(25\\) in every \\(100\\) is the same as what fraction of the price?"
+    },
+    {
+      "id": "W4",
+      "tier": "H",
+      "stem": "\\(2\\) kg cost ₹\\(80\\). Find the cost of \\(5\\) kg after a \\(10\\%\\) discount.",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(200\\) for \\(5\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(20\\) for \\(5\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(192\\) for \\(5\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(180\\) for \\(5\\) kg"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(200\\) for \\(5\\) kg. Found the cost of \\(5\\) kg, \\(40 × 5 = 200\\), and forgot to take off the discount. \\(10\\%\\) of \\(200\\) is \\(20\\), so \\(200 − 20 =\\) ₹\\(180\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(20\\) for \\(5\\) kg. Found \\(10\\%\\) of the \\(5\\) kg cost, \\(200 ÷ 10 = 20\\), and gave the discount as the price. The price is what is left: \\(200 − 20 =\\) ₹\\(180\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(192\\) for \\(5\\) kg. Took \\(10\\%\\) of the \\(2\\) kg price, \\(80 ÷ 10 = 8\\), instead of \\(10\\%\\) of the \\(5\\) kg price, and subtracted it: \\(200 − 8 = 192\\). The right discount is \\(200 ÷ 10 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\) kg costs \\(80 ÷ 2 = 40\\), so \\(5\\) kg cost \\(40 × 5 = 200\\); \\(10\\%\\) off is \\(200 ÷ 10 = 20\\), so \\(200 − 20 =\\) ₹\\(180\\)."
+        }
+      ],
+      "retry_hint": "Find the cost of \\(1\\) kg, then \\(5\\) kg, then take \\(10\\%\\) off that cost."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "Which pen has the most cats for its dogs?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9 : 12\\) (cats to dogs)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2 : 3\\) (cats to dogs)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1 : 2\\) (cats to dogs)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5 : 6\\) (cats to dogs)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9 : 12\\) (cats to dogs). Picked the ratio with the biggest terms without comparing the fractions. \\(\\frac{9}{12} = \\frac{18}{24}\\) but \\(\\frac{5}{6} = \\frac{20}{24}\\), so \\(5 : 6\\) is greater."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2 : 3\\) (cats to dogs). Picked the ratio with the smallest dogs term, \\(3\\), which looks like few dogs. \\(\\frac{2}{3} = \\frac{4}{6}\\), which is less than \\(\\frac{5}{6}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1 : 2\\) (cats to dogs). Picked the smallest fraction, \\(\\frac{1}{2} = \\frac{3}{6}\\), instead of the largest. The largest is \\(\\frac{5}{6}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Over \\(24\\), \\(\\frac{9}{12} = \\frac{18}{24}\\), \\(\\frac{2}{3} = \\frac{16}{24}\\), \\(\\frac{1}{2} = \\frac{12}{24}\\) and \\(\\frac{5}{6} = \\frac{20}{24}\\), so \\(5 : 6\\) is greatest. (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        }
+      ],
+      "retry_hint": "Write each ratio as a fraction, then give the fractions the same bottom number before comparing."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "Sell \\(35\\%\\) of \\(200\\) kg rice; pack the rest equally into \\(5\\) sacks. Each sack?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) kg per sack"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) kg per sack"
+        },
+        {
+          "label": "C",
+          "text": "\\(33\\) kg per sack"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) kg per sack"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) kg per sack. Packed the sold part, \\(70 ÷ 5 = 14\\), instead of the rest; the rest is \\(200 − 70 = 130\\), and \\(130 ÷ 5 = 26\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(35\\%\\) of \\(200\\) is \\(70\\) kg sold; the rest is \\(200 − 70 = 130\\), then \\(130 ÷ 5 = 26\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(33\\) kg per sack. Took off \\(35\\) as kilograms, \\(200 − 35 = 165\\), then packed it, \\(165 ÷ 5 = 33\\); \\(35\\%\\) of \\(200\\) is \\(70\\), and \\(130 ÷ 5 = 26\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) kg per sack. Packed all of the rice, \\(200 ÷ 5 = 40\\), without the sale; the rest is \\(200 − 70 = 130\\), and \\(130 ÷ 5 = 26\\)."
+        }
+      ],
+      "retry_hint": "Find the sold amount, take it off, then share what is left."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "Add \\(\\frac{1}{2}\\) and \\(70\\%\\) of a tank. Write the total as a decimal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.2\\) of the tank"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.57\\) of the tank"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.72\\) of the tank"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.0\\) of the tank"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\frac{1}{2} = 0.5\\) and \\(70\\% = 0.7\\), so \\(0.5 + 0.7 = 1.2\\) of the tank."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.57\\) of the tank. Took \\(70\\%\\) as \\(0.07\\), so the sum was \\(0.5 + 0.07 = 0.57\\). \\(70\\%\\) is \\(0.7\\), so \\(0.5 + 0.7 = 1.2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.72\\) of the tank. Took \\(\\frac{1}{2}\\) as \\(2\\%\\), so the sum was \\(0.02 + 0.7 = 0.72\\). \\(\\frac{1}{2}\\) is \\(0.5\\), so \\(0.5 + 0.7 = 1.2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.0\\) of the tank. Capped the total at one whole tank. The two amounts are \\(0.5\\) and \\(0.7\\), and \\(0.5 + 0.7 = 1.2\\)."
+        }
+      ],
+      "retry_hint": "Write each amount as a decimal first, then add them."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "Squash to water is \\(3 : 8\\); water is \\(250\\) ml more. Total, in litres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(550\\) litres altogether"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.05\\) litres altogether"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.55\\) litres altogether"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.4\\) litres altogether"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(550\\) litres altogether. Worked in millilitres, \\(250 ÷ 5 = 50\\) a part and \\(11 × 50 = 550\\), then labelled it litres; \\(550 ÷ 1000 = 0.55\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.05\\) litres altogether. Gave one part, \\(250 ÷ 5 = 50\\) ml = \\(0.05\\) litres, as the total; the whole is \\(11\\) parts, \\(11 × 50 = 550\\) ml = \\(0.55\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The gap is \\(8 − 3 = 5\\) parts = \\(250\\) ml, so a part is \\(250 ÷ 5 = 50\\) ml; \\(11\\) parts are \\(11 × 50 = 550\\) ml = \\(0.55\\) litres. (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems to working back from a difference.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.4\\) litres altogether. Found the water only, \\(8 × 50 = 400\\) ml = \\(0.4\\) litres; the total adds the squash, \\(3 × 50 = 150\\), and \\(400 + 150 = 550\\) ml = \\(0.55\\) litres."
+        }
+      ],
+      "retry_hint": "Find how many parts the difference stands for, then one part, then the whole."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Which two of \\(0.09\\), \\(\\frac{9}{10}\\) and \\(90\\%\\) are equal?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.09\\) and \\(\\frac{9}{10}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.09\\) and \\(90\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "All three are equal"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{9}{10}\\) and \\(90\\%\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.09\\) and \\(\\frac{9}{10}\\). Read \\(0.09\\) as \\(9\\) tenths because both show a \\(9\\). \\(0.09\\) is \\(9\\) hundredths, \\(\\frac{9}{100}\\), not \\(\\frac{9}{10}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.09\\) and \\(90\\%\\). Divided \\(90\\) by \\(1000\\) to get \\(0.09\\) instead of dividing by \\(100\\). \\(90\\%\\) is \\(90 ÷ 100 = 0.9\\), which is not \\(0.09\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose All three are equal. Matched the digit \\(9\\) in each and ignored its place. \\(0.09\\) is \\(9\\) hundredths, while the others are \\(0.9\\), so it differs."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\frac{9}{10} = \\frac{90}{100} = 90\\%\\), while \\(0.09 = \\frac{9}{100}\\) is different, so \\(\\frac{9}{10}\\) and \\(90\\%\\) are equal."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "Pencils are shared \\(1 : 6\\). The smaller share is \\(8\\). How many is the larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(48\\) pencils"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\) pencils"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) pencils"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) pencils"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The smaller share is \\(1\\) part, \\(8\\), so the larger is \\(8 × 6 = 48\\). (bw: solving simple word problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(56\\) pencils. Multiplied the share by all the parts: \\(1 + 6 = 7\\), then \\(8 × 7 = 56\\). The larger share is only the \\(6\\) parts: \\(8 × 6 = 48\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) pencils. Gave the smaller share back unchanged. The larger share is \\(6\\) of those parts: \\(8 × 6 = 48\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) pencils. Added the larger term to the smaller share: \\(8 + 6 = 14\\). The larger share is \\(6\\) times the \\(1\\) part: \\(8 × 6 = 48\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "A ₹\\(600\\) bag has \\(30\\%\\) off. \\(25\\%\\) of the sale price is paid now. How many rupees remain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(270\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(315\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(420\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(105\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(270\\). Took \\(25\\%\\) of the original price: \\(600 ÷ 4 = 150\\) and \\(420 − 150 = 270\\), but the \\(25\\%\\) is of the sale price, ₹\\(420\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(30\\%\\) of \\(600\\) is \\(600 ÷ 10 = 60\\) and \\(60 × 3 = 180\\), so the sale price is \\(600 − 180 = 420\\); \\(25\\%\\) of it is \\(420 ÷ 4 = 105\\); \\(420 − 105 = 315\\). (bw: solving simple word problems involving percentages, such as finding discounted prices, from Stage 6, extended here beyond a single discount step.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(420\\). Stopped at the sale price: \\(600 − 180 = 420\\), but \\(25\\%\\) of it is paid now and must come off."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(105\\). Gave the amount paid now: \\(420 ÷ 4 = 105\\), but the question asks for what remains."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "A recipe for \\(4\\) uses \\(6\\) cups of flour. How many more cups for \\(10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.4\\) more cups"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) more cups"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) more cups"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) more cups"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.4\\) more cups. Divided the \\(6\\) cups by \\(10\\) and multiplied by \\(4\\), the wrong way round: \\(6 ÷ 10 = 0.6\\), and \\(0.6 × 4 = 2.4\\). Each person needs \\(6 ÷ 4 = 1.5\\) cups, so \\(6\\) more people need \\(1.5 × 6 = 9\\) cups."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) more cups. Subtracted the people, \\(10 − 4 = 6\\), and gave that as cups. Each person needs \\(6 ÷ 4 = 1.5\\) cups, so \\(6\\) more people need \\(1.5 × 6 = 9\\) cups."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each person needs \\(6 ÷ 4 = 1.5\\) cups, so \\(10 − 4 = 6\\) more people need \\(1.5 × 6 = 9\\) cups. (bw: solving simple word problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\) more cups. Found the cups for \\(10\\) people, \\(6 ÷ 4 = 1.5\\) and \\(1.5 × 10 = 15\\), and stopped without taking away the \\(6\\) cups already used. \\(15 − 6 = 9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Dogs to cats is \\(24 : 10\\). Write cats to dogs, simplest form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12 : 5\\) (cats to dogs)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5 : 12\\) (cats to dogs)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6 : 20\\) (cats to dogs)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5 : 24\\) (cats to dogs)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12 : 5\\) (cats to dogs). Divided both terms by \\(2\\), \\(24 ÷ 2 = 12\\) and \\(10 ÷ 2 = 5\\), but left them in the order given. Cats must come first, so it is \\(5 : 12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Cats come first, so the ratio is \\(10 : 24\\), and dividing both terms by \\(2\\) gives \\(5 : 12\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6 : 20\\) (cats to dogs). Subtracted \\(4\\) from each term, \\(24 − 4 = 20\\) and \\(10 − 4 = 6\\), then turned them round. Equal ratios come from dividing: \\(24 ÷ 2 = 12\\) and \\(10 ÷ 2 = 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5 : 24\\) (cats to dogs). Turned the terms round and halved only the cats term, \\(10 ÷ 2 = 5\\), leaving the \\(24\\) as it was. Both terms are halved: \\(24 ÷ 2 = 12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "\\(84\\) pupils, boys to girls \\(3 : 4\\). \\(75\\%\\) of girls wear glasses. How many?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(63\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) pupils"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(63\\) pupils. Took \\(75\\%\\) of all \\(84\\) pupils, \\(84 ÷ 4 × 3 = 63\\), instead of the girls; the girls are \\(4 × 12 = 48\\), and \\(75\\%\\) of \\(48\\) is \\(36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\) pupils. Took \\(75\\%\\) of the boys, \\(36 ÷ 4 × 3 = 27\\), instead of the girls; the girls are \\(4 × 12 = 48\\), and \\(48 ÷ 4 × 3 = 36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) pupils. Counted the girls, \\(4 × 12 = 48\\), and gave that as the answer without taking \\(75\\%\\); \\(48 ÷ 4 × 3 = 36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One part is \\(84 ÷ 7 = 12\\), so the girls are \\(4 × 12 = 48\\); \\(75\\%\\) of \\(48\\) is \\(48 ÷ 4 × 3 = 36\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems to a percentage of one share.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Sam says \\(0.2\\) of a tank is \\(2\\%\\). What percentage is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\%\\) of the tank"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.2\\%\\) of the tank"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\%\\) of the tank"
+        },
+        {
+          "label": "D",
+          "text": "\\(80\\%\\) of the tank"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(0.2\\) is \\(2\\) tenths, which is \\(20\\) hundredths, so \\(0.2\\) of the tank is \\(20\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.2\\%\\) of the tank. Kept the digits \\(0.2\\) and added a percent sign without changing to hundredths. \\(0.2 = 0.20 = \\frac{20}{100}\\), so \\(20\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\%\\) of the tank. Agreed with Sam by reading \\(0.2\\) as \\(2\\) hundredths. \\(0.2\\) is \\(2\\) tenths, which is \\(20\\) hundredths, so \\(20\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(80\\%\\) of the tank. Found the part left over, \\(1 − 0.2 = 0.8\\), and wrote that as \\(80\\%\\). The \\(0.2\\) asked about is \\(20\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "Share ₹\\(12.60\\) in the ratio \\(3 : 11\\). How much more is the larger share?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(9.90\\) (the gap)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(2.70\\) (the gap)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(7.20\\) (the gap)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(8\\) (the gap)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(9.90\\) (the gap). Gave the larger share, \\(11\\) parts of \\(0.90\\): \\(0.90 × 11 = 9.90\\). The gap is \\(11 − 3 = 8\\) parts: \\(0.90 × 8 = 7.20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(2.70\\) (the gap). Gave the smaller share, \\(3\\) parts of \\(0.90\\): \\(0.90 × 3 = 2.70\\). The gap is \\(8\\) parts: \\(0.90 × 8 = 7.20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3 + 11 = 14\\) parts, a part is \\(12.60 ÷ 14 = 0.90\\), and the gap is \\(11 − 3 = 8\\) parts: \\(0.90 × 8 = 7.20\\). (bw: solving simple word problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(8\\) (the gap). Took the difference of the terms as rupees: \\(11 − 3 = 8\\). Each part is \\(12.60 ÷ 14 = 0.90\\), so the gap is \\(0.90 × 8 = 7.20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "Tara says \\(25\\%\\) of \\(120\\) kg is \\(30\\) and \\(10\\%\\) is \\(10\\). Which is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the \\(25\\%\\) amount"
+        },
+        {
+          "label": "B",
+          "text": "Only the \\(10\\%\\) amount"
+        },
+        {
+          "label": "C",
+          "text": "Both amounts"
+        },
+        {
+          "label": "D",
+          "text": "Neither amount"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Only the \\(25\\%\\) amount. Divided by \\(5\\) for \\(25\\%\\): \\(120 ÷ 5 = 24\\), so judged \\(30\\) wrong, but \\(25\\%\\) is a quarter: \\(120 ÷ 4 = 30\\), so that amount is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(25\\%\\) is a quarter: \\(120 ÷ 4 = 30\\), so that amount is right; \\(10\\%\\) is \\(120 ÷ 10 = 12\\), not \\(10\\), so the \\(10\\%\\) amount is wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose Both amounts. Divided by \\(5\\) for \\(25\\%\\) and by \\(100\\) for \\(10\\%\\): \\(120 ÷ 5 = 24\\) and \\(120 ÷ 100 = 1.2\\), but both methods are wrong, and \\(25\\%\\) really is \\(30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Neither amount. Took \\(10\\%\\) of \\(100\\) instead of \\(120\\): \\(100 ÷ 10 = 10\\), which matches Tara, but \\(10\\%\\) of \\(120\\) is \\(120 ÷ 10 = 12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "A taxi charges ₹\\(10\\) plus ₹\\(20\\) per km. Is the fare direct proportion, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, doubling the km does not double the fare, because of the ₹\\(10\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes, the fare is always \\(20\\) times the km"
+        },
+        {
+          "label": "C",
+          "text": "Yes, the fare rises by the same ₹\\(20\\) every km"
+        },
+        {
+          "label": "D",
+          "text": "No, because ₹\\(10\\) is not a multiple of ₹\\(20\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\) km costs \\(10 + 20 = 30\\) and \\(2\\) km cost \\(10 + 40 = 50\\), which is not double \\(30\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes because the fare is always \\(20\\) times the km. Left out the ₹\\(10\\) start charge: \\(1\\) km costs \\(10 + 20 = 30\\), not \\(20\\), and \\(2\\) km cost \\(10 + 40 = 50\\), not double \\(30\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes because the fare rises by the same ₹\\(20\\) every km. A steady rise is not enough: \\(1\\) km costs \\(10 + 20 = 30\\), and \\(2\\) km cost \\(10 + 40 = 50\\), which is not double \\(30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No because ₹\\(10\\) is not a multiple of ₹\\(20\\). Looked for a pattern in the prices, not at doubling. The reason is that \\(2\\) km cost \\(10 + 40 = 50\\), not double \\(30\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Flour is \\(0.8\\) kg, sugar is \\(100\\) g. Flour to sugar, simplest form?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1 : 8\\) (flour to sugar)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2 : 25\\) (flour to sugar)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4 : 5\\) (flour to sugar)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8 : 1\\) (flour to sugar)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1 : 8\\) (flour to sugar). Converted correctly, \\(0.8\\) kg = \\(800\\) g and \\(800 ÷ 100 = 8\\), but wrote the sugar first. Flour is named first, so it is \\(8 : 1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2 : 25\\) (flour to sugar). Read \\(0.8\\) kg as \\(8\\) g, dropping the point, so \\(8 : 100\\) divided by \\(4\\) gave \\(2\\) and \\(25\\). \\(0.8\\) kg is \\(800\\) g, so the ratio is \\(8 : 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4 : 5\\) (flour to sugar). Took \\(1\\) kg as \\(100\\) g, so \\(0.8\\) kg was \\(80\\) g and \\(80 : 100\\) divided by \\(20\\) gave \\(4\\) and \\(5\\). \\(1\\) kg is \\(1000\\) g, so \\(0.8\\) kg = \\(800\\) g and the ratio is \\(8 : 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(0.8\\) kg = \\(800\\) g, and \\(800\\) and \\(100\\) both divide by \\(100\\): \\(800 ÷ 100 = 8\\) and \\(100 ÷ 100 = 1\\), so \\(8 : 1\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "Red to blue is \\(3 : 1\\). What percentage is red?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(31\\%\\) is red"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\%\\) is red"
+        },
+        {
+          "label": "C",
+          "text": "\\(75\\%\\) is red"
+        },
+        {
+          "label": "D",
+          "text": "\\(300\\%\\) is red"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(31\\%\\) is red. Put the two terms side by side as \\(3\\) and \\(1\\) and wrote \\(31\\%\\); red is \\(3\\) of the \\(4\\) parts, \\(3 ÷ 4 = 0.75 = 75\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\%\\) is red. Used the blue term, \\(1 ÷ 4 = 0.25\\), which is \\(25\\%\\); red is \\(3 ÷ 4 = 0.75 = 75\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Parts in all: \\(3 + 1 = 4\\); red is \\(3 ÷ 4 = 0.75\\), which is \\(75\\%\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(300\\%\\) is red. Divided the terms, \\(3 ÷ 1 = 3\\), and wrote \\(300\\%\\); the share is out of the \\(4\\) parts, \\(3 ÷ 4 = 0.75 = 75\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Which is true of \\(12.5\\%\\), \\(\\frac{1}{8}\\) and \\(0.25\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12.5\\%\\) is the smallest, and no two are equal."
+        },
+        {
+          "label": "B",
+          "text": "\\(12.5\\%\\) is the greatest of the three."
+        },
+        {
+          "label": "C",
+          "text": "\\(12.5\\%\\) and \\(\\frac{1}{8}\\) are equal, and \\(0.25\\) is greater."
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{1}{8}\\) and \\(0.25\\) are equal, and \\(12.5\\%\\) is smaller."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12.5\\%\\) is the smallest, and no two are equal. Wrote \\(\\frac{1}{8}\\) as \\(0.18\\) by putting the \\(1\\) and the \\(8\\) after the point, so nothing matched. \\(\\frac{1}{8} = 1 ÷ 8 = 0.125\\), which equals \\(12.5\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12.5\\%\\) is the greatest of the three. Compared the bare numbers \\(12.5\\), \\(0.125\\) and \\(0.25\\) and ignored the percent sign. \\(12.5\\%\\) is \\(0.125\\), which is less than \\(0.25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(12.5\\% = 12.5 ÷ 100 = 0.125\\) and \\(\\frac{1}{8} = 1 ÷ 8 = 0.125\\), so they are equal, and \\(0.25\\) is greater."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{1}{8}\\) and \\(0.25\\) are equal, and \\(12.5\\%\\) is smaller. Halved the denominator \\(8\\) to \\(4\\), turning \\(\\frac{1}{8}\\) into \\(\\frac{1}{4}\\), which is \\(0.25\\). \\(\\frac{1}{8}\\) is \\(0.125\\), so it equals \\(12.5\\%\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "\\(90\\) pencils split \\(1 : 2\\); the larger part splits \\(3 : 7\\). Size of the \\(7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(42\\) pencils"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\) pencils"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) pencils"
+        },
+        {
+          "label": "D",
+          "text": "\\(63\\) pencils"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1 + 2 = 3\\) parts of \\(30\\) make the larger part \\(30 × 2 = 60\\); then \\(3 + 7 = 10\\) parts of \\(60 ÷ 10 = 6\\), so the \\(7\\) is \\(6 × 7 = 42\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21\\) pencils. Split the smaller part, \\(30\\), in the second ratio: \\(30 ÷ 10 = 3\\), then \\(3 × 7 = 21\\). The larger part is \\(30 × 2 = 60\\), so a part is \\(60 ÷ 10 = 6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\) pencils. Gave the share for the \\(3\\), not the \\(7\\): \\(6 × 3 = 18\\). The \\(7\\) gets \\(6 × 7 = 42\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(63\\) pencils. Applied the second ratio to the whole \\(90\\): \\(90 ÷ 10 = 9\\), then \\(9 × 7 = 63\\). The second split is of the larger part, \\(60\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Find \\(0.5\\%\\) of ₹\\(180\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(1.80\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(0.18\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(0.90\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(9\\). Read \\(0.5\\%\\) as \\(5\\%\\): \\(180 ÷ 20 = 9\\), but \\(0.5\\%\\) is ten times smaller than \\(5\\%\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(1.80\\). Stopped after \\(1\\%\\): \\(180 ÷ 100 = 1.8\\), but \\(0.5\\%\\) is only half of \\(1\\%\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(0.18\\). Divided by \\(1000\\): \\(180 ÷ 1000 = 0.18\\), but \\(0.5\\%\\) is \\(5\\) in every \\(1000\\), so five of those."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\%\\) is \\(180 ÷ 100 = 1.8\\), and \\(0.5\\%\\) is half of \\(1\\%\\): \\(1.8 ÷ 2 = 0.9\\). (bw: finding simple percentages of shapes and whole numbers, from Stage 6, extended here to a percentage below \\(1\\%\\).)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "\\(3\\) cups of rice need \\(5\\) of water. Water for \\(12\\) cups of rice?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) cups of water"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\) cups of water"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) cups of water"
+        },
+        {
+          "label": "D",
+          "text": "\\(7.2\\) cups of water"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) cups of water. Added the extra \\(9\\) cups of rice to the water: \\(5 + 9 = 14\\), instead of multiplying. \\(12\\) is \\(4\\) times \\(3\\), so the water is \\(5 × 4 = 20\\) cups."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(12\\) is \\(4\\) times \\(3\\), so the water is \\(4\\) times as much: \\(5 × 4 = 20\\) cups. (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) cups of water. Multiplied the water by the \\(3\\) cups of rice: \\(5 × 3 = 15\\), not by the \\(4\\) that takes \\(3\\) to \\(12\\). \\(5 × 4 = 20\\) cups."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7.2\\) cups of water. Multiplied \\(12\\) by \\(3\\) and divided by \\(5\\), the wrong way round: \\(12 × 3 = 36\\), and \\(36 ÷ 5 = 7.2\\). \\(12\\) is \\(4\\) times \\(3\\), so \\(5 × 4 = 20\\) cups."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A \\(2\\) m ribbon: \\(60\\) cm is blue, the rest red. Write red to blue.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7 : 3\\) (red to blue)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 : 10\\) (red to blue)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2 : 3\\) (red to blue)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3 : 7\\) (red to blue)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2\\) \\(m = 200\\) cm, red = \\(200 − 60 = 140\\) cm, and \\(140 : 60\\) divides by \\(20\\) to give \\(7 : 3\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3 : 10\\) (red to blue). Wrote the blue over the whole ribbon, \\(60 : 200 = 3 : 10\\), instead of the red over the blue. Red is the rest: \\(200 − 60 = 140\\), and \\(140 : 60 = 7 : 3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2 : 3\\) (red to blue). Took \\(2\\) m as \\(100\\) cm, so red = \\(100 − 60 = 40\\) and \\(40 : 60 = 2 : 3\\). \\(2\\) m is \\(200\\) cm, so red = \\(140\\) and \\(140 : 60 = 7 : 3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3 : 7\\) (red to blue). Found red = \\(200 − 60 = 140\\) and wrote the blue first, \\(60 : 140 = 3 : 7\\). Red is named first in red to blue, so it is \\(140 : 60 = 7 : 3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Asha and Ben share stickers \\(3 : 5\\). Ben gives Asha \\(8\\), making them equal. Total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(32\\) stickers altogether"
+        },
+        {
+          "label": "B",
+          "text": "\\(128\\) stickers altogether"
+        },
+        {
+          "label": "C",
+          "text": "\\(64\\) stickers altogether"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) stickers altogether"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(32\\) stickers altogether. Took the \\(8\\) as the whole gap, \\(8 ÷ 2 = 4\\) a part and \\(8 × 4 = 32\\); the gap is \\(8 + 8 = 16\\), so a part is \\(16 ÷ 2 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(128\\) stickers altogether. Took the gap \\(16\\) as one part, \\(8 × 16 = 128\\); the gap is \\(2\\) parts, \\(16 ÷ 2 = 8\\) a part, and \\(8 × 8 = 64\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Ben gave \\(8\\), so the gap was \\(8 + 8 = 16\\); it is \\(5 − 3 = 2\\) parts, so a part is \\(16 ÷ 2 = 8\\), and \\(8 × 8 = 64\\). (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems to working back from a transfer.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\) stickers altogether. Gave the gap as the total, \\(8 + 8 = 16\\); the gap is \\(2\\) parts, so a part is \\(16 ÷ 2 = 8\\), and \\(8 × 8 = 64\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Is \\(30\\%\\) of ₹\\(250\\) more than \\(25\\%\\) of ₹\\(320\\), and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(30\\%\\) is more than \\(25\\%\\)"
+        },
+        {
+          "label": "B",
+          "text": "No, because ₹\\(320\\) is more than ₹\\(250\\)"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because ₹\\(75\\) is more than ₹\\(64\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, because ₹\\(75\\) is less than ₹\\(80\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because \\(30\\%\\) is more than \\(25\\%\\). Compared only the percentages, \\(30\\) and \\(25\\), but they are of different amounts: \\(30\\%\\) of ₹\\(250\\) is \\(75\\) and \\(25\\%\\) of ₹\\(320\\) is \\(80\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because ₹\\(320\\) is more than ₹\\(250\\). Compared only the two amounts, ₹\\(320\\) and ₹\\(250\\), but each percentage must be found: \\(75\\) and \\(80\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because ₹\\(75\\) is more than ₹\\(64\\). Divided \\(320\\) by \\(5\\) for \\(25\\%\\): \\(320 ÷ 5 = 64\\), but \\(25\\%\\) is a quarter, \\(320 ÷ 4 = 80\\), and \\(75\\) is less than \\(80\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(30\\%\\) of \\(250\\): \\(250 ÷ 10 = 25\\) and \\(25 × 3 = 75\\); \\(25\\%\\) of \\(320\\): \\(320 ÷ 4 = 80\\); so \\(75\\) is less than \\(80\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "A: ₹\\(135\\) for \\(3\\) kg. B: ₹\\(260\\) for \\(5\\) kg. Difference in price per kg?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(125\\) per kg"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(7\\) per kg"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(52\\) per kg"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(2\\) per kg"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(125\\) per kg. Subtracted the two total prices, \\(260 − 135 = 125\\), instead of comparing the price per kg. A is \\(135 ÷ 3 = 45\\) and B is \\(260 ÷ 5 = 52\\), so the difference is \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A is \\(135 ÷ 3 = 45\\) per kg and B is \\(260 ÷ 5 = 52\\) per kg, so the difference is \\(52 − 45 =\\) ₹\\(7\\) per kg. (bw: solving simple problems involving ratio and direct proportion, from Stage 6, extended here beyond simple ratio problems.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(52\\) per kg. Found the price per kg of B, \\(260 ÷ 5 = 52\\), and stopped without A, \\(135 ÷ 3 = 45\\). The difference is \\(52 − 45 = 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(2\\) per kg. Subtracted the weights, \\(5 − 3 = 2\\), and gave that as rupees. A is \\(135 ÷ 3 = 45\\) per kg and B is \\(260 ÷ 5 = 52\\) per kg, so the difference is \\(52 − 45 = 7\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A \\(0.6\\) kg bag: \\(250\\) g is sugar, the rest flour. Write flour to sugar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5 : 7\\) (flour to sugar)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17 : 5\\) (flour to sugar)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7 : 5\\) (flour to sugar)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12 : 5\\) (flour to sugar)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5 : 7\\) (flour to sugar). Found flour = \\(600 − 250 = 350\\) but wrote the sugar first, \\(250 : 350 = 5 : 7\\). Flour is named first, so it is \\(350 : 250 = 7 : 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17 : 5\\) (flour to sugar). Added the sugar to the bag, \\(600 + 250 = 850\\), to get the flour, and \\(850 : 250 = 17 : 5\\). The rest means taking away: \\(600 − 250 = 350\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(0.6\\) kg = \\(600\\) g, flour = \\(600 − 250 = 350\\) g, and \\(350 : 250\\) divides by \\(50\\) to give \\(7 : 5\\). (bw: earlier in this chapter the same skill was used for finding the rest of a quantity in another unit before writing a ratio.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12 : 5\\) (flour to sugar). Used the whole bag as the flour, \\(600 : 250 = 12 : 5\\), without taking the sugar out. The flour is the rest, \\(600 − 250 = 350\\), so \\(350 : 250 = 7 : 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Rani and Sam have money \\(4 : 9\\). Sam gives Rani ₹\\(15\\), making them equal. Total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(195\\) altogether"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(54\\) altogether"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(24\\) altogether"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(78\\) altogether"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(195\\) altogether. Took the ₹\\(15\\) as one part, \\(13 × 15 = 195\\); the gap is \\(15 + 15 = 30\\), it is \\(5\\) parts, so a part is \\(30 ÷ 5 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(54\\) altogether. Found Sam's money only, \\(9 × 6 = 54\\); the total adds Rani's, \\(4 × 6 = 24\\), and \\(54 + 24 = 78\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(24\\) altogether. Found Rani's money only, \\(4 × 6 = 24\\); the total adds Sam's, \\(9 × 6 = 54\\), and \\(24 + 54 = 78\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The gap is \\(15 + 15 = 30\\), which is \\(9 − 4 = 5\\) parts, so a part is \\(30 ÷ 5 = 6\\) and \\(13 × 6 = 78\\). (bw: earlier in this chapter the same skill was used for working back from a transfer between two ratio shares to a total.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Is \\(35\\%\\) of \\(120\\) kg more than \\(40\\%\\) of \\(90\\) kg, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(42\\) kg is more than \\(36\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(40\\%\\) is more than \\(35\\%\\)"
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(35\\) kg is less than \\(40\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "Yes, because \\(85\\) kg is more than \\(50\\) kg"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(35\\%\\) of \\(120\\): \\(120 ÷ 10 = 12\\) and \\(12 × 3.5 = 42\\); \\(40\\%\\) of \\(90\\): \\(90 ÷ 10 = 9\\) and \\(9 × 4 = 36\\); so \\(42\\) is more than \\(36\\). (bw: earlier in this chapter the same skill was used for testing a claim about two percentages of different amounts.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(40\\%\\) is more than \\(35\\%\\). Compared only the percentages, \\(40\\) and \\(35\\), but they are of different amounts: \\(35\\%\\) of \\(120\\) is \\(42\\) and \\(40\\%\\) of \\(90\\) is \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because \\(35\\) kg is less than \\(40\\) kg. Took each percentage to mean kilograms, \\(35\\) kg and \\(40\\) kg, but \\(35\\%\\) of \\(120\\) is \\(42\\) kg and \\(40\\%\\) of \\(90\\) is \\(36\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because \\(85\\) kg is more than \\(50\\) kg. Subtracted the percentages from the amounts: \\(120 − 35 = 85\\) and \\(90 − 40 = 50\\), but a percentage is a share, not a number to take away."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A ₹\\(800\\) jacket has \\(25\\%\\) off. \\(15\\%\\) of the sale price is paid now. How many rupees remain?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(585\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(510\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(200\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(480\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(585\\). Took \\(15\\) rupees off the sale price, \\(600 − 15 = 585\\), instead of \\(15\\%\\) of it; \\(15\\%\\) of \\(600\\) is \\(90\\) and \\(600 − 90 = 510\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(25\\%\\) of \\(800\\) is \\(200\\), so the sale price is \\(800 − 200 = 600\\); \\(15\\%\\) of \\(600\\) is \\(90\\); \\(600 − 90 = 510\\). (bw: earlier in this chapter the same skill was used for taking a percentage of a discounted price.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(200\\). Gave the discount, \\(25\\%\\) of \\(800 = 200\\), and stopped; the sale price is \\(800 − 200 = 600\\), \\(15\\%\\) of \\(600\\) is \\(90\\), and \\(600 − 90 = 510\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(480\\). Took \\(15\\%\\) of the original price, \\(15\\%\\) of \\(800 = 120\\), and \\(600 − 120 = 480\\), but the \\(15\\%\\) is of the sale price, ₹\\(600\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A car used \\(8\\) litres for \\(96\\) km. How many more litres for \\(144\\) km?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) more litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\) more litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) more litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) more litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) more litres. Found the litres for \\(144\\) km, \\(144 ÷ 12 = 12\\), and stopped without taking away the \\(8\\) litres already used; \\(12 − 8 = 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\) more litres. Divided \\(144\\) by the \\(8\\) litres: \\(144 ÷ 8 = 18\\), instead of by the \\(12\\) km each litre gives; \\(144 ÷ 12 = 12\\) litres, and \\(12 − 8 = 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) more litres. Subtracted the distances, \\(144 − 96 = 48\\), and gave that as litres; \\(96 ÷ 8 = 12\\) km per litre, so \\(144\\) km needs \\(12\\) litres, and \\(12 − 8 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(96 ÷ 8 = 12\\) km per litre, so \\(144\\) km needs \\(144 ÷ 12 = 12\\) litres, and \\(12 − 8 = 4\\) more litres. (bw: earlier in this chapter the same skill was used for finding extra cups for a bigger recipe.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "\\(3\\) red tiles per \\(5\\) blue; \\(96\\) tiles; \\(25\\%\\) of blue crack. How many crack?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) cracked"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) cracked"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) cracked"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) cracked"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\) cracked. Took \\(25\\%\\) of all \\(96\\) tiles, \\(96 ÷ 4 = 24\\), instead of the blue; the blue are \\(5 × 12 = 60\\), and \\(60 ÷ 4 = 15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. One part is \\(96 ÷ 8 = 12\\), so the blue are \\(5 × 12 = 60\\); \\(25\\%\\) of \\(60\\) is \\(60 ÷ 4 = 15\\). (bw: earlier in this chapter the same skill was used for taking a percentage of one share of a ratio.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) cracked. Gave the value of one part, \\(96 ÷ 8 = 12\\), as the cracked tiles; the blue are \\(5 × 12 = 60\\), and \\(25\\%\\) of \\(60\\) is \\(15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\) cracked. Took \\(25\\%\\) as a half, \\(60 ÷ 2 = 30\\); \\(25\\%\\) is a quarter, \\(60 ÷ 4 = 15\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Dev says \\(50\\%\\) of ₹\\(90\\) is ₹\\(45\\) and \\(5\\%\\) is ₹\\(9\\). Which is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only the \\(5\\%\\) amount"
+        },
+        {
+          "label": "B",
+          "text": "Only the \\(50\\%\\) amount"
+        },
+        {
+          "label": "C",
+          "text": "Both amounts"
+        },
+        {
+          "label": "D",
+          "text": "Neither amount"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(50\\%\\) is half: \\(90 ÷ 2 = 45\\), so that is right; \\(5\\%\\) is half of \\(10\\%\\): \\(90 ÷ 10 = 9\\) and \\(9 ÷ 2 = 4.5\\), not \\(9\\), so the \\(5\\%\\) amount is wrong. (bw: earlier in this chapter the same skill was used for spotting the wrong amount in two percentages.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Only the \\(50\\%\\) amount. Divided by \\(100\\) for \\(50\\%\\): \\(90 ÷ 100 = 0.9\\), so judged \\(45\\) wrong, but \\(50\\%\\) is half: \\(90 ÷ 2 = 45\\), so that amount is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Both amounts. Subtracted each percentage from \\(90\\): \\(90 − 50 = 40\\) and \\(90 − 5 = 85\\), which match neither claim, but a percentage is a share, and \\(50\\%\\) really is \\(45\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Neither amount. Took \\(5\\%\\) to mean \\(10\\%\\): \\(90 ÷ 10 = 9\\), which matches Dev, but \\(5\\%\\) is half of \\(10\\%\\), so \\(9 ÷ 2 = 4.5\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Gym: ₹\\(200\\) joining plus ₹\\(50\\) per visit. Direct proportion, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, more visits always cost more"
+        },
+        {
+          "label": "B",
+          "text": "No, any cost with two parts is never proportional"
+        },
+        {
+          "label": "C",
+          "text": "No, doubling the visits does not double the cost, because of the ₹\\(200\\)"
+        },
+        {
+          "label": "D",
+          "text": "Yes, every visit costs the same ₹\\(50\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes because more visits always cost more. Mistook rising for proportional: \\(1\\) visit costs \\(200 + 50 = 250\\) and \\(2\\) visits cost \\(200 + 100 = 300\\), which is not double \\(250\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No because any cost with two parts is never proportional. Gave a rule that is not true in general; the test is doubling, and \\(1\\) visit costs \\(250\\) while \\(2\\) visits cost \\(300\\), which is not double \\(250\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(1\\) visit costs \\(200 + 50 = 250\\) and \\(2\\) visits cost \\(200 + 100 = 300\\), which is not double \\(250\\). (bw: earlier in this chapter the same skill was used for a fare with a start charge.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes because every visit costs the same ₹\\(50\\). Left out the ₹\\(200\\) joining fee: \\(1\\) visit costs \\(250\\), not \\(50\\), and \\(2\\) visits cost \\(300\\), which is not double \\(250\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Tank A is \\(2.5\\%\\) full, B \\(\\frac{1}{40}\\) full, C \\(0.25\\) full. Which two match?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A and C"
+        },
+        {
+          "label": "B",
+          "text": "A and B"
+        },
+        {
+          "label": "C",
+          "text": "B and C"
+        },
+        {
+          "label": "D",
+          "text": "All three match"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A and C. Divided \\(2.5\\) by \\(10\\) to get \\(0.25\\) instead of dividing by \\(100\\). \\(2.5 ÷ 100 = 0.025\\), which is not \\(0.25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(2.5\\% = 2.5 ÷ 100 = 0.025\\) and \\(\\frac{1}{40} = 1 ÷ 40 = 0.025\\), while \\(0.25\\) is ten times larger, so A and B match. (bw: earlier in this chapter the same skill was used for finding which of three mixed forms are equal.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose B and C. Dropped the \\(0\\) from \\(\\frac{1}{40}\\) and read it as \\(\\frac{1}{4} = 0.25\\). \\(\\frac{1}{40}\\) is \\(0.025\\), which is not \\(0.25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose All three match. Matched the digits \\(2\\) and \\(5\\) in each and ignored where the point sits. \\(0.25\\) is ten times \\(0.025\\), so C differs."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "₹\\(150\\) splits \\(1 : 4\\); its smaller part splits \\(2 : 3\\). How much is the \\(3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(90\\) (the \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(72\\) (the \\(3\\))"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(18\\) (the \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(30\\) (the \\(3\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(90\\) (the \\(3\\)). Read the \\(2 : 3\\) split as belonging to the full ₹\\(150\\), so five parts came to \\(150 ÷ 5 = 30\\) each, and three of them \\(30 × 3 = 90\\). Only the smaller part, ₹\\(30\\), is split again."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(72\\) (the \\(3\\)). Picked the larger first-stage part, \\(120\\), for the second split: \\(120 ÷ 5 = 24\\) a part, then \\(24 × 3 = 72\\). The question says the smaller part, so the ₹\\(30\\) is cut into parts of \\(30 ÷ 5 = 6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(1 + 4 = 5\\) parts of \\(150 ÷ 5 = 30\\) make the smaller part \\(30\\); then \\(2 + 3 = 5\\) parts of \\(30 ÷ 5 = 6\\), so the \\(3\\) is \\(6 × 3 = 18\\). (bw: earlier in this chapter the same skill was used for sharing a share again in a ratio.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(30\\) (the \\(3\\)). Handed back the smaller part from the first split without cutting it again: \\(150 ÷ 5 = 30\\). That ₹\\(30\\) is the whole of the \\(2 : 3\\) split, not the \\(3\\)'s share."
+        }
+      ]
+    }
+  ]
+}

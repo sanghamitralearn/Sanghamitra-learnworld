@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Integer operations, estimation and context"
+    },
+    {
+      "id": "C2",
+      "name": "Factors, multiples, primes and HCF/LCM"
+    },
+    {
+      "id": "C3",
+      "name": "Squares, cubes and roots"
+    },
+    {
+      "id": "C4",
+      "name": "Indices and index laws"
+    },
+    {
+      "id": "C5",
+      "name": "Order of operations and number types"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: integers, factors and multiples, the highest common factor and the lowest common multiple, squares, cubes and their roots, indices and the index laws, the order of operations, and problems that need several of these at once. Write your working on paper before you choose. In this chapter a power is written like 2⁴, a square root like √49 and a cube root like ∛27. Multiplication is written × and division ÷. Every number here is an integer; a minus sign shows a negative one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Find \\(15 − 27\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−11\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\). Found the gap \\(27 − 15 = 12\\) but wrote it without a minus sign, although the larger number is the one being taken away."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42\\). Added \\(15 + 27 = 42\\), treating the subtraction as an addition, so the answer stayed above \\(0\\) although the number taken away is the bigger one."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(27 − 15 = 12\\), and the larger number is the one taken away, so \\(15 − 27 = −12\\). (bw: adding and subtracting integers, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−11\\). Counted the starting \\(15\\) as one of the steps down, so moved only \\(26\\) steps: \\(15 − 26 = −11\\), one step short of \\(27\\)."
+        }
+      ],
+      "retry_hint": "Count down from \\(15\\) to \\(0\\) first, then keep counting to see how far past \\(0\\) you go."
+    },
+    {
+      "id": "W2",
+      "stem": "Count the 8s: \\(8 × 8 × 8 × 8\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "three 8s"
+        },
+        {
+          "label": "B",
+          "text": "four 8s"
+        },
+        {
+          "label": "C",
+          "text": "two 8s"
+        },
+        {
+          "label": "D",
+          "text": "eight 8s"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose three 8s. Counted the × signs, of which there are \\(3\\), instead of the 8s; there are \\(4\\) eights, one more than the signs."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Count each written \\(8\\): \\(8\\), \\(8\\), \\(8\\), \\(8\\) makes four 8s."
+        },
+        {
+          "label": "C",
+          "text": "Chose two 8s. Counted pairs, \\(8 × 8\\) and \\(8 × 8\\), as \\(2\\) eights; each pair holds two 8s, so the \\(2\\) pairs hold \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose eight 8s. Read the digit \\(8\\) as the number of 8s to count; only \\(4\\) eights are written."
+        }
+      ],
+      "retry_hint": "Touch each \\(8\\) as you count it and skip the signs between them."
+    },
+    {
+      "id": "W3",
+      "stem": "Which pair of numbers has a product of \\(24\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) and \\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) and \\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) and \\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(48\\) and \\(2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3 × 8 = 24\\), so \\(3\\) and \\(8\\) multiply to make \\(24\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) and \\(14\\). Added the two numbers: \\(10 + 14 = 24\\), but a product needs them multiplied, and \\(10 × 14 = 140\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) and \\(6\\). Subtracted the two numbers: \\(30 − 6 = 24\\), but a product needs them multiplied, and \\(30 × 6 = 180\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(48\\) and \\(2\\). Divided the two numbers: \\(48 ÷ 2 = 24\\), but a product needs them multiplied, and \\(48 × 2 = 96\\)."
+        }
+      ],
+      "retry_hint": "Multiply the two numbers in each pair and see which product is \\(24\\)."
+    },
+    {
+      "id": "W4",
+      "stem": "Work out \\(7 × 16\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(256\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(112\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(23\\). Added \\(7 + 16 = 23\\) instead of multiplying the two numbers. The product is \\(7 × 16 = 112\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(49\\). Multiplied \\(7 × 7 = 49\\), using the \\(7\\) twice and never using the \\(16\\). The product is \\(7 × 16 = 112\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(256\\). Multiplied \\(16 × 16 = 256\\), using the \\(16\\) twice and never using the \\(7\\). The product is \\(7 × 16 = 112\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Split the \\(16\\): \\(7 × 16 = 7 × 10 + 7 × 6 = 70 + 42 = 112\\)."
+        }
+      ],
+      "retry_hint": "Split \\(16\\) into \\(10\\) and \\(6\\), multiply each part by \\(7\\), then put the two results together."
+    },
+    {
+      "id": "W5",
+      "stem": "Work out \\(6 × 6 × 6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(216\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(729\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\). Multiplied \\(6 × 3 = 18\\), using the number of sixes as a multiplier instead of repeating \\(6\\). Three sixes multiplied give \\(6 × 6 = 36\\), then \\(36 × 6 = 216\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(6 × 6 = 36\\) and \\(36 × 6 = 216\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\). Multiplied only two sixes, \\(6 × 6 = 36\\), and stopped before the third six. Multiplying \\(36 × 6\\) gives \\(216\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(729\\). Multiplied \\(3\\) by itself six times, \\(3 × 3 × 3 × 3 × 3 × 3 = 729\\), mixing up the number of sixes with the number being multiplied. Here \\(6\\) is the number multiplied, three times."
+        }
+      ],
+      "retry_hint": "Multiply the first two sixes together, then multiply that answer by the third six."
+    },
+    {
+      "id": "W6",
+      "stem": "Which list has only numbers with exactly two factors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\), \\(3\\), \\(9\\), \\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\), \\(3\\), \\(5\\), \\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\), \\(3\\), \\(5\\), \\(51\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\), \\(3\\), \\(9\\), \\(11\\). Called \\(9\\) prime because it is odd, but \\(9\\) has the three factors \\(1\\), \\(3\\) and \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(5\\). Counted \\(1\\) as having two factors, but \\(1\\) has only one factor, itself."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(2\\), \\(3\\), \\(5\\) and \\(7\\) each have only the factors \\(1\\) and themselves, so each has exactly two."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\), \\(3\\), \\(5\\), \\(51\\). Tested \\(51\\) only against \\(2\\) and \\(5\\) and kept it, but \\(51 = 3 × 17\\) has four factors."
+        }
+      ],
+      "retry_hint": "Count the factors of each number in a list, starting with \\(1\\) and the number itself."
+    },
+    {
+      "id": "W7",
+      "stem": "Find \\((−6) × 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−13\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−42\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(42\\). Multiplied \\(6 × 7 = 42\\) and left the answer positive, although a minus number times a plus number gives a minus."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−13\\). Subtracted \\(−6 − 7 = −13\\) instead of multiplying the two numbers."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\). Added \\(−6 + 7 = 1\\) instead of multiplying the two numbers."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6 × 7 = 42\\), and one minus factor makes the product a minus, so \\((−6) × 7 = −42\\). (bw: multiplying and dividing integers where one is negative, from Stage 7.)"
+        }
+      ],
+      "retry_hint": "Multiply \\(6 × 7\\) first, then think about whether the answer is more or less than \\(0\\)."
+    },
+    {
+      "id": "W8",
+      "stem": "Work out \\(3 × 3 × 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 × 3 × 3 = 27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 × 3 × 3 = 12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3 × 3 × 3 = 9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3 × 3 × 3 = 81\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. First \\(3 × 3 = 9\\), then \\(9 × 3 = 27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3 × 3 × 3 = 12\\). Added the last \\(3\\) to the first product, \\(3 × 3 + 3 = 12\\), instead of multiplying by it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3 × 3 × 3 = 9\\). Stopped after multiplying the first two 3s, so \\(3 × 3 = 9\\) was left as the answer; the last \\(3\\) still has to be multiplied in."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3 × 3 × 3 = 81\\). Multiplied by \\(3\\) once too often, \\(27 × 3 = 81\\), bringing in a fourth \\(3\\) that is not in the product."
+        }
+      ],
+      "retry_hint": "Multiply the first two 3s, then multiply that answer by the last \\(3\\)."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Find \\(−46 + 18\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−64\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−28\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−29\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−64\\). Subtracted instead of adding, \\(−46 − 18 = −64\\), so the answer moved further left instead of \\(18\\) steps right towards \\(0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(46 − 18 = 28\\), and the larger size carries the minus, so \\(−46 + 18 = −28\\). (bw: adding and subtracting integers, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\). Found the gap \\(46 − 18 = 28\\) but wrote it without the minus sign, although the larger size, \\(46\\), belongs to the minus number."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−29\\). Counted \\(−46\\) itself as the first of the \\(18\\) steps, so moved only \\(17\\) steps right: \\(−46 + 17 = −29\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Write \\(7 × 7 × 7 × 7\\) as a power.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4^{7}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7^{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7^{4}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7^{3}\\). Counted the × signs, of which there are \\(3\\), as the index; the \\(7\\) is written \\(4\\) times, so the index is \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4^{7}\\). Swapped the base and the index, writing the count \\(4\\) as the base; the repeated number \\(7\\) must be the base."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7^{5}\\). Counted the base \\(7\\) once more on top of its \\(4\\) copies, giving \\(5\\) sevens; there are only \\(4\\) factors, so the index is \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(7\\) is multiplied \\(4\\) times, so the base is \\(7\\) and the index is \\(4\\): \\(7 × 7 × 7 × 7 = 7^{4}\\). (bw: positive indices, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Which of these numbers is divisible by \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(525\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(548\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(540\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(784\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(525\\). Added the digits: \\(5 + 2 + 5 = 12\\), a multiple of \\(3\\) but not of \\(9\\) (the multiples of \\(9\\) go \\(9\\), \\(18\\), \\(27\\)), so \\(525\\) passes the test for \\(3\\) only."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(548\\). Added only the first two digits: \\(5 + 4 = 9\\), but all three digits count, and \\(5 + 4 + 8 = 17\\) is not a multiple of \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The digits add to \\(5 + 4 + 0 = 9\\), a multiple of \\(9\\), so \\(540\\) is divisible by \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(784\\). Added the digits: \\(7 + 8 + 4 = 19\\), and took the \\(9\\) at the end as a sign of a multiple of \\(9\\), but \\(19\\) is not in the \\(9\\) times table (\\(18\\), \\(27\\))."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Which describes \\(−9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−9\\) is an integer but not a natural number"
+        },
+        {
+          "label": "B",
+          "text": "\\(−9\\) is a natural number and an integer"
+        },
+        {
+          "label": "C",
+          "text": "\\(−9\\) is a natural number but not an integer"
+        },
+        {
+          "label": "D",
+          "text": "\\(−9\\) is neither a natural number nor an integer"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The natural numbers are \\(1\\), \\(2\\), \\(3\\) … and the integers also include \\(0\\) and the negatives, so \\(−9\\) is an integer but not natural. (bw: declared extension: no Stage 7 source covers natural numbers and integers as sets.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−9\\) is a natural number and an integer. Counted \\(−9\\) as natural because it is a whole number, but the natural numbers \\(1\\), \\(2\\), \\(3\\) … never go below \\(1\\). So \\(−9\\) is an integer only."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−9\\) is a natural number but not an integer. Reversed the two sets, treating the integers as a small set outside the natural numbers. Every natural number is an integer, and \\(−9\\) is an integer too."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−9\\) is neither a natural number nor an integer. Treated the minus sign as meaning \"not a number of either kind\". Negative whole numbers are integers, so \\(−9\\) is an integer but not natural."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Which of these is a square number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(45\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(49\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27\\). Took \\(3 × 3 × 3 = 27\\), a number multiplied three times, for a square number. A square number is a whole number multiplied by itself once, and \\(5 × 5 = 25\\) and \\(6 × 6 = 36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42\\). Multiplied neighbouring numbers \\(6 × 7 = 42\\), which is not a number times itself. The squares on either side are \\(6 × 6 = 36\\) and \\(7 × 7 = 49\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(45\\). Judged \\(45\\) a square because it ends in \\(5\\), like \\(25 = 5 × 5\\). But \\(45\\) lies between \\(6 × 6 = 36\\) and \\(7 × 7 = 49\\), so it is not a square."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7 × 7 = 49\\), a whole number multiplied by itself, while \\(27\\), \\(42\\) and \\(45\\) lie between squares."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Work out \\(5 − (−4)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\). Took \\((−4)^{2}\\) as \\(−16\\), so \\(5 − (−16) = 21\\). Two negatives multiply to a positive: \\((−4) × (−4) = 16\\), and \\(5 − 16 = −11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Square first: \\((−4)^{2} = (−4) × (−4) = 16\\), then \\(5 − 16 = −11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11\\). Subtracted the other way round, \\(16 − 5 = 11\\). The \\(5\\) comes first, so \\(5 − 16 = −11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−3\\). Doubled \\(4\\) to get \\(8\\) instead of multiplying \\(4\\) by itself, so \\(5 − 8 = −3\\). The square is \\((−4) × (−4) = 16\\), and \\(5 − 16 = −11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "What is \\(−738 ÷ (−18)\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(756\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−41\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(738 ÷ 18 = 41\\), and a minus divided by a minus gives a plus, so \\(−738 ÷ (−18) = 41\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers a quotient of two minus numbers.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(40\\). Counted \\(40\\) groups of \\(18\\), which is \\(18 × 40 = 720\\), and did not count the last group of \\(18\\) still left in \\(738 − 720 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(756\\). Added the sizes \\(738 + 18 = 756\\) instead of dividing, then gave the answer a plus sign for the two minus signs."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−41\\). Divided \\(738 ÷ 18 = 41\\) and gave the quotient a minus sign, although a minus divided by a minus gives a plus."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Find the value of \\(4^{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4^{3} = 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4^{3} = 12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4^{3} = 64\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4^{3} = 81\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4^{3} = 16\\). Multiplied only two 4s, \\(4 × 4 = 16\\), one factor short of the three the index asks for."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4^{3} = 12\\). Multiplied the base by the index, \\(4 × 3 = 12\\), instead of multiplying three 4s together."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(4^{3} = 4 × 4 × 4\\): \\(4 × 4 = 16\\), then \\(16 × 4 = 64\\). (bw: positive indices, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4^{3} = 81\\). Swapped the base and the index, working out \\(3^{4} = 81\\), instead of \\(4^{3}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Find the highest common factor (HCF) of \\(18\\) and \\(30\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\). Handed back the smaller number: \\(18\\) divides itself, but \\(30 ÷ 18\\) is not a whole number (\\(18 × 1 = 18\\), \\(18 × 2 = 36\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\). Found the lowest common multiple (LCM) instead: \\(18 × 5 = 90\\) and \\(30 × 3 = 90\\), but the HCF is the greatest factor that both numbers share."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Factors of \\(18\\): \\(1\\), \\(2\\), \\(3\\), \\(6\\), \\(9\\), \\(18\\). Factors of \\(30\\): \\(1\\), \\(2\\), \\(3\\), \\(5\\), \\(6\\), \\(10\\), \\(15\\), \\(30\\). The largest number in both lists is \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\). Took the largest common prime factor, \\(3\\), but \\(6\\) also divides both numbers (\\(18 = 6 × 3\\) and \\(30 = 6 × 5\\)) and is larger."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Which operation is done first in \\(9 + 2 × 3^{2} − 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the addition of \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "the multiplication by \\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "the subtraction of \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "the power \\(3^{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the addition of \\(9\\). Started at the left with the first operation written, \\(9 + 2 = 11\\). A power is done before a multiplication, and a multiplication before an addition."
+        },
+        {
+          "label": "B",
+          "text": "Chose the multiplication by \\(2\\). Took \\(2 × 3 = 6\\) before the power, so the \\(3\\) lost its index. The power \\(3^{2} = 9\\) is done first, and then \\(2 × 9 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose the subtraction of \\(4\\). Started from the right-hand end with the last operation written. The subtraction \\(27 − 4 = 23\\) is done last, after the power, the multiplication and the addition."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The power \\(3^{2} = 9\\) is done first; then \\(2 × 9 = 18\\), \\(9 + 18 = 27\\) and \\(27 − 4 = 23\\). (bw: declared extension: no Stage 7 source covers the order of operations.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Work out \\((−11)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(121\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−121\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−11\\). Handed back the base, \\(−11\\), and did not square it. The square means \\((−11) × (−11) = 121\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((−11) × (−11) = 121\\), because two minus signs multiply to a plus."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−121\\). Multiplied \\(11 × 11 = 121\\) and kept the minus sign from the base. Two minus signs multiply to a plus, so \\((−11) × (−11) = 121\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(22\\). Added \\(11 + 11 = 22\\), doubling the base instead of multiplying it by itself. The square is \\((−11) × (−11) = 121\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Claim: \\(3^{2} − 2^{2} = 1\\). True, or false with the correct value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "False; it equals \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "True"
+        },
+        {
+          "label": "C",
+          "text": "False; it equals \\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "False; it equals \\(13\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3^{2} = 9\\) and \\(2^{2} = 4\\), so \\(3^{2} − 2^{2} = 9 − 4 = 5\\), and the claim of \\(1\\) is false."
+        },
+        {
+          "label": "B",
+          "text": "Chose True. Subtracted the bases first, \\(3 − 2 = 1\\), then squared, but \\(3^{2} − 2^{2} = 9 − 4 = 5\\), not \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose False; it equals \\(2\\). Doubled each base, \\(3 × 2 = 6\\) and \\(2 × 2 = 4\\), then \\(6 − 4 = 2\\), but squaring means \\(3 × 3 = 9\\) and \\(2 × 2 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose False; it equals \\(13\\). Added the two squares, \\(9 + 4 = 13\\), but the sign between them is a minus, so \\(9 − 4 = 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Which product is greater than \\(0\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((−1) × (−2) × (−3) × (−2) × (−5)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((−3) × 2 × 4 × 1 × 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((−3) × (−2) × 4 × (−1) × 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((−2) × (−3) × 4 × (−1) × (−5)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((−1) × (−2) × (−3) × (−2) × (−5)\\). Paired \\((−1) × (−2) = 2\\) and \\((−3) × (−2) = 6\\) and called the product positive, leaving the fifth minus sign unpaired; five minus signs give \\(−60\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((−3) × 2 × 4 × 1 × 5\\). Multiplied the sizes \\(3 × 2 × 4 × 1 × 5 = 120\\) and left out the single minus sign, but one minus factor makes the product \\(−120\\), which is less than \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((−3) × (−2) × 4 × (−1) × 5\\). Paired \\((−3) × (−2) = 6\\) and treated that plus as the sign of the whole product, leaving the third minus sign unpaired; three minus signs give \\(−120\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Four of the five factors are minus, an even number, so the minus signs pair off and the product is greater than \\(0\\): it is \\(120\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers the sign of a product of several factors.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Which shows \\(3^{4}\\) as a repeated product?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 × 3 × 3 × 3 × 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 × 3 × 3 × 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4 × 4 × 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3 × 4\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3 × 3 × 3 × 3 × 3\\). Used the index \\(4\\) as the number of × signs, which writes five 3s; the index \\(4\\) is the number of 3s."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The base \\(3\\) is written as a factor \\(4\\) times: \\(3 × 3 × 3 × 3\\). (bw: positive indices, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4 × 4 × 4\\). Swapped the roles of base and index, repeating \\(4\\) three times; the base \\(3\\) is the number repeated."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3 × 4\\). Multiplied the base by the index, \\(3 × 4 = 12\\), instead of writing the base as a factor \\(4\\) times."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Which list shows every prime number up to \\(20\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\), \\(19\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\), \\(19\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(9\\), \\(11\\), \\(13\\), \\(15\\), \\(17\\), \\(19\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\), \\(19\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A prime has exactly two factors, \\(1\\) and itself. Checking the numbers from \\(2\\) to \\(20\\) leaves \\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\) and \\(19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\), \\(19\\). Left out \\(2\\) because it is even, but \\(2\\) has exactly two factors, \\(1\\) and \\(2\\), so it is prime (the only even prime)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(9\\), \\(11\\), \\(13\\), \\(15\\), \\(17\\), \\(19\\). Wrote down every odd number after \\(2\\), but \\(9 = 3 × 3\\) and \\(15 = 3 × 5\\) have factors besides \\(1\\) and themselves."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(5\\), \\(7\\), \\(11\\), \\(13\\), \\(17\\), \\(19\\). Counted \\(1\\) as a prime, but a prime has exactly two factors and \\(1\\) has only one."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Work out \\(6 + 4 × 9\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(90\\). Added \\(6 + 4 = 10\\) first and then multiplied \\(10 × 9 = 90\\), working left to right. The multiplication \\(4 × 9 = 36\\) comes first, then \\(6 + 36 = 42\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Multiplied \\(4 × 9 = 36\\) and stopped, leaving out the \\(6\\). Adding it gives \\(6 + 36 = 42\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(4 × 9 = 36\\) is done first, then \\(6 + 36 = 42\\). (bw: declared extension: no Stage 7 source covers the order of operations.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(19\\). Added all three numbers, \\(6 + 4 + 9 = 19\\), ignoring the ×. The multiplication gives \\(4 × 9 = 36\\), and \\(6 + 36 = 42\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Work out \\(5^{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(243\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(125\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\). Multiplied \\(5 × 3 = 15\\), using the index as a multiplier. The cube is \\(5 × 5 × 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\). Multiplied \\(5 × 5 = 25\\) and stopped after two fives. The third five gives \\(25 × 5 = 125\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(243\\). Multiplied \\(3\\) by itself five times, \\(3 × 3 × 3 × 3 × 3 = 243\\), swapping the base and the index. Here \\(5\\) is the number multiplied, three times."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5 × 5 = 25\\) and \\(25 × 5 = 125\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Which is a multiple of \\(9\\) and one less than a square?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(80\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(99\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(81\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(80\\). Checked only “one less than a square”: \\(80 + 1 = 81 = 9^{2}\\), but \\(80\\) is not a multiple of \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\). Checked only “multiple of \\(9\\)”: \\(9 × 10 = 90\\), but \\(90 + 1 = 91\\) is not a square."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(99 = 9 × 11\\) is a multiple of \\(9\\), and \\(99 + 1 = 100 = 10^{2}\\) is a square."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(81\\). Took the square itself: \\(81 = 9 × 9\\) is a multiple of \\(9\\), but \\(81 + 1 = 82\\) is not a square."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Find \\((−16) × (−21)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−336\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(336\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(326\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−336\\). Multiplied \\(16 × 21 = 336\\) and gave the answer a minus sign, although two minus signs multiplied make a plus."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(16 × 21 = 336\\), and a minus times a minus gives a plus, so \\((−16) × (−21) = 336\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers a product of two minus numbers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(326\\). Multiplied \\(16 × 20 = 320\\) and \\(16 × 1 = 16\\), then added only the \\(6\\) of the \\(16\\) and left out its \\(10\\), so \\(320 + 6 = 326\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\). Subtracted \\(−16 − (−21) = 5\\) instead of multiplying the two numbers."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Find the value of \\(6^{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6^{3} = 216\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6^{3} = 18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6^{3} = 36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6^{3} = 729\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(6^{3} = 6 × 6 × 6\\): \\(6 × 6 = 36\\), then \\(36 × 6 = 216\\). (bw: positive indices, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6^{3} = 18\\). Multiplied the base by the index, \\(6 × 3 = 18\\), instead of multiplying three 6s together."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6^{3} = 36\\). Multiplied only two 6s, \\(6 × 6 = 36\\), and stopped one factor short of three 6s."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6^{3} = 729\\). Swapped the base and the index, working out \\(3^{6} = 729\\), so the \\(3\\) was the number multiplied six times."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Which list shows every factor of \\(36\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(6\\), \\(12\\), \\(18\\), \\(36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\). Paired up the factors \\((4 × 9 = 36)\\) and left out \\(6\\), which pairs with itself because \\(6 × 6 = 36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\). Started the list at \\(2\\) and left out \\(1\\), but \\(1 × 36 = 36\\), so \\(1\\) is a factor of \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The pairs that multiply to \\(36\\) are \\(1 × 36\\), \\(2 × 18\\), \\(3 × 12\\), \\(4 × 9\\) and \\(6 × 6\\), so the factors are \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(9\\), \\(12\\), \\(18\\), \\(36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(6\\), \\(12\\), \\(18\\), \\(36\\). Skipped the pair \\(4\\) and \\(9\\) while working through the pairs, but \\(4 × 9 = 36\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Work out \\(98 − 3 × 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(665\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(88\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(77\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(665\\). Subtracted \\(98 − 3 = 95\\) first and then multiplied \\(95 × 7 = 665\\), working left to right. The multiplication \\(3 × 7 = 21\\) comes first, then \\(98 − 21 = 77\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(88\\). Read the × as a minus sign, so \\(98 − 3 − 7 = 88\\). The multiplication \\(3 × 7 = 21\\) comes first, then \\(98 − 21 = 77\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\). Multiplied \\(3 × 7 = 21\\) and stopped, forgetting to take it away from \\(98\\). The subtraction gives \\(98 − 21 = 77\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(3 × 7 = 21\\) is done first, then \\(98 − 21 = 77\\). (bw: declared extension: no Stage 7 source covers the order of operations.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Work out \\(\\sqrt{324}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(162\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(18 × 18 = 324\\), so the number that multiplies by itself to make \\(324\\) is \\(18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(162\\). Divided \\(324 ÷ 2 = 162\\), halving the number instead of finding what multiplies by itself to make \\(324\\). The root is \\(18\\), since \\(18 × 18 = 324\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(17\\). Squared \\(17\\) as \\(17 × 17 = 289\\), a little short of \\(324\\), and stopped one place early. The next number gives \\(18 × 18 = 324\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(32\\). Cut the last digit off \\(324\\) and kept \\(32\\), as if a root removes a digit. But \\(30 × 30 = 900\\) is already far above \\(324\\), so \\(32\\) is too big."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Squaring always makes a number bigger: which disproves it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the number \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "the number \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "the number \\(−4\\)"
+        },
+        {
+          "label": "D",
+          "text": "the number \\(−1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the number \\(5\\). Squared it to get \\(5 × 5 = 25\\), which is bigger than \\(5\\), so \\(5\\) agrees with the claim and cannot disprove it."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1 × 1 = 1\\), so squaring \\(1\\) does not make it bigger, and one counterexample disproves the claim."
+        },
+        {
+          "label": "C",
+          "text": "Chose the number \\(−4\\). Squared it as \\(−(4 × 4) = −16\\), which is less than \\(−4\\), but \\((−4) × (−4) = 16\\) is bigger than \\(−4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose the number \\(−1\\). Doubled it to get \\(−2\\), which is less than \\(−1\\), but \\((−1) × (−1) = 1\\) is bigger than \\(−1\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "\\((−23) × (−12)\\) = ☐",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(240\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(246\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(276\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(240\\). Multiplied \\(12 × 20 = 240\\) using only the tens digit of \\(23\\), so the \\(12 × 3 = 36\\) for its ones digit was never added."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(246\\). Worked \\(12 × 20 = 240\\) and \\(12 × 3 = 36\\), then added only the \\(6\\) of the \\(36\\) and left out its \\(30\\), so \\(240 + 6 = 246\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(35\\). Added the sizes \\(12 + 23 = 35\\) instead of multiplying, and gave it a plus sign because both factors are minus numbers."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(12 × 23 = 276\\), and a minus times a minus gives a plus, so \\((−23) × (−12) = 276\\). (bw: earlier in this chapter the same skill was used for multiplying two minus numbers.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Complete: \\(3^{5}\\) = ☐",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3^{5} = 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3^{5} = 243\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3^{5} = 729\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3^{5} = 15\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3^{5} = 8\\). Added the base and the index, \\(3 + 5 = 8\\), instead of multiplying five 3s."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3^{5} = 3 × 3 × 3 × 3 × 3\\): \\(3 × 3 = 9\\), \\(9 × 3 = 27\\), \\(27 × 3 = 81\\), \\(81 × 3 = 243\\). (bw: earlier in this chapter the same skill was used for evaluating a power.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3^{5} = 729\\). Multiplied six 3s, one \\(3\\) too many, so \\(243 × 3 = 729\\) where the working should have stopped at five."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3^{5} = 15\\). Multiplied the base by the index, \\(3 × 5 = 15\\), instead of multiplying five 3s together."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "What are all the factors of \\(48\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(8\\), \\(12\\), \\(16\\), \\(24\\), \\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(48\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(8\\), \\(12\\), \\(16\\), \\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(12\\), \\(16\\), \\(24\\), \\(48\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The pairs that multiply to \\(48\\) are \\(1 × 48\\), \\(2 × 24\\), \\(3 × 16\\), \\(4 × 12\\) and \\(6 × 8\\), which give \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(8\\), \\(12\\), \\(16\\), \\(24\\), \\(48\\). (bw: earlier in this chapter the same skill was used for listing every factor of a number.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(48\\). Listed \\(1\\), the primes \\(2\\) and \\(3\\), and \\(48\\), but \\(4\\), \\(6\\), \\(8\\), \\(12\\), \\(16\\) and \\(24\\) divide \\(48\\) as well (for example \\(6 × 8 = 48\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(6\\), \\(8\\), \\(12\\), \\(16\\), \\(24\\). Stopped before the number itself, but \\(48 × 1 = 48\\), so \\(48\\) is a factor of \\(48\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(12\\), \\(16\\), \\(24\\), \\(48\\). Skipped the pair \\(6\\) and \\(8\\) while working through the pairs, but \\(6 × 8 = 48\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Which number equals \\(99 − 6 × 7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(86\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(141\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−57\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(86\\). Read the × as a minus sign, so \\(99 − 6 − 7 = 86\\). The multiplication \\(6 × 7 = 42\\) comes first, then \\(99 − 42 = 57\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(141\\). Added the product, \\(99 + 42 = 141\\), instead of taking it away. The subtraction is \\(99 − 42 = 57\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(6 × 7 = 42\\) is done first, then \\(99 − 42 = 57\\). (bw: earlier in this chapter the same skill was used for working out a number minus a product.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−57\\). Took the numbers the wrong way round, \\(42 − 99 = −57\\), instead of \\(99 − 42\\). The product is taken away from \\(99\\), so the result is \\(57\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Which positive number multiplied by itself gives \\(196\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(28\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\). Split \\(196 = 4 × 49\\) and took only \\(\\sqrt{49} = 7\\), ignoring the factor \\(4\\). The root of the whole number is \\(14\\), since \\(14 × 14 = 196\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(14 × 14 = 196\\), and \\(14\\) is positive. (bw: earlier in this chapter the same skill was used for finding a square root.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Matched the last digit \\(6\\) of \\(196\\) and took \\(16\\), but \\(16 × 16 = 256\\), not \\(196\\). The number that works is \\(14\\), since \\(14 × 14 = 196\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28\\). Split \\(196 = 4 × 49\\), took \\(\\sqrt{49} = 7\\) and multiplied by \\(4\\) instead of by \\(\\sqrt{4} = 2\\), so \\(4 × 7 = 28\\). But \\(28 × 28 = 784\\), while \\(14 × 14 = 196\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Claim: every cube is a square. Which number disproves it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the number \\(64\\)"
+        },
+        {
+          "label": "B",
+          "text": "the number \\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "the number \\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "the number \\(8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the number \\(64\\). Saw that \\(64 = 4 × 4 × 4\\) is a cube and stopped, but \\(64 = 8 × 8\\) is also a square, so it agrees with the claim."
+        },
+        {
+          "label": "B",
+          "text": "Chose the number \\(36\\). Reversed the claim and picked a square that is not a cube, but \\(36\\) is not a cube, so it says nothing about cubes."
+        },
+        {
+          "label": "C",
+          "text": "Chose the number \\(1\\). Decided \\(1\\) is not a square, but \\(1 × 1 = 1\\) makes it a square, so \\(1\\) agrees with the claim."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(2 × 2 × 2 = 8\\) is a cube, but \\(2 × 2 = 4\\) and \\(3 × 3 = 9\\) skip it, so \\(8\\) is not a square. (bw: earlier in this chapter the same skill was used for finding a number that breaks a claim.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Which point on a number line is \\(−63 + 27\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−90\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−44\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−90\\). Subtracted \\(27\\) as \\(−63 − 27 = −90\\), so the point moved \\(27\\) steps left of \\(−63\\) instead of \\(27\\) steps right."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\). Added the sizes \\(63 + 27 = 90\\) and gave it a plus sign, as though the minus on \\(63\\) did not matter."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Moving \\(27\\) right from \\(−63\\) uses \\(27\\) of the \\(63\\) steps back to \\(0\\), so \\(63 − 27 = 36\\) and the point is \\(−36\\). (bw: earlier in this chapter the same skill was used for adding integers of unlike signs.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−44\\). Subtracted column by column, taking the smaller digit from the larger: \\(6 − 2 = 4\\) and \\(7 − 3 = 4\\), instead of borrowing, so wrote \\(−44\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Find ☐: \\(9 × 9 × 9 × 9 = 9^{\\square}\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "☐ = \\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "☐ = \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "☐ = \\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "☐ = \\(36\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Four 9s are multiplied together, so the index is \\(4\\): \\(9 × 9 × 9 × 9 = 9^{4}\\). (bw: earlier in this chapter the same skill was used for writing a repeated product as a power.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ☐ = \\(5\\). Added one for the base itself, \\(4 + 1 = 5\\), although all four 9s were already counted in the product."
+        },
+        {
+          "label": "C",
+          "text": "Chose ☐ = \\(9\\). Handed the base back as the index; \\(9^{9}\\) would need nine 9s multiplied, but only four are written."
+        },
+        {
+          "label": "D",
+          "text": "Chose ☐ = \\(36\\). Multiplied the base by the number of 9s, \\(9 × 4 = 36\\), which is repeated adding; the count of 9s alone is the index."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Which statement about \\(837\\) is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(837\\) is divisible by \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "\\(837\\) is divisible by \\(3\\) but not by \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "\\(837\\) is divisible by \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "\\(837\\) is divisible by \\(18\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(837\\) is divisible by \\(2\\). Read the digit sum \\(18\\), an even number, as a sign that \\(837\\) is even, but \\(837\\) ends in \\(7\\), an odd digit, so \\(2\\) does not divide it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(837\\) is divisible by \\(3\\) but not by \\(9\\). Added the digits to \\(8 + 3 + 7 = 18\\) and stopped, treating \\(18\\) as a multiple of \\(3\\) only, but \\(18 = 9 × 2\\), so the test for \\(9\\) passes."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The digits add to \\(8 + 3 + 7 = 18\\), and \\(18 = 9 × 2\\) is a multiple of \\(9\\), so \\(837\\) is divisible by \\(9\\) \\((837 = 9 × 93)\\). (bw: earlier in this chapter the same skill was used for applying the test for \\(9\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(837\\) is divisible by \\(18\\). Took the digit sum \\(18\\) as the divisor, but the digit sum is only a tool for the test, and \\(837\\) is odd, so \\(18\\) does not divide it."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−8\\) is a natural number"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) is a natural number and an integer"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) is an integer but not a natural number"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) is not an integer"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−8\\) is a natural number. Counted \\(−8\\) as natural, taking every whole number with a sign as natural. The natural numbers begin at \\(1\\), so \\(−8\\) is an integer only."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(8\\) is one of \\(1\\), \\(2\\), \\(3\\) … so it is natural, and every natural number is an integer. (bw: earlier in this chapter the same skill was used for deciding whether a number is natural and whether it is an integer.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) is an integer but not a natural number. Treated the two sets as separate, so no number can be in both. The natural numbers lie inside the integers, so \\(8\\) is in both."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) is not an integer. Treated \"integer\" as meaning only the negative whole numbers. The integers include the natural numbers, so \\(8\\) is an integer."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Which of these is the square of a whole number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(125\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(72\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(65\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(81\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(125\\). Multiplied \\(5 × 5 × 5 = 125\\), using the number three times, but a square uses it only twice: \\(5 × 5 = 25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(72\\). Doubled \\(6 × 6 = 36\\) to get \\(72\\), as if twice a square were still a square. The squares near it are \\(8 × 8 = 64\\) and \\(9 × 9 = 81\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(65\\). Added \\(1\\) to \\(8 × 8 = 64\\) to get \\(65\\) and judged it close enough to a square. But \\(8 × 8 = 64\\) and \\(9 × 9 = 81\\), so \\(65\\) is not a number times itself."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(9 × 9 = 81\\), so \\(81\\) is a whole number multiplied by itself. (bw: earlier in this chapter the same skill was used for recognising a square number.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Find the value of \\(−6 − (−5)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−31\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−25\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Square first: \\((−5)^{2} = (−5) × (−5) = 25\\), then \\(−6 − 25 = −31\\). (bw: earlier in this chapter the same skill was used for squaring a negative number and then subtracting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(19\\). Added the square instead of subtracting it, \\(−6 + 25 = 19\\). The sign between the terms is a minus, so \\(−6 − 25 = −31\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−16\\). Doubled \\(5\\) to get \\(10\\) instead of multiplying \\(5\\) by itself, so \\(−6 − 10 = −16\\). The square is \\((−5) × (−5) = 25\\), and \\(−6 − 25 = −31\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−25\\). Dropped the \\(−6\\) and kept only the square with its minus, −(\\(5\\)×\\(5\\)) = \\(−25\\). Both terms count: \\(−6 − 25 = −31\\)."
+        }
+      ]
+    }
+  ]
+}

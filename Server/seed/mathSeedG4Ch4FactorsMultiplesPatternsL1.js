@@ -1,6 +1,6 @@
 // Factors, Multiples and Patterns — Grade 4, Level 1 (Core Fluency).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch04-factors-multiples-patterns-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch04-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch4FactorsMultiplesPatternsL1.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -1771,30 +1771,30 @@ const recheckItems = [
     "order": 1,
     "cluster": "C1",
     "clusterName": "Odd and even numbers",
-    "question": "Four coaches of the evening train still need cleaning. Which of their numbers is even?",
+    "question": "Four autorickshaws wait at a stand, each with a number plate. Which plate number is even?",
     "options": [
       {
-        "text": "\\(19\\)",
+        "text": "\\(91\\)",
         "correct": false,
-        "feedback": "Chose \\(19\\). Added the digits \\(1 + 9 = 10\\) and called \\(19\\) even because \\(10\\) is even; the ones digit \\(9\\) is odd.",
+        "feedback": "Chose \\(91\\). Halved \\(91\\) to \\(45\\) and ignored the \\(1\\) left over; that leftover means \\(91\\) cannot be shared equally into two, and its ones digit \\(1\\) is odd. \\(74\\) ends in \\(4\\), so \\(74\\) is even.",
         "misconceptionId": "G4-PARITY:r1-A"
       },
       {
-        "text": "\\(23\\)",
+        "text": "\\(55\\)",
         "correct": false,
-        "feedback": "Chose \\(23\\). Judged \\(23\\) by its tens digit \\(2\\), which is even; the ones digit \\(3\\) makes \\(23\\) odd.",
+        "feedback": "Chose \\(55\\). Called \\(55\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(55\\) ends in \\(5\\). \\(74\\) ends in \\(4\\), so \\(74\\) is even.",
         "misconceptionId": "G4-PARITY:r1-B"
       },
       {
-        "text": "\\(35\\)",
+        "text": "\\(29\\)",
         "correct": false,
-        "feedback": "Chose \\(35\\). Called \\(35\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(35\\) ends in \\(5\\).",
+        "feedback": "Chose \\(29\\). Called \\(29\\) even because it contains the even digit \\(2\\); only the ones digit decides, and \\(9\\) is odd. \\(74\\) ends in \\(4\\), so \\(74\\) is even.",
         "misconceptionId": "G4-PARITY:r1-C"
       },
       {
-        "text": "\\(46\\)",
+        "text": "\\(74\\)",
         "correct": true,
-        "feedback": "Correct. The ones digit of \\(46\\) is \\(6\\), and \\(6\\) is even, so \\(46\\) is even."
+        "feedback": "Correct. The ones digit of \\(74\\) is \\(4\\), and \\(4\\) is even, so \\(74\\) is even."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the even assembly row number.",
@@ -1802,21 +1802,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-PARITY:r1-A",
-        "description": "Chose \\(19\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Added the digits \\(1 + 9 = 10\\) and called \\(19\\) even because \\(10\\) is even; the ones digit \\(9\\) is odd.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(91\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Halved \\(91\\) to \\(45\\) and ignored the \\(1\\) left over; that leftover means \\(91\\) cannot be shared equally into two, and its ones digit \\(1\\) is odd.",
+        "remediation": "\\(74\\) ends in \\(4\\), so \\(74\\) is even."
       },
       {
         "misconceptionId": "G4-PARITY:r1-B",
-        "description": "Chose \\(23\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Judged \\(23\\) by its tens digit \\(2\\), which is even; the ones digit \\(3\\) makes \\(23\\) odd.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(55\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(55\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(55\\) ends in \\(5\\).",
+        "remediation": "\\(74\\) ends in \\(4\\), so \\(74\\) is even."
       },
       {
         "misconceptionId": "G4-PARITY:r1-C",
-        "description": "Chose \\(35\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(35\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(35\\) ends in \\(5\\).",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(29\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(29\\) even because it contains the even digit \\(2\\); only the ones digit decides, and \\(9\\) is odd.",
+        "remediation": "\\(74\\) ends in \\(4\\), so \\(74\\) is even."
       }
     ]
   },
@@ -1825,52 +1825,52 @@ const recheckItems = [
     "order": 2,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "A kolam design uses \\(28\\) dots in equal rows. How many dots could each row have?",
+    "question": "Rekha arranges \\(54\\) laddus in equal rows with none left over. How many laddus could be in each row?",
     "options": [
       {
         "text": "\\(5\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\). Divided \\(28\\) by \\(5\\), got \\(5\\) remainder \\(3\\), and ignored the remainder. Rows of \\(7\\) work exactly: \\(4 × 7 = 28\\).",
-        "misconceptionId": "G4-REMAINDER:r2-A"
+        "feedback": "Chose \\(5\\). Took \\(5\\) because the digit \\(5\\) appears in \\(54\\), but \\(5 × 10 = 50\\) and \\(5 × 11 = 55\\), so the fives count skips \\(54\\). Rows of \\(9\\) work exactly: \\(6 × 9 = 54\\).",
+        "misconceptionId": "G4-MULTIPLES:r2-A"
       },
       {
-        "text": "\\(6\\)",
+        "text": "\\(108\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). Counted in sixes — \\(6\\); \\(12\\); \\(18\\); \\(24\\); \\(30\\) — and stopped at \\(24\\), expecting \\(28\\) to come next. The count skips \\(28\\); \\(4 × 7 = 28\\).",
-        "misconceptionId": "G4-COUNT:r2-B"
+        "feedback": "Chose \\(108\\). Doubled \\(54\\) to get a larger number, but a row cannot hold more laddus than there are in all; \\(108\\) is a multiple of \\(54\\), not a factor. \\(6 × 9 = 54\\).",
+        "misconceptionId": "G4-MULTIPLES:r2-B"
+      },
+      {
+        "text": "\\(9\\)",
+        "correct": true,
+        "feedback": "Correct. \\(6 × 9 = 54\\), so \\(54\\) laddus make \\(6\\) equal rows of \\(9\\) with none left over."
       },
       {
         "text": "\\(7\\)",
-        "correct": true,
-        "feedback": "Correct. \\(4 × 7 = 28\\), so \\(28\\) dots make \\(4\\) equal rows of \\(7\\) with none left over."
-      },
-      {
-        "text": "\\(8\\)",
         "correct": false,
-        "feedback": "Chose \\(8\\). Took \\(8\\) because the digit \\(8\\) appears in \\(28\\), but \\(8 × 3 = 24\\) and \\(8 × 4 = 32\\), so the count skips \\(28\\). \\(4 × 7 = 28\\).",
-        "misconceptionId": "G4-OTHER:r2-D"
+        "feedback": "Chose \\(7\\). Counted in sevens — \\(7\\); \\(14\\); …; \\(49\\) — and stopped at \\(49\\), expecting \\(54\\) to come next. The count skips \\(54\\), since \\(49 + 7 = 56\\); \\(6 × 9 = 54\\).",
+        "misconceptionId": "G4-COUNT:r2-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a factor of \\(20\\).",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-REMAINDER:r2-A",
+        "misconceptionId": "G4-MULTIPLES:r2-A",
         "description": "Chose \\(5\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — Divided \\(28\\) by \\(5\\), got \\(5\\) remainder \\(3\\), and ignored the remainder.",
-        "remediation": "Rows of \\(7\\) work exactly: \\(4 × 7 = 28\\)."
+        "rootCause": "Multiple Missed When Counting in a Table — Took \\(5\\) because the digit \\(5\\) appears in \\(54\\), but \\(5 × 10 = 50\\) and \\(5 × 11 = 55\\), so the fives count skips \\(54\\).",
+        "remediation": "Rows of \\(9\\) work exactly: \\(6 × 9 = 54\\)."
       },
       {
-        "misconceptionId": "G4-COUNT:r2-B",
-        "description": "Chose \\(6\\)",
-        "rootCause": "Counting Off-By-One — Counted in sixes — \\(6\\); \\(12\\); \\(18\\); \\(24\\); \\(30\\) — and stopped at \\(24\\), expecting \\(28\\) to come next.",
-        "remediation": "The count skips \\(28\\); \\(4 × 7 = 28\\)."
+        "misconceptionId": "G4-MULTIPLES:r2-B",
+        "description": "Chose \\(108\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Doubled \\(54\\) to get a larger number, but a row cannot hold more laddus than there are in all; \\(108\\) is a multiple of \\(54\\), not a factor.",
+        "remediation": "\\(6 × 9 = 54\\)."
       },
       {
-        "misconceptionId": "G4-OTHER:r2-D",
-        "description": "Chose \\(8\\)",
-        "rootCause": "Not Yet Grouped (Grade 4) — Took \\(8\\) because the digit \\(8\\) appears in \\(28\\), but \\(8 × 3 = 24\\) and \\(8 × 4 = 32\\), so the count skips \\(28\\).",
-        "remediation": "\\(4 × 7 = 28\\)."
+        "misconceptionId": "G4-COUNT:r2-D",
+        "description": "Chose \\(7\\)",
+        "rootCause": "Counting Off-By-One — Counted in sevens — \\(7\\); \\(14\\); …; \\(49\\) — and stopped at \\(49\\), expecting \\(54\\) to come next.",
+        "remediation": "The count skips \\(54\\), since \\(49 + 7 = 56\\); \\(6 × 9 = 54\\)."
       }
     ]
   },
@@ -1879,52 +1879,52 @@ const recheckItems = [
     "order": 3,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Stamps come in full sheets of \\(10\\). Ravi buys only full sheets. Which could be his number of stamps?",
+    "question": "A clerk at a bus depot ties tickets into bundles of \\(10\\) and has no loose tickets. Which could be his total number of tickets?",
     "options": [
       {
-        "text": "\\(545\\)",
+        "text": "\\(718\\)",
         "correct": false,
-        "feedback": "Chose \\(545\\). Treated ending in \\(5\\) as enough, but full sheets of \\(10\\) give totals ending in \\(0\\): \\(540\\); \\(550\\).",
-        "misconceptionId": "G4-DIVTEST:r3-A"
+        "feedback": "Chose \\(718\\). Picked an even number, but bundles of \\(10\\) need a \\(0\\) at the end; \\(718\\) leaves \\(8\\) loose tickets.",
+        "misconceptionId": "G4-PARITY:r3-A"
       },
       {
-        "text": "\\(540\\)",
+        "text": "\\(560\\)",
         "correct": true,
-        "feedback": "Correct. \\(540\\) ends in \\(0\\), so \\(54\\) full sheets of \\(10\\) give exactly \\(540\\)."
+        "feedback": "Correct. \\(560\\) ends in \\(0\\), so \\(56\\) full bundles of \\(10\\) make exactly \\(560\\)."
       },
       {
-        "text": "\\(304\\)",
+        "text": "\\(154\\)",
         "correct": false,
-        "feedback": "Chose \\(304\\). Spotted the \\(0\\) inside \\(304\\), but the ones digit is \\(4\\), so \\(4\\) stamps would be loose.",
-        "misconceptionId": "G4-ZERO:r3-C"
+        "feedback": "Chose \\(154\\). Added the digits \\(1 + 5 + 4 = 10\\) and took that \\(10\\) as a sign of tens; the digit sum does not decide, and \\(154\\) ends in \\(4\\), so \\(4\\) tickets would be loose.",
+        "misconceptionId": "G4-ORDER:r3-C"
       },
       {
-        "text": "\\(548\\)",
+        "text": "\\(725\\)",
         "correct": false,
-        "feedback": "Chose \\(548\\). Picked an even number, but sheets of \\(10\\) need a \\(0\\) at the end; \\(548\\) leaves \\(8\\) loose stamps.",
-        "misconceptionId": "G4-PARITY:r3-D"
+        "feedback": "Chose \\(725\\). Treated ending in \\(5\\) as enough, but bundles of \\(10\\) give totals ending in \\(0\\): \\(720\\); \\(730\\).",
+        "misconceptionId": "G4-DIVTEST:r3-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for spotting numbers in the tens count.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DIVTEST:r3-A",
-        "description": "Chose \\(545\\)",
-        "rootCause": "Divisibility Test Misapplied — Treated ending in \\(5\\) as enough, but full sheets of \\(10\\) give totals ending in \\(0\\): \\(540\\); \\(550\\).",
-        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
-      },
-      {
-        "misconceptionId": "G4-ZERO:r3-C",
-        "description": "Chose \\(304\\)",
-        "rootCause": "Zeros Placed Wrongly (Place Value) — Spotted the \\(0\\) inside \\(304\\), but the ones digit is \\(4\\), so \\(4\\) stamps would be loose.",
-        "remediation": "Multiply the plain numbers, then count every zero back on; a 0 in the middle of a number does not make it a multiple of 10."
-      },
-      {
-        "misconceptionId": "G4-PARITY:r3-D",
-        "description": "Chose \\(548\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Picked an even number, but sheets of \\(10\\) need a \\(0\\) at the end; \\(548\\) leaves \\(8\\) loose stamps.",
+        "misconceptionId": "G4-PARITY:r3-A",
+        "description": "Chose \\(718\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Picked an even number, but bundles of \\(10\\) need a \\(0\\) at the end; \\(718\\) leaves \\(8\\) loose tickets.",
         "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+      },
+      {
+        "misconceptionId": "G4-ORDER:r3-C",
+        "description": "Chose \\(154\\)",
+        "rootCause": "Numbers Compared or Ordered Incorrectly — Added the digits \\(1 + 5 + 4 = 10\\) and took that \\(10\\) as a sign of tens; the digit sum does not decide, and \\(154\\) ends in \\(4\\), so \\(4\\) tickets would be loose.",
+        "remediation": "Compare the number of digits first, then the digits place by place from the left."
+      },
+      {
+        "misconceptionId": "G4-DIVTEST:r3-D",
+        "description": "Chose \\(725\\)",
+        "rootCause": "Divisibility Test Misapplied — Treated ending in \\(5\\) as enough, but bundles of \\(10\\) give totals ending in \\(0\\): \\(720\\); \\(730\\).",
+        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
       }
     ]
   },
@@ -1933,29 +1933,29 @@ const recheckItems = [
     "order": 4,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "Arjun's pattern is \\(85\\); \\(76\\); \\(67\\); \\(58\\). Which number should he write next?",
+    "question": "Tanvi reads the kilometre stones on a road as \\(85\\); \\(79\\); \\(73\\); \\(67\\), counting down toward the town. What number is on the next stone?",
     "options": [
       {
-        "text": "\\(49\\)",
+        "text": "\\(61\\)",
         "correct": true,
-        "feedback": "Correct. The pattern falls by \\(85 − 76 = 9\\), so the next number is \\(58 − 9 = 49\\)."
+        "feedback": "Correct. The numbers fall by \\(85 − 79 = 6\\), so the next number is \\(67 − 6 = 61\\)."
       },
       {
         "text": "\\(67\\)",
         "correct": false,
-        "feedback": "Chose \\(67\\). Added the step \\(9\\) to \\(58\\), going back up; the pattern falls, so \\(58 − 9 = 49\\).",
+        "feedback": "Chose \\(67\\). Repeated the last given number instead of stepping on; one more step of \\(6\\) down gives \\(67 − 6 = 61\\).",
         "misconceptionId": "G4-STEPCOUNT:r4-B"
       },
       {
-        "text": "\\(58\\)",
+        "text": "\\(60\\)",
         "correct": false,
-        "feedback": "Chose \\(58\\). Repeated the last given term instead of stepping on; one more step of \\(9\\) down gives \\(58 − 9 = 49\\).",
-        "misconceptionId": "G4-STEPCOUNT:r4-C"
+        "feedback": "Chose \\(60\\). Took the gap between \\(85\\) and \\(79\\) as \\(7\\), a slip in the subtraction, and then subtracted \\(7\\); the gap is \\(6\\), so \\(67 − 6 = 61\\).",
+        "misconceptionId": "G4-RULE:r4-C"
       },
       {
-        "text": "\\(40\\)",
+        "text": "\\(55\\)",
         "correct": false,
-        "feedback": "Chose \\(40\\). Subtracted \\(18\\), two steps at once: \\(58 − 18 = 40\\); one step gives \\(58 − 9 = 49\\).",
+        "feedback": "Chose \\(55\\). Subtracted \\(12\\), two steps at once: \\(67 − 12 = 55\\); one step gives \\(67 − 6 = 61\\).",
         "misconceptionId": "G4-STEPCOUNT:r4-D"
       }
     ],
@@ -1965,19 +1965,19 @@ const recheckItems = [
       {
         "misconceptionId": "G4-STEPCOUNT:r4-B",
         "description": "Chose \\(67\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Added the step \\(9\\) to \\(58\\), going back up; the pattern falls, so \\(58 − 9 = 49\\).",
+        "rootCause": "Counting Pattern Step Misapplied — Repeated the last given number instead of stepping on; one more step of \\(6\\) down gives \\(67 − 6 = 61\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
-        "misconceptionId": "G4-STEPCOUNT:r4-C",
-        "description": "Chose \\(58\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Repeated the last given term instead of stepping on; one more step of \\(9\\) down gives \\(58 − 9 = 49\\).",
-        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+        "misconceptionId": "G4-RULE:r4-C",
+        "description": "Chose \\(60\\)",
+        "rootCause": "Sequence Rule Misread — Took the gap between \\(85\\) and \\(79\\) as \\(7\\), a slip in the subtraction, and then subtracted \\(7\\); the gap is \\(6\\), so \\(67 − 6 = 61\\).",
+        "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r4-D",
-        "description": "Chose \\(40\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Subtracted \\(18\\), two steps at once: \\(58 − 18 = 40\\); one step gives \\(58 − 9 = 49\\).",
+        "description": "Chose \\(55\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Subtracted \\(12\\), two steps at once: \\(67 − 12 = 55\\); one step gives \\(67 − 6 = 61\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]
@@ -1987,29 +1987,29 @@ const recheckItems = [
     "order": 5,
     "cluster": "C3",
     "clusterName": "Divisibility rules",
-    "question": "Meena fills library shelves that hold \\(5\\) books each, with every shelf full and no book left over. How many books could she have?",
+    "question": "A stationery shop packs pencils in sets of \\(5\\) and sells only full sets, with none loose. Which could be the total number of pencils?",
     "options": [
       {
-        "text": "\\(84\\)",
+        "text": "\\(57\\)",
         "correct": false,
-        "feedback": "Chose \\(84\\). Divided \\(420\\) by \\(5\\) and answered with the number of shelves; the question asks for the number of books, and \\(84\\) ends in \\(4\\), not \\(0\\) or \\(5\\). \\(420\\) works.",
+        "feedback": "Chose \\(57\\). Divided \\(285\\) by \\(5\\) and answered with the number of sets; the question asks for the number of pencils, and \\(57\\) ends in \\(7\\), not \\(0\\) or \\(5\\). \\(285\\) works.",
         "misconceptionId": "G4-WRONGQ:r5-A"
       },
       {
-        "text": "\\(254\\)",
+        "text": "\\(523\\)",
         "correct": false,
-        "feedback": "Chose \\(254\\). Looked at the tens digit \\(5\\); only the ones digit matters, and \\(254\\) ends in \\(4\\). \\(420\\) ends in \\(0\\), so full shelves of \\(5\\) fit.",
-        "misconceptionId": "G4-INCOMPLETE:r5-B"
+        "feedback": "Chose \\(523\\). Added the digits \\(5 + 2 + 3 = 10\\) and took that \\(10\\) as a sign of fives; the digit sum does not decide, and \\(523\\) ends in \\(3\\). \\(285\\) ends in \\(5\\), so full sets of \\(5\\) fit.",
+        "misconceptionId": "G4-ORDER:r5-B"
       },
       {
-        "text": "\\(420\\)",
+        "text": "\\(285\\)",
         "correct": true,
-        "feedback": "Correct. \\(420\\) ends in \\(0\\), so it is a multiple of \\(5\\): \\(420 = 84 × 5\\), which fills \\(84\\) shelves."
+        "feedback": "Correct. \\(285\\) ends in \\(5\\), so it is a multiple of \\(5\\): \\(285 = 57 × 5\\), which makes \\(57\\) full sets."
       },
       {
-        "text": "\\(452\\)",
+        "text": "\\(376\\)",
         "correct": false,
-        "feedback": "Chose \\(452\\). Applied the test for \\(2\\); the even ending \\(2\\) shows divisibility by \\(2\\), but shelves of \\(5\\) need the ending \\(0\\) or \\(5\\). \\(420\\) ends in \\(0\\).",
+        "feedback": "Chose \\(376\\). Applied the test for \\(2\\); the even ending \\(6\\) shows divisibility by \\(2\\), but sets of \\(5\\) need the ending \\(0\\) or \\(5\\). \\(285\\) ends in \\(5\\).",
         "misconceptionId": "G4-DIVTEST:r5-D"
       }
     ],
@@ -2018,21 +2018,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGQ:r5-A",
-        "description": "Chose \\(84\\)",
-        "rootCause": "Wrong Value Reported — Divided \\(420\\) by \\(5\\) and answered with the number of shelves; the question asks for the number of books, and \\(84\\) ends in \\(4\\), not \\(0\\) or \\(5\\).",
-        "remediation": "\\(420\\) works."
+        "description": "Chose \\(57\\)",
+        "rootCause": "Wrong Value Reported — Divided \\(285\\) by \\(5\\) and answered with the number of sets; the question asks for the number of pencils, and \\(57\\) ends in \\(7\\), not \\(0\\) or \\(5\\).",
+        "remediation": "\\(285\\) works."
       },
       {
-        "misconceptionId": "G4-INCOMPLETE:r5-B",
-        "description": "Chose \\(254\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Looked at the tens digit \\(5\\); only the ones digit matters, and \\(254\\) ends in \\(4\\).",
-        "remediation": "\\(420\\) ends in \\(0\\), so full shelves of \\(5\\) fit."
+        "misconceptionId": "G4-ORDER:r5-B",
+        "description": "Chose \\(523\\)",
+        "rootCause": "Numbers Compared or Ordered Incorrectly — Added the digits \\(5 + 2 + 3 = 10\\) and took that \\(10\\) as a sign of fives; the digit sum does not decide, and \\(523\\) ends in \\(3\\).",
+        "remediation": "\\(285\\) ends in \\(5\\), so full sets of \\(5\\) fit."
       },
       {
         "misconceptionId": "G4-DIVTEST:r5-D",
-        "description": "Chose \\(452\\)",
-        "rootCause": "Divisibility Test Misapplied — Applied the test for \\(2\\); the even ending \\(2\\) shows divisibility by \\(2\\), but shelves of \\(5\\) need the ending \\(0\\) or \\(5\\).",
-        "remediation": "\\(420\\) ends in \\(0\\)."
+        "description": "Chose \\(376\\)",
+        "rootCause": "Divisibility Test Misapplied — Applied the test for \\(2\\); the even ending \\(6\\) shows divisibility by \\(2\\), but sets of \\(5\\) need the ending \\(0\\) or \\(5\\).",
+        "remediation": "\\(285\\) ends in \\(5\\)."
       }
     ]
   },
@@ -2095,52 +2095,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C1",
     "clusterName": "Odd and even numbers",
-    "question": "Padma's lane has four houses with these numbers. Which of the house numbers is even?",
+    "question": "Four cricket jerseys in a team room carry these numbers. Exactly one number is even. Which is it?",
     "options": [
       {
-        "text": "\\(57\\)",
+        "text": "\\(77\\)",
         "correct": false,
-        "feedback": "Chose \\(57\\). Added the digits \\(5 + 7 = 12\\) and called \\(57\\) even because \\(12\\) is even; the ones digit \\(7\\) is odd.",
+        "feedback": "Chose \\(77\\). Called \\(77\\) even because both digits match, as if the two sevens pair up; only the ones digit decides, and \\(7\\) is odd. \\(38\\) ends in \\(8\\), so \\(38\\) is even.",
         "misconceptionId": "G4-PARITY:r7-A"
       },
       {
-        "text": "\\(60\\)",
+        "text": "\\(38\\)",
         "correct": true,
-        "feedback": "Correct. \\(60\\) ends in \\(0\\), and \\(0\\) is an even digit, so \\(60\\) is even."
+        "feedback": "Correct. \\(38\\) ends in \\(8\\), and \\(8\\) is an even digit, so \\(38\\) is even."
       },
       {
-        "text": "\\(63\\)",
+        "text": "\\(65\\)",
         "correct": false,
-        "feedback": "Chose \\(63\\). Called \\(63\\) even because it contains the even digit \\(6\\); only the ones digit decides, and \\(3\\) is odd.",
+        "feedback": "Chose \\(65\\). Called \\(65\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(65\\) ends in \\(5\\). \\(38\\) ends in \\(8\\), so \\(38\\) is even.",
         "misconceptionId": "G4-PARITY:r7-C"
       },
       {
-        "text": "\\(81\\)",
+        "text": "\\(41\\)",
         "correct": false,
-        "feedback": "Chose \\(81\\). Took the parity from the \\(80\\) inside \\(81\\); the extra \\(1\\) makes the ones digit \\(1\\), so \\(81\\) is odd.",
+        "feedback": "Chose \\(41\\). Judged \\(41\\) by its tens digit \\(4\\), which is even; the ones digit \\(1\\) makes \\(41\\) odd. \\(38\\) ends in \\(8\\), so \\(38\\) is even.",
         "misconceptionId": "G4-PARITY:r7-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the even number ending in \\(0\\) in a list.",
+    "backward": "Earlier in this chapter the same skill was used for finding the even house number in a lane.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PARITY:r7-A",
-        "description": "Chose \\(57\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Added the digits \\(5 + 7 = 12\\) and called \\(57\\) even because \\(12\\) is even; the ones digit \\(7\\) is odd.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(77\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(77\\) even because both digits match, as if the two sevens pair up; only the ones digit decides, and \\(7\\) is odd.",
+        "remediation": "\\(38\\) ends in \\(8\\), so \\(38\\) is even."
       },
       {
         "misconceptionId": "G4-PARITY:r7-C",
-        "description": "Chose \\(63\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(63\\) even because it contains the even digit \\(6\\); only the ones digit decides, and \\(3\\) is odd.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(65\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Called \\(65\\) even because counting in fives makes neat pairs of ten; even numbers end in \\(0\\), \\(2\\), \\(4\\), \\(6\\) or \\(8\\), and \\(65\\) ends in \\(5\\).",
+        "remediation": "\\(38\\) ends in \\(8\\), so \\(38\\) is even."
       },
       {
         "misconceptionId": "G4-PARITY:r7-D",
-        "description": "Chose \\(81\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Took the parity from the \\(80\\) inside \\(81\\); the extra \\(1\\) makes the ones digit \\(1\\), so \\(81\\) is odd.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose \\(41\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Judged \\(41\\) by its tens digit \\(4\\), which is even; the ones digit \\(1\\) makes \\(41\\) odd.",
+        "remediation": "\\(38\\) ends in \\(8\\), so \\(38\\) is even."
       }
     ]
   },
@@ -2149,29 +2149,29 @@ const recheckItems = [
     "order": 8,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "A square room floor has \\(81\\) tiles, with the same number of rows as tiles in each row. How many tiles are in each row?",
+    "question": "\\(49\\) students stand in a square formation for the school assembly, with the same number of students in each row as there are rows. How many students are in each row?",
     "options": [
       {
-        "text": "\\(9\\)",
+        "text": "\\(7\\)",
         "correct": true,
-        "feedback": "Correct. \\(9 × 9 = 81\\), so there are \\(9\\) rows with \\(9\\) tiles in each row."
+        "feedback": "Correct. \\(7 × 7 = 49\\), so there are \\(7\\) rows with \\(7\\) students in each row."
       },
       {
-        "text": "\\(27\\)",
+        "text": "\\(9\\)",
         "correct": false,
-        "feedback": "Chose \\(27\\). Divided \\(81\\) by \\(3\\) to get \\(27\\), but \\(3\\) rows of \\(27\\) is not square, since the rows must equal the tiles per row. \\(9 × 9 = 81\\).",
-        "misconceptionId": "G4-SQUARE:r8-B"
+        "feedback": "Chose \\(9\\). Took the ones digit of \\(49\\), but \\(9 × 9 = 81\\), not \\(49\\). The number is not read off a digit; \\(7 × 7 = 49\\).",
+        "misconceptionId": "G4-OTHER:r8-B"
+      },
+      {
+        "text": "\\(13\\)",
+        "correct": false,
+        "feedback": "Chose \\(13\\). Added the digits \\(4 + 9 = 13\\), but \\(13 × 13\\) is far bigger than \\(49\\), and a digit sum does not give the equal factor. \\(7 × 7 = 49\\).",
+        "misconceptionId": "G4-FACTORS:r8-C"
       },
       {
         "text": "\\(8\\)",
         "correct": false,
-        "feedback": "Chose \\(8\\). Multiplied \\(8 × 8\\), which gives \\(64\\), not \\(81\\), so \\(8\\) is one too small. \\(9 × 9 = 81\\).",
-        "misconceptionId": "G4-TABLES:r8-C"
-      },
-      {
-        "text": "\\(10\\)",
-        "correct": false,
-        "feedback": "Chose \\(10\\). Multiplied \\(10 × 10\\), which gives \\(100\\), not \\(81\\), so \\(10\\) is one too big. \\(9 × 9 = 81\\).",
+        "feedback": "Chose \\(8\\). Multiplied \\(8 × 8\\), which gives \\(64\\), not \\(49\\), so \\(8\\) is one too big. \\(7 × 7 = 49\\).",
         "misconceptionId": "G4-TABLES:r8-D"
       }
     ],
@@ -2179,22 +2179,22 @@ const recheckItems = [
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-SQUARE:r8-B",
-        "description": "Chose \\(27\\)",
-        "rootCause": "Square Number Confused — Divided \\(81\\) by \\(3\\) to get \\(27\\), but \\(3\\) rows of \\(27\\) is not square, since the rows must equal the tiles per row.",
-        "remediation": "\\(9 × 9 = 81\\)."
+        "misconceptionId": "G4-OTHER:r8-B",
+        "description": "Chose \\(9\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — Took the ones digit of \\(49\\), but \\(9 × 9 = 81\\), not \\(49\\).",
+        "remediation": "The number is not read off a digit; \\(7 × 7 = 49\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:r8-C",
-        "description": "Chose \\(8\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Multiplied \\(8 × 8\\), which gives \\(64\\), not \\(81\\), so \\(8\\) is one too small.",
-        "remediation": "\\(9 × 9 = 81\\)."
+        "misconceptionId": "G4-FACTORS:r8-C",
+        "description": "Chose \\(13\\)",
+        "rootCause": "Factor Left Off the List (or a Non-factor Added) — Added the digits \\(4 + 9 = 13\\), but \\(13 × 13\\) is far bigger than \\(49\\), and a digit sum does not give the equal factor.",
+        "remediation": "\\(7 × 7 = 49\\)."
       },
       {
         "misconceptionId": "G4-TABLES:r8-D",
-        "description": "Chose \\(10\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Multiplied \\(10 × 10\\), which gives \\(100\\), not \\(81\\), so \\(10\\) is one too big.",
-        "remediation": "\\(9 × 9 = 81\\)."
+        "description": "Chose \\(8\\)",
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Multiplied \\(8 × 8\\), which gives \\(64\\), not \\(49\\), so \\(8\\) is one too big.",
+        "remediation": "\\(7 × 7 = 49\\)."
       }
     ]
   },
@@ -2203,30 +2203,30 @@ const recheckItems = [
     "order": 9,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Exactly one of these numbers is a multiple of \\(8\\). Which one?",
+    "question": "Kavita packs guavas into bags of \\(8\\), with none left over. Which could be the total number of guavas?",
     "options": [
       {
-        "text": "\\(54\\)",
+        "text": "\\(35\\)",
         "correct": false,
-        "feedback": "Chose \\(54\\). Counted in sixes — \\(6\\); \\(12\\); …; \\(54\\) — instead of eights; \\(54\\) is not in the eights count.",
+        "feedback": "Chose \\(35\\). Added the digits \\(3 + 5 = 8\\) and took \\(35\\) as part of the eights count; the eights count goes \\(32\\); \\(40\\), skipping \\(35\\).",
         "misconceptionId": "G4-MULTIPLES:r9-A"
       },
       {
-        "text": "\\(68\\)",
+        "text": "\\(62\\)",
         "correct": false,
-        "feedback": "Chose \\(68\\). Treated ending in \\(8\\) as enough, but the eights count goes \\(64\\); \\(72\\), skipping \\(68\\).",
-        "misconceptionId": "G4-DIVTEST:r9-B"
+        "feedback": "Chose \\(62\\). Picked an even number, but not every even number is in the eights count, which goes \\(56\\); \\(64\\).",
+        "misconceptionId": "G4-PARITY:r9-B"
       },
       {
-        "text": "\\(64\\)",
+        "text": "\\(56\\)",
         "correct": true,
-        "feedback": "Correct. \\(64 = 8 × 8\\), so counting in eights lands on \\(64\\)."
+        "feedback": "Correct. \\(56 = 8 × 7\\), so \\(7\\) bags of \\(8\\) hold exactly \\(56\\) guavas."
       },
       {
-        "text": "\\(66\\)",
+        "text": "\\(58\\)",
         "correct": false,
-        "feedback": "Chose \\(66\\). Picked an even number, but not every even number is in the eights count, which goes \\(64\\); \\(72\\).",
-        "misconceptionId": "G4-PARITY:r9-D"
+        "feedback": "Chose \\(58\\). Treated ending in \\(8\\) as enough, but the eights count goes \\(56\\); \\(64\\), skipping \\(58\\).",
+        "misconceptionId": "G4-DIVTEST:r9-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for totals that fill crates of \\(8\\).",
@@ -2234,21 +2234,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-MULTIPLES:r9-A",
-        "description": "Chose \\(54\\)",
-        "rootCause": "Multiple Missed When Counting in a Table — Counted in sixes — \\(6\\); \\(12\\); …; \\(54\\) — instead of eights; \\(54\\) is not in the eights count.",
+        "description": "Chose \\(35\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Added the digits \\(3 + 5 = 8\\) and took \\(35\\) as part of the eights count; the eights count goes \\(32\\); \\(40\\), skipping \\(35\\).",
         "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       },
       {
-        "misconceptionId": "G4-DIVTEST:r9-B",
-        "description": "Chose \\(68\\)",
-        "rootCause": "Divisibility Test Misapplied — Treated ending in \\(8\\) as enough, but the eights count goes \\(64\\); \\(72\\), skipping \\(68\\).",
-        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
+        "misconceptionId": "G4-PARITY:r9-B",
+        "description": "Chose \\(62\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Picked an even number, but not every even number is in the eights count, which goes \\(56\\); \\(64\\).",
+        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       },
       {
-        "misconceptionId": "G4-PARITY:r9-D",
-        "description": "Chose \\(66\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Picked an even number, but not every even number is in the eights count, which goes \\(64\\); \\(72\\).",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "misconceptionId": "G4-DIVTEST:r9-D",
+        "description": "Chose \\(58\\)",
+        "rootCause": "Divisibility Test Misapplied — Treated ending in \\(8\\) as enough, but the eights count goes \\(56\\); \\(64\\), skipping \\(58\\).",
+        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
       }
     ]
   },
@@ -2257,29 +2257,29 @@ const recheckItems = [
     "order": 10,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "The numbers \\(509\\); \\(503\\); \\(497\\); \\(491\\) fall by the same amount. What is the next number?",
+    "question": "A shopkeeper numbers the crates on a shelf \\(463\\); \\(454\\); \\(445\\); \\(436\\), falling by the same amount each time. What number comes next?",
     "options": [
       {
-        "text": "\\(497\\)",
+        "text": "\\(436\\)",
         "correct": false,
-        "feedback": "Chose \\(497\\). Added the step \\(6\\) to \\(491\\), going back up; the numbers fall by \\(6\\), so \\(491 − 6 = 485\\).",
+        "feedback": "Chose \\(436\\). Repeated the last given number instead of stepping on; one more step of \\(9\\) down gives \\(436 − 9 = 427\\).",
         "misconceptionId": "G4-STEPCOUNT:r10-A"
       },
       {
-        "text": "\\(485\\)",
+        "text": "\\(427\\)",
         "correct": true,
-        "feedback": "Correct. The fall is \\(509 − 503 = 6\\), so the next number is \\(491 − 6 = 485\\)."
+        "feedback": "Correct. The fall is \\(463 − 454 = 9\\), so the next number is \\(436 − 9 = 427\\)."
       },
       {
-        "text": "\\(491\\)",
+        "text": "\\(433\\)",
         "correct": false,
-        "feedback": "Chose \\(491\\). Repeated the last given number instead of stepping on; one more step of \\(6\\) down gives \\(491 − 6 = 485\\).",
-        "misconceptionId": "G4-STEPCOUNT:r10-C"
+        "feedback": "Chose \\(433\\). Took the smaller ones digit from the larger \\((9 − 6 = 3)\\) instead of regrouping; \\(436 − 9 = 427\\).",
+        "misconceptionId": "G4-BORROW:r10-C"
       },
       {
-        "text": "\\(479\\)",
+        "text": "\\(418\\)",
         "correct": false,
-        "feedback": "Chose \\(479\\). Subtracted \\(12\\), two steps at once: \\(491 − 12 = 479\\); one step gives \\(491 − 6 = 485\\).",
+        "feedback": "Chose \\(418\\). Subtracted \\(18\\), two steps at once: \\(436 − 18 = 418\\); one step gives \\(436 − 9 = 427\\).",
         "misconceptionId": "G4-STEPCOUNT:r10-D"
       }
     ],
@@ -2288,20 +2288,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-STEPCOUNT:r10-A",
-        "description": "Chose \\(497\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Added the step \\(6\\) to \\(491\\), going back up; the numbers fall by \\(6\\), so \\(491 − 6 = 485\\).",
+        "description": "Chose \\(436\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Repeated the last given number instead of stepping on; one more step of \\(9\\) down gives \\(436 − 9 = 427\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
-        "misconceptionId": "G4-STEPCOUNT:r10-C",
-        "description": "Chose \\(491\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Repeated the last given number instead of stepping on; one more step of \\(6\\) down gives \\(491 − 6 = 485\\).",
-        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+        "misconceptionId": "G4-BORROW:r10-C",
+        "description": "Chose \\(433\\)",
+        "rootCause": "Borrowing Error in Subtraction — Took the smaller ones digit from the larger \\((9 − 6 = 3)\\) instead of regrouping; \\(436 − 9 = 427\\).",
+        "remediation": "When the top digit is smaller, borrow one from the next column and reduce that column by one; across a zero, the zero becomes 9."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r10-D",
-        "description": "Chose \\(479\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Subtracted \\(12\\), two steps at once: \\(491 − 12 = 479\\); one step gives \\(491 − 6 = 485\\).",
+        "description": "Chose \\(418\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Subtracted \\(18\\), two steps at once: \\(436 − 18 = 418\\); one step gives \\(436 − 9 = 427\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]
@@ -2311,29 +2311,29 @@ const recheckItems = [
     "order": 11,
     "cluster": "C3",
     "clusterName": "Divisibility rules",
-    "question": "A sweet shop sells sweets only in full boxes of \\(100\\). Which total number of sweets makes full boxes exactly?",
+    "question": "A rice mill packs rice only in full sacks of \\(100\\) kg. Which total number of kilograms makes full sacks exactly?",
     "options": [
       {
-        "text": "\\(2600\\)",
+        "text": "\\(5200\\)",
         "correct": true,
-        "feedback": "Correct. \\(2600\\) ends in \\(00\\), so \\(2600 = 26 × 100\\): exactly \\(26\\) full boxes."
+        "feedback": "Correct. \\(5200\\) ends in \\(00\\), so \\(5200 = 52 × 100\\): exactly \\(52\\) full sacks."
       },
       {
-        "text": "\\(2006\\)",
+        "text": "\\(1005\\)",
         "correct": false,
-        "feedback": "Chose \\(2006\\). Treated the \\(00\\) in the middle as the ending; the last two digits of \\(2006\\) are \\(06\\). \\(2600\\) ends in \\(00\\), so \\(26\\) full boxes fit.",
+        "feedback": "Chose \\(1005\\). Read the \\(100\\) at the start as making a multiple of \\(100\\); the last two digits decide, and \\(1005\\) ends in \\(05\\). \\(5200\\) ends in \\(00\\), so \\(52\\) full sacks fit.",
         "misconceptionId": "G4-DIVTEST:r11-B"
       },
       {
-        "text": "\\(1002\\)",
+        "text": "\\(52\\)",
         "correct": false,
-        "feedback": "Chose \\(1002\\). Read the \\(100\\) at the start as making a multiple of \\(100\\); the last two digits decide, and \\(1002\\) ends in \\(02\\). \\(2600\\) ends in \\(00\\).",
-        "misconceptionId": "G4-DIVTEST:r11-C"
+        "feedback": "Chose \\(52\\). Divided \\(5200\\) by \\(100\\) and answered with the number of sacks; the question asks for kilograms, and \\(52\\) kg does not fill even one sack of \\(100\\) kg. \\(5200\\) ends in \\(00\\).",
+        "misconceptionId": "G4-WRONGQ:r11-C"
       },
       {
-        "text": "\\(2650\\)",
+        "text": "\\(5020\\)",
         "correct": false,
-        "feedback": "Chose \\(2650\\). Checked only the final \\(0\\); one ending zero passes the test for \\(10\\), but boxes of \\(100\\) need the ending \\(00\\), and \\(2650\\) ends in \\(50\\). \\(2600\\) ends in \\(00\\).",
+        "feedback": "Chose \\(5020\\). Counted two zeros anywhere in the number as enough; the zeros must be the last two digits, and \\(5020\\) ends in \\(20\\). \\(5200\\) ends in \\(00\\).",
         "misconceptionId": "G4-DIVTEST:r11-D"
       }
     ],
@@ -2342,21 +2342,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-DIVTEST:r11-B",
-        "description": "Chose \\(2006\\)",
-        "rootCause": "Divisibility Test Misapplied — Treated the \\(00\\) in the middle as the ending; the last two digits of \\(2006\\) are \\(06\\).",
-        "remediation": "\\(2600\\) ends in \\(00\\), so \\(26\\) full boxes fit."
+        "description": "Chose \\(1005\\)",
+        "rootCause": "Divisibility Test Misapplied — Read the \\(100\\) at the start as making a multiple of \\(100\\); the last two digits decide, and \\(1005\\) ends in \\(05\\).",
+        "remediation": "\\(5200\\) ends in \\(00\\), so \\(52\\) full sacks fit."
       },
       {
-        "misconceptionId": "G4-DIVTEST:r11-C",
-        "description": "Chose \\(1002\\)",
-        "rootCause": "Divisibility Test Misapplied — Read the \\(100\\) at the start as making a multiple of \\(100\\); the last two digits decide, and \\(1002\\) ends in \\(02\\).",
-        "remediation": "\\(2600\\) ends in \\(00\\)."
+        "misconceptionId": "G4-WRONGQ:r11-C",
+        "description": "Chose \\(52\\)",
+        "rootCause": "Wrong Value Reported — Divided \\(5200\\) by \\(100\\) and answered with the number of sacks; the question asks for kilograms, and \\(52\\) kg does not fill even one sack of \\(100\\) kg.",
+        "remediation": "\\(5200\\) ends in \\(00\\)."
       },
       {
         "misconceptionId": "G4-DIVTEST:r11-D",
-        "description": "Chose \\(2650\\)",
-        "rootCause": "Divisibility Test Misapplied — Checked only the final \\(0\\); one ending zero passes the test for \\(10\\), but boxes of \\(100\\) need the ending \\(00\\), and \\(2650\\) ends in \\(50\\).",
-        "remediation": "\\(2600\\) ends in \\(00\\)."
+        "description": "Chose \\(5020\\)",
+        "rootCause": "Divisibility Test Misapplied — Counted two zeros anywhere in the number as enough; the zeros must be the last two digits, and \\(5020\\) ends in \\(20\\).",
+        "remediation": "\\(5200\\) ends in \\(00\\)."
       }
     ]
   },
@@ -2365,30 +2365,30 @@ const recheckItems = [
     "order": 12,
     "cluster": "C6",
     "clusterName": "Patterns and testing statements",
-    "question": "Meena strings beads over and over in the order green; pink; yellow; black. What colour does she string 11th?",
+    "question": "Beads on a toran are threaded in the order yellow; green; pink; white; yellow; green; pink; white; and so on. Which colour is the 18th bead?",
     "options": [
       {
-        "text": "green",
+        "text": "yellow",
         "correct": false,
-        "feedback": "Chose green. Gave the 9th bead, where the third group begins, instead of counting \\(3\\) beads into that group.",
+        "feedback": "Chose yellow. Stopped at the 17th bead, where the fifth group begins, one bead short of \\(18\\).",
         "misconceptionId": "G4-REPEAT:r12-A"
+      },
+      {
+        "text": "white",
+        "correct": false,
+        "feedback": "Chose white. Divided \\(18\\) by \\(4\\), got \\(4\\) remainder \\(2\\), and used the quotient \\(4\\) to pick the 4th colour; the remainder \\(2\\) gives the place in the group, so the 18th bead is the 2nd colour.",
+        "misconceptionId": "G4-REPEAT:r12-B"
       },
       {
         "text": "pink",
         "correct": false,
-        "feedback": "Chose pink. Divided \\(11\\) by \\(4\\) and used the quotient \\(2\\) to pick the 2nd colour; counting the beads gives yellow.",
-        "misconceptionId": "G4-REPEAT:r12-B"
-      },
-      {
-        "text": "black",
-        "correct": false,
-        "feedback": "Chose black. Counted one bead too far, to the 12th bead, which ends the third group.",
+        "feedback": "Chose pink. Used the remainder \\(2\\) to count back from the end of the group instead of forward from its start; counting forward \\(2\\) beads gives yellow, then green.",
         "misconceptionId": "G4-REPEAT:r12-C"
       },
       {
-        "text": "yellow",
+        "text": "green",
         "correct": true,
-        "feedback": "Correct. Two full groups cover \\(8\\) beads; three more, green, pink, yellow, reach the 11th bead, so it is yellow."
+        "feedback": "Correct. Four full groups cover \\(16\\) beads, and \\(2\\) more reach the 18th: yellow, then green. The 18th bead is green."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the colour of the 10th festival light.",
@@ -2396,20 +2396,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-REPEAT:r12-A",
-        "description": "Chose green",
-        "rootCause": "Repeating Pattern Position Miscounted — Gave the 9th bead, where the third group begins, instead of counting \\(3\\) beads into that group.",
+        "description": "Chose yellow",
+        "rootCause": "Repeating Pattern Position Miscounted — Stopped at the 17th bead, where the fifth group begins, one bead short of \\(18\\).",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       },
       {
         "misconceptionId": "G4-REPEAT:r12-B",
-        "description": "Chose pink",
-        "rootCause": "Repeating Pattern Position Miscounted — Divided \\(11\\) by \\(4\\) and used the quotient \\(2\\) to pick the 2nd colour; counting the beads gives yellow.",
+        "description": "Chose white",
+        "rootCause": "Repeating Pattern Position Miscounted — Divided \\(18\\) by \\(4\\), got \\(4\\) remainder \\(2\\), and used the quotient \\(4\\) to pick the 4th colour; the remainder \\(2\\) gives the place in the group, so the 18th bead is the 2nd colour.",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       },
       {
         "misconceptionId": "G4-REPEAT:r12-C",
-        "description": "Chose black",
-        "rootCause": "Repeating Pattern Position Miscounted — Counted one bead too far, to the 12th bead, which ends the third group.",
+        "description": "Chose pink",
+        "rootCause": "Repeating Pattern Position Miscounted — Used the remainder \\(2\\) to count back from the end of the group instead of forward from its start; counting forward \\(2\\) beads gives yellow, then green.",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       }
     ]

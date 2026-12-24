@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Length"
+    },
+    {
+      "id": "C2",
+      "name": "Mass"
+    },
+    {
+      "id": "C3",
+      "name": "Capacity"
+    },
+    {
+      "id": "C4",
+      "name": "Converting between units"
+    },
+    {
+      "id": "C5",
+      "name": "Reading, ordering and rounding measurements"
+    },
+    {
+      "id": "C6",
+      "name": "Measure problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 35 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "S",
+      "stem": "The school playground is \\(24\\) metres wide. The hall is half as wide as the playground. How wide is the hall?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Half of \\(24\\) is \\(24 ÷ 2 = 12\\) m. (bw: halves and quarters, from Chapter 5.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\) metres. Doubled the width instead of halving it. \\(24 × 2 = 48\\), but half of \\(24\\) is \\(24 ÷ 2 = 12\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) metres. Divided the width by \\(3\\) instead of by \\(2\\). \\(24 ÷ 3 = 8\\), but half needs \\(24 ÷ 2 = 12\\) m."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\) metres. Added the half to the whole width. \\(24 + 12 = 36\\), but the hall is only the half: \\(12\\) m."
+        }
+      ],
+      "retry_hint": "Half means share into \\(2\\) equal parts, so decide which operation does that."
+    },
+    {
+      "id": "W2",
+      "tier": "S",
+      "stem": "A shop teacher asks which fact about units is true. Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\) kilometre is \\(100\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) litre is \\(1000\\) millilitres."
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\) metre is \\(10\\) centimetres."
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) kilogram is \\(100\\) grams."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\) kilometre is \\(100\\) metres. Used \\(100\\), the number of centimetres in a metre, for the metres in a kilometre. A kilometre is \\(1000\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A litre is \\(1000\\) millilitres, since \\(1 × 10 = 10\\) and \\(10 × 100 = 1000\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\) metre is \\(10\\) centimetres. Used \\(10\\), the number of millimetres in a centimetre, for the centimetres in a metre. A metre is \\(100\\) centimetres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) kilogram is \\(100\\) grams. Used \\(100\\), the number of centimetres in a metre, for the grams in a kilogram. A kilogram is \\(1000\\) grams."
+        }
+      ],
+      "retry_hint": "Recall which of the four units has a thousand smaller units in it, then check each statement against that."
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "A packet of sugar has a mass of \\(460\\) grams. A packet of salt is \\(170\\) grams lighter than the sugar packet. What is the mass of the salt packet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(630\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(170\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(290\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(310\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(630\\) grams. Added the \\(170\\) grams to the sugar, \\(460 + 170 = 630\\). Lighter means take away, so \\(460 − 170 = 290\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(170\\) grams. Gave the difference between the two packets and did not use the mass of the sugar. The salt is the sugar's mass less that difference, \\(460 − 170 = 290\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The salt is \\(170\\) grams lighter than the sugar, so \\(460 − 170 = 290\\) grams. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(310\\) grams. Took the tens digits the wrong way round, \\(7 − 6 = 1\\), and did not borrow a hundred. Borrowing gives \\(460 − 170 = 290\\)."
+        }
+      ],
+      "retry_hint": "Lighter means less, so start from the mass of the sugar packet and take the difference away."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "On the sports-day record sheet, one long jump is \\(2.4\\) metres and another is \\(230\\) centimetres. Which jump is longer, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The jump of \\(230\\) centimetres, because \\(230\\) is a bigger number than \\(2.4\\)"
+        },
+        {
+          "label": "B",
+          "text": "The jump of \\(2.4\\) metres, because \\(2.4\\) metres is \\(2400\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "The jump of \\(230\\) centimetres, because \\(2.4\\) metres is only \\(24\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "The jump of \\(2.4\\) metres, because \\(2.4\\) metres is \\(240\\) centimetres, which is more than \\(230\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the jump of \\(230\\) centimetres, because \\(230\\) is a bigger number than \\(2.4\\). Compared \\(230\\) with \\(2.4\\) as plain numbers and ignored the units. Changing to centimetres, \\(2.4\\) \\(m = 240\\) cm, which is more than \\(230\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose the jump of \\(2.4\\) metres, because \\(2.4\\) metres is \\(2400\\) centimetres. Multiplied \\(2.4\\) by \\(1000\\) instead of \\(100\\), giving \\(2400\\) cm. A metre is \\(100\\) cm, so \\(2.4 × 100 = 240\\) cm, which is more than \\(230\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose the jump of \\(230\\) centimetres, because \\(2.4\\) metres is only \\(24\\) centimetres. Worked \\(2.4 × 10 = 24\\), taking a metre as \\(10\\) centimetres. A metre is \\(100\\) cm, so \\(2.4 × 100 = 240\\) cm, which is more than \\(230\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(2.4\\) \\(m = 2.4 × 100 = 240\\) cm, and \\(240\\) is more than \\(230\\). (bw: comparing and ordering decimals, from Chapter 6.)"
+        }
+      ],
+      "retry_hint": "Write both lengths in centimetres before comparing them."
+    },
+    {
+      "id": "W5",
+      "tier": "S",
+      "stem": "Fish tank A holds \\(19\\) litres of water. Fish tank B holds \\(4\\) litres less than tank A. How much water does tank B hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(23\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(23\\) litres. Added \\(4\\) to the \\(19\\) litres instead of taking it away, so \\(19 + 4 = 23\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) litres. Subtracted \\(4\\) from the ones digit only, \\(9 − 4 = 5\\), and dropped the tens digit."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(19\\) litres. Gave the capacity of tank A and left out taking away the \\(4\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \"\\(4\\) litres less\" means take \\(4\\) away, \\(19 − 4 = 15\\) litres. (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ],
+      "retry_hint": "Decide whether the word less means add or take away, then do that to the \\(19\\)."
+    },
+    {
+      "id": "W6",
+      "tier": "S",
+      "stem": "A weaver's red cloth is \\(8\\) metres longer than his blue cloth of \\(9\\) metres. How long is the red cloth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\) metre"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\) metre. Took \\(8\\) away from \\(9\\) instead of adding, but longer means the red cloth is \\(9 + 8 = 17\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Red cloth: \\(9 + 8 = 17\\). (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\) metres. Added \\(9\\) and \\(8\\) but forgot the carried ten from \\(9 + 8 = 17\\), so only the \\(7\\) ones were written, but the carry makes it \\(17\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\) metres. Rounded \\(9\\) to \\(10\\) and \\(8\\) to \\(10\\) before adding, so \\(10 + 10 = 20\\), but the exact lengths give \\(9 + 8 = 17\\)."
+        }
+      ],
+      "retry_hint": "Longer than means more, so start from the blue cloth and add the extra length."
+    },
+    {
+      "id": "W7",
+      "tier": "S",
+      "stem": "A ribbon is \\(62\\) centimetres long. A second ribbon is \\(25\\) centimetres longer than the first. How long is the second ribbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(87\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(82\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(37\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(67\\) centimetres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Longer by \\(25\\) means add: \\(62 + 25 = 87\\) cm. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(82\\) centimetres. Added only the \\(20\\) of the \\(25\\) and left out the \\(5\\) ones. \\(62 + 20 = 82\\), but the whole \\(25\\) is added: \\(62 + 25 = 87\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(37\\) centimetres. Took \\(25\\) away from \\(62\\) instead of adding it. \\(62 − 25 = 37\\), but longer means \\(62 + 25 = 87\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(67\\) centimetres. Added only the \\(5\\) ones of the \\(25\\) and left out the \\(20\\). \\(62 + 5 = 67\\), but the whole \\(25\\) is added: \\(62 + 25 = 87\\) cm."
+        }
+      ],
+      "retry_hint": "Longer by an amount means adding that amount to the first length, tens and ones both."
+    },
+    {
+      "id": "W8",
+      "tier": "S",
+      "stem": "At a post office, two parcels have masses of \\(1800\\) grams and \\(2700\\) grams. A third parcel has the same mass as the other two together. How many grams does the third parcel weigh?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(900\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(3500\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(4500\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(5400\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(900\\) grams. Took \\(1800\\) away from \\(2700\\) instead of adding, but together means the total, so \\(1800 + 2700 = 4500\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3500\\) grams. Added \\(1800\\) and \\(2700\\) but forgot the carry from \\(8 + 7 = 15\\) hundreds, so \\(1 + 2\\) thousands and \\(5\\) hundreds gives \\(3500\\), but the carry makes it \\(4500\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Third parcel: \\(1800 + 2700 = 4500\\). (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5400\\) grams. Doubled the heavier parcel, \\(2 × 2700 = 5400\\), but the third parcel equals the two different parcels together, \\(1800 + 2700 = 4500\\)."
+        }
+      ],
+      "retry_hint": "Together means add the two masses."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Kiran walks \\(35\\) metres from the school gate to the bus stop, then \\(18\\) metres more to the shop. How far does he walk in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(43\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(55\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(53\\) metres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\) metres. Took \\(18\\) away from \\(35\\) instead of adding. \\(35 − 18 = 17\\), but the two walks together are \\(35 + 18 = 53\\) m."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(43\\) metres. Added the ones, \\(5 + 8 = 13\\), but wrote \\(3\\) and did not carry the \\(1\\) ten. \\(35 + 18 = 53\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(55\\) metres. Rounded \\(18\\) up to \\(20\\) and added \\(35 + 20 = 55\\), without taking the \\(2\\) back. \\(35 + 18 = 53\\) m."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two walks are added: \\(35 + 18 = 53\\) m. (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "Tanvi says that \\(5\\) kilometres is \\(5000\\) metres. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because a kilometre is \\(1000\\) metres, and \\(5 × 1000 = 5000\\)."
+        },
+        {
+          "label": "B",
+          "text": "No, because a kilometre is \\(100\\) metres, so \\(5\\) kilometres is \\(500\\) metres."
+        },
+        {
+          "label": "C",
+          "text": "No, because a kilometre is \\(10\\) metres, so \\(5\\) kilometres is \\(50\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "No, because a kilometre is \\(10\\,000\\) metres, so \\(5\\) kilometres is \\(50\\,000\\) metres."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\) kilometre is \\(1000\\) metres, so \\(5 × 10 = 50\\) and \\(50 × 100 = 5000\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No, with \\(500\\) metres. Multiplied \\(5\\) by \\(100\\) as if a kilometre were \\(100\\) metres, which is the centimetres in a metre. A kilometre is \\(1000\\) metres, so Tanvi is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, with \\(50\\) metres. Multiplied \\(5\\) by \\(10\\) and stopped, as if a kilometre were \\(10\\) metres. A kilometre is \\(1000\\) metres, so \\(5 × 1000 = 5000\\) and Tanvi is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, with \\(50\\,000\\) metres. Multiplied \\(5\\) by \\(10\\,000\\), putting four zeros after the \\(5\\) where \\(1000\\) has three. A kilometre is \\(1000\\) metres, so \\(5 × 1000 = 5000\\) and Tanvi is right."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Two empty baskets weigh \\(3\\) kilograms each. A porter fills both baskets with vegetables and puts them on one scale, which reads \\(29\\) kilograms. What is the mass of the vegetables alone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(29\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(23\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\) kilograms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(29\\) kilograms. Gave the reading of the scale as the mass of the vegetables. The reading includes both baskets, so \\(29 − 6 = 23\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two baskets weigh \\(3 + 3 = 6\\) kilograms, and the vegetables are \\(29 − 6 = 23\\) kilograms. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(26\\) kilograms. Took away the mass of one basket only, \\(29 − 3 = 26\\). Both baskets are on the scale, so \\(3 + 3 = 6\\) and \\(29 − 6 = 23\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(32\\) kilograms. Added one basket to the reading, \\(29 + 3 = 32\\). The baskets are already in the reading, so they are taken away, \\(29 − 6 = 23\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Ravi's cloth is \\(1.2\\) metres long. Sana's cloth is \\(25\\) centimetres longer than Ravi's. Tarun's cloth is \\(1.5\\) metres long. Which list shows the three cloths from shortest to longest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sana, Ravi, Tarun"
+        },
+        {
+          "label": "B",
+          "text": "Ravi, Tarun, Sana"
+        },
+        {
+          "label": "C",
+          "text": "Ravi, Sana, Tarun"
+        },
+        {
+          "label": "D",
+          "text": "Tarun, Sana, Ravi"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Sana, Ravi, Tarun. Used \\(25\\) centimetres as the length of Sana's cloth, forgetting to add it to Ravi's \\(120\\) cm. Sana's cloth is \\(120 + 25 = 145\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose Ravi, Tarun, Sana. Added \\(1.2\\) and \\(25\\) as plain numbers, \\(1.2 + 25 = 26.2\\), and took Sana's cloth as the longest. In centimetres Sana's cloth is \\(120 + 25 = 145\\) cm, shorter than Tarun's \\(150\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Ravi \\(1.2\\) \\(m = 120\\) cm. Sana \\(120 + 25 = 145\\) cm. Tarun \\(1.5\\) \\(m = 150\\) cm. Shortest first: Ravi, Sana, Tarun. (bw: comparing and ordering decimals, from Chapter 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Tarun, Sana, Ravi. Listed the cloths from longest to shortest, which is the reverse of what was asked. Shortest first is \\(120\\), \\(145\\), \\(150\\) centimetres."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Raju says that \\(3\\) buckets of \\(9\\) litres hold more milk than one \\(26\\)-litre milk can. Is Raju right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(3\\) buckets hold only \\(12\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because \\(3\\) buckets hold \\(27\\) litres, more than the can."
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(3\\) buckets hold only \\(18\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(3\\) buckets hold \\(27\\) litres, less than the can."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No with \\(12\\) litres. Added \\(9 + 3 = 12\\) instead of multiplying, so the buckets looked smaller than the can."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3 × 9 = 27\\) litres, and \\(27\\) is more than \\(26\\), so Raju is right. (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No with \\(18\\) litres. Multiplied \\(9\\) by \\(2\\) instead of \\(3\\), so \\(2 × 9 = 18\\), which looked smaller than the can."
+        },
+        {
+          "label": "D",
+          "text": "Chose No with \\(27\\) litres. Found \\(3 × 9 = 27\\) correctly, then said \\(27\\) is less than \\(26\\) after comparing the ones digits the wrong way round. Both numbers have \\(2\\) tens, and \\(7\\) ones is more than \\(6\\) ones, so \\(27\\) is more than \\(26\\) and Raju is right."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "A tailor has a cloth of \\(9\\) metres. He cuts off a piece of \\(2.5\\) metres and a piece of \\(190\\) centimetres. How many centimetres of cloth are left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(440\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(685\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(650\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(460\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(440\\) centimetres. Added \\(250\\) and \\(190\\) to get \\(440\\), the cloth cut off, but the question asks what is left, so \\(900 − 440 = 460\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(685\\) centimetres. Changed \\(2.5\\) metres to \\(25\\) centimetres by multiplying by \\(10\\) only, so \\(900 − 25 − 190 = 685\\), but metres to centimetres needs × \\(100\\), giving \\(250\\) and \\(460\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(650\\) centimetres. Took \\(250\\) from \\(900\\) and left out the \\(190\\) centimetre piece, so \\(900 − 250 = 650\\), but both pieces are cut, giving \\(900 − 440 = 460\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Cloth: \\(9\\) \\(m = 900\\) cm; piece: \\(2.5\\) \\(m = 250\\) cm (× \\(10\\), then × \\(100\\)); cut: \\(250 + 190 = 440\\); left: \\(900 − 440 = 460\\). (bw: multiplying a decimal by \\(10\\) and by \\(100\\), from Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "A carpenter's plank is \\(7\\) feet long. A beam is \\(3\\) times as long as the plank. How long is the beam?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\) feet"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) feet"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) feet"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) feet"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Three times as long means \\(7 × 3 = 21\\) feet. (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) feet. Added \\(3\\) to the length instead of multiplying by \\(3\\). \\(7 + 3 = 10\\), but \\(3\\) times as long is \\(7 × 3 = 21\\) feet."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) feet. Multiplied by \\(2\\) instead of \\(3\\), taking three times as long to mean twice. \\(7 × 2 = 14\\), but \\(7 × 3 = 21\\) feet."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) feet. Took \\(3\\) away from the length instead of multiplying. \\(7 − 3 = 4\\), but \\(3\\) times as long is \\(7 × 3 = 21\\) feet."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "A bottle holds \\(1.5\\) litres of water. A water can holds \\(3000\\) millilitres more than the bottle. How many millilitres does the water can hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3150\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(4005\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(4500\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1500\\) millilitres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3150\\) millilitres. Changed \\(1.5\\) litres to \\(150\\) millilitres by multiplying by \\(100\\) instead of \\(1000\\), then added \\(3000\\). The bottle holds \\(1500\\) millilitres, and \\(1500 + 3000 = 4500\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4005\\) millilitres. Wrote \\(1.5\\) litres as \\(1\\) thousand and \\(5\\), which puts the \\(5\\) in the ones place, then added \\(3000\\). The \\(0.5\\) litre is \\(500\\) millilitres, so the bottle holds \\(1500\\) and \\(1500 + 3000 = 4500\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(1.5\\) litres is \\(1.5 × 10 = 15\\), then \\(15 × 100 = 1500\\) millilitres, and the water can holds \\(1500 + 3000 = 4500\\) millilitres. (bw: multiplying a decimal by \\(10\\) and by \\(100\\), from Chapter 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1500\\) millilitres. Took the bottle's \\(1500\\) millilitres away from the \\(3000\\), instead of adding. The water can holds more than the bottle: \\(1500 + 3000 = 4500\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "A crate of tomatoes is twice as heavy as a crate of onions. Together the two crates weigh \\(30\\) kilograms. What is the mass of the crate of tomatoes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) kilograms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\) kilograms. Shared the \\(30\\) into three equal parts, \\(30 ÷ 3 = 10\\), and gave one part. That is the crate of onions, and the tomatoes are \\(2\\) parts, \\(2 × 10 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The onions are \\(1\\) part and the tomatoes \\(2\\) parts, so \\(3\\) equal parts make \\(30\\) kilograms. One part is \\(30 ÷ 3 = 10\\), and the tomatoes are \\(2 × 10 = 20\\) kilograms. (bw: sharing into equal groups, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) kilograms. Shared the \\(30\\) between two crates, \\(30 ÷ 2 = 15\\). The crates are not equal, the tomatoes are \\(2\\) parts and the onions \\(1\\) part, so \\(30 ÷ 3 = 10\\) and \\(2 × 10 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) kilograms. Doubled the total, \\(30 × 2 = 60\\). The tomatoes are twice the onions only, so \\(30 ÷ 3 = 10\\) and \\(2 × 10 = 20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "Three bags are weighed on a kitchen weighing machine: \\(2.6\\) kilograms, \\(2400\\) grams and \\(2\\) kilograms \\(850\\) grams. How many grams heavier is the heaviest bag than the lightest bag?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(450\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(250\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(5250\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(515\\) grams"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In grams: \\(2.6\\) kg = \\(2600\\), \\(2400\\), and \\(2\\) kg \\(850\\) \\(g = 2850\\). Heaviest \\(2850\\) and lightest \\(2400\\), so \\(2850 − 2400 = 450\\) g. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(250\\) grams. Subtracted \\(2850 − 2600 = 250\\), taking \\(2.6\\) kilograms as the lightest bag because it is printed first. The lightest is \\(2400\\) g, and \\(2850 − 2400 = 450\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5250\\) grams. Added the heaviest and the lightest, \\(2850 + 2400 = 5250\\), but the question asks how much heavier, which is a difference. \\(2850 − 2400 = 450\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(515\\) grams. Wrote \\(2\\) kilograms \\(850\\) grams as \\(2085\\) grams, treating \\(850\\) as \\(85\\), so the lightest looked like \\(2085\\) g. Then \\(2600 − 2085 = 515\\), but \\(2\\) kg \\(850\\) g is \\(2850\\) g and the lightest is \\(2400\\) g: \\(2850 − 2400 = 450\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "A fish tank holds \\(12\\) litres more than a bucket, and \\(5\\) litres less than a water can. The bucket holds \\(10\\) litres. How much does the water can hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(22\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\) litres. Subtracted \\(5\\) from the tank's \\(22\\) litres, \\(22 − 5 = 17\\), though the can holds more than the tank."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(22\\) litres. Added \\(10 + 12 = 22\\) to find the tank and stopped, giving the tank's capacity instead of the can's."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) litres. Added \\(5\\) to the bucket's \\(10\\) litres, \\(10 + 5 = 15\\), and left out the \\(12\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Tank: \\(10 + 12 = 22\\) litres. Can: \\(22 + 5 = 27\\) litres. (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "At a school camp, a water tank holds \\(4\\) times as much as a drum of \\(150\\) litres. How many litres does the tank hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(154\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(400\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(600\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(300\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(154\\) litres. Added \\(4\\) to \\(150\\) instead of multiplying, but \\(4\\) times as much means \\(4 × 150 = 600\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(400\\) litres. Multiplied \\(4\\) by only the \\(100\\) in \\(150\\) and left out the \\(50\\), so \\(4 × 100 = 400\\), but \\(4 × 50 = 200\\) must be added to give \\(600\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Tank: \\(4 × 150 = 4 × 100 + 4 × 50 = 400 + 200 = 600\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(300\\) litres. Doubled \\(150\\) instead of taking \\(4\\) times, so \\(2 × 150 = 300\\), but \\(4\\) times as much means \\(4 × 150 = 600\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "In a race on the school playground, Asha runs \\(15\\) metres. Bela runs \\(4\\) metres further than Asha. Charu runs twice as far as Bela. How much further does Charu run than Asha?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(23\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(53\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(38\\) metres. Found how far Charu runs, \\(19 × 2 = 38\\), and never took away Asha's distance. \\(38 − 15 = 23\\) m."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) metres. Left out the \\(4\\) metres, so Bela runs \\(15\\) and Charu \\(15 × 2 = 30\\), and \\(30 − 15 = 15\\). Bela runs \\(19\\), Charu runs \\(38\\), and \\(38 − 15 = 23\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Bela runs \\(15 + 4 = 19\\) m, Charu runs \\(19 × 2 = 38\\) m, and \\(38 − 15 = 23\\) m. (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(53\\) metres. Added Charu's \\(38\\) and Asha's \\(15\\) instead of taking one from the other. \\(38 − 15 = 23\\) m."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "A grocer sells a customer \\(3\\) kilograms of rice and \\(750\\) grams of dal. How many grams does the customer buy in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3750\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(753\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(3000\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(3075\\) grams"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3\\) kilograms is \\(3 × 10 = 30\\) and \\(30 × 100 = 3000\\) grams, and \\(3000 + 750 = 3750\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(753\\) grams. Added \\(3\\) and \\(750\\) without changing the kilograms to grams first. The \\(3\\) kilograms is \\(3000\\) grams, and \\(3000 + 750 = 3750\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3000\\) grams. Changed the rice to \\(3000\\) grams and left out the dal. The dal adds \\(750\\), so \\(3000 + 750 = 3750\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3075\\) grams. Added \\(3000\\) and \\(75\\), using \\(75\\) for the dal instead of \\(750\\). The dal is \\(750\\) grams, so \\(3000 + 750 = 3750\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Kavya says that \\(3\\) packets of \\(250\\) grams each weigh more than one parcel of \\(720\\) grams. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(250\\) grams is less than \\(720\\) grams."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(3\\) packets weigh \\(75\\) grams, which is less than \\(720\\) grams."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(3\\) packets weigh \\(850\\) grams, which is more than \\(720\\) grams."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because \\(3\\) packets weigh \\(750\\) grams, which is more than \\(720\\) grams."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, because \\(250\\) grams is less than \\(720\\) grams. Compared one packet with the parcel and did not multiply by \\(3\\). Three packets weigh \\(3 × 250 = 750\\) grams, which is more than \\(720\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(3\\) packets weigh \\(75\\) grams. Multiplied \\(3 × 25 = 75\\) and dropped the zero of \\(250\\). Three packets weigh \\(3 × 250 = 750\\) grams, which is more than \\(720\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because \\(3\\) packets weigh \\(850\\) grams. Multiplied \\(3 × 250\\) and added the carried \\(1\\) from the tens twice, so the hundreds came to \\(8\\). The carry is added once, so \\(3 × 250 = 750\\), which is still more than \\(720\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Three packets weigh \\(3 × 250 = 750\\) grams, and \\(750\\) is more than \\(720\\), so Kavya is right. (bw: multiplying by a single digit, from Chapter 3.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "Mia says \\(1.5\\) metres is shorter than \\(120\\) centimetres, because \\(1.5\\) is smaller than \\(120\\). Is Mia right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(1.5\\) is smaller than \\(120\\)"
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(1.5\\) metres is \\(150\\) centimetres, which is more than \\(120\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(1.5\\) metres is only \\(105\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(1.5\\) metres is \\(1500\\) centimetres, which is more than \\(120\\) centimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose yes, because \\(1.5\\) is smaller than \\(120\\). Compared \\(1.5\\) with \\(120\\) as plain numbers and ignored the units. \\(1.5\\) \\(m = 150\\) cm, which is more than \\(120\\) cm, so Mia is not right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1.5\\) \\(m = 1.5 × 100 = 150\\) cm, and \\(150\\) is more than \\(120\\). (bw: comparing and ordering decimals, from Chapter 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose yes, because \\(1.5\\) metres is only \\(105\\) centimetres. Wrote the \\(5\\) tenths as \\(5\\) centimetres, so \\(1.5\\) metres became \\(1\\) metre \\(5\\) centimetres, \\(100 + 5 = 105\\) cm. Five tenths of a metre is \\(50\\) cm, so \\(1.5 × 100 = 150\\) cm, which is more than \\(120\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose no, because \\(1.5\\) metres is \\(1500\\) centimetres, which is more than \\(120\\) centimetres. Multiplied \\(1.5\\) by \\(1000\\) instead of \\(100\\), giving \\(1500\\) cm. A metre is \\(100\\) cm, so \\(1.5 × 100 = 150\\) cm, which is more than \\(120\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A milk can and a jug together hold \\(30\\) litres. The can holds \\(4\\) litres more than the jug. How much does the can hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) litres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Take away the extra \\(4\\): \\(30 − 4 = 26\\). Share in two: \\(26 ÷ 2 = 13\\) litres for the jug. The can holds \\(4\\) more: \\(13 + 4 = 17\\) litres. (bw: sharing into equal groups, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\) litres. Subtracted \\(30 − 4 = 26\\) and gave that, without sharing it into two equal parts."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) litres. Took away \\(4\\) and shared the rest in two, \\(30 − 4 = 26\\) and \\(26 ÷ 2 = 13\\), which is the jug, and stopped before adding the \\(4\\) for the can."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\) litres. Shared \\(30\\) equally into two, \\(30 ÷ 2 = 15\\), and ignored that the can holds \\(4\\) litres more."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "A parcel costs ₹ \\(30\\) for the first kilogram. Each further \\(500\\) grams costs ₹ \\(10\\). Parcel masses are always a whole number of \\(500\\) grams. Rani pays ₹ \\(90\\) for her parcel. What is the mass of her parcel in grams?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4500\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(7000\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(4000\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(3000\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4500\\) grams. Divided all of ₹ \\(90\\) by ₹ \\(10\\) to get \\(9\\) steps and multiplied by \\(500\\), but the first kilogram cost ₹ \\(30\\) and is not made of steps, so \\(1000 + 6 × 500 = 4000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7000\\) grams. Counted the \\(6\\) further steps as \\(6\\) whole kilograms and added the first kilogram, but each step is only \\(500\\) grams, so \\(1000 + 6 × 500 = 4000\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Left after the first kilogram: \\(90 − 30 = 60\\); steps of \\(500\\) grams: \\(60 ÷ 10 = 6\\); \\(6 × 500 = 3000\\); add the first kilogram: \\(1000 + 3000 = 4000\\). (bw: earlier in this chapter the same skill was used for a first-block price plus a price for each further block.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3000\\) grams. Found \\(6\\) steps of \\(500\\) grams, \\(6 × 500 = 3000\\), and stopped, leaving out the first kilogram, so \\(1000 + 3000 = 4000\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Three sacks of vegetables, A, B and C, are weighed in pairs. A and B weigh \\(18\\) kilograms together, B and C weigh \\(21\\) kilograms together, and A and C weigh \\(19\\) kilograms together. What is the mass of the heaviest sack?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(29\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(58\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) kilograms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(29\\) kilograms. Added the three pair masses and shared them between two, \\(58 ÷ 2 = 29\\), and stopped. That is the mass of all three sacks, and the heaviest is \\(29 − 18 = 11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(58\\) kilograms. Added the three pair masses, \\(18 + 21 + 19 = 58\\), and stopped. Every sack is counted twice in that, so all three weigh \\(58 ÷ 2 = 29\\), and the heaviest is \\(29 − 18 = 11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10\\) kilograms. Took the pair A and C from the three sacks together, \\(29 − 19 = 10\\). That finds sack B, and the heaviest sack is C, \\(29 − 18 = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The three pairs add to \\(18 + 21 + 19 = 58\\), so every sack is counted twice and all three weigh \\(58 ÷ 2 = 29\\) kilograms. Sack C is \\(29 − 18 = 11\\) kilograms, which is the heaviest of \\(8\\), \\(10\\) and \\(11\\). (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "Ali's cloth is \\(1.2\\) metres long. Bo's cloth is \\(85\\) centimetres long. Cara's cloth is Ali's and Bo's joined end to end. Dev's cloth is \\(2\\) metres \\(10\\) centimetres long. Whose cloth is the longest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ali"
+        },
+        {
+          "label": "B",
+          "text": "Dev"
+        },
+        {
+          "label": "C",
+          "text": "Cara"
+        },
+        {
+          "label": "D",
+          "text": "Bo"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Ali. Changed \\(1.2\\) metres to \\(1200\\) centimetres by multiplying by \\(1000\\) instead of \\(100\\), which made Ali's cloth look the longest. \\(1.2 × 100 = 120\\) cm, and Dev's \\(210\\) cm is longer."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Ali \\(1.2\\) \\(m = 120\\) cm. Cara \\(120 + 85 = 205\\) cm. Dev \\(2\\) m \\(10\\) cm = \\(210\\) cm. Bo is \\(85\\) cm. The longest is Dev, \\(210\\) cm. (bw: comparing and ordering decimals, from Chapter 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Cara. Added \\(1.2\\) and \\(85\\) as plain numbers, \\(1.2 + 85 = 86.2\\), which made Cara's cloth look the longest. In centimetres \\(120 + 85 = 205\\), which is less than Dev's \\(210\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose Bo. Picked the biggest number printed, \\(85\\), and ignored the units. Bo's cloth is \\(85\\) cm, the shortest of the four."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A small fish tank and a big fish tank together hold \\(44\\) litres. The small tank holds \\(6\\) litres less than the big tank. How much does the big tank hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) litres. Took away \\(6\\) and shared the rest in two, \\(44 − 6 = 38\\) and \\(38 ÷ 2 = 19\\), which is the small tank, and stopped before adding the \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\) litres. Shared \\(44\\) in two, \\(44 ÷ 2 = 22\\), then added the whole difference, \\(22 + 6 = 28\\), instead of sharing the difference too."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(44 − 6 = 38\\) for two equal parts, \\(38 ÷ 2 = 19\\) litres for the small tank, then \\(19 + 6 = 25\\) litres. (bw: earlier in this chapter the same skill was used for finding a capacity from a total and a difference.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\) litres. Shared \\(44\\) in two, \\(44 ÷ 2 = 22\\), then took away the whole difference, \\(22 − 6 = 16\\), instead of sharing the difference too."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "An electrician pays ₹ \\(90\\) for the first \\(2\\) metres of wire. Each further \\(50\\) centimetres costs ₹ \\(15\\). Wire is sold only in whole lots of \\(50\\) centimetres. He pays ₹ \\(210\\) in all. How many centimetres of wire did he buy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(700\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(402\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(208\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(600\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(700\\) centimetres. Divided all of ₹ \\(210\\) by ₹ \\(15\\) to get \\(14\\) lots and multiplied by \\(50\\), but the first \\(2\\) metres cost ₹ \\(90\\) and are not made of lots, so \\(200 + 8 × 50 = 600\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(402\\) centimetres. Found \\(8\\) lots, \\(8 × 50 = 400\\), and added the \\(2\\) metres as \\(2\\) centimetres, but \\(2\\) metres is \\(200\\) centimetres, so \\(400 + 200 = 600\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(208\\) centimetres. Added the \\(8\\) further lots to the first \\(200\\) centimetres without multiplying by \\(50\\), so \\(200 + 8 = 208\\), but each lot is \\(50\\) centimetres, giving \\(200 + 400 = 600\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Left after the first \\(2\\) metres: \\(210 − 90 = 120\\); lots of \\(50\\) centimetres: \\(120 ÷ 15 = 8\\); \\(8 × 50 = 400\\); add the first \\(200\\) centimetres: \\(200 + 400 = 600\\). (bw: earlier in this chapter the same skill was used for working back from a price paid to the amount bought, with a first-block price plus a price for each further block.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Three suitcases, X, Y and Z, are weighed in pairs at a bus stand. X and Y weigh \\(22\\) kilograms together, Y and Z weigh \\(27\\) kilograms together, and X and Z weigh \\(25\\) kilograms together. What is the mass of the lightest suitcase?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\) kilograms"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The three pairs add to \\(22 + 27 + 25 = 74\\), so each suitcase is counted twice and all three weigh \\(74 ÷ 2 = 37\\) kilograms. Suitcase X is \\(37 − 27 = 10\\) kilograms, which is the lightest of \\(10\\), \\(12\\) and \\(15\\). (bw: earlier in this chapter the same skill was used for finding the heaviest of three sacks from their pair totals.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\) kilograms. Halved the smallest pair total, \\(22 ÷ 2 = 11\\), as if the two suitcases in that pair were equal. They are not equal, so find all three first, \\(37\\), and the lightest is \\(37 − 27 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) kilograms. Took the pair X and Z from the three suitcases together, \\(37 − 25 = 12\\). That finds suitcase Y, and the lightest is X, \\(37 − 27 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(22\\) kilograms. Picked the smallest pair total as the lightest suitcase. A pair holds two suitcases, so the pairs add to \\(22 + 27 + 25 = 74\\), all three weigh \\(74 ÷ 2 = 37\\), and the lightest is \\(37 − 27 = 10\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A seller weighs \\(6\\) identical empty baskets and the oranges packed in them on one scale, which reads \\(36\\) kilograms. The oranges alone weigh \\(30\\) kilograms. What is the mass of one empty basket?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) kilogram"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) kilograms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) kilograms. Found the mass of all \\(6\\) empty baskets, \\(36 − 30 = 6\\), and did not share it among the baskets. One basket is \\(6 ÷ 6 = 1\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(6\\) baskets weigh \\(36 − 30 = 6\\) kilograms together, so one basket is \\(6 ÷ 6 = 1\\) kilogram. (bw: earlier in this chapter the same skill was used for separating the mass of empty baskets from the mass of their contents on a scale reading.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11\\) kilograms. Added the two masses, \\(36 + 30 = 66\\), and shared that among the \\(6\\) baskets, \\(66 ÷ 6 = 11\\). The baskets are the difference, \\(36 − 30 = 6\\), so one basket is \\(6 ÷ 6 = 1\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) kilograms. Shared the \\(30\\) kilograms of oranges among the \\(6\\) baskets, \\(30 ÷ 6 = 5\\), which is the oranges in one basket. The baskets are \\(36 − 30 = 6\\) kg together, so one basket is \\(6 ÷ 6 = 1\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "On a kitchen weighing machine, sack P weighs \\(2.4\\) kilograms. Sack Q weighs \\(350\\) grams more than sack P. Sack R weighs \\(2\\) kilograms \\(900\\) grams. Which list shows the sacks from heaviest to lightest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "R, P, Q"
+        },
+        {
+          "label": "B",
+          "text": "Q, R, P"
+        },
+        {
+          "label": "C",
+          "text": "Q, P, R"
+        },
+        {
+          "label": "D",
+          "text": "R, Q, P"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose R, P, Q. Subtracted \\(350\\) grams from sack P instead of adding it, so Q looked like \\(2050\\) g. Sack Q weighs \\(2400 + 350 = 2750\\) g, so the order is R, Q, P."
+        },
+        {
+          "label": "B",
+          "text": "Chose Q, R, P. Added \\(2.4\\) and \\(350\\) as plain numbers, \\(2.4 + 350 = 352.4\\), and took Q as the heaviest. In grams Q is \\(2400 + 350 = 2750\\) g, lighter than R's \\(2900\\) g."
+        },
+        {
+          "label": "C",
+          "text": "Chose Q, P, R. Wrote \\(2\\) kilograms \\(900\\) grams as \\(2090\\) grams, treating \\(900\\) as \\(90\\), so R looked light. Sack R is \\(2 × 1000 + 900 = 2900\\) g, the heaviest."
+        },
+        {
+          "label": "D",
+          "text": "Correct. P = \\(2.4\\) kg = \\(2400\\) g. Q = \\(2400 + 350 = 2750\\) g. R = \\(2\\) kg \\(900\\) \\(g = 2900\\) g. Heaviest first: R, Q, P. (bw: earlier in this chapter the same skill was used for finding a measure from a comparison and then ordering.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "The airline limit for a suitcase is \\(23\\) kilograms. Rohit packs clothes of \\(14\\,000\\) grams and shoes of \\(3.5\\) kilograms. How many grams can he still add?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6000\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(5500\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(8650\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\,500\\) grams"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6000\\) grams. Changed \\(3.5\\) kilograms to \\(3000\\) grams, dropping the half kilogram, so \\(23\\,000 − 17\\,000 = 6000\\), but \\(3.5\\) kilograms is \\(3500\\) grams, giving \\(5500\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Limit: \\(23\\) kg = \\(23\\,000\\) g; shoes: \\(3.5\\) kg = \\(3500\\) g (× \\(10\\), then × \\(100\\)); packed: \\(14\\,000 + 3500 = 17\\,500\\); room left: \\(23\\,000 − 17\\,500 = 5500\\). (bw: earlier in this chapter the same skill was used for changing a mixed pair of units, then taking the amounts away from a total.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8650\\) grams. Changed \\(3.5\\) kilograms to \\(350\\) grams by multiplying by \\(100\\) only, so \\(23\\,000 − 14\\,000 − 350 = 8650\\), but kilograms to grams needs × \\(1000\\), giving \\(3500\\) and \\(5500\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\,500\\) grams. Added \\(14\\,000\\) and \\(3500\\) to get \\(17\\,500\\), the amount packed, but the question asks what can still be added, so \\(23\\,000 − 17\\,500 = 5500\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A weaver has two rolls of cloth. The red roll is three times as long as the blue roll. Together the two rolls measure \\(24\\) metres. What is the length of the red roll?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The blue roll is \\(1\\) part and the red roll is \\(3\\) parts, so \\(4\\) equal parts make \\(24\\) metres. One part is \\(24 ÷ 4 = 6\\), and the red roll is \\(3 × 6 = 18\\) metres. (bw: earlier in this chapter the same skill was used for sharing a total into equal parts to find one of two crates.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) metres. Shared the \\(24\\) into \\(3\\) equal parts, \\(24 ÷ 3 = 8\\), counting only the \\(3\\) in three times. The blue roll is one more part, so there are \\(4\\) parts, \\(24 ÷ 4 = 6\\) and \\(3 × 6 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) metres. Shared the \\(24\\) into \\(4\\) equal parts, \\(24 ÷ 4 = 6\\), and then added \\(3\\) to one part instead of multiplying. Red is three times the blue, so \\(3 × 6 = 18\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\) metres. Split the \\(24\\) into two halves, \\(24 ÷ 2 = 12\\), treating both rolls as the same length. The red roll is the longer one, so \\(24 ÷ 4 = 6\\) and \\(3 × 6 = 18\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A carpenter has three planks: \\(3.5\\) metres, \\(205\\) centimetres and \\(3\\) metres \\(90\\) centimetres. He cuts the longest plank down to the length of the shortest. How many centimetres does he cut off?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(355\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(145\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(185\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) centimetres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(355\\) centimetres. Multiplied \\(3.5\\) by \\(10\\) instead of \\(100\\) and took the shortest piece as \\(35\\) cm, so \\(390 − 35 = 355\\). \\(3.5\\) \\(m = 350\\) cm, the shortest piece is \\(205\\) cm, and \\(390 − 205 = 185\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(145\\) centimetres. Subtracted the shortest from the middle piece, \\(350 − 205 = 145\\), instead of from the longest. The longest is \\(390\\) cm, so \\(390 − 205 = 185\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In centimetres: \\(3.5\\) \\(m = 350\\), \\(205\\), and \\(3\\) m \\(90\\) cm = \\(390\\). Longest \\(390\\) and shortest \\(205\\), so \\(390 − 205 = 185\\) cm. (bw: earlier in this chapter the same skill was used for finding a difference between the longest and shortest of three mixed-unit measures.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) centimetres. Subtracted the middle piece from the longest, \\(390 − 350 = 40\\), instead of the shortest. The shortest is \\(205\\) cm, so \\(390 − 205 = 185\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A craft teacher has a red ribbon that is \\(25\\) centimetres long. A blue ribbon is \\(13\\) centimetres longer than the red ribbon. A green ribbon is half as long as the blue ribbon. How much shorter is the green ribbon than the red ribbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(51\\) centimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) centimetres. Found the length of the green ribbon, \\(38 ÷ 2 = 19\\), and stopped before comparing it with the red ribbon. \\(25 − 19 = 6\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Blue is \\(25 + 13 = 38\\) cm, green is \\(38 ÷ 2 = 19\\) cm, and \\(25 − 19 = 6\\) cm. (bw: earlier in this chapter the same skill was used for building a length from comparison clues.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) centimetres. Took the red ribbon away from the blue ribbon, \\(38 − 25 = 13\\), instead of comparing green with red. \\(25 − 19 = 6\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(51\\) centimetres. Doubled the blue ribbon instead of halving it. \\(38 × 2 = 76\\) and \\(76 − 25 = 51\\), but half of \\(38\\) is \\(19\\), so \\(25 − 19 = 6\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A courier packs \\(2\\) kilograms of books and a \\(450\\) gram toy into one parcel. What is the mass of the parcel in grams?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(650\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(1550\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(2450\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(452\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(650\\) grams. Changed \\(2\\) kilograms to \\(200\\) grams by multiplying by \\(100\\), then added \\(450\\). A kilogram is \\(1000\\) grams, so \\(2000 + 450 = 2450\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1550\\) grams. Took the toy away from the books, \\(2000 − 450\\), where both go into the parcel. Packing together means adding: \\(2000 + 450 = 2450\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(2\\) kilograms is \\(2 × 10 = 20\\) and \\(20 × 100 = 2000\\) grams, and \\(2000 + 450 = 2450\\). (bw: earlier in this chapter the same skill was used for changing kilograms to grams, then adding an amount in grams.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(452\\) grams. Added \\(2\\) and \\(450\\) with no change of unit, so kilograms were mixed with grams. The books are \\(2000\\) grams, and \\(2000 + 450 = 2450\\)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // Numbers and Place Value — Grade 4, Level 4 (Speed & Strategy).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch01-numbers-place-value-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch01-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch1NumbersPlaceValueL4.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -57,7 +57,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Name the places from the right: ones, tens, hundreds, thousands; then read the digit that stands in the place asked for.",
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Naming the digit in the thousands place of a six-digit number by counting places from the ones, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -113,7 +113,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Add one step at a time, or multiply the step by the number of steps and add.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in ten thousands from a five-digit number changing only the ten thousands digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -169,7 +169,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Put each part in its place and write a zero for any place with no part.",
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Writing a six-digit number from lakhs and ten thousands and hundreds and tens with zeros in empty places, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -225,7 +225,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Every negative number is less than zero and a negative number with a bigger digit is smaller.",
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Comparing temperatures above and below zero and knowing the number furthest below zero is coldest, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -281,7 +281,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "A number exactly halfway rounds up, so \\(250\\) rounds to \\(300\\) to the nearest \\(100\\).",
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Applying the halfway rule when a number lies exactly between two hundreds and so rounds up, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -337,7 +337,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "The number must be greater than the lower and less than the upper; check both.",
-    "backward": "Comparing and ordering numbers, from earlier years.",
+    "backward": "Comparing three-digit numbers digit by digit starting with the hundreds to find one in between, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -393,7 +393,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Count the places from the right, starting with ones, until you reach the digit.",
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Counting places from the ones to find which place holds a digit in a six-digit number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -449,7 +449,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "The lower number is the number with every place after the named place turned to zero; the upper number is the next one.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Placing a four-digit number between two thousands by looking at its thousands digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -507,7 +507,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d1-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Knowing that the digit in the ten thousands place is worth ten thousand times its face value, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -562,7 +562,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d2-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Seeing that a digit in the ten thousands place is worth far more than the same digit in the ones place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -617,7 +617,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d3-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Finding what a digit is worth in the ten thousands and thousands places and subtracting the two values, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -672,7 +672,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NEGATIVE:d4-D"
       }
     ],
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Finding the rise in temperature from one day to the next by counting up across zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -727,7 +727,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d5-D"
       }
     ],
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Working out what an underlined digit is worth in a six-digit number and picking the greatest value, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -782,7 +782,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d6-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest ten by looking at the ones digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -837,7 +837,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-DIGITORDER:d7-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Putting thousands and hundreds and tens and ones and lakhs into the right order with a zero in the gap, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -892,7 +892,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NUMLINE:d8-D"
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Reading a thermometer marked in twos by counting marks down from zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -947,7 +947,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d9-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding to the nearest hundred when the tens digit is high and the hundreds digit is a nine, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1002,7 +1002,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d10-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Writing a number from words such as lakh and thousand using zeros for the empty places, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1031,52 +1031,52 @@ const diagnosticItems = [
     "cluster": "C6",
     "clusterName": "Number puzzles and mixed problems",
     "tier": "C",
-    "question": "My number has four digits and these are my clues: the digit in the thousands place is \\(7\\); the digit in the hundreds place is \\(4\\); the digits add up to \\(24\\); the digit in the tens place is \\(3\\) more than the digit in the ones place; and the number is odd. What is my number?",
+    "question": "Anand forgot his four-digit locker code. His notes say: the digit in the thousands place is \\(8\\); the digit in the hundreds place is half of the digit in the thousands place; the digits add up to \\(21\\); the digit in the tens place is \\(3\\) less than the digit in the ones place; the code is an even number. Which code fits every note?",
     "options": [
       {
-        "text": "\\(7486\\)",
+        "text": "\\(8463\\)",
         "correct": false,
-        "feedback": "Chose \\(7486\\). It breaks these clues: the digits add up to \\(24\\); the digit in the tens place is \\(3\\) more than the digit in the ones place; the number is odd. Every clue must be true.",
+        "feedback": "Chose \\(8463\\). It breaks these notes: the digit in the tens place is \\(3\\) less than the digit in the ones place; the code is an even number. Every note must be true.",
         "misconceptionId": "G4-CLUE:d11-A"
       },
       {
-        "text": "\\(7845\\)",
+        "text": "\\(4836\\)",
         "correct": false,
-        "feedback": "Chose \\(7845\\). It breaks these clues: the digit in the hundreds place is \\(4\\); the digit in the tens place is \\(3\\) more than the digit in the ones place. Every clue must be true.",
-        "misconceptionId": "G4-CLUE:d11-B"
+        "feedback": "Chose \\(4836\\). It breaks these notes: the digit in the thousands place is \\(8\\); the digit in the hundreds place is half of the digit in the thousands place. Every note must be true.",
+        "misconceptionId": "G4-PLACEVALUE:d11-B"
       },
       {
-        "text": "\\(7487\\)",
+        "text": "\\(8346\\)",
         "correct": false,
-        "feedback": "Chose \\(7487\\). It breaks these clues: the digits add up to \\(24\\); the digit in the tens place is \\(3\\) more than the digit in the ones place. Every clue must be true.",
-        "misconceptionId": "G4-CLUE:d11-C"
+        "feedback": "Chose \\(8346\\). It breaks these notes: the digit in the hundreds place is half of the digit in the thousands place; the digit in the tens place is \\(3\\) less than the digit in the ones place. Every note must be true.",
+        "misconceptionId": "G4-PLACEVALUE:d11-C"
       },
       {
-        "text": "\\(7485\\)",
+        "text": "\\(8436\\)",
         "correct": true,
-        "feedback": "Correct. The clues fit \\(7485\\): its digits add up to \\(24\\) and every other clue is true."
+        "feedback": "Correct. The notes fit \\(8436\\): its digits add up to \\(21\\) and every other note is true."
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Using place-value clues to fix each digit of a four-digit code, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:d11-A",
-        "description": "Chose \\(7486\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — It breaks these clues: the digits add up to \\(24\\); the digit in the tens place is \\(3\\) more than the digit in the ones place; the number is odd.",
-        "remediation": "Every clue must be true."
+        "description": "Chose \\(8463\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It breaks these notes: the digit in the tens place is \\(3\\) less than the digit in the ones place; the code is an even number.",
+        "remediation": "Every note must be true."
       },
       {
-        "misconceptionId": "G4-CLUE:d11-B",
-        "description": "Chose \\(7845\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — It breaks these clues: the digit in the hundreds place is \\(4\\); the digit in the tens place is \\(3\\) more than the digit in the ones place.",
-        "remediation": "Every clue must be true."
+        "misconceptionId": "G4-PLACEVALUE:d11-B",
+        "description": "Chose \\(4836\\)",
+        "rootCause": "Place Value Confused (Digit Value) — It breaks these notes: the digit in the thousands place is \\(8\\); the digit in the hundreds place is half of the digit in the thousands place.",
+        "remediation": "Every note must be true."
       },
       {
-        "misconceptionId": "G4-CLUE:d11-C",
-        "description": "Chose \\(7487\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — It breaks these clues: the digits add up to \\(24\\); the digit in the tens place is \\(3\\) more than the digit in the ones place.",
-        "remediation": "Every clue must be true."
+        "misconceptionId": "G4-PLACEVALUE:d11-C",
+        "description": "Chose \\(8346\\)",
+        "rootCause": "Place Value Confused (Digit Value) — It breaks these notes: the digit in the hundreds place is half of the digit in the thousands place; the digit in the tens place is \\(3\\) less than the digit in the ones place.",
+        "remediation": "Every note must be true."
       }
     ]
   },
@@ -1112,7 +1112,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CLUE:d12-D"
       }
     ],
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Building the smallest number from the smallest unused digits keeping zero out of the first place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1141,51 +1141,51 @@ const diagnosticItems = [
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
     "tier": "T",
-    "question": "The temperatures in degrees Celsius at P, Q, R and S are read from the number line. Which order goes coldest first?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: P at -6, Q at -10, R at -2, S at 10\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: P at -6, Q at -10, R at -2, S at 10</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"-10\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-9\" x1=\"83.00\" y1=\"57\" x2=\"83.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-8\" x1=\"116.00\" y1=\"57\" x2=\"116.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-7\" x1=\"149.00\" y1=\"57\" x2=\"149.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-6\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-5\" x1=\"215.00\" y1=\"53\" x2=\"215.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-4\" x1=\"248.00\" y1=\"57\" x2=\"248.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-3\" x1=\"281.00\" y1=\"57\" x2=\"281.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-2\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-1\" x1=\"347.00\" y1=\"57\" x2=\"347.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"380.00\" y1=\"53\" x2=\"380.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"1\" x1=\"413.00\" y1=\"57\" x2=\"413.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3\" x1=\"479.00\" y1=\"57\" x2=\"479.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4\" x1=\"512.00\" y1=\"57\" x2=\"512.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5\" x1=\"545.00\" y1=\"53\" x2=\"545.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"6\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7\" x1=\"611.00\" y1=\"57\" x2=\"611.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"8\" x1=\"644.00\" y1=\"57\" x2=\"644.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"9\" x1=\"677.00\" y1=\"57\" x2=\"677.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"10\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"-10\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−10</text>\n<text class=\"tick-label\" data-value=\"-5\" x=\"215.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−5</text>\n<text class=\"tick-label\" data-value=\"0\" x=\"380.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"5\" x=\"545.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">5</text>\n<text class=\"tick-label\" data-value=\"10\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">10</text>\n<line class=\"zero\" x1=\"380.00\" y1=\"48\" x2=\"380.00\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" data-letter=\"P\" cx=\"182.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"182.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">P</text>\n<circle class=\"pt\" data-letter=\"Q\" cx=\"50.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"50.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">Q</text>\n<circle class=\"pt\" data-letter=\"R\" cx=\"314.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"314.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">R</text>\n<circle class=\"pt\" data-letter=\"S\" cx=\"710.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"710.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">S</text>\n</svg></div>",
+    "question": "The number line shows the temperatures at four hill stations, W, X, Y, Z, in degrees Celsius. Which statement is true?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: W at -8, X at 4, Y at -4, Z at -6\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: W at -8, X at 4, Y at -4, Z at -6</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"-10\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-9\" x1=\"83.00\" y1=\"57\" x2=\"83.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-8\" x1=\"116.00\" y1=\"57\" x2=\"116.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-7\" x1=\"149.00\" y1=\"57\" x2=\"149.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-6\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-5\" x1=\"215.00\" y1=\"53\" x2=\"215.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-4\" x1=\"248.00\" y1=\"57\" x2=\"248.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-3\" x1=\"281.00\" y1=\"57\" x2=\"281.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-2\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-1\" x1=\"347.00\" y1=\"57\" x2=\"347.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"380.00\" y1=\"53\" x2=\"380.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"1\" x1=\"413.00\" y1=\"57\" x2=\"413.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3\" x1=\"479.00\" y1=\"57\" x2=\"479.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4\" x1=\"512.00\" y1=\"57\" x2=\"512.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5\" x1=\"545.00\" y1=\"53\" x2=\"545.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"6\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7\" x1=\"611.00\" y1=\"57\" x2=\"611.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"8\" x1=\"644.00\" y1=\"57\" x2=\"644.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"9\" x1=\"677.00\" y1=\"57\" x2=\"677.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"10\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"-10\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−10</text>\n<text class=\"tick-label\" data-value=\"-5\" x=\"215.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−5</text>\n<text class=\"tick-label\" data-value=\"0\" x=\"380.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"5\" x=\"545.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">5</text>\n<text class=\"tick-label\" data-value=\"10\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">10</text>\n<line class=\"zero\" x1=\"380.00\" y1=\"48\" x2=\"380.00\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" data-letter=\"W\" cx=\"116.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"116.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">W</text>\n<circle class=\"pt\" data-letter=\"X\" cx=\"512.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"512.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">X</text>\n<circle class=\"pt\" data-letter=\"Y\" cx=\"248.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"248.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">Y</text>\n<circle class=\"pt\" data-letter=\"Z\" cx=\"182.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"182.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">Z</text>\n</svg></div>",
     "options": [
       {
-        "text": "R, P, Q, S",
+        "text": "Z is colder than W",
         "correct": false,
-        "feedback": "Chose R, P, Q, S. It orders by the size of the numbers and ignores the signs; colder means further left on the line.",
-        "misconceptionId": "G4-NEGATIVE:d13-A"
+        "feedback": "Chose Z is colder than W. The line is read the wrong way round; colder means further left on the line, and W is further left than Z.",
+        "misconceptionId": "G4-ROUND:d13-A"
       },
       {
-        "text": "Q, P, R, S",
+        "text": "Z is warmer than W and colder than Y",
         "correct": true,
-        "feedback": "Correct. The points read P is at \\(−6\\), Q is at \\(−10\\), R is at \\(−2\\), S is at \\(10\\); from coldest to warmest the list is Q, P, R, S."
+        "feedback": "Correct. The points read W is at \\(−8\\), X is at \\(4\\), Y is at \\(−4\\), Z is at \\(−6\\); so Z is to the right of W and to the left of Y."
       },
       {
-        "text": "Q, R, P, S",
+        "text": "Y is colder than Z",
         "correct": false,
-        "feedback": "Chose Q, R, P, S. One point is read with the wrong sign.",
+        "feedback": "Chose Y is colder than Z. It compares \\(4\\) and \\(6\\) and ignores the signs; on the line Y is to the right of Z, so Y is warmer.",
         "misconceptionId": "G4-NEGATIVE:d13-C"
       },
       {
-        "text": "S, R, P, Q",
+        "text": "X and Y show the same temperature",
         "correct": false,
-        "feedback": "Chose S, R, P, Q. That is the order from warmest to coldest.",
+        "feedback": "Chose X and Y show the same temperature. Both points are \\(4\\) away from zero, but X is above zero and Y is below zero, so they are different temperatures.",
         "misconceptionId": "G4-NEGATIVE:d13-D"
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Reading temperatures above and below zero from a number line, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-NEGATIVE:d13-A",
-        "description": "Chose R, P, Q, S",
-        "rootCause": "Negative Number Error (Temperature) — It orders by the size of the numbers and ignores the signs; colder means further left on the line.",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+        "misconceptionId": "G4-ROUND:d13-A",
+        "description": "Chose Z is colder than W",
+        "rootCause": "Rounding or Significant Figures Error — The line is read the wrong way round; colder means further left on the line, and W is further left than Z.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-NEGATIVE:d13-C",
-        "description": "Chose Q, R, P, S",
-        "rootCause": "Negative Number Error (Temperature) — One point is read with the wrong sign.",
+        "description": "Chose Y is colder than Z",
+        "rootCause": "Negative Number Error (Temperature) — It compares \\(4\\) and \\(6\\) and ignores the signs; on the line Y is to the right of Z, so Y is warmer.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       },
       {
         "misconceptionId": "G4-NEGATIVE:d13-D",
-        "description": "Chose S, R, P, Q",
-        "rootCause": "Negative Number Error (Temperature) — That is the order from warmest to coldest.",
+        "description": "Chose X and Y show the same temperature",
+        "rootCause": "Negative Number Error (Temperature) — Both points are \\(4\\) away from zero, but X is above zero and Y is below zero, so they are different temperatures.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       }
     ]
@@ -1222,7 +1222,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CARRY:d14-D"
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Counting in equal jumps along a number line moving right and then back left from a marked point, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1251,51 +1251,51 @@ const diagnosticItems = [
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
     "tier": "C",
-    "question": "Arrange the digits \\(4\\), \\(9\\), \\(2\\), \\(6\\) and \\(9\\) to make the greatest even five-digit number, using each once.",
+    "question": "A ticket machine has digit blocks \\(3\\), \\(8\\), \\(5\\), \\(4\\) and \\(7\\). Using each block once, it prints a five-digit number. Tickets with an even number win a prize. What is the greatest winning ticket number?",
     "options": [
       {
-        "text": "\\(24\\,699\\)",
+        "text": "\\(35\\,784\\)",
         "correct": false,
-        "feedback": "Chose \\(24\\,699\\). The digits are written smallest first, which makes a small number.",
-        "misconceptionId": "G4-DIGITORDER:d15-A"
+        "feedback": "Chose \\(35\\,784\\). The even digit \\(4\\) is at the end, but the other digits are written smallest first, which makes a small number.",
+        "misconceptionId": "G4-CLUE:d15-A"
       },
       {
-        "text": "\\(24\\,996\\)",
+        "text": "\\(75\\,438\\)",
         "correct": false,
-        "feedback": "Chose \\(24\\,996\\). That is the smallest even number; the question asks for the largest.",
-        "misconceptionId": "G4-WRONGQ:d15-B"
+        "feedback": "Chose \\(75\\,438\\). It puts the greatest even digit \\(8\\) last, which takes \\(8\\) away from the front; the smallest even digit \\(4\\) should go last.",
+        "misconceptionId": "G4-CLUE:d15-B"
       },
       {
-        "text": "\\(99\\,642\\)",
+        "text": "\\(87\\,534\\)",
         "correct": true,
-        "feedback": "Correct. The last digit must be even. The best choice is the even digit \\(2\\) last, with the others largest first: \\(99\\,642\\)."
+        "feedback": "Correct. The last digit must be even. The best choice is the smaller even digit \\(4\\) last, with the others largest first: \\(87\\,534\\)."
       },
       {
-        "text": "\\(49\\,296\\)",
+        "text": "\\(87\\,354\\)",
         "correct": false,
-        "feedback": "Chose \\(49\\,296\\). The even digit is at the end, but the other digits are not in order from largest to smallest.",
+        "feedback": "Chose \\(87\\,354\\). The even digit is at the end, but \\(3\\) and \\(5\\) are the wrong way round, so the other digits are not in order from largest to smallest.",
         "misconceptionId": "G4-CLUE:d15-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Building the greatest number from digit cards when the last digit is restricted, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DIGITORDER:d15-A",
-        "description": "Chose \\(24\\,699\\)",
-        "rootCause": "Digits Arranged in the Wrong Order — The digits are written smallest first, which makes a small number.",
-        "remediation": "For the largest number put the largest digit in the greatest place; for the smallest, the smallest non-zero digit goes first."
+        "misconceptionId": "G4-CLUE:d15-A",
+        "description": "Chose \\(35\\,784\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The even digit \\(4\\) is at the end, but the other digits are written smallest first, which makes a small number.",
+        "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
-        "misconceptionId": "G4-WRONGQ:d15-B",
-        "description": "Chose \\(24\\,996\\)",
-        "rootCause": "Wrong Value Reported — That is the smallest even number; the question asks for the largest.",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
+        "misconceptionId": "G4-CLUE:d15-B",
+        "description": "Chose \\(75\\,438\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It puts the greatest even digit \\(8\\) last, which takes \\(8\\) away from the front; the smallest even digit \\(4\\) should go last.",
+        "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
         "misconceptionId": "G4-CLUE:d15-D",
-        "description": "Chose \\(49\\,296\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The even digit is at the end, but the other digits are not in order from largest to smallest.",
+        "description": "Chose \\(87\\,354\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The even digit is at the end, but \\(3\\) and \\(5\\) are the wrong way round, so the other digits are not in order from largest to smallest.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       }
     ]
@@ -1332,7 +1332,7 @@ const diagnosticItems = [
         "feedback": "Correct. The marks are \\(20\\) apart, and P is \\(18\\) marks from \\(0\\), so P shows \\(360\\)."
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Finding the gap between unlabelled marks in twenties and counting marks from zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1361,51 +1361,51 @@ const diagnosticItems = [
     "cluster": "C3",
     "clusterName": "Comparing, ordering and rounding",
     "tier": "H",
-    "question": "A number rounds to \\(7000\\) to the nearest \\(1000\\). What is the greatest whole number it could be?",
+    "question": "Four learners were asked for the greatest whole number that rounds to \\(3000\\) to the nearest \\(1000\\). Uma says \\(3999\\), Tara says \\(3499\\), Vir says \\(3500\\) and Wasim says \\(3000\\). Whose answer is correct?",
     "options": [
       {
-        "text": "\\(7500\\)",
+        "text": "Uma",
         "correct": false,
-        "feedback": "Chose \\(7500\\). \\(7500\\) is exactly halfway between \\(7000\\) and \\(8000\\), so it rounds up to \\(8000\\), not to \\(7000\\).",
+        "feedback": "Chose Uma. \\(3999\\) is the greatest number below \\(4000\\), but it rounds up to \\(4000\\), not to \\(3000\\).",
         "misconceptionId": "G4-ROUND:d17-A"
       },
       {
-        "text": "\\(7499\\)",
+        "text": "Tara",
         "correct": true,
-        "feedback": "Correct. Numbers from \\(6500\\) up to \\(7499\\) round to \\(7000\\); the greatest is \\(7499\\)."
+        "feedback": "Correct. Numbers from \\(2500\\) up to \\(3499\\) round to \\(3000\\); the greatest is \\(3499\\)."
       },
       {
-        "text": "\\(7999\\)",
+        "text": "Vir",
         "correct": false,
-        "feedback": "Chose \\(7999\\). That is the greatest number below \\(8000\\), but it rounds up to \\(8000\\), not to \\(7000\\).",
+        "feedback": "Chose Vir. \\(3500\\) is exactly halfway between \\(3000\\) and \\(4000\\), so it rounds up to \\(4000\\), not to \\(3000\\).",
         "misconceptionId": "G4-ROUND:d17-C"
       },
       {
-        "text": "\\(6500\\)",
+        "text": "Wasim",
         "correct": false,
-        "feedback": "Chose \\(6500\\). That is the lowest number that rounds to \\(7000\\), not the greatest.",
+        "feedback": "Chose Wasim. \\(3000\\) does round to \\(3000\\), but \\(3499\\) also rounds to \\(3000\\) and is greater, so \\(3000\\) is not the greatest.",
         "misconceptionId": "G4-ROUND:d17-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest \\(1000\\) and knowing that a half rounds up, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:d17-A",
-        "description": "Chose \\(7500\\)",
-        "rootCause": "Rounding or Significant Figures Error — \\(7500\\) is exactly halfway between \\(7000\\) and \\(8000\\), so it rounds up to \\(8000\\), not to \\(7000\\).",
+        "description": "Chose Uma",
+        "rootCause": "Rounding or Significant Figures Error — \\(3999\\) is the greatest number below \\(4000\\), but it rounds up to \\(4000\\), not to \\(3000\\).",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-ROUND:d17-C",
-        "description": "Chose \\(7999\\)",
-        "rootCause": "Rounding or Significant Figures Error — That is the greatest number below \\(8000\\), but it rounds up to \\(8000\\), not to \\(7000\\).",
+        "description": "Chose Vir",
+        "rootCause": "Rounding or Significant Figures Error — \\(3500\\) is exactly halfway between \\(3000\\) and \\(4000\\), so it rounds up to \\(4000\\), not to \\(3000\\).",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-ROUND:d17-D",
-        "description": "Chose \\(6500\\)",
-        "rootCause": "Rounding or Significant Figures Error — That is the lowest number that rounds to \\(7000\\), not the greatest.",
+        "description": "Chose Wasim",
+        "rootCause": "Rounding or Significant Figures Error — \\(3000\\) does round to \\(3000\\), but \\(3499\\) also rounds to \\(3000\\) and is greater, so \\(3000\\) is not the greatest.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
@@ -1442,7 +1442,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d18-D"
       }
     ],
-    "backward": "Reading numbers from a table, from earlier years.",
+    "backward": "Ordering five four-digit numbers from greatest to least before rounding the third one to the nearest hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1471,51 +1471,51 @@ const diagnosticItems = [
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
     "tier": "H",
-    "question": "Here are clues about a five-digit number. Clue \\(1\\): the digit in the ten thousands place is \\(4\\) more than the digit in the hundreds place. Clue \\(2\\): the digit in the thousands place is \\(3\\) less than the digit in the tens place. Clue \\(3\\): the digit in the tens place is \\(6\\). Clue \\(4\\): the digit in the hundreds place is \\(0\\). Clue \\(5\\): the digit in the ones place is \\(1\\). Which number is it?",
+    "question": "Five children each hold one digit card and stand in a row to make a five-digit number. The ten thousands place is at the left end and the ones place is at the right end. Clue \\(1\\): the child at the right end holds \\(5\\). Clue \\(2\\): the card in the tens place is \\(4\\) more than the card in the ones place. Clue \\(3\\): the card in the thousands place is \\(2\\) less than the card in the tens place. Clue \\(4\\): the card in the ten thousands place is \\(5\\) less than the card in the thousands place. Clue \\(5\\): the card in the hundreds place is \\(9\\) less than the card in the tens place. Which number do the cards make, from left to right?",
     "options": [
       {
-        "text": "\\(33\\,061\\)",
+        "text": "\\(59\\,072\\)",
         "correct": false,
-        "feedback": "Chose \\(33\\,061\\). The digit in the ten thousands place does not match the clue about that place.",
-        "misconceptionId": "G4-CLUE:d19-A"
+        "feedback": "Chose \\(59\\,072\\). The digits are written starting from the ones place, so the order is reversed; the number must be read from the ten thousands place down to the ones place.",
+        "misconceptionId": "G4-DIGITORDER:d19-A"
       },
       {
-        "text": "\\(4361\\)",
+        "text": "\\(27\\,905\\)",
         "correct": false,
-        "feedback": "Chose \\(4361\\). It leaves out a zero, so it has the wrong number of digits.",
-        "misconceptionId": "G4-PLACEVALUE:d19-B"
+        "feedback": "Chose \\(27\\,905\\). The digits in the hundreds place and the tens place are the wrong way round, so some clues are not true.",
+        "misconceptionId": "G4-CLUE:d19-B"
       },
       {
-        "text": "\\(43\\,016\\)",
+        "text": "\\(47\\,095\\)",
         "correct": false,
-        "feedback": "Chose \\(43\\,016\\). Two neighbouring digits are the wrong way round, so some clues are not true.",
+        "feedback": "Chose \\(47\\,095\\). The card in the ten thousands place is found from the card in the tens place instead of the card in the thousands place, which is not what the clue says.",
         "misconceptionId": "G4-CLUE:d19-C"
       },
       {
-        "text": "\\(43\\,061\\)",
+        "text": "\\(27\\,095\\)",
         "correct": true,
-        "feedback": "Correct. Check each clue place by place: the digits are \\(4\\), \\(3\\), \\(0\\), \\(6\\), \\(1\\), so the number is \\(43\\,061\\)."
+        "feedback": "Correct. Check each clue place by place: the digits are \\(2\\), \\(7\\), \\(0\\), \\(9\\), \\(5\\), so the number is \\(27\\,095\\)."
       }
     ],
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Writing the value of each digit of a five-digit number in its place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CLUE:d19-A",
-        "description": "Chose \\(33\\,061\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The digit in the ten thousands place does not match the clue about that place.",
+        "misconceptionId": "G4-DIGITORDER:d19-A",
+        "description": "Chose \\(59\\,072\\)",
+        "rootCause": "Digits Arranged in the Wrong Order — The digits are written starting from the ones place, so the order is reversed; the number must be read from the ten thousands place down to the ones place.",
+        "remediation": "For the largest number put the largest digit in the greatest place; for the smallest, the smallest non-zero digit goes first."
+      },
+      {
+        "misconceptionId": "G4-CLUE:d19-B",
+        "description": "Chose \\(27\\,905\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The digits in the hundreds place and the tens place are the wrong way round, so some clues are not true.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:d19-B",
-        "description": "Chose \\(4361\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It leaves out a zero, so it has the wrong number of digits.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
-      },
-      {
         "misconceptionId": "G4-CLUE:d19-C",
-        "description": "Chose \\(43\\,016\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — Two neighbouring digits are the wrong way round, so some clues are not true.",
+        "description": "Chose \\(47\\,095\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The card in the ten thousands place is found from the card in the tens place instead of the card in the thousands place, which is not what the clue says.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       }
     ]
@@ -1552,7 +1552,7 @@ const diagnosticItems = [
         "feedback": "Correct. The pattern goes \\(250\\), \\(500\\), \\(750\\), … and the first term above \\(1722\\) is \\(1750\\)."
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in steps of two hundred and fifty past a four-digit target, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1583,51 +1583,51 @@ const recheckItems = [
     "order": 1,
     "cluster": "C3",
     "clusterName": "Comparing, ordering and rounding",
-    "question": "A stall owner says the day’s count was \\(3000\\) when rounded to the nearest \\(1000\\). What is the largest whole number the real count could be?",
+    "question": "A newspaper says \\(8000\\) people came to a fair, to the nearest \\(1000\\). What is the greatest whole number of people it could really have been?",
     "options": [
       {
-        "text": "\\(2500\\)",
+        "text": "\\(8999\\)",
         "correct": false,
-        "feedback": "Chose \\(2500\\). That is the lowest number that rounds to \\(3000\\), not the greatest.",
+        "feedback": "Chose \\(8999\\). That is the greatest number below \\(9000\\), but it rounds up to \\(9000\\) to the nearest \\(1000\\), not to \\(8000\\).",
         "misconceptionId": "G4-ROUND:r1-A"
       },
       {
-        "text": "\\(3498\\)",
+        "text": "\\(7500\\)",
         "correct": false,
-        "feedback": "Chose \\(3498\\). \\(3499\\) also rounds down to \\(3000\\) and is greater than \\(3498\\), so \\(3498\\) is not the greatest.",
+        "feedback": "Chose \\(7500\\). That is the lowest number that rounds to \\(8000\\), not the greatest; the greatest is at the top of the range.",
         "misconceptionId": "G4-ROUND:r1-B"
       },
       {
-        "text": "\\(3499\\)",
+        "text": "\\(8499\\)",
         "correct": true,
-        "feedback": "Correct. Numbers from \\(2500\\) up to \\(3499\\) round to \\(3000\\); the greatest is \\(3499\\)."
+        "feedback": "Correct. Numbers from \\(7500\\) up to \\(8499\\) round to \\(8000\\); the greatest is \\(8499\\)."
       },
       {
-        "text": "\\(3999\\)",
+        "text": "\\(8049\\)",
         "correct": false,
-        "feedback": "Chose \\(3999\\). That is the greatest number below \\(4000\\), but it rounds up to \\(4000\\), not to \\(3000\\).",
+        "feedback": "Chose \\(8049\\). That works to the nearest \\(100\\) instead of the nearest \\(1000\\); numbers up to \\(8499\\) round to \\(8000\\) to the nearest \\(1000\\).",
         "misconceptionId": "G4-ROUND:r1-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the greatest number that rounds to a given value.",
+    "backward": "Earlier in this chapter the same skill was used for rounding a four-digit number to the nearest \\(1000\\).",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:r1-A",
-        "description": "Chose \\(2500\\)",
-        "rootCause": "Rounding or Significant Figures Error — That is the lowest number that rounds to \\(3000\\), not the greatest.",
+        "description": "Chose \\(8999\\)",
+        "rootCause": "Rounding or Significant Figures Error — That is the greatest number below \\(9000\\), but it rounds up to \\(9000\\) to the nearest \\(1000\\), not to \\(8000\\).",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-ROUND:r1-B",
-        "description": "Chose \\(3498\\)",
-        "rootCause": "Rounding or Significant Figures Error — \\(3499\\) also rounds down to \\(3000\\) and is greater than \\(3498\\), so \\(3498\\) is not the greatest.",
+        "description": "Chose \\(7500\\)",
+        "rootCause": "Rounding or Significant Figures Error — That is the lowest number that rounds to \\(8000\\), not the greatest; the greatest is at the top of the range.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-ROUND:r1-D",
-        "description": "Chose \\(3999\\)",
-        "rootCause": "Rounding or Significant Figures Error — That is the greatest number below \\(4000\\), but it rounds up to \\(4000\\), not to \\(3000\\).",
+        "description": "Chose \\(8049\\)",
+        "rootCause": "Rounding or Significant Figures Error — That works to the nearest \\(100\\) instead of the nearest \\(1000\\); numbers up to \\(8499\\) round to \\(8000\\) to the nearest \\(1000\\).",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
@@ -1637,51 +1637,51 @@ const recheckItems = [
     "order": 2,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "On the line, point A is moved \\(4\\) hops of \\(1000\\) right, then \\(2\\) hops of \\(1000\\) left. Which number is it on at the end?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from 0 to 6000, labelled every 2500, marks every 500, labelled every 5 marks; points: A at 1500\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from 0 to 6000, labelled every 2500, marks every 500, labelled every 5 marks; points: A at 1500</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"500\" x1=\"105.00\" y1=\"57\" x2=\"105.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1000\" x1=\"160.00\" y1=\"57\" x2=\"160.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1500\" x1=\"215.00\" y1=\"57\" x2=\"215.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2000\" x1=\"270.00\" y1=\"57\" x2=\"270.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2500\" x1=\"325.00\" y1=\"53\" x2=\"325.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"3000\" x1=\"380.00\" y1=\"57\" x2=\"380.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3500\" x1=\"435.00\" y1=\"57\" x2=\"435.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4000\" x1=\"490.00\" y1=\"57\" x2=\"490.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4500\" x1=\"545.00\" y1=\"57\" x2=\"545.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5000\" x1=\"600.00\" y1=\"53\" x2=\"600.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"5500\" x1=\"655.00\" y1=\"57\" x2=\"655.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"6000\" x1=\"710.00\" y1=\"57\" x2=\"710.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<text class=\"tick-label\" data-value=\"0\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"2500\" x=\"325.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">2500</text>\n<text class=\"tick-label\" data-value=\"5000\" x=\"600.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">5000</text>\n<circle class=\"pt\" data-letter=\"A\" cx=\"215.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"215.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">A</text>\n</svg></div>",
+    "question": "A beetle makes \\(3\\) hops of \\(800\\) to the right, then \\(2\\) hops of \\(800\\) to the left, beginning from the point A marked on the line. Which number does it reach?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from 0 to 8000, labelled every 2000, marks every 400, labelled every 5 marks; points: A at 2400\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from 0 to 8000, labelled every 2000, marks every 400, labelled every 5 marks; points: A at 2400</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"400\" x1=\"83.00\" y1=\"57\" x2=\"83.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"800\" x1=\"116.00\" y1=\"57\" x2=\"116.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1200\" x1=\"149.00\" y1=\"57\" x2=\"149.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1600\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2000\" x1=\"215.00\" y1=\"53\" x2=\"215.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"2400\" x1=\"248.00\" y1=\"57\" x2=\"248.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2800\" x1=\"281.00\" y1=\"57\" x2=\"281.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3200\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3600\" x1=\"347.00\" y1=\"57\" x2=\"347.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4000\" x1=\"380.00\" y1=\"53\" x2=\"380.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"4400\" x1=\"413.00\" y1=\"57\" x2=\"413.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4800\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5200\" x1=\"479.00\" y1=\"57\" x2=\"479.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5600\" x1=\"512.00\" y1=\"57\" x2=\"512.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"6000\" x1=\"545.00\" y1=\"53\" x2=\"545.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"6400\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"6800\" x1=\"611.00\" y1=\"57\" x2=\"611.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7200\" x1=\"644.00\" y1=\"57\" x2=\"644.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7600\" x1=\"677.00\" y1=\"57\" x2=\"677.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"8000\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"0\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"2000\" x=\"215.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">2000</text>\n<text class=\"tick-label\" data-value=\"4000\" x=\"380.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">4000</text>\n<text class=\"tick-label\" data-value=\"6000\" x=\"545.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">6000</text>\n<text class=\"tick-label\" data-value=\"8000\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">8000</text>\n<circle class=\"pt\" data-letter=\"A\" cx=\"248.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"248.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">A</text>\n</svg></div>",
     "options": [
       {
-        "text": "\\(3500\\)",
+        "text": "\\(3200\\)",
         "correct": true,
-        "feedback": "Correct. A is at \\(1500\\). \\(4\\) hops of \\(1000\\) on and \\(2\\) back is \\(2\\) net hops: \\(1500 + 2000 = 3500\\)."
+        "feedback": "Correct. A is at \\(2400\\). \\(3\\) hops of \\(800\\) on and \\(2\\) back is \\(1\\) net hop: \\(2400 + 800 = 3200\\)."
       },
       {
-        "text": "\\(1700\\)",
+        "text": "\\(6400\\)",
         "correct": false,
-        "feedback": "Chose \\(1700\\). It uses hops of \\(100\\), one place to the right of \\(1000\\).",
-        "misconceptionId": "G4-PLACEVALUE:r2-B"
+        "feedback": "Chose \\(6400\\). All \\(5\\) hops are taken to the right; the \\(2\\) hops to the left must be taken back.",
+        "misconceptionId": "G4-NUMLINE:r2-B"
       },
       {
-        "text": "\\(4000\\)",
+        "text": "\\(800\\)",
         "correct": false,
-        "feedback": "Chose \\(4000\\). The start is misread by one mark; the marks are \\(500\\) apart.",
-        "misconceptionId": "G4-NUMLINE:r2-C"
+        "feedback": "Chose \\(800\\). That is only the net distance moved; the journey begins at A, not at \\(0\\).",
+        "misconceptionId": "G4-INCOMPLETE:r2-C"
       },
       {
-        "text": "\\(1500\\)",
+        "text": "\\(3600\\)",
         "correct": false,
-        "feedback": "Chose \\(1500\\). One hop is taken in the wrong direction, which moves the answer \\(2000\\) away from the right one.",
+        "feedback": "Chose \\(3600\\). The start is misread by one mark; the marks are \\(400\\) apart.",
         "misconceptionId": "G4-NUMLINE:r2-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for hopping along a number line.",
+    "backward": "Counting in equal jumps of eight hundred along a number line moving right and then back left, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PLACEVALUE:r2-B",
-        "description": "Chose \\(1700\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It uses hops of \\(100\\), one place to the right of \\(1000\\).",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
-      },
-      {
-        "misconceptionId": "G4-NUMLINE:r2-C",
-        "description": "Chose \\(4000\\)",
-        "rootCause": "Number Line Reading Error — The start is misread by one mark; the marks are \\(500\\) apart.",
+        "misconceptionId": "G4-NUMLINE:r2-B",
+        "description": "Chose \\(6400\\)",
+        "rootCause": "Number Line Reading Error — All \\(5\\) hops are taken to the right; the \\(2\\) hops to the left must be taken back.",
         "remediation": "Work out how much one gap between marks is worth, then count the gaps from a labelled number."
       },
       {
+        "misconceptionId": "G4-INCOMPLETE:r2-C",
+        "description": "Chose \\(800\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That is only the net distance moved; the journey begins at A, not at \\(0\\).",
+        "remediation": "Write the steps as a short plan and tick each off; reread the question before giving the answer."
+      },
+      {
         "misconceptionId": "G4-NUMLINE:r2-D",
-        "description": "Chose \\(1500\\)",
-        "rootCause": "Number Line Reading Error — One hop is taken in the wrong direction, which moves the answer \\(2000\\) away from the right one.",
+        "description": "Chose \\(3600\\)",
+        "rootCause": "Number Line Reading Error — The start is misread by one mark; the marks are \\(400\\) apart.",
         "remediation": "Work out how much one gap between marks is worth, then count the gaps from a labelled number."
       }
     ]
@@ -1691,51 +1691,51 @@ const recheckItems = [
     "order": 3,
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
-    "question": "Put P, Q, R and S in order of temperature, starting with the coldest and ending with the warmest. The temperatures are in degrees Celsius on the number line. Which list is right?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: P at 4, Q at -4, R at -2, S at 1\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: P at 4, Q at -4, R at -2, S at 1</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"-10\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-9\" x1=\"83.00\" y1=\"57\" x2=\"83.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-8\" x1=\"116.00\" y1=\"57\" x2=\"116.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-7\" x1=\"149.00\" y1=\"57\" x2=\"149.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-6\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-5\" x1=\"215.00\" y1=\"53\" x2=\"215.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-4\" x1=\"248.00\" y1=\"57\" x2=\"248.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-3\" x1=\"281.00\" y1=\"57\" x2=\"281.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-2\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-1\" x1=\"347.00\" y1=\"57\" x2=\"347.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"380.00\" y1=\"53\" x2=\"380.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"1\" x1=\"413.00\" y1=\"57\" x2=\"413.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3\" x1=\"479.00\" y1=\"57\" x2=\"479.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4\" x1=\"512.00\" y1=\"57\" x2=\"512.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5\" x1=\"545.00\" y1=\"53\" x2=\"545.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"6\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7\" x1=\"611.00\" y1=\"57\" x2=\"611.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"8\" x1=\"644.00\" y1=\"57\" x2=\"644.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"9\" x1=\"677.00\" y1=\"57\" x2=\"677.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"10\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"-10\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−10</text>\n<text class=\"tick-label\" data-value=\"-5\" x=\"215.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−5</text>\n<text class=\"tick-label\" data-value=\"0\" x=\"380.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"5\" x=\"545.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">5</text>\n<text class=\"tick-label\" data-value=\"10\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">10</text>\n<line class=\"zero\" x1=\"380.00\" y1=\"48\" x2=\"380.00\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" data-letter=\"P\" cx=\"512.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"512.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">P</text>\n<circle class=\"pt\" data-letter=\"Q\" cx=\"248.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"248.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">Q</text>\n<circle class=\"pt\" data-letter=\"R\" cx=\"314.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"314.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">R</text>\n<circle class=\"pt\" data-letter=\"S\" cx=\"413.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"413.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">S</text>\n</svg></div>",
+    "question": "A chart marks the temperatures of four towns, G, H, J, K, on a number line, in degrees Celsius. Which statement is true?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: G at -9, H at -2, J at 0, K at 6\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from -10 to 10, labelled every 5, marks every 1, zero marked; points: G at -9, H at -2, J at 0, K at 6</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"-10\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-9\" x1=\"83.00\" y1=\"57\" x2=\"83.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-8\" x1=\"116.00\" y1=\"57\" x2=\"116.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-7\" x1=\"149.00\" y1=\"57\" x2=\"149.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-6\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-5\" x1=\"215.00\" y1=\"53\" x2=\"215.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"-4\" x1=\"248.00\" y1=\"57\" x2=\"248.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-3\" x1=\"281.00\" y1=\"57\" x2=\"281.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-2\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"-1\" x1=\"347.00\" y1=\"57\" x2=\"347.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"380.00\" y1=\"53\" x2=\"380.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"1\" x1=\"413.00\" y1=\"57\" x2=\"413.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"2\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"3\" x1=\"479.00\" y1=\"57\" x2=\"479.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"4\" x1=\"512.00\" y1=\"57\" x2=\"512.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"5\" x1=\"545.00\" y1=\"53\" x2=\"545.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"6\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"7\" x1=\"611.00\" y1=\"57\" x2=\"611.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"8\" x1=\"644.00\" y1=\"57\" x2=\"644.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"9\" x1=\"677.00\" y1=\"57\" x2=\"677.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"10\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"-10\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−10</text>\n<text class=\"tick-label\" data-value=\"-5\" x=\"215.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">−5</text>\n<text class=\"tick-label\" data-value=\"0\" x=\"380.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"5\" x=\"545.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">5</text>\n<text class=\"tick-label\" data-value=\"10\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">10</text>\n<line class=\"zero\" x1=\"380.00\" y1=\"48\" x2=\"380.00\" y2=\"76\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" data-letter=\"G\" cx=\"83.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"83.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">G</text>\n<circle class=\"pt\" data-letter=\"H\" cx=\"314.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"314.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">H</text>\n<circle class=\"pt\" data-letter=\"J\" cx=\"380.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"380.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">J</text>\n<circle class=\"pt\" data-letter=\"K\" cx=\"578.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"578.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">K</text>\n</svg></div>",
     "options": [
       {
-        "text": "Q, R, S, P",
+        "text": "H is warmer than G, and J is warmer than H",
         "correct": true,
-        "feedback": "Correct. The points read P is at \\(4\\), Q is at \\(−4\\), R is at \\(−2\\), S is at \\(1\\); from coldest to warmest the list is Q, R, S, P."
+        "feedback": "Correct. The points read G is at \\(−9\\), H is at \\(−2\\), J is at \\(0\\), K is at \\(6\\); so G is furthest left, then H, then J, and each is warmer than the one before."
       },
       {
-        "text": "P, Q, R, S",
+        "text": "J is colder than H",
         "correct": false,
-        "feedback": "Chose P, Q, R, S. One point is read with the wrong sign.",
+        "feedback": "Chose J is colder than H. It treats \\(0\\) as the coldest point; every point to the left of zero is colder than \\(0\\), so J is warmer than H.",
         "misconceptionId": "G4-NEGATIVE:r3-B"
       },
       {
-        "text": "P, S, R, Q",
+        "text": "G and H show the same temperature",
         "correct": false,
-        "feedback": "Chose P, S, R, Q. That is the order from warmest to coldest.",
+        "feedback": "Chose G and H show the same temperature. Both points are below zero, but being below zero does not make them equal; G is much further left than H, so G is colder.",
         "misconceptionId": "G4-NEGATIVE:r3-C"
       },
       {
-        "text": "Q, S, R, P",
+        "text": "K is colder than G",
         "correct": false,
-        "feedback": "Chose Q, S, R, P. Two neighbouring points are the wrong way round.",
+        "feedback": "Chose K is colder than G. The line is read the wrong way round; colder means further left on the line, and G is further left than K.",
         "misconceptionId": "G4-ROUND:r3-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for ordering points on a line from coldest to warmest.",
+    "backward": "Earlier in this chapter the same skill was used for reading points on a number line below and above zero.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-NEGATIVE:r3-B",
-        "description": "Chose P, Q, R, S",
-        "rootCause": "Negative Number Error (Temperature) — One point is read with the wrong sign.",
+        "description": "Chose J is colder than H",
+        "rootCause": "Negative Number Error (Temperature) — It treats \\(0\\) as the coldest point; every point to the left of zero is colder than \\(0\\), so J is warmer than H.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       },
       {
         "misconceptionId": "G4-NEGATIVE:r3-C",
-        "description": "Chose P, S, R, Q",
-        "rootCause": "Negative Number Error (Temperature) — That is the order from warmest to coldest.",
+        "description": "Chose G and H show the same temperature",
+        "rootCause": "Negative Number Error (Temperature) — Both points are below zero, but being below zero does not make them equal; G is much further left than H, so G is colder.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       },
       {
         "misconceptionId": "G4-ROUND:r3-D",
-        "description": "Chose Q, S, R, P",
-        "rootCause": "Rounding or Significant Figures Error — Two neighbouring points are the wrong way round.",
+        "description": "Chose K is colder than G",
+        "rootCause": "Rounding or Significant Figures Error — The line is read the wrong way round; colder means further left on the line, and G is further left than K.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
@@ -1745,51 +1745,51 @@ const recheckItems = [
     "order": 4,
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
-    "question": "Write the greatest even number with the digits \\(9\\), \\(5\\), \\(5\\), \\(6\\) and \\(6\\), using every digit once.",
+    "question": "Meena has number cards \\(9\\), \\(2\\), \\(7\\), \\(6\\) and \\(1\\). She uses each card once to make a five-digit house number. Houses on the left side of her lane have even numbers. What is the greatest even house number she can make?",
     "options": [
       {
-        "text": "\\(96\\,655\\)",
+        "text": "\\(97\\,621\\)",
         "correct": false,
-        "feedback": "Chose \\(96\\,655\\). That is the largest number, but it ends in \\(5\\), an odd digit; the number must be even.",
+        "feedback": "Chose \\(97\\,621\\). That is the greatest number from the cards, but it ends in \\(1\\), an odd digit; the house number must be even.",
         "misconceptionId": "G4-CLUE:r4-A"
       },
       {
-        "text": "\\(95\\,566\\)",
+        "text": "\\(97\\,216\\)",
         "correct": false,
-        "feedback": "Chose \\(95\\,566\\). The even digit is at the end, but the other digits are not in order from largest to smallest.",
+        "feedback": "Chose \\(97\\,216\\). It puts the greater even digit \\(6\\) last, which takes \\(6\\) away from the front; the smaller even digit \\(2\\) should go last.",
         "misconceptionId": "G4-CLUE:r4-B"
       },
       {
-        "text": "\\(96\\,556\\)",
+        "text": "\\(97\\,612\\)",
         "correct": true,
-        "feedback": "Correct. The last digit must be even. The best choice is the even digit \\(6\\) last, with the others largest first: \\(96\\,556\\)."
+        "feedback": "Correct. The last digit must be even. The best choice is the smaller even digit \\(2\\) last, with the others largest first: \\(97\\,612\\)."
       },
       {
-        "text": "\\(55\\,696\\)",
+        "text": "\\(12\\,796\\)",
         "correct": false,
-        "feedback": "Chose \\(55\\,696\\). That is the smallest even number; the question asks for the largest.",
+        "feedback": "Chose \\(12\\,796\\). That is the smallest even number from the cards; the question asks for the greatest.",
         "misconceptionId": "G4-WRONGQ:r4-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for making the largest even number from digits.",
+    "backward": "Earlier in this chapter the same skill was used for building the greatest even number from digit cards.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:r4-A",
-        "description": "Chose \\(96\\,655\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — That is the largest number, but it ends in \\(5\\), an odd digit; the number must be even.",
+        "description": "Chose \\(97\\,621\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — That is the greatest number from the cards, but it ends in \\(1\\), an odd digit; the house number must be even.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
         "misconceptionId": "G4-CLUE:r4-B",
-        "description": "Chose \\(95\\,566\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The even digit is at the end, but the other digits are not in order from largest to smallest.",
+        "description": "Chose \\(97\\,216\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It puts the greater even digit \\(6\\) last, which takes \\(6\\) away from the front; the smaller even digit \\(2\\) should go last.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
         "misconceptionId": "G4-WRONGQ:r4-D",
-        "description": "Chose \\(55\\,696\\)",
-        "rootCause": "Wrong Value Reported — That is the smallest even number; the question asks for the largest.",
+        "description": "Chose \\(12\\,796\\)",
+        "rootCause": "Wrong Value Reported — That is the smallest even number from the cards; the question asks for the greatest.",
         "remediation": "Underline what the question asks for and check the final answer matches it."
       }
     ]
@@ -1799,52 +1799,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "Which numeral in digits stands for nine lakh six thousand?",
+    "question": "How is six lakh four thousand written in digits?",
     "options": [
       {
-        "text": "\\(9\\,60\\,000\\)",
+        "text": "\\(6\\,40\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\,60\\,000\\). It puts the thousand part one place too far to the left; the places between the lakh digit and it are zeros.",
+        "feedback": "Chose \\(6\\,40\\,000\\). It puts the thousand part one place too far to the left; the places between the lakh digit and it are zeros.",
         "misconceptionId": "G4-PLACEVALUE:r5-A"
       },
       {
-        "text": "\\(9\\,06\\,000\\)",
+        "text": "\\(6\\,04\\,000\\)",
         "correct": true,
-        "feedback": "Correct. \\(9\\) lakh is \\(9\\,00\\,000\\), and the \\(6\\) thousand is \\(6000\\), so the number is \\(9\\,06\\,000\\)."
+        "feedback": "Correct. \\(6\\) lakh is \\(6\\,00\\,000\\), and the \\(4\\) thousand is \\(4000\\), so the number is \\(6\\,04\\,000\\)."
       },
       {
-        "text": "\\(90\\,60\\,000\\)",
+        "text": "\\(60\\,40\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(90\\,60\\,000\\). That has one digit too many: a lakh is \\(1\\),\\(00\\),\\(000\\), a six-digit number.",
+        "feedback": "Chose \\(60\\,40\\,000\\). That has one digit too many: a lakh is \\(1\\),\\(00\\),\\(000\\), a six-digit number.",
         "misconceptionId": "G4-PLACEVALUE:r5-C"
       },
       {
-        "text": "\\(9\\,00\\,600\\)",
+        "text": "\\(4\\,06\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\,00\\,600\\). It writes thousand as hundred; the \\(6\\) stands for \\(6\\) thousand, not \\(6\\) hundred.",
-        "misconceptionId": "G4-PLACEVALUE:r5-D"
+        "feedback": "Chose \\(4\\,06\\,000\\). It swaps the two parts: the \\(6\\) is for the lakh and the \\(4\\) for the thousand, so the number is \\(6\\,04\\,000\\).",
+        "misconceptionId": "G4-SWAP:r5-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for writing a number that has a lakh in it.",
+    "backward": "Writing a number from words such as lakh and thousand with zeros in the empty places, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PLACEVALUE:r5-A",
-        "description": "Chose \\(9\\,60\\,000\\)",
+        "description": "Chose \\(6\\,40\\,000\\)",
         "rootCause": "Place Value Confused (Digit Value) — It puts the thousand part one place too far to the left; the places between the lakh digit and it are zeros.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
         "misconceptionId": "G4-PLACEVALUE:r5-C",
-        "description": "Chose \\(90\\,60\\,000\\)",
+        "description": "Chose \\(60\\,40\\,000\\)",
         "rootCause": "Place Value Confused (Digit Value) — That has one digit too many: a lakh is \\(1\\),\\(00\\),\\(000\\), a six-digit number.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:r5-D",
-        "description": "Chose \\(9\\,00\\,600\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It writes thousand as hundred; the \\(6\\) stands for \\(6\\) thousand, not \\(6\\) hundred.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "misconceptionId": "G4-SWAP:r5-D",
+        "description": "Chose \\(4\\,06\\,000\\)",
+        "rootCause": "Values Swapped (Order Confused) — It swaps the two parts: the \\(6\\) is for the lakh and the \\(4\\) for the thousand, so the number is \\(6\\,04\\,000\\).",
+        "remediation": "Label each value before using it, and check it goes in the right place in the formula or answer."
       }
     ]
   },
@@ -1853,51 +1853,51 @@ const recheckItems = [
     "order": 6,
     "cluster": "C6",
     "clusterName": "Number puzzles and mixed problems",
-    "question": "Tickets sold on five days: \\(4267\\), \\(2479\\), \\(7332\\), \\(2856\\), \\(2650\\). Round the third greatest day’s tickets to the nearest hundred. What is the answer?",
+    "question": "Look at the five numbers \\(4673\\), \\(4382\\), \\(4960\\), \\(8174\\), \\(2905\\). Find the third greatest and round it to the nearest \\(100\\).",
     "options": [
       {
-        "text": "\\(2900\\)",
+        "text": "\\(4700\\)",
         "correct": true,
-        "feedback": "Correct. The third greatest is \\(2856\\), which rounds to \\(2900\\)."
+        "feedback": "Correct. The third greatest is \\(4673\\), which rounds to \\(4700\\)."
       },
       {
-        "text": "\\(2800\\)",
+        "text": "\\(4400\\)",
         "correct": false,
-        "feedback": "Chose \\(2800\\). It rounds the wrong way; look at the tens digit.",
-        "misconceptionId": "G4-ROUND:r6-B"
+        "feedback": "Chose \\(4400\\). It ranks by the first digit only, so numbers that start with the same digit stay in the order listed; compare the next digits too.",
+        "misconceptionId": "G4-ORDER:r6-B"
       },
       {
-        "text": "\\(2500\\)",
+        "text": "\\(5000\\)",
         "correct": false,
-        "feedback": "Chose \\(2500\\). It ranks by the first digit only, so numbers that start with the same digit stay in the order listed; compare the next digits too.",
-        "misconceptionId": "G4-ORDER:r6-C"
+        "feedback": "Chose \\(5000\\). It rounds to the nearest \\(1000\\); the question asks for the nearest \\(100\\).",
+        "misconceptionId": "G4-WRONGQ:r6-C"
       },
       {
-        "text": "\\(2856\\)",
+        "text": "\\(4600\\)",
         "correct": false,
-        "feedback": "Chose \\(2856\\). That is the correct number from the list, but it has not been rounded.",
+        "feedback": "Chose \\(4600\\). It rounds the wrong way; look at the tens digit.",
         "misconceptionId": "G4-ROUND:r6-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for ranking numbers and rounding one.",
+    "backward": "Ordering five four-digit numbers from greatest to least before rounding the third one to the nearest hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-ROUND:r6-B",
-        "description": "Chose \\(2800\\)",
-        "rootCause": "Rounding or Significant Figures Error — It rounds the wrong way; look at the tens digit.",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
-      },
-      {
-        "misconceptionId": "G4-ORDER:r6-C",
-        "description": "Chose \\(2500\\)",
+        "misconceptionId": "G4-ORDER:r6-B",
+        "description": "Chose \\(4400\\)",
         "rootCause": "Numbers Compared or Ordered Incorrectly — It ranks by the first digit only, so numbers that start with the same digit stay in the order listed; compare the next digits too.",
         "remediation": "Compare the number of digits first, then the digits place by place from the left."
       },
       {
+        "misconceptionId": "G4-WRONGQ:r6-C",
+        "description": "Chose \\(5000\\)",
+        "rootCause": "Wrong Value Reported — It rounds to the nearest \\(1000\\); the question asks for the nearest \\(100\\).",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
         "misconceptionId": "G4-ROUND:r6-D",
-        "description": "Chose \\(2856\\)",
-        "rootCause": "Rounding or Significant Figures Error — That is the correct number from the list, but it has not been rounded.",
+        "description": "Chose \\(4600\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds the wrong way; look at the tens digit.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
@@ -1907,52 +1907,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
-    "question": "The temperature was noted five times, once a day, in degrees Celsius: day \\(0\\): \\(−2\\); day \\(1\\): \\(−6\\); day \\(2\\): \\(2\\); day \\(3\\): \\(6\\); day \\(4\\): \\(−1\\). What is the greatest rise between two neighbouring days?",
+    "question": "Look at the table of five daily temperatures in degrees Celsius: day \\(0\\): \\(6\\); day \\(1\\): \\(−1\\); day \\(2\\): \\(1\\); day \\(3\\): \\(5\\); day \\(4\\): \\(3\\). By how much does it rise most from one day to the next?",
     "options": [
       {
-        "text": "\\(−4\\)",
+        "text": "\\(7\\)",
         "correct": false,
-        "feedback": "Chose \\(−4\\). That is the first change only; every pair of neighbouring days must be checked.",
-        "misconceptionId": "G4-PAIRS:r7-A"
+        "feedback": "Chose \\(7\\). That is the biggest change, but it is a fall; a rise is a change upwards.",
+        "misconceptionId": "G4-OTHER:r7-A"
       },
       {
-        "text": "\\(12\\)",
+        "text": "\\(5\\)",
         "correct": false,
-        "feedback": "Chose \\(12\\). That is the gap between the highest and lowest readings; the question is about neighbouring days.",
-        "misconceptionId": "G4-NEGATIVE:r7-B"
+        "feedback": "Chose \\(5\\). That is a temperature reading from the table, not a change between two days; the question asks how much the temperature rises.",
+        "misconceptionId": "G4-WRONGQ:r7-B"
       },
       {
-        "text": "\\(−7\\)",
+        "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(−7\\). That is the last change only; every pair of neighbouring days must be checked.",
-        "misconceptionId": "G4-PAIRS:r7-C"
+        "feedback": "Chose \\(6\\). That adds the two rises, \\(2\\) and \\(4\\); the question asks for the single greatest rise from one day to the next.",
+        "misconceptionId": "G4-WRONGQ:r7-C"
       },
       {
-        "text": "\\(8\\)",
+        "text": "\\(4\\)",
         "correct": true,
-        "feedback": "Correct. The changes are \\(−4\\), \\(8\\), \\(4\\), \\(−7\\); the greatest rise is \\(8\\)."
+        "feedback": "Correct. The changes are \\(−7\\), \\(2\\), \\(4\\), \\(−2\\); the greatest rise is \\(4\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the greatest rise in a table of temperatures.",
+    "backward": "Finding the rise in temperature from one day to the next on a table that crosses zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r7-A",
-        "description": "Chose \\(−4\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That is the first change only; every pair of neighbouring days must be checked.",
-        "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
+        "misconceptionId": "G4-OTHER:r7-A",
+        "description": "Chose \\(7\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — That is the biggest change, but it is a fall; a rise is a change upwards.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
       },
       {
-        "misconceptionId": "G4-NEGATIVE:r7-B",
-        "description": "Chose \\(12\\)",
-        "rootCause": "Negative Number Error (Temperature) — That is the gap between the highest and lowest readings; the question is about neighbouring days.",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+        "misconceptionId": "G4-WRONGQ:r7-B",
+        "description": "Chose \\(5\\)",
+        "rootCause": "Wrong Value Reported — That is a temperature reading from the table, not a change between two days; the question asks how much the temperature rises.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
       },
       {
-        "misconceptionId": "G4-PAIRS:r7-C",
-        "description": "Chose \\(−7\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That is the last change only; every pair of neighbouring days must be checked.",
-        "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
+        "misconceptionId": "G4-WRONGQ:r7-C",
+        "description": "Chose \\(6\\)",
+        "rootCause": "Wrong Value Reported — That adds the two rises, \\(2\\) and \\(4\\); the question asks for the single greatest rise from one day to the next.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
       }
     ]
   },
@@ -1961,52 +1961,52 @@ const recheckItems = [
     "order": 8,
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
-    "question": "Which five-digit number fits every clue? The digit in the hundreds place is \\(5\\) less than the digit in the tens place, the digit in the ones place is \\(9\\), the digit in the tens place is \\(5\\), the digit in the thousands place is \\(1\\), and finally the digit in the ten thousands place is \\(2\\) less than the digit in the tens place.",
+    "question": "A cycle lock opens with a five-digit code. The wheels run from the ten thousands wheel at the left end to the ones wheel at the right end. Clue \\(1\\): the ones wheel shows \\(2\\). Clue \\(2\\): the tens wheel shows \\(3\\) more than the ones wheel. Clue \\(3\\): the thousands wheel shows \\(2\\) less than the tens wheel. Clue \\(4\\): the hundreds wheel shows \\(4\\) less than the tens wheel. Clue \\(5\\): the ten thousands wheel shows \\(6\\) more than the hundreds wheel. Which code opens the lock?",
     "options": [
       {
-        "text": "\\(31\\,059\\)",
+        "text": "\\(73\\,152\\)",
         "correct": true,
-        "feedback": "Correct. Check each clue place by place: the digits are \\(3\\), \\(1\\), \\(0\\), \\(5\\), \\(9\\), so the number is \\(31\\,059\\)."
+        "feedback": "Correct. Check each clue place by place: the digits are \\(7\\), \\(3\\), \\(1\\), \\(5\\), \\(2\\), so the code is \\(73\\,152\\)."
       },
       {
-        "text": "\\(31\\,959\\)",
+        "text": "\\(73\\,512\\)",
         "correct": false,
-        "feedback": "Chose \\(31\\,959\\). The digit in the hundreds place does not match the clue about that place.",
+        "feedback": "Chose \\(73\\,512\\). The digits in the hundreds place and the tens place are the wrong way round, so some clues are not true.",
         "misconceptionId": "G4-CLUE:r8-B"
       },
       {
-        "text": "\\(31\\,050\\)",
+        "text": "\\(77\\,152\\)",
         "correct": false,
-        "feedback": "Chose \\(31\\,050\\). The digit in the ones place does not meet its clue; every clue must be true.",
+        "feedback": "Chose \\(77\\,152\\). It adds \\(2\\) to the tens digit for the thousands place where the clue says \\(2\\) less; \"less than\" means subtract.",
         "misconceptionId": "G4-CLUE:r8-C"
       },
       {
-        "text": "\\(3159\\)",
+        "text": "\\(25\\,317\\)",
         "correct": false,
-        "feedback": "Chose \\(3159\\). It leaves out a zero, so it has the wrong number of digits.",
-        "misconceptionId": "G4-PLACEVALUE:r8-D"
+        "feedback": "Chose \\(25\\,317\\). The digits are written in the order the clues name the wheels, not from the ten thousands wheel down to the ones wheel.",
+        "misconceptionId": "G4-CLUE:r8-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding a number from clues about its digits.",
+    "backward": "Earlier in this chapter the same skill was used for finding digits from clues about their places.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:r8-B",
-        "description": "Chose \\(31\\,959\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The digit in the hundreds place does not match the clue about that place.",
+        "description": "Chose \\(73\\,512\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The digits in the hundreds place and the tens place are the wrong way round, so some clues are not true.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
         "misconceptionId": "G4-CLUE:r8-C",
-        "description": "Chose \\(31\\,050\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The digit in the ones place does not meet its clue; every clue must be true.",
+        "description": "Chose \\(77\\,152\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It adds \\(2\\) to the tens digit for the thousands place where the clue says \\(2\\) less; \"less than\" means subtract.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:r8-D",
-        "description": "Chose \\(3159\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It leaves out a zero, so it has the wrong number of digits.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "misconceptionId": "G4-CLUE:r8-D",
+        "description": "Chose \\(25\\,317\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The digits are written in the order the clues name the wheels, not from the ten thousands wheel down to the ones wheel.",
+        "remediation": "Test your answer against every clue, one at a time, before choosing it."
       }
     ]
   },
@@ -2015,52 +2015,52 @@ const recheckItems = [
     "order": 9,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "Each number has one digit underlined: the digit \\(2\\) in \\(2801\\), the digit \\(7\\) in \\(1714\\), the digit \\(2\\) in \\(1372\\) and the digit \\(6\\) in \\(6410\\). Which underlined digit has the largest value?",
+    "question": "Four digits are underlined, one in each number: the digit \\(7\\) in \\(2\\,67\\,134\\), the digit \\(9\\) in \\(1\\,09\\,356\\), the digit \\(8\\) in \\(4\\,80\\,317\\) and the digit \\(5\\) in \\(7\\,51\\,208\\). Which underlined digit is worth the most?",
     "options": [
       {
-        "text": "\\(2\\)",
+        "text": "\\(9000\\)",
         "correct": false,
-        "feedback": "Chose \\(2\\). That is the smallest of the values; the question asks for the greatest.",
-        "misconceptionId": "G4-WRONGQ:r9-A"
+        "feedback": "Chose \\(9000\\). That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
+        "misconceptionId": "G4-PLACEVALUE:r9-A"
       },
       {
-        "text": "\\(2000\\)",
+        "text": "\\(8\\,00\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(2000\\). That is the value in the first number only; the others must be worked out and compared too.",
-        "misconceptionId": "G4-COMPARE:r9-B"
+        "feedback": "Chose \\(8\\,00\\,000\\). That is ten times too large; the \\(8\\) in \\(4\\,80\\,317\\) is in the ten thousands place, so the value has four zeros.",
+        "misconceptionId": "G4-PLACEVALUE:r9-B"
       },
       {
-        "text": "\\(600\\)",
+        "text": "\\(7000\\)",
         "correct": false,
-        "feedback": "Chose \\(600\\). That is ten times smaller than the greatest value; count the zeros that the place gives.",
-        "misconceptionId": "G4-PLACEVALUE:r9-C"
+        "feedback": "Chose \\(7000\\). That is the smallest of the values; the question asks for the greatest.",
+        "misconceptionId": "G4-WRONGQ:r9-C"
       },
       {
-        "text": "\\(6000\\)",
+        "text": "\\(80\\,000\\)",
         "correct": true,
-        "feedback": "Correct. The values are \\(2000\\), \\(700\\), \\(2\\), \\(6000\\); the greatest is \\(6000\\)."
+        "feedback": "Correct. The values are \\(7000\\), \\(9000\\), \\(80\\,000\\), \\(50\\,000\\); the greatest is \\(80\\,000\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for comparing the values of underlined digits.",
+    "backward": "Finding what an underlined digit is worth in a six-digit number and picking the largest value, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:r9-A",
-        "description": "Chose \\(2\\)",
+        "misconceptionId": "G4-PLACEVALUE:r9-A",
+        "description": "Chose \\(9000\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
+        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+      },
+      {
+        "misconceptionId": "G4-PLACEVALUE:r9-B",
+        "description": "Chose \\(8\\,00\\,000\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large; the \\(8\\) in \\(4\\,80\\,317\\) is in the ten thousands place, so the value has four zeros.",
+        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+      },
+      {
+        "misconceptionId": "G4-WRONGQ:r9-C",
+        "description": "Chose \\(7000\\)",
         "rootCause": "Wrong Value Reported — That is the smallest of the values; the question asks for the greatest.",
         "remediation": "Underline what the question asks for and check the final answer matches it."
-      },
-      {
-        "misconceptionId": "G4-COMPARE:r9-B",
-        "description": "Chose \\(2000\\)",
-        "rootCause": "Values Not Actually Compared — That is the value in the first number only; the others must be worked out and compared too.",
-        "remediation": "Work out each value before comparing; do not judge by how a number looks."
-      },
-      {
-        "misconceptionId": "G4-PLACEVALUE:r9-C",
-        "description": "Chose \\(600\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is ten times smaller than the greatest value; count the zeros that the place gives.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       }
     ]
   },
@@ -2069,51 +2069,51 @@ const recheckItems = [
     "order": 10,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "Keep adding \\(500\\) to \\(2500\\). Which is the first total that is more than \\(4242\\)?",
+    "question": "Which is the first number above \\(2630\\) when you count on from \\(400\\) in steps of \\(400\\)?",
     "options": [
       {
-        "text": "\\(4000\\)",
+        "text": "\\(3200\\)",
         "correct": false,
-        "feedback": "Chose \\(4000\\). That is the last number before \\(4242\\); the question asks for the first number above it.",
-        "misconceptionId": "G4-WRONGQ:r10-A"
+        "feedback": "Chose \\(3200\\). That is one step further than needed; the number before it is already above \\(2630\\).",
+        "misconceptionId": "G4-STEPCOUNT:r10-A"
       },
       {
-        "text": "\\(4250\\)",
+        "text": "\\(2700\\)",
         "correct": false,
-        "feedback": "Chose \\(4250\\). It counts in steps of \\(50\\) (\\(2500\\), \\(2550\\), \\(2600\\), …) instead of \\(500\\); those steps first pass \\(4242\\) at \\(4250\\).",
-        "misconceptionId": "G4-STEPCOUNT:r10-B"
+        "feedback": "Chose \\(2700\\). It rounds the limit up to the next hundred instead of counting in the pattern; \\(2700\\) is not in the pattern.",
+        "misconceptionId": "G4-ROUND:r10-B"
       },
       {
-        "text": "\\(4500\\)",
+        "text": "\\(2800\\)",
         "correct": true,
-        "feedback": "Correct. The pattern goes \\(2500\\), \\(3000\\), \\(3500\\), … and the first term above \\(4242\\) is \\(4500\\)."
+        "feedback": "Correct. The pattern goes \\(400\\), \\(800\\), \\(1200\\), … and the first term above \\(2630\\) is \\(2800\\)."
       },
       {
-        "text": "\\(5000\\)",
+        "text": "\\(2640\\)",
         "correct": false,
-        "feedback": "Chose \\(5000\\). That is one step further than needed; the number before it is already above \\(4242\\).",
+        "feedback": "Chose \\(2640\\). It counts in steps of \\(40\\) (\\(400\\), \\(440\\), \\(480\\), …) instead of \\(400\\); those steps first pass \\(2630\\) at \\(2640\\).",
         "misconceptionId": "G4-STEPCOUNT:r10-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first term past a limit.",
+    "backward": "Counting on in steps of four hundred past a four-digit target, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:r10-A",
-        "description": "Chose \\(4000\\)",
-        "rootCause": "Wrong Value Reported — That is the last number before \\(4242\\); the question asks for the first number above it.",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
-      },
-      {
-        "misconceptionId": "G4-STEPCOUNT:r10-B",
-        "description": "Chose \\(4250\\)",
-        "rootCause": "Counting Pattern Step Misapplied — It counts in steps of \\(50\\) (\\(2500\\), \\(2550\\), \\(2600\\), …) instead of \\(500\\); those steps first pass \\(4242\\) at \\(4250\\).",
+        "misconceptionId": "G4-STEPCOUNT:r10-A",
+        "description": "Chose \\(3200\\)",
+        "rootCause": "Counting Pattern Step Misapplied — That is one step further than needed; the number before it is already above \\(2630\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
+        "misconceptionId": "G4-ROUND:r10-B",
+        "description": "Chose \\(2700\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds the limit up to the next hundred instead of counting in the pattern; \\(2700\\) is not in the pattern.",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+      },
+      {
         "misconceptionId": "G4-STEPCOUNT:r10-D",
-        "description": "Chose \\(5000\\)",
-        "rootCause": "Counting Pattern Step Misapplied — That is one step further than needed; the number before it is already above \\(4242\\).",
+        "description": "Chose \\(2640\\)",
+        "rootCause": "Counting Pattern Step Misapplied — It counts in steps of \\(40\\) (\\(400\\), \\(440\\), \\(480\\), …) instead of \\(400\\); those steps first pass \\(2630\\) at \\(2640\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]

@@ -1,0 +1,1651 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Bearings"
+    },
+    {
+      "id": "C2",
+      "name": "Midpoint and distance on a grid"
+    },
+    {
+      "id": "C3",
+      "name": "Translation by a vector"
+    },
+    {
+      "id": "C4",
+      "name": "Reflection"
+    },
+    {
+      "id": "C5",
+      "name": "Rotation"
+    },
+    {
+      "id": "C6",
+      "name": "Enlargement"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 30 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it. In this chapter points, corners and shapes are named with capital letters, and A' (read A prime) is the image of the point A after a transformation. A point is written as a pair of numbers in brackets, such as (3, −2). The letters x and y are used only for a general point (x, y) and in the equation of a mirror line, such as x = 3 or y = −x. In a bearing picture, x° marks an angle to be found. A column vector such as ⟨3, −2⟩ means 3 right and 2 down. A bearing is written with three figures and a degree sign, such as 045°. A distance on a map is written with its unit (cm or km), and a distance on a grid in units. Where a rule or a scale is needed, the question gives it. Some questions show a picture. A picture marked as not drawn to scale must not be measured. Multiplication between numbers is written × and division ÷.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {
+    "D5_coordinateGrid": "<!-- grid: 28 px per unit; x = -8 at px 34, x = 8 at px 482; y = 6 at py 34, y = -6 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516 404\" width=\"516\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −8 to 8 and y from −6 to 6; point A at (−2, 1); point B at (2, 1); point C at (−2, 4); the object shape with vertices A, B, C is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −8 to 8 and y from −6 to 6; point A at (−2, 1); point B at (2, 1); point C at (−2, 4); the object shape with vertices A, B, C is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"454\" y1=\"34\" x2=\"454\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"482\" y1=\"34\" x2=\"482\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"482\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"482\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"482\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"482\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"482\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"482\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"482\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"482\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"482\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"482\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"482\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"482\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"482\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"202,174 314,174 202,90\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"494\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"500,202 491,197 491,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"258\" y1=\"380\" x2=\"258\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"258,16 253,25 263,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"498\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"268\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−8</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"202\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"398\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"426\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"454\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"482\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"253\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"253\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"253\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"253\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"253\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"253\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"253\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"253\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"253\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"253\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"253\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"253\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"253\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"202\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"195\" y=\"192\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"314\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"192\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"202\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"195\" y=\"82\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n</svg>",
+    "D8_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 5 at px 342; y = 6 at py 34, y = -5 at py 342 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 376 376\" width=\"376\" height=\"376\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 5 and y from −5 to 6; point A at (−5, −1); point B at (−2, −1); point C at (−5, −4); point A prime at (1, 5); point B prime at (1, 2); point C prime at (4, 5); the object shape with vertices A, B, C is drawn; the image shape with vertices A prime, B prime, C prime is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 5 and y from −5 to 6; point A at (−5, −1); point B at (−2, −1); point C at (−5, −4); point A prime at (1, 5); point B prime at (1, 2); point C prime at (4, 5); the object shape with vertices A, B, C is drawn; the image shape with vertices A prime, B prime, C prime is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"342\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"342\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"342\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"342\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"342\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"342\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"342\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"342\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"342\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"342\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"342\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"62,230 146,230 62,314\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<polygon class=\"shape-image\" points=\"230,62 230,146 314,62\" fill=\"#b91c1c\" fill-opacity=\"0.16\" stroke=\"#b91c1c\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"354\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"360,202 351,197 351,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"352\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"358\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"197\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"62\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"55\" y=\"222\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"146\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"222\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"62\" cy=\"314\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"55\" y=\"332\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n<circle class=\"pt\" id=\"pt-A'\" cx=\"230\" cy=\"62\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"223\" y=\"54\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A′</text>\n<circle class=\"pt\" id=\"pt-B'\" cx=\"230\" cy=\"146\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"223\" y=\"164\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B′</text>\n<circle class=\"pt\" id=\"pt-C'\" cx=\"314\" cy=\"62\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"54\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C′</text>\n</svg>",
+    "D10_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 4 at py 34, y = -6 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 348\" width=\"404\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −6 to 4; point A at (−5, −1); point B at (−2, −1); point C at (−2, −4); the object shape with vertices A, B, C is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −6 to 4; point A at (−5, −1); point B at (−2, −1); point C at (−2, −4); the object shape with vertices A, B, C is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"62,174 146,174 146,258\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"146\" x2=\"382\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,146 379,141 379,151\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"324\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"166\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"origin\" x=\"197\" y=\"161\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"62\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"53\" y=\"179\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"146\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"166\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"146\" cy=\"258\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"276\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n</svg>",
+    "D16_coordinateGrid": "<!-- grid: 28 px per unit; x = -5 at px 34, x = 4 at px 286; y = 7 at py 34, y = -2 at py 286 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\" width=\"320\" height=\"320\" role=\"img\" aria-label=\"A coordinate grid with x from −5 to 4 and y from −2 to 7; point A is plotted at a grid point, for its coordinates to be read from the picture; point A prime is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −5 to 4 and y from −2 to 7; point A is plotted at a grid point, for its coordinates to be read from the picture; point A prime is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"286\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"286\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"286\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"286\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"286\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"286\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"286\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"230\" x2=\"298\" y2=\"230\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"304,230 295,225 295,235\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"174\" y1=\"296\" x2=\"174\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"174,16 169,25 179,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"302\" y=\"250\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"184\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"62\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"90\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"118\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"146\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"202\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"230\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"258\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"286\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"169\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"169\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"169\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"169\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"169\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"169\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"169\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"169\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"169\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"origin\" x=\"169\" y=\"245\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"62\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"55\" y=\"82\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-A'\" cx=\"230\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"237\" y=\"220\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A′</text>\n</svg>",
+    "D18_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 2 at px 258; y = 5 at py 34, y = -4 at py 286 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 320\" width=\"292\" height=\"320\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 2 and y from −4 to 5; point A is plotted at a grid point, for its coordinates to be read from the picture; point B is plotted at a grid point, for its coordinates to be read from the picture; point C is plotted at a grid point, for its coordinates to be read from the picture; point B prime is plotted at a grid point, for its coordinates to be read from the picture; the object shape with vertices A, B, C is drawn; a dashed construction line is drawn from a centre through a point and its image.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 2 and y from −4 to 5; point A is plotted at a grid point, for its coordinates to be read from the picture; point B is plotted at a grid point, for its coordinates to be read from the picture; point C is plotted at a grid point, for its coordinates to be read from the picture; point B prime is plotted at a grid point, for its coordinates to be read from the picture; the object shape with vertices A, B, C is drawn; a dashed construction line is drawn from a centre through a point and its image.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"258\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"258\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"258\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"258\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"258\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"90,230 118,230 118,174\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"174\" x2=\"270\" y2=\"174\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"276,174 267,169 267,179\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"296\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"274\" y=\"194\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"origin\" x=\"197\" y=\"189\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"ray\" x1=\"90\" y1=\"230\" x2=\"174\" y2=\"230\" stroke=\"#6b7280\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n<circle class=\"pt\" id=\"pt-A\" cx=\"90\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"248\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"118\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"118\" y=\"252\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"118\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"125\" y=\"166\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n<circle class=\"pt\" id=\"pt-B'\" cx=\"174\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"174\" y=\"221\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B′</text>\n</svg>",
+    "D19_coordinateGrid": "<!-- grid: 28 px per unit; x = -8 at px 34, x = 8 at px 482; y = 6 at py 34, y = -6 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516 404\" width=\"516\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −8 to 8 and y from −6 to 6; point P at (−6, −4); point M at (−1, 0); segment PM is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −8 to 8 and y from −6 to 6; point P at (−6, −4); point M at (−1, 0); segment PM is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"454\" y1=\"34\" x2=\"454\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"482\" y1=\"34\" x2=\"482\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"482\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"482\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"482\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"482\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"482\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"482\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"482\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"482\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"482\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"482\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"482\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"482\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"482\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"494\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"500,202 491,197 491,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"258\" y1=\"380\" x2=\"258\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"258,16 253,25 263,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"498\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"268\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−8</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"202\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"398\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"426\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"454\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"482\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"253\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"253\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"253\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"253\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"253\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"253\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"253\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"253\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"253\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"253\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"253\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"253\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"253\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"segment\" x1=\"90\" y1=\"314\" x2=\"230\" y2=\"202\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" id=\"pt-P\" cx=\"90\" cy=\"314\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"332\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n<circle class=\"pt\" id=\"pt-M\" cx=\"230\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"237\" y=\"194\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">M</text>\n</svg>",
+    "D20_coordinateGrid": "<!-- grid: 28 px per unit; x = -4 at px 34, x = 8 at px 370; y = 6 at py 34, y = -3 at py 286 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 320\" width=\"404\" height=\"320\" role=\"img\" aria-label=\"A coordinate grid with x from −4 to 8 and y from −3 to 6; point A at (1, −1); point B at (6, −1); point C at (6, 2); the object shape with vertices A, B, C is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −4 to 8 and y from −3 to 6; point A at (1, −1); point B at (6, −1); point C at (6, 2); the object shape with vertices A, B, C is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"174,230 314,230 314,146\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"382\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,202 379,197 379,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"146\" y1=\"296\" x2=\"146\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"146,16 141,25 151,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"156\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"202\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"258\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"141\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"141\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"141\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"141\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"141\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"141\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"141\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"141\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"141\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"141\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"174\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"167\" y=\"248\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"314\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"248\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"314\" cy=\"146\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"138\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n</svg>",
+    "R2_coordinateGrid": "<!-- grid: 28 px per unit; x = -3 at px 34, x = 8 at px 342; y = 3 at py 34, y = -5 at py 258 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 376 292\" width=\"376\" height=\"292\" role=\"img\" aria-label=\"A coordinate grid with x from −3 to 8 and y from −5 to 3; point P is plotted at a grid point, for its coordinates to be read from the picture; point Q is plotted at a grid point, for its coordinates to be read from the picture; point R is plotted at a grid point, for its coordinates to be read from the picture; point Q prime is plotted at a grid point, for its coordinates to be read from the picture; the object shape with vertices P, Q, R is drawn; a dashed construction line is drawn from a centre through a point and its image.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −3 to 8 and y from −5 to 3; point P is plotted at a grid point, for its coordinates to be read from the picture; point Q is plotted at a grid point, for its coordinates to be read from the picture; point R is plotted at a grid point, for its coordinates to be read from the picture; point Q prime is plotted at a grid point, for its coordinates to be read from the picture; the object shape with vertices P, Q, R is drawn; a dashed construction line is drawn from a centre through a point and its image.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"342\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"342\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"342\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"342\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"342\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"342\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"342\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"342\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"90,202 146,202 146,174\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"118\" x2=\"354\" y2=\"118\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"360,118 351,113 351,123\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"118\" y1=\"268\" x2=\"118\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"118,16 113,25 123,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"358\" y=\"138\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"128\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"62\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"90\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"146\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"174\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"202\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"230\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"258\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"286\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"314\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"342\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"113\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"113\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"113\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"113\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"113\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"113\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"113\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"113\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"origin\" x=\"113\" y=\"133\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"ray\" x1=\"90\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#6b7280\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n<circle class=\"pt\" id=\"pt-P\" cx=\"90\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"220\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n<circle class=\"pt\" id=\"pt-Q\" cx=\"146\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"146\" y=\"224\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">Q</text>\n<circle class=\"pt\" id=\"pt-R\" cx=\"146\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"166\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">R</text>\n<circle class=\"pt\" id=\"pt-Q'\" cx=\"314\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"220\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">Q′</text>\n</svg>",
+    "R3_coordinateGrid": "<!-- grid: 28 px per unit; x = -8 at px 34, x = 8 at px 482; y = 8 at py 34, y = -8 at py 482 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516 516\" width=\"516\" height=\"516\" role=\"img\" aria-label=\"A coordinate grid with x from −8 to 8 and y from −8 to 8; point T at (−3, 6); point N at (0, 2); segment TN is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −8 to 8 and y from −8 to 8; point T at (−3, 6); point N at (0, 2); segment TN is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"454\" y1=\"34\" x2=\"454\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"482\" y1=\"34\" x2=\"482\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"482\" x2=\"482\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"454\" x2=\"482\" y2=\"454\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"426\" x2=\"482\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"398\" x2=\"482\" y2=\"398\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"482\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"482\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"482\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"482\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"482\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"482\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"482\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"482\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"482\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"482\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"482\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"482\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"482\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"494\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"500,258 491,253 491,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"258\" y1=\"492\" x2=\"258\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"258,16 253,25 263,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"498\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"268\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−8</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"342\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"370\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"398\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"426\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"454\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"482\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"253\" y=\"486\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−8</text>\n<text class=\"yt\" x=\"253\" y=\"458\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"yt\" x=\"253\" y=\"430\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"253\" y=\"402\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"253\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"253\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"253\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"253\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"253\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"253\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"253\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"253\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"253\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"253\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"253\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"253\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"253\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"segment\" x1=\"174\" y1=\"90\" x2=\"258\" y2=\"202\" stroke=\"#1f2937\" stroke-width=\"2.5\"/>\n<circle class=\"pt\" id=\"pt-T\" cx=\"174\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"167\" y=\"82\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">T</text>\n<circle class=\"pt\" id=\"pt-N\" cx=\"258\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"265\" y=\"220\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">N</text>\n</svg>",
+    "R8_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 4 at py 34, y = -6 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 348\" width=\"404\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −6 to 4; point D at (−5, −3); point E at (−5, −1); point F at (−1, −3); the object shape with vertices D, E, F is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −6 to 4; point D at (−5, −3); point E at (−5, −1); point F at (−1, −3); the object shape with vertices D, E, F is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"62,230 62,174 174,230\" fill=\"#1d4ed8\" fill-opacity=\"0.16\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"146\" x2=\"382\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,146 379,141 379,151\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"324\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"166\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"161\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"origin\" x=\"197\" y=\"161\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-D\" cx=\"62\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"55\" y=\"248\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">D</text>\n<circle class=\"pt\" id=\"pt-E\" cx=\"62\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"55\" y=\"166\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">E</text>\n<circle class=\"pt\" id=\"pt-F\" cx=\"174\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"174\" y=\"251\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">F</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "\\(1\\) cm represents \\(10\\) km. From camp H, Nita walks \\(3\\) cm on \\(070^{\\circ}\\) and Ravi \\(2\\) cm on \\(250^{\\circ}\\). How far apart are they?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) km"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(250^{\\circ}\\) is \\(070^{\\circ} + 180^{\\circ}\\), the opposite direction, so H lies between them and the gap is \\(3 + 2 = 5\\) cm; each cm stands for \\(10\\) km, so \\(5 × 10 = 50\\) km. (bw: reading a map scale, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) km. Put both walkers on the same side of H, so the gap is \\(3 − 2 = 1\\) cm and \\(1 × 10 = 10\\) km; \\(250^{\\circ}\\) is \\(070^{\\circ} + 180^{\\circ}\\), the opposite side, so the gap is \\(3 + 2 = 5\\) cm and \\(5 × 10 = 50\\) km."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) km. Scaled only Nita's \\(3\\) cm \\((3 × 10 = 30)\\) and left out Ravi's \\(2\\) cm; the gap runs through H, \\(3 + 2 = 5\\) cm, and \\(5 × 10 = 50\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) km. Added the two lengths \\((3 + 2 = 5)\\) and wrote km without using the scale; each cm stands for \\(10\\) km, so \\(5 × 10 = 50\\) km."
+        }
+      ],
+      "retry_hint": "Check whether the two bearings point opposite ways, then add the map lengths and use the scale."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "A'(\\(−3\\), \\(−2\\)) is A(\\(−3\\), \\(4\\)) reflected. Find the reflection of the midpoint of A and C(\\(5\\), \\(0\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(1\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(1\\), \\(0\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(5\\), \\(2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(1\\), \\(−4\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(1\\), \\(2\\)). Found the midpoint M(\\(1\\), \\(2\\)) and stopped; the mirror is \\(y = 1\\), so M is \\(1\\) unit above it and M' is \\(1\\) unit below: \\(1 − 1 = 0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The mirror is halfway between \\(y = 4\\) and \\(y = −2\\), at \\(y = 1\\). The midpoint of A(\\(−3\\), \\(4\\)) and C(\\(5\\), \\(0\\)) is M(\\(1\\), \\(2\\)), \\(1\\) unit above the mirror, so M' is \\(1\\) unit below: \\(1 − 1 = 0\\), and \\(x\\) stays \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(5\\), \\(2\\)). Reflected C(\\(5\\), \\(0\\)) instead of the midpoint: C is \\(1\\) unit below \\(y = 1\\), so C' is at \\(y = 2\\); M is \\(1\\) unit above the mirror, so M' is at \\(y = 0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(1\\), \\(−4\\)). Moved M(\\(1\\), \\(2\\)) by the same \\(6\\) units down that takes A to A' \\((2 − 6 = −4)\\); a reflection turns M over the mirror, it does not slide it."
+        }
+      ],
+      "retry_hint": "Find the midpoint first, then the mirror line halfway between A and A'; go the same distance on the other side."
+    },
+    {
+      "id": "W3",
+      "tier": "H",
+      "stem": "A wire joins P(\\(−8\\), \\(−3\\)) and Q(\\(2\\), \\(7\\)). How far is its midpoint from the \\(y\\)-axis?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) units"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\) units"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) units"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) units"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) units. Did not halve the first sum, \\(−8 + 2 = −6\\). The midpoint has first number \\(−6 ÷ 2 = −3\\), so it is \\(3\\) units from the \\(y\\)-axis."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\) units. Found the midpoint (\\(−3\\), \\(2\\)) but measured from the \\(x\\)-axis, using the second number. The distance from the \\(y\\)-axis is the size of the first number, \\(3\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first number is \\((−8 + 2) ÷ 2 = −3\\) and the second is \\((−3 + 7) ÷ 2 = 2\\), so the midpoint is (\\(−3\\), \\(2\\)), which is \\(3\\) units left of the \\(y\\)-axis. (bw: no Stage 7 source covers the distance of a midpoint from an axis; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) units. Subtracted the first numbers, \\(2 − (−8) = 10\\), and halved it to get \\(5\\). A midpoint adds: \\((−8 + 2) ÷ 2 = −3\\), so it is \\(3\\) units from the \\(y\\)-axis."
+        }
+      ],
+      "retry_hint": "Find the midpoint first, then ask which number of the midpoint is its distance from the \\(y\\)-axis."
+    },
+    {
+      "id": "W4",
+      "tier": "C",
+      "stem": "Spoke tip E(\\(−4\\), \\(−3\\)) moves to E'(\\(−3\\), \\(4\\)) about (\\(0\\), \\(0\\)). Which two turns fit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(90^{\\circ}\\) anticlockwise or \\(270^{\\circ}\\) clockwise"
+        },
+        {
+          "label": "B",
+          "text": "\\(180^{\\circ}\\) or \\(90^{\\circ}\\) clockwise"
+        },
+        {
+          "label": "C",
+          "text": "\\(90^{\\circ}\\) clockwise or \\(270^{\\circ}\\) clockwise"
+        },
+        {
+          "label": "D",
+          "text": "\\(90^{\\circ}\\) clockwise or \\(270^{\\circ}\\) anticlockwise"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(90^{\\circ}\\) anticlockwise or \\(270^{\\circ}\\) clockwise. Found the pair the wrong way round; \\(90^{\\circ}\\) anticlockwise takes (\\(−4\\), \\(−3\\)) to (\\(3\\), \\(−4\\)), not (\\(−3\\), \\(4\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(180^{\\circ}\\) or \\(90^{\\circ}\\) clockwise. Paired the right turn with a half-turn; \\(180^{\\circ}\\) takes (\\(−4\\), \\(−3\\)) to (\\(4\\), \\(3\\)), so only \\(270^{\\circ}\\) anticlockwise matches."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90^{\\circ}\\) clockwise or \\(270^{\\circ}\\) clockwise. Paired the right turn with a clockwise \\(270^{\\circ}\\); \\(270^{\\circ}\\) clockwise takes (\\(−4\\), \\(−3\\)) to (\\(3\\), \\(−4\\)), so only \\(270^{\\circ}\\) anticlockwise matches."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A \\(90^{\\circ}\\) clockwise turn takes (\\(−4\\), \\(−3\\)) to (\\(−3\\), \\(4\\)), and \\(270^{\\circ}\\) anticlockwise ends in the same place. (bw: no Stage 7 source covers equivalent turns; new at Stage 8.)"
+        }
+      ],
+      "retry_hint": "Test the quarter-turn that fits, then find the other turn that ends in the same place."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "Bow P(\\(−4\\), \\(2\\)) and stern Q(\\(2\\), \\(6\\)): the boat's midpoint moves to (\\(3\\), \\(1\\)). Find the vector.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\begin{pmatrix}−4\\\\3\\end{pmatrix}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\begin{pmatrix}1\\\\−5\\end{pmatrix}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\begin{pmatrix}5\\\\−7\\end{pmatrix}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\begin{pmatrix}4\\\\−3\\end{pmatrix}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\begin{pmatrix}−4\\\\3\\end{pmatrix}\\). Took the midpoint minus the new position, which reverses both signs; the vector is the new position minus the midpoint (\\(−1\\), \\(4\\)), \\(\\begin{pmatrix}4\\\\−3\\end{pmatrix}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\begin{pmatrix}1\\\\−5\\end{pmatrix}\\). Used the stern Q instead of the midpoint (\\(3 − 2 = 1\\) and \\(1 − 6 = −5\\)); the point that moves is the midpoint (\\(−1\\), \\(4\\)), so the vector is \\(\\begin{pmatrix}4\\\\−3\\end{pmatrix}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\begin{pmatrix}5\\\\−7\\end{pmatrix}\\). Added the coordinates of P and Q without halving, so the midpoint became (\\(−2\\), \\(8\\)) instead of (\\(−1\\), \\(4\\)); then \\(3 − (−2) = 5\\) and \\(1 − 8 = −7\\), but the midpoint is (\\(−1\\), \\(4\\)): \\(\\begin{pmatrix}4\\\\−3\\end{pmatrix}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The midpoint has first coordinate \\((−4 + 2) ÷ 2 = −1\\) and second coordinate \\((2 + 6) ÷ 2 = 4\\), so it is (\\(−1\\), \\(4\\)). It moves to (\\(3\\), \\(1\\)), so the top number is \\(3 − (−1) = 4\\) and the bottom number is \\(1 − 4 = −3\\): \\(\\begin{pmatrix}4\\\\−3\\end{pmatrix}\\)."
+        }
+      ],
+      "retry_hint": "Find the midpoint first, then take its position away from the new position."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "A tile is enlarged: A(\\(−3\\), \\(−1\\)) becomes A'(\\(−1\\), \\(3\\)), B(\\(−3\\), \\(0\\)) becomes B'(\\(−1\\), \\(6\\)). Find C' for C(\\(−2\\), \\(0\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−6\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(0\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(4\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−6\\), \\(0\\)). Tripled the numbers of C as if the centre were the origin; the centre is (\\(−4\\), \\(−3\\)), so triple the move from it."
+        },
+        {
+          "label": "B",
+          "text": "Correct. AB is \\(1\\) long and A'B' is \\(3\\) long, so the scale factor is \\(3\\); the centre is (\\(−4\\), \\(−3\\)). C is \\(2\\) right and \\(3\\) up from the centre, so C' is \\(6\\) right and \\(9\\) up: (\\(−4 + 6\\), \\(−3 + 9\\)), which is (\\(2\\), \\(6\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(0\\)). Tripled the move right, \\(3 × 2 = 6\\), but not the move up, so the second number is \\(−3 + 3 = 0\\); both moves are tripled, \\(3 × 3 = 9\\), so C' is (\\(−4 + 6\\), \\(−3 + 9\\)), which is (\\(2\\), \\(6\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(0\\), \\(4\\)). Added the move from A to A', (\\(2\\), \\(4\\)), to C(\\(−2\\), \\(0\\)); an enlargement moves each point by a different amount, so use the centre (\\(−4\\), \\(−3\\)) and C' is (\\(2\\), \\(6\\))."
+        }
+      ],
+      "retry_hint": "Find the scale factor, then the centre, then enlarge C."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "A drone turns \\(40^{\\circ}\\) clockwise. Its second leg's way back is \\(350^{\\circ}\\). First leg's bearing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(130^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(170^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(310^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(210^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The second leg is the way back reversed, \\(350^{\\circ} − 180^{\\circ} = 170^{\\circ}\\); a clockwise turn added \\(40^{\\circ}\\), so the first leg is \\(170^{\\circ} − 40^{\\circ} = 130^{\\circ}\\). (bw: no Stage 7 source covers a journey of two legs and its bearings; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(170^{\\circ}\\). Reversed the way back (\\(350^{\\circ} − 180^{\\circ} = 170^{\\circ}\\)), which gives the second leg, and stopped; the first leg is \\(40^{\\circ}\\) anticlockwise of it, \\(170^{\\circ} − 40^{\\circ} = 130^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(310^{\\circ}\\). Took the turn off the way back (\\(350^{\\circ} − 40^{\\circ} = 310^{\\circ}\\)) without reversing it first; the second leg is \\(350^{\\circ} − 180^{\\circ} = 170^{\\circ}\\), and the first leg is \\(170^{\\circ} − 40^{\\circ} = 130^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(210^{\\circ}\\). Added the turn to the second leg (\\(170^{\\circ} + 40^{\\circ} = 210^{\\circ}\\)); the clockwise turn was added going forward, so going back it comes off, \\(170^{\\circ} − 40^{\\circ} = 130^{\\circ}\\)."
+        }
+      ],
+      "retry_hint": "Reverse the way back with a half turn of \\(180^{\\circ}\\), then undo the clockwise turn by taking it away."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "A hiker's map is copied at scale factor \\(4\\). Originally, \\(1\\) cm represents \\(8\\) km. A trail is \\(12\\) cm on the copy. Find the real round-trip distance.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(96\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(192\\) km"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\) km. Found the one-way distance, \\(12 ÷ 4 = 3\\) cm and \\(3 × 8 = 24\\) km, and left out the way back; a round trip is twice that, \\(2 × 24 = 48\\) km."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(96\\) km. Read the \\(12\\) cm on the copy with the original scale, \\(12 × 8 = 96\\) km, without undoing the enlargement, and left out the way back; the trail is \\(3\\) cm on the original, so the round trip is \\(2 × (3 × 8) = 48\\) km."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The copy is \\(4\\) times the original, so the trail is \\(12 ÷ 4 = 3\\) cm on the original, which is \\(3 × 8 = 24\\) km; the round trip is \\(2 × 24 = 48\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(192\\) km. Read the \\(12\\) cm on the copy with the original scale and doubled it, \\(2 × (12 × 8) = 192\\) km, without undoing the enlargement; the trail is \\(3\\) cm on the original, so the round trip is \\(2 × (3 × 8) = 48\\) km."
+        }
+      ],
+      "retry_hint": "Undo the enlargement first, then use the scale, then double."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bearing of B from A is \\(135^{\\circ}\\), so that of A from B is \\(225^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "The bearing of B from A is \\(300^{\\circ}\\), so that of A from B is \\(060^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "The bearing of B from A is \\(080^{\\circ}\\), so that of A from B is \\(100^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "The bearing of B from A is \\(220^{\\circ}\\), so that of A from B is \\(040^{\\circ}\\)."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The bearing of B from A is \\(135^{\\circ}\\), so that of A from B is \\(225^{\\circ}\\). Added \\(90^{\\circ}\\) (\\(135^{\\circ} + 90^{\\circ} = 225^{\\circ}\\)), a quarter turn; the way back is a half turn, \\(135^{\\circ} + 180^{\\circ} = 315^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose The bearing of B from A is \\(300^{\\circ}\\), so that of A from B is \\(060^{\\circ}\\). Took \\(300^{\\circ}\\) from \\(360^{\\circ}\\) (\\(360^{\\circ} − 300^{\\circ} = 060^{\\circ}\\)), which is a mirror image; the way back takes away \\(180^{\\circ}\\), \\(300^{\\circ} − 180^{\\circ} = 120^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose The bearing of B from A is \\(080^{\\circ}\\), so that of A from B is \\(100^{\\circ}\\). Took \\(080^{\\circ}\\) from \\(180^{\\circ}\\) (\\(180^{\\circ} − 80^{\\circ} = 100^{\\circ}\\)); the way back adds \\(180^{\\circ}\\) to a bearing below \\(180^{\\circ}\\), \\(080^{\\circ} + 180^{\\circ} = 260^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bearing \\(220^{\\circ}\\) is past \\(180^{\\circ}\\), so the way back takes \\(180^{\\circ}\\) away: \\(220^{\\circ} − 180^{\\circ} = 040^{\\circ}\\). (bw: no Stage 7 source covers true and false statements about bearings; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "M is the midpoint of A(\\(−2\\), \\(5\\)) and B(\\(4\\), \\(1\\)). Find M reflected in \\(y = −x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−3\\), \\(−1\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−1\\), \\(−3\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−6\\), \\(−2\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. M is \\((−2 + 4) ÷ 2 = 1\\) and \\((5 + 1) ÷ 2 = 3\\), so M(\\(1\\), \\(3\\)). Swapping gives (\\(3\\), \\(1\\)), and changing both signs gives (\\(−3\\), \\(−1\\)). (bw: no Stage 7 source covers reflection of a point in the line \\(y = x\\) or \\(y = −x\\); new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−1\\), \\(−3\\)). Changed both signs of M(\\(1\\), \\(3\\)) and did not swap; \\(y = −x\\) swaps and changes both signs, so (\\(−3\\), \\(−1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(3\\), \\(1\\)). Swapped the coordinates of M(\\(1\\), \\(3\\)) and stopped; \\(y = −x\\) also changes both signs, so (\\(−3\\), \\(−1\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−6\\), \\(−2\\)). Added the coordinates without halving, which gives (\\(2\\), \\(6\\)), then swapped and changed both signs; the midpoint is M(\\(1\\), \\(3\\)), so the image is (\\(−3\\), \\(−1\\))."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "M(\\(−2\\), \\(1\\)) is the midpoint of A(\\(−6\\), \\(4\\)) and B. Find the midpoint of MB.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(2\\), \\(−2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(0\\), \\(−0.5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−3\\), \\(2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−4\\), \\(2.5\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(2\\), \\(−2\\)). Found the end B, \\(2 × (−2) − (−6) = 2\\) and \\(2 × 1 − 4 = −2\\), and stopped. The question asks for the midpoint of MB: \\((−2 + 2) ÷ 2 = 0\\) and \\((1 + (−2)) ÷ 2 = −0.5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. B is double M minus A: \\(2 × (−2) − (−6) = 2\\) and \\(2 × 1 − 4 = −2\\), so B is (\\(2\\), \\(−2\\)). The midpoint of MB has first number \\((−2 + 2) ÷ 2 = 0\\) and second number \\((1 + (−2)) ÷ 2 = −0.5\\), so it is (\\(0\\), \\(−0.5\\)). (bw: no Stage 7 source covers the other end of a segment from one end and its midpoint; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−3\\), \\(2\\)). Found B by taking M from A, \\(−6 − (−2) = −4\\) and \\(4 − 1 = 3\\), which is a step and not a point. B is double M minus A: (\\(2\\), \\(−2\\)), so the midpoint of MB is (\\(0\\), \\(−0.5\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−4\\), \\(2.5\\)). Took the midpoint of A and M, \\((−6 + (−2)) ÷ 2 = −4\\) and \\((4 + 1) ÷ 2 = 2.5\\). The segment is MB, so use B(\\(2\\), \\(−2\\)): \\((−2 + 2) ÷ 2 = 0\\) and \\((1 + (−2)) ÷ 2 = −0.5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Half-turn about P maps A(\\(−1\\), \\(1\\)) to A'(\\(5\\), \\(−7\\)). Turn B(\\(6\\), \\(3\\)) \\(90^{\\circ}\\) anticlockwise about P. Find B'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(8\\), \\(−7\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−3\\), \\(8\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−4\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−6\\), \\(4\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(8\\), \\(−7\\)). Turned clockwise instead, offset (\\(4\\), \\(6\\)) to (\\(6\\), \\(−4\\)), then (\\(8\\), \\(−7\\)); the turn is anticlockwise, giving (\\(−4\\), \\(1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−3\\), \\(8\\)). Turned B about A(\\(−1\\), \\(1\\)), (\\(−3\\), \\(8\\)), instead of about the centre P, the midpoint of A and A', (\\(2\\), \\(−3\\)): (\\(−4\\), \\(1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. P is the midpoint of A and A', (\\(2\\), \\(−3\\)); B is \\(4\\) right and \\(6\\) up from P; a quarter-turn anticlockwise makes that \\(6\\) left and \\(4\\) up, so B' is at (\\(−4\\), \\(1\\)). (bw: no Stage 7 source covers a quarter-turn about the centre of a half-turn; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−6\\), \\(4\\)). Turned the offset to (\\(−6\\), \\(4\\)) and never added P(\\(2\\), \\(−3\\)) back; adding P gives (\\(−4\\), \\(1\\))."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "diagram": "D5_coordinateGrid",
+      "stem": "Triangle ABC is translated so that A' is at (\\(4\\), \\(−2\\)). Find C'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(8\\), \\(−2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(4\\), \\(1\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−8\\), \\(7\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(7\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(8\\), \\(−2\\)). Gave the image of B instead of C (\\(2 + 6 = 8\\) and \\(1 + (−3) = −2\\)); the question asks for C, which is at (\\(−2\\), \\(4\\)), so C' is (\\(4\\), \\(1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A is at (\\(−2\\), \\(1\\)) and A' is at (\\(4\\), \\(−2\\)), so the top number is \\(4 − (−2) = 6\\) and the bottom number is \\(−2 − 1 = −3\\): \\(\\begin{pmatrix}6\\\\−3\\end{pmatrix}\\). C is at (\\(−2\\), \\(4\\)), so C' is (\\(4\\), \\(1\\)), from \\(−2 + 6 = 4\\) and \\(4 + (−3) = 1\\). (bw: no Stage 7 source covers the image of a vertex of a shape under a translation; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−8\\), \\(7\\)). Found the vector the wrong way round, as A minus A', \\(\\begin{pmatrix}−6\\\\3\\end{pmatrix}\\), and applied it to C: \\(−2 − 6 = −8\\) and \\(4 + 3 = 7\\); the vector is A' minus A, \\(\\begin{pmatrix}6\\\\−3\\end{pmatrix}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(7\\)). Found the vector \\(\\begin{pmatrix}6\\\\−3\\end{pmatrix}\\) but added \\(3\\) to the second coordinate \\((4 + 3 = 7)\\) instead of \\(−3\\); the move down is negative, \\(4 + (−3) = 1\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "Triangle PQR has P(\\(−6\\), \\(−1\\)), Q(\\(−3\\), \\(−1\\)), R(\\(−3\\), \\(1\\)). Enlarged from P, PQ grows to \\(6\\) units. Find R'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−6\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(0\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(3\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−6\\), \\(2\\)). Doubled the numbers of R as if the centre were the origin, \\(2 × (−3) = −6\\) and \\(2 × 1 = 2\\); the centre is the corner P(\\(−6\\), \\(−1\\)), so double the move from P instead."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(5\\)). Took how much PQ grew, \\(6 − 3 = 3\\), as the scale factor, so the move was tripled, \\(3 × 3 = 9\\) right and \\(3 × 2 = 6\\) up, and R' came to (\\(−6 + 9\\), \\(−1 + 6\\)); the scale factor compares the lengths, \\(6 ÷ 3 = 2\\), so R' is (\\(−6 + 6\\), \\(−1 + 4\\)), which is (\\(0\\), \\(3\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(0\\), \\(1\\)). Doubled the move right, \\(2 × 3 = 6\\), but not the move up, so the second number is \\(−1 + 2 = 1\\); both moves double, \\(2 × 2 = 4\\), so R' is (\\(−6 + 6\\), \\(−1 + 4\\)), which is (\\(0\\), \\(3\\))."
+        },
+        {
+          "label": "D",
+          "text": "Correct. PQ is \\(3\\) units and P'Q' is \\(6\\) units, so the scale factor is \\(6 ÷ 3 = 2\\). R is \\(3\\) right and \\(2\\) up from the corner P(\\(−6\\), \\(−1\\)), so R' is \\(2 × 3 = 6\\) right and \\(2 × 2 = 4\\) up: (\\(−6 + 6\\), \\(−1 + 4\\)), which is (\\(0\\), \\(3\\)). (bw: no Stage 7 source covers an enlargement whose centre is a corner of the shape; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "\\(1\\) cm represents \\(5\\) km. A ship sails \\(20\\) km, then \\(30\\) km. Find the total map length sailed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(55\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(50\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The route is \\(20 + 30 = 50\\) km, and each \\(5\\) km is \\(1\\) cm on the map, so \\(50 ÷ 5 = 10\\) cm. (bw: reading a map scale, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(55\\) cm. Added the scale to the real distance \\((50 + 5 = 55)\\); every \\(5\\) km is \\(1\\) cm on the map, so \\(50 ÷ 5 = 10\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) cm. Used the \\(30\\) km leg twice \\((30 + 30 = 60)\\) and divided by the scale, \\(60 ÷ 5 = 12\\); the route is \\(20 + 30 = 50\\) km, so \\(50 ÷ 5 = 10\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(50\\) cm. Added the legs \\((20 + 30 = 50)\\) and wrote cm without using the scale; each \\(5\\) km is \\(1\\) cm, so \\(50 ÷ 5 = 10\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "diagram": "D8_coordinateGrid",
+      "stem": "Triangle A'B'C' is the image of triangle ABC. Find the mirror line.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = x\\)"
+        },
+        {
+          "label": "B",
+          "text": "the \\(x\\)-axis"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −x\\)"
+        },
+        {
+          "label": "D",
+          "text": "the \\(y\\)-axis"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = x\\). Swapped the coordinates and kept the signs: A(\\(−5\\), \\(−1\\)) goes to (\\(−1\\), \\(−5\\)), not to A'(\\(1\\), \\(5\\)); \\(y = −x\\) also changes both signs."
+        },
+        {
+          "label": "B",
+          "text": "Chose the \\(x\\)-axis. Changed only the sign of \\(y\\): A(\\(−5\\), \\(−1\\)) goes to (\\(−5\\), \\(1\\)), not to A'(\\(1\\), \\(5\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A(\\(−5\\), \\(−1\\)) goes to A'(\\(1\\), \\(5\\)): swapping gives (\\(−1\\), \\(−5\\)) and changing both signs gives (\\(1\\), \\(5\\)); B(\\(−2\\), \\(−1\\)) goes to B'(\\(1\\), \\(2\\)) and C(\\(−5\\), \\(−4\\)) to C'(\\(4\\), \\(5\\)) the same way, so the mirror is \\(y = −x\\). (bw: no Stage 7 source covers finding a mirror line from an object and its image; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the \\(y\\)-axis. Changed only the sign of \\(x\\): A(\\(−5\\), \\(−1\\)) goes to (\\(5\\), \\(−1\\)), not to A'(\\(1\\), \\(5\\))."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "Rectangle ABCD, sides parallel to the axes: A(\\(2\\), \\(−3\\)), centre M(\\(−1\\), \\(2\\)). Find the vertex above A.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−4\\), \\(−3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(7\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(−5\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−4\\), \\(7\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−4\\), \\(−3\\)). Found C(\\(−4\\), \\(7\\)) correctly but then took the vertex level with A, which has A's second number. The vertex above A has A's first number, \\(2\\), and the second number of C, \\(7\\): it is (\\(2\\), \\(7\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The opposite vertex C is double M minus A: \\(2 × (−1) − 2 = −4\\) and \\(2 × 2 − (−3) = 7\\), so C is (\\(−4\\), \\(7\\)). The vertex above A has first number \\(2\\) and second number \\(7\\): it is (\\(2\\), \\(7\\)). (bw: no Stage 7 source covers the fourth vertex of a rectangle from one vertex and its centre; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(−5\\)). Kept the first number of A, \\(2\\), and took M's second number from A's, \\(−3 − 2 = −5\\), which gives a step and not a point. C is double M minus A, (\\(−4\\), \\(7\\)), so the vertex above A is (\\(2\\), \\(7\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−4\\), \\(7\\)). Found the opposite vertex C, \\(2 × (−1) − 2 = −4\\) and \\(2 × 2 − (−3) = 7\\), and stopped. The vertex above A is not C: it has the first number of A, \\(2\\), and the second number of C, \\(7\\), so it is (\\(2\\), \\(7\\))."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "diagram": "D10_coordinateGrid",
+      "stem": "Triangle ABC turns \\(270^{\\circ}\\) clockwise about (\\(0\\), \\(0\\)). Find C'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(4\\), \\(−2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−4\\), \\(2\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(1\\), \\(−2\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A turn of \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise, which takes (\\(−2\\), \\(−4\\)) to the opposite of the old \\(y\\), \\(4\\), then the old \\(x\\), \\(−2\\): (\\(4\\), \\(−2\\)). (bw: no Stage 7 source covers the quarter-turn of a point about the origin; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−4\\), \\(2\\)). Turned \\(90^{\\circ}\\) clockwise, (\\(−4\\), \\(2\\)), because \\(270^{\\circ}\\) was read as a quarter-turn; \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise: (\\(4\\), \\(−2\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(4\\)). Turned through \\(180^{\\circ}\\), (\\(2\\), \\(4\\)), instead of \\(270^{\\circ}\\); \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise: (\\(4\\), \\(−2\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(1\\), \\(−2\\)). Turned the vertex B instead of C: (\\(−2\\), \\(−1\\)) becomes (\\(1\\), \\(−2\\)); the question asks for C': (\\(4\\), \\(−2\\))."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "\\(\\begin{pmatrix}−5\\\\3\\end{pmatrix}\\) takes P' back to P. Find Q', the image of Q(\\(1\\), \\(2\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−4\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(6\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−2\\), \\(7\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(6\\), \\(−1\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−4\\), \\(5\\)). Used the vector back itself to move Q (\\(1 + (−5) = −4\\) and \\(2 + 3 = 5\\)); the image uses the opposite vector \\(\\begin{pmatrix}5\\\\−3\\end{pmatrix}\\), which takes P to P', so Q' is (\\(6\\), \\(−1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(6\\), \\(5\\)). Changed the sign of the bottom number only, using \\(\\begin{pmatrix}5\\\\3\\end{pmatrix}\\) \\((2 + 3 = 5)\\); both signs change, so the translation is \\(\\begin{pmatrix}5\\\\−3\\end{pmatrix}\\) and Q' is (\\(6\\), \\(−1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−2\\), \\(7\\)). Reversed the vector but swapped the two numbers, \\(\\begin{pmatrix}−3\\\\5\\end{pmatrix}\\), and applied it (\\(1 + (−3) = −2\\) and \\(2 + 5 = 7\\)); the numbers keep their places, \\(\\begin{pmatrix}5\\\\−3\\end{pmatrix}\\), so Q' is (\\(6\\), \\(−1\\))."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The vector back is \\(\\begin{pmatrix}−5\\\\3\\end{pmatrix}\\), so the translation itself is \\(\\begin{pmatrix}5\\\\−3\\end{pmatrix}\\). Then Q' is (\\(6\\), \\(−1\\)), from \\(1 + 5 = 6\\) and \\(2 + (−3) = −1\\). (bw: no Stage 7 source covers the vector that takes an image back to its object; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "A \\(28\\) cm side is the image under scale factor \\(4\\). Find the object side.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(112\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(112\\) cm. Multiplied the image side by the scale factor, \\(4 × 28 = 112\\), which goes the wrong way; the image is \\(4\\) times the object, so the object side is \\(28 ÷ 4 = 7\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) cm. Took the scale factor from the image side, \\(28 − 4 = 24\\), instead of dividing; the object side is \\(28 ÷ 4 = 7\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The image side is \\(4\\) times the object side, so the object side is \\(28 ÷ 4 = 7\\) cm. (bw: no Stage 7 source covers the image side of an enlargement; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) cm. Divided by \\(2\\) instead of by the scale factor, \\(28 ÷ 2 = 14\\); the image is \\(4\\) times the object, so the object side is \\(28 ÷ 4 = 7\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "A ship sails \\(250^{\\circ}\\), turns \\(130^{\\circ}\\) clockwise. Which step is first wrong? Step 1: Turn clockwise to reach north: \\(110^{\\circ}\\). Step 2: Turn past north: \\(130^{\\circ} − 110^{\\circ} = 020^{\\circ}\\). Step 3: Back bearing: \\(180^{\\circ} − 020^{\\circ} = 160^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: Turn clockwise to reach north: \\(110^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: Turn past north: \\(130^{\\circ} − 110^{\\circ} = 020^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: Back bearing: \\(180^{\\circ} − 020^{\\circ} = 160^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong: the back bearing is \\(160^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: Turn clockwise to reach north: \\(110^{\\circ}\\). Doubted the first step, but \\(250^{\\circ}\\) plus \\(110^{\\circ}\\) makes a full turn to north, so \\(110^{\\circ}\\) is right; the fault comes later, in Step 3."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: Turn past north: \\(130^{\\circ} − 110^{\\circ} = 020^{\\circ}\\). Blamed the subtraction, but \\(130^{\\circ} − 110^{\\circ} = 020^{\\circ}\\) is the turn that goes past north, so the second leg is \\(020^{\\circ}\\); the fault is in Step 3."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 3 takes \\(020^{\\circ}\\) from \\(180^{\\circ}\\), which gives a mirror image and not the opposite direction. A bearing below \\(180^{\\circ}\\) gains \\(180^{\\circ}\\) for the way back, so \\(020^{\\circ} + 180^{\\circ} = 200^{\\circ}\\). (bw: no Stage 7 source covers checking written working on bearings; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong: the back bearing is \\(160^{\\circ}\\). Accepted \\(160^{\\circ}\\) because \\(180^{\\circ} − 020^{\\circ} = 160^{\\circ}\\) is true arithmetic; the way back adds \\(180^{\\circ}\\) to \\(020^{\\circ}\\), so it is \\(020^{\\circ} + 180^{\\circ} = 200^{\\circ}\\) and Step 3 is wrong."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "Reflect A(\\(−3\\), \\(4\\)) in \\(y = −x\\). Which step is first wrong? Step 1: A point in \\(y = −x\\) swaps and changes both signs. Step 2: A(\\(−3\\), \\(4\\)) swaps to (\\(4\\), \\(−3\\)). Step 3: Changing both signs gives (\\(−4\\), \\(3\\)), so A'(\\(−4\\), \\(3\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong: A'(\\(−4\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: A(\\(−3\\), \\(4\\)) swaps to (\\(4\\), \\(−3\\))"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: Changing both signs gives (\\(−4\\), \\(3\\)), so A'(\\(−4\\), \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "Step 1: A point in \\(y = −x\\) swaps and changes both signs"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The rule is right, A(\\(−3\\), \\(4\\)) swaps to (\\(4\\), \\(−3\\)), and changing both signs gives (\\(−4\\), \\(3\\)); every step is right. (bw: no Stage 7 source covers the first wrong step in a reflection working; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: A(\\(−3\\), \\(4\\)) swaps to (\\(4\\), \\(−3\\)). Kept the minus sign in the first place, reading the swap of (\\(−3\\), \\(4\\)) as (\\(−4\\), \\(3\\)); the minus sign goes with its number, so the swap is (\\(4\\), \\(−3\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: Changing both signs gives (\\(−4\\), \\(3\\)), so A'(\\(−4\\), \\(3\\)). Changed only the first sign of (\\(4\\), \\(−3\\)), getting (\\(−4\\), \\(−3\\)), and doubted Step 3; both signs change, so (\\(4\\), \\(−3\\)) becomes (\\(−4\\), \\(3\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 1: A point in \\(y = −x\\) swaps and changes both signs. Believed \\(y = −x\\) only swaps the coordinates, the rule of \\(y = x\\); \\(y = −x\\) also changes both signs, so Step 1 is right."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Rectangle with sides parallel to the axes: opposite corners A(\\(−5\\), \\(2\\)), C(\\(2\\), \\(7\\)). Find the perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) units"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\) units"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\) units"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) units"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) units. Added one width and one height, \\(7 + 5 = 12\\) units, and stopped. A rectangle has two of each: \\(2 × (7 + 5) = 24\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(16\\) units. Subtracted the sizes of the first numbers, \\(5 − 2 = 3\\), as if both corners were on one side of the \\(y\\)-axis, then \\(2 × (3 + 5) = 16\\). They are on opposite sides, so the width is \\(5 + 2 = 7\\) and the perimeter is \\(2 × (7 + 5) = 24\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\) units. Counted grid points along the sides, \\(8\\) and \\(6\\), both ends included, then \\(2 × (8 + 6) = 28\\). The sides are the steps between corners, \\(7\\) and \\(5\\), so the perimeter is \\(2 × (7 + 5) = 24\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The width is \\(5 + 2 = 7\\) units and the height is \\(7 − 2 = 5\\) units, so the perimeter is \\(2 × (7 + 5) = 24\\) units. (bw: no Stage 7 source covers the perimeter of a rectangle from its vertices; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "diagram": "D16_coordinateGrid",
+      "stem": "A half-turn takes A to A'. Find its centre.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−2\\), \\(6\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−1\\), \\(3\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(6\\), \\(−4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(1\\), \\(−3\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−2\\), \\(6\\)). Added the coordinates of A and A', (\\(−2\\), \\(6\\)), and did not halve them; the midpoint is (\\(−1\\), \\(3\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The centre is the midpoint of A and A': half of \\(−4 + 2\\) is \\(−1\\) and half of \\(5 + 1\\) is \\(3\\), so (\\(−1\\), \\(3\\)). (bw: no Stage 7 source covers the centre of a half-turn from a point and its image; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(6\\), \\(−4\\)). Found how far A' is from A, (\\(6\\), \\(−4\\)), which is a move and not a centre; the midpoint is (\\(−1\\), \\(3\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(1\\), \\(−3\\)). Found the midpoint and then changed both signs, (\\(1\\), \\(−3\\)); the midpoint itself is the centre: (\\(−1\\), \\(3\\))."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A(\\(−3\\), \\(4\\)) maps to A'(\\(2\\), \\(1\\)). B' is (\\(−1\\), \\(3\\)). First wrong step in finding B? Step 1: First number of the vector: \\(2 − (−3) = 5\\). Step 2: Second number of the vector: \\(1 − 4 = −3\\). Step 3: First coordinate of B: \\(−1 + 5 = 4\\). Step 4: Second coordinate of B: \\(3 + (−3) = 0\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3: first coordinate of B, \\(−1 + 5 = 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: second number of the vector, \\(1 − 4 = −3\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: first number of the vector, \\(2 − (−3) = 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 4: second coordinate of B, \\(3 + (−3) = 0\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The vector is \\(\\begin{pmatrix}5\\\\−3\\end{pmatrix}\\) and B' is the image, so B is B' take away the vector: \\(−1 − 5 = −6\\), not \\(−1 + 5 = 4\\). Step 3 is the first line that goes wrong. (bw: no Stage 7 source covers the first wrong step in a translation working; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: second number of the vector, \\(1 − 4 = −3\\). Thought the vector is the object minus the image, \\(4 − 1 = 3\\); it is the image minus the object, so \\(−3\\) is right and the slip is in Step 3."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: first number of the vector, \\(2 − (−3) = 5\\). Thought the first number should be \\(2 − 3 = −1\\), ignoring the minus sign on \\(−3\\); subtracting \\(−3\\) is adding \\(3\\), so \\(5\\) is right and the slip is in Step 3."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 4: second coordinate of B, \\(3 + (−3) = 0\\). Saw that \\(3 + (−3)\\) is wrong (it should be \\(3 − (−3) = 6\\)) but it is the second wrong line; Step 3 already added the vector instead of taking it away."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "diagram": "D18_coordinateGrid",
+      "stem": "Triangle ABC is enlarged from corner A; B goes to B'. Find C'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−2\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−1\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−1\\), \\(0\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−2\\), \\(2\\)). Took the move of B, from (\\(−3\\), \\(−2\\)) to (\\(−1\\), \\(−2\\)), which is \\(2\\), as the scale factor; B' is \\(3\\) right of A against \\(1\\) for B, so the scale factor is \\(3\\) and C' is (\\(−4 + 3\\), \\(−2 + 6\\)), which is (\\(−1\\), \\(4\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(6\\)). Tripled the move from A, \\(3\\) times (\\(1\\), \\(2\\)) is (\\(3\\), \\(6\\)), and did not add A(\\(−4\\), \\(−2\\)) back; C' is (\\(−4 + 3\\), \\(−2 + 6\\)), which is (\\(−1\\), \\(4\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. B is \\(1\\) right of the corner A and B' is \\(3\\) right of A, so the scale factor is \\(3\\). C is \\(1\\) right and \\(2\\) up from A, so C' is \\(3\\) right and \\(6\\) up: (\\(−4 + 3\\), \\(−2 + 6\\)), which is (\\(−1\\), \\(4\\)). (bw: no Stage 7 source covers an enlargement whose centre is a corner of the shape; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−1\\), \\(0\\)). Tripled the move right, \\(3 × 1 = 3\\), but not the move up, so the second number is \\(−2 + 2 = 0\\); both moves are tripled, \\(3 × 2 = 6\\), so C' is (\\(−4 + 3\\), \\(−2 + 6\\)), which is (\\(−1\\), \\(4\\))."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "diagram": "D19_coordinateGrid",
+      "stem": "Rectangle, sides parallel to the axes, centre M, vertex P. Find the perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\) units"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\) units"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\) units"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) units"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\) units. Found the width \\(10\\) but used the distance of P from the \\(x\\)-axis, \\(4\\), as the height, \\(2 × (10 + 4) = 28\\). The height runs from P to the opposite vertex: \\(4 + 4 = 8\\), so the perimeter is \\(2 × (10 + 8) = 36\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\) units. Treated M as the opposite corner, so the width is \\(5\\) and the height is \\(4\\), and \\(2 × (5 + 4) = 18\\). M is the centre: the opposite vertex is (\\(4\\), \\(4\\)), the sides are \\(10\\) and \\(8\\), and the perimeter is \\(2 × (10 + 8) = 36\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\) units. Found the width \\(10\\) but treated the shape as a square on that side, \\(4 × 10 = 40\\). The height is \\(4 + 4 = 8\\), so the perimeter is \\(2 × (10 + 8) = 36\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The opposite vertex has first number \\(2 × (−1) − (−6) = 4\\) and second number \\(2 × 0 − (−4) = 4\\), so it is (\\(4\\), \\(4\\)). The width is \\(6 + 4 = 10\\) units and the height is \\(4 + 4 = 8\\) units, so the perimeter is \\(2 × (10 + 8) = 36\\) units. (bw: no Stage 7 source covers the perimeter of a rectangle from its centre and a vertex; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "diagram": "D20_coordinateGrid",
+      "stem": "Triangle ABC is turned \\(270^{\\circ}\\) clockwise about vertex A(\\(1\\), \\(−1\\)). Find C'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(4\\), \\(−6\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−2\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−2\\), \\(6\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−3\\), \\(5\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(4\\), \\(−6\\)). Turned \\(90^{\\circ}\\) clockwise about A, offset (\\(5\\), \\(3\\)) to (\\(3\\), \\(−5\\)), then (\\(4\\), \\(−6\\)); \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise: (\\(−2\\), \\(4\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. C is \\(5\\) right and \\(3\\) up from A; \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise, which makes it \\(3\\) left and \\(5\\) up from A, so C' is at (\\(−2\\), \\(4\\)). (bw: no Stage 7 source covers a quarter-turn about a centre other than the origin; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−2\\), \\(6\\)). Turned about the origin, (\\(−2\\), \\(6\\)), instead of about A; the centre is the vertex A(\\(1\\), \\(−1\\)): (\\(−2\\), \\(4\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−3\\), \\(5\\)). Turned the offset to (\\(−3\\), \\(5\\)) and never added A back; adding A(\\(1\\), \\(−1\\)) gives (\\(−2\\), \\(4\\))."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "P(\\(3\\), \\(−2\\)) slides to P'(\\(−2\\), \\(2\\)). Q' is (\\(1\\), \\(−3\\)). First wrong step in finding Q? Step 1: First number of the vector: \\(−2 − 3 = −5\\). Step 2: Second number of the vector: \\(2 − (−2) = 4\\). Step 3: First coordinate of Q: \\(1 − 5 = −4\\). Step 4: Second coordinate of Q: \\(−3 − 4 = −7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: first number of the vector, \\(−2 − 3 = −5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: second number of the vector, \\(2 − (−2) = 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: first coordinate of Q, \\(1 − 5 = −4\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 4: second coordinate of Q, \\(−3 − 4 = −7\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: first number of the vector, \\(−2 − 3 = −5\\). Thought the first number should come from the second coordinates, \\(2 − (−2) = 4\\); the top number is the change in the first coordinate, so Step 1 is right and Step 3 is the first wrong line."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: second number of the vector, \\(2 − (−2) = 4\\). Thought the two second coordinates should be added, \\(2 + (−2) = 0\\); the vector is the change from P to P', so Step 2 is right and Step 3 is the first wrong line."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Q' is the image, so Q is Q' with the vector taken away: \\(1 − (−5) = 6\\), not \\(1 − 5 = −4\\); Step 3 dropped the minus sign on \\(−5\\) and is the first line that goes wrong. (bw: earlier in this chapter the same skill was used for the first wrong step in a translation working.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 4: second coordinate of Q, \\(−3 − 4 = −7\\). Thought it should be \\(−3 + 4 = 1\\), adding the vector; Q is Q' with the vector taken away, so \\(−3 − 4 = −7\\) is right and the first wrong line is Step 3."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "diagram": "R2_coordinateGrid",
+      "stem": "Triangle PQR is enlarged from corner P; Q goes to Q'. Find R'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(8\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(7\\), \\(1\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(5\\), \\(2\\)). Added the scale factor \\(4\\) to each number of the move from P, (\\(2 + 4\\), \\(1 + 4\\)), which is (\\(6\\), \\(5\\)), and so got R' as (\\(−1 + 6\\), \\(−3 + 5\\)), which is (\\(5\\), \\(2\\)); the move is multiplied, \\(4\\) times (\\(2\\), \\(1\\)) is (\\(8\\), \\(4\\)), so R' is (\\(−1 + 8\\), \\(−3 + 4\\)), which is (\\(7\\), \\(1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(5\\)). Swapped the two numbers of the move, \\(4\\) times (\\(1\\), \\(2\\)) is (\\(4\\), \\(8\\)), instead of (\\(4 × 2\\), \\(4 × 1\\)), which is (\\(8\\), \\(4\\)); R' is (\\(−1 + 8\\), \\(−3 + 4\\)), which is (\\(7\\), \\(1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(8\\), \\(4\\)). Multiplied the move from P, \\(4\\) times (\\(2\\), \\(1\\)) is (\\(8\\), \\(4\\)), and did not add P(\\(−1\\), \\(−3\\)) back; R' is (\\(−1 + 8\\), \\(−3 + 4\\)), which is (\\(7\\), \\(1\\))."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Q is \\(2\\) right of the corner P and Q' is \\(8\\) right of P, so the scale factor is \\(4\\). R is \\(2\\) right and \\(1\\) up from P, so R' is \\(8\\) right and \\(4\\) up: (\\(−1 + 8\\), \\(−3 + 4\\)), which is (\\(7\\), \\(1\\)). (bw: earlier in this chapter the same skill was used for an enlargement whose centre is a corner of the shape.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "diagram": "R3_coordinateGrid",
+      "stem": "Rectangle, sides parallel to the axes, has vertex T and centre N. Find its perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\) units"
+        },
+        {
+          "label": "B",
+          "text": "\\(22\\) units"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) units"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) units"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The opposite vertex has first number \\(2 × 0 − (−3) = 3\\) and second number \\(2 × 2 − 6 = −2\\), so it is (\\(3\\), \\(−2\\)). The width is \\(3 + 3 = 6\\) units and the height is \\(6 + 2 = 8\\) units, so the perimeter is \\(2 × (6 + 8) = 28\\) units. (bw: earlier in this chapter the same skill was used for the perimeter of a rectangle from its centre and a vertex.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(22\\) units. Counted the long sides twice but one short side once, \\(2 × 8 + 6 = 22\\). Both short sides count: \\(2 × (6 + 8) = 28\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) units. Found the opposite vertex (\\(3\\), \\(−2\\)) but took the height as \\(6 − 2 = 4\\), as if both vertices were above the \\(x\\)-axis, then \\(2 × (6 + 4) = 20\\). They are on opposite sides, so the height is \\(6 + 2 = 8\\) and the perimeter is \\(2 × (6 + 8) = 28\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) units. Treated N as the opposite corner, so the width is \\(3\\) and the height is \\(4\\), and \\(2 × (3 + 4) = 14\\). N is the centre: the opposite vertex is (\\(3\\), \\(−2\\)), the sides are \\(6\\) and \\(8\\), and the perimeter is \\(2 × (6 + 8) = 28\\) units."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "N(\\(1\\), \\(−3\\)) is the midpoint of P(\\(5\\), \\(1\\)) and Q. Find the midpoint of NQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−3\\), \\(−7\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−1\\), \\(−5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−3\\), \\(−3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(−4\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−3\\), \\(−7\\)). Worked out the end Q, \\(2 × 1 − 5 = −3\\) and \\(2 × (−3) − 1 = −7\\), and gave it as the answer. The question asks for the midpoint of NQ: \\((1 + (−3)) ÷ 2 = −1\\) and \\((−3 + (−7)) ÷ 2 = −5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Q is double N minus P: \\(2 × 1 − 5 = −3\\) and \\(2 × (−3) − 1 = −7\\), so Q is (\\(−3\\), \\(−7\\)). The midpoint of NQ has first number \\((1 + (−3)) ÷ 2 = −1\\) and second number \\((−3 + (−7)) ÷ 2 = −5\\), so it is (\\(−1\\), \\(−5\\)). (bw: earlier in this chapter the same skill was used for the other end of a segment from one end and its midpoint, then a midpoint of part of it.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−3\\), \\(−3\\)). Found Q correctly but wrote its numbers the wrong way round, (\\(−7\\), \\(−3\\)), before taking the midpoint with N. Q is (\\(−3\\), \\(−7\\)), so the midpoint of NQ is (\\(−1\\), \\(−5\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(−4\\)). Added P to the doubled midpoint, \\(2 + 5 = 7\\) and \\(−6 + 1 = −5\\), to get Q as (\\(7\\), \\(−5\\)). Q is double N minus P, which is (\\(−3\\), \\(−7\\)), so the midpoint of NQ is (\\(−1\\), \\(−5\\))."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Half-turn about Q maps A(\\(−3\\), \\(−1\\)) to A'(\\(5\\), \\(−5\\)). Turn B(\\(−1\\), \\(−6\\)) \\(90^{\\circ}\\) clockwise about Q. Find B'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−4\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(4\\), \\(−5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(−3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−2\\), \\(−1\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−4\\), \\(5\\)). Turned the offset to (\\(−3\\), \\(2\\)) but subtracted Q(\\(1\\), \\(−3\\)) instead of adding it, (\\(−4\\), \\(5\\)); adding Q gives (\\(−2\\), \\(−1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(4\\), \\(−5\\)). Read the turn as anticlockwise, which sends B to (\\(4\\), \\(−5\\)); the quarter-turn is clockwise, so B' is (\\(−2\\), \\(−1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(−3\\)). Added A and A' to get (\\(2\\), \\(−6\\)), did not halve it, and turned B about that point; Q is the midpoint (\\(1\\), \\(−3\\)), giving (\\(−2\\), \\(−1\\))."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Q is the midpoint of A and A', (\\(1\\), \\(−3\\)); B is \\(2\\) left and \\(3\\) down from Q; a quarter-turn clockwise makes that \\(3\\) left and \\(2\\) up, so B' is at (\\(−2\\), \\(−1\\)). (bw: earlier in this chapter the same skill was used for a quarter-turn about the centre of a half-turn.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Triangle PQR has P(\\(−3\\), \\(−1\\)), Q(\\(−2\\), \\(−1\\)), R(\\(−2\\), \\(1\\)). Enlarged from P, PQ grows to \\(4\\) units. Find R'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(1\\), \\(7\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−8\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−2\\), \\(7\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(5\\), \\(3\\)). Swapped the two numbers of the move, \\(4\\) times (\\(2\\), \\(1\\)) is (\\(8\\), \\(4\\)), instead of \\(4\\) times (\\(1\\), \\(2\\)), which is (\\(4\\), \\(8\\)); R' is (\\(−3 + 4\\), \\(−1 + 8\\)), which is (\\(1\\), \\(7\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. PQ is \\(1\\) unit and P'Q' is \\(4\\) units, so the scale factor is \\(4 ÷ 1 = 4\\). R is \\(1\\) right and \\(2\\) up from the corner P(\\(−3\\), \\(−1\\)), so R' is \\(4 × 1 = 4\\) right and \\(4 × 2 = 8\\) up: (\\(−3 + 4\\), \\(−1 + 8\\)), which is (\\(1\\), \\(7\\)). (bw: earlier in this chapter the same skill was used for an enlargement whose centre is a corner of the shape.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−8\\), \\(4\\)). Multiplied the numbers of R by \\(4\\) as if the centre were the origin, \\(4 × (−2) = −8\\) and \\(4 × 1 = 4\\); the centre is the corner P(\\(−3\\), \\(−1\\)), so multiply the move from P instead."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−2\\), \\(7\\)). Enlarged from Q in place of P: R is \\(2\\) up from Q, \\(4 × 2 = 8\\), so the point is (\\(−2\\), \\(−1 + 8\\)), which is (\\(−2\\), \\(7\\)); the centre is the corner P, and R is \\(1\\) right and \\(2\\) up from P, so R' is (\\(−3 + 4\\), \\(−1 + 8\\)), which is (\\(1\\), \\(7\\))."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Rectangle PQRS, sides parallel to the axes: P(\\(5\\), \\(−6\\)), centre N(\\(2\\), \\(−1\\)). Find the vertex above P.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(4\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(5\\), \\(−8\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−1\\), \\(−6\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The opposite vertex R is double N minus P: \\(2 × 2 − 5 = −1\\) and \\(2 × (−1) − (−6) = 4\\), so R is (\\(−1\\), \\(4\\)). The vertex above P has first number \\(5\\) and second number \\(4\\): it is (\\(5\\), \\(4\\)). (bw: earlier in this chapter the same skill was used for the fourth vertex of a rectangle from one vertex and its centre.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(2\\), \\(4\\)). Took the first number from the centre N, \\(2\\). The vertex above P is in the same column as P, so its first number is \\(5\\), and its second number is that of R(\\(−1\\), \\(4\\)): it is (\\(5\\), \\(4\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(5\\), \\(−8\\)). Added P to the doubled centre for the second number, \\(2 × (−1) + (−6) = −8\\), instead of subtracting it. The second number of R is \\(2 × (−1) − (−6) = 4\\), so the vertex above P is (\\(5\\), \\(4\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−1\\), \\(−6\\)). Took the vertex level with P, which has the second number of P, instead of the one above it. The vertex above P has P's first number, \\(5\\), and the second number of R, \\(4\\): it is (\\(5\\), \\(4\\))."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "diagram": "R8_coordinateGrid",
+      "stem": "Triangle DEF turns \\(270^{\\circ}\\) clockwise about (\\(0\\), \\(0\\)). Find F'.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−3\\), \\(1\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−3\\), \\(−1\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(−1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(1\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−3\\), \\(1\\)). Turned \\(90^{\\circ}\\) clockwise, (\\(−3\\), \\(1\\)), because \\(270^{\\circ}\\) was read as a quarter-turn; \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise: (\\(3\\), \\(−1\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−3\\), \\(−1\\)). Swapped the numbers and kept both signs, (\\(−3\\), \\(−1\\)); after the swap the old \\(y\\) changes sign: (\\(3\\), \\(−1\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A turn of \\(270^{\\circ}\\) clockwise equals \\(90^{\\circ}\\) anticlockwise, which takes (\\(−1\\), \\(−3\\)) to the opposite of the old \\(y\\), \\(3\\), then the old \\(x\\), \\(−1\\): (\\(3\\), \\(−1\\)). (bw: earlier in this chapter the same skill was used for the quarter-turn of a point about the origin.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(1\\)). Swapped the numbers and changed both signs, (\\(3\\), \\(1\\)); only the old \\(y\\) changes sign: (\\(3\\), \\(−1\\))."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A hiker walks \\(300^{\\circ}\\), turns \\(110^{\\circ}\\) clockwise. Which step is first wrong? Step 1: Turn clockwise to reach north: \\(60^{\\circ}\\). Step 2: Turn past north: \\(110^{\\circ} − 60^{\\circ} = 050^{\\circ}\\). Step 3: Back bearing: \\(050^{\\circ} + 90^{\\circ} = 140^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: Turn clockwise to reach north: \\(60^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: Back bearing: \\(050^{\\circ} + 90^{\\circ} = 140^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: Turn past north: \\(110^{\\circ} − 60^{\\circ} = 050^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong: the back bearing is \\(140^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: Turn clockwise to reach north: \\(60^{\\circ}\\). Measured from west instead (\\(300^{\\circ} − 270^{\\circ} = 030^{\\circ}\\)) and expected \\(30^{\\circ}\\); north is at \\(360^{\\circ}\\), which is \\(360^{\\circ} − 300^{\\circ} = 60^{\\circ}\\) further round clockwise, so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 3 adds a quarter turn of \\(90^{\\circ}\\), but the way back is a half turn, so \\(050^{\\circ} + 180^{\\circ} = 230^{\\circ}\\). (bw: earlier in this chapter the same skill was used for checking written working on bearings.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 2: Turn past north: \\(110^{\\circ} − 60^{\\circ} = 050^{\\circ}\\). Thought the part past north is added on (\\(110^{\\circ} + 60^{\\circ} = 170^{\\circ}\\)); \\(60^{\\circ}\\) of the turn is used reaching north, so only \\(110^{\\circ} − 60^{\\circ} = 050^{\\circ}\\) is left and Step 2 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong: the back bearing is \\(140^{\\circ}\\). Accepted \\(140^{\\circ}\\) as a bearing that stays between \\(000^{\\circ}\\) and \\(359^{\\circ}\\); staying in range is not enough, the way back needs a half turn, \\(050^{\\circ} + 180^{\\circ} = 230^{\\circ}\\), so Step 3 is wrong."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Reflect P(\\(5\\), \\(1\\)) in \\(y = −x\\). Which step is first wrong? Step 1: Both signs of P(\\(5\\), \\(1\\)) change: (\\(−5\\), \\(−1\\)). Step 2: Swapping the coordinates gives (\\(−1\\), \\(−5\\)). Step 3: So P'(\\(−1\\), \\(−5\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: Both signs of P(\\(5\\), \\(1\\)) change: (\\(−5\\), \\(−1\\))"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: Swapping the coordinates gives (\\(−1\\), \\(−5\\))"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong: P'(\\(−1\\), \\(−5\\))"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: So P'(\\(−1\\), \\(−5\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: Both signs of P(\\(5\\), \\(1\\)) change: (\\(−5\\), \\(−1\\)). Believed the swap has to come before the signs change; either order gives the same point, so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: Swapping the coordinates gives (\\(−1\\), \\(−5\\)). Read the swap of (\\(−5\\), \\(−1\\)) as (\\(1\\), \\(5\\)), turning the signs back; a swap only exchanges the two numbers, so (\\(−5\\), \\(−1\\)) becomes (\\(−1\\), \\(−5\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Changing both signs gives (\\(−5\\), \\(−1\\)), and swapping gives (\\(−1\\), \\(−5\\)); every step is right. (bw: earlier in this chapter the same skill was used for the first wrong step in a reflection working.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: So P'(\\(−1\\), \\(−5\\)). Expected P' to be the swap of P alone, (\\(1\\), \\(5\\)), the rule of \\(y = x\\); \\(y = −x\\) also changes both signs, so (\\(−1\\), \\(−5\\)) is right."
+        }
+      ]
+    }
+  ]
+}

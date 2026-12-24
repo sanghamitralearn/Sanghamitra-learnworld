@@ -1,6 +1,6 @@
 // Decimals, Percentages and Ratio — Grade 4, Level 3 (Synthesis).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch06-decimals-percentages-ratio-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch06-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch6DecimalsPercentagesRatioL3.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -1943,7 +1943,7 @@ const recheckItems = [
       {
         "text": "the songbooks",
         "correct": false,
-        "feedback": "Chose the songbooks. Used the rule that a smaller number under the line makes a bigger share, which picks \\(\\frac{1}{5}\\); a fifth is \\(20\\) books in every hundred.",
+        "feedback": "Chose the songbooks. Took \\(5\\) as the biggest number under the line and so thought \\(\\frac{1}{5}\\) the biggest share; a fifth is \\(20\\) books in every hundred, fewer than the \\(30\\) poetry books.",
         "misconceptionId": "G4-PERCENT:r4-B"
       },
       {
@@ -1965,7 +1965,7 @@ const recheckItems = [
       {
         "misconceptionId": "G4-PERCENT:r4-B",
         "description": "Chose the songbooks",
-        "rootCause": "Percentage Read as a Plain Number — Used the rule that a smaller number under the line makes a bigger share, which picks \\(\\frac{1}{5}\\); a fifth is \\(20\\) books in every hundred.",
+        "rootCause": "Percentage Read as a Plain Number — Took \\(5\\) as the biggest number under the line and so thought \\(\\frac{1}{5}\\) the biggest share; a fifth is \\(20\\) books in every hundred, fewer than the \\(30\\) poetry books.",
         "remediation": "A percentage counts parts in every hundred: 25% is 25/100, a quarter, so 25% of ₹80 is ₹20. Change every form to hundredths before comparing."
       },
       {

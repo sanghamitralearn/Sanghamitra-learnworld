@@ -1,6 +1,6 @@
 // Factors, Multiples and Patterns — Grade 4, Level 3 (Synthesis).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch04-factors-multiples-patterns-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch04-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch4FactorsMultiplesPatternsL3.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -1771,52 +1771,52 @@ const recheckItems = [
     "order": 1,
     "cluster": "C1",
     "clusterName": "Odd and even numbers",
-    "question": "At assembly, \\(17\\) children of Class \\(3\\) join \\(13\\) of Class \\(4\\), then \\(10\\) more come. Is the total odd or even, and why?",
+    "question": "Two cricket scores add up to \\(512\\). One of the scores is \\(247\\). Is the other score odd or even, and why?",
     "options": [
       {
-        "text": "Odd, because \\(17\\) and \\(13\\) are odd, and odd numbers give odd totals.",
+        "text": "Cannot tell, because many different numbers can be added to \\(247\\).",
         "correct": false,
-        "feedback": "Chose \"odd numbers give odd totals\". Assumed the two odd numbers keep the total odd; odd + odd is even — \\(17 + 13 = 30\\) — and \\(30 + 10 = 40\\) is even.",
+        "feedback": "Chose \"cannot tell\". Thought the other score could be anything; but the total \\(512\\) is fixed, so the other score is \\(512 − 247 = 265\\), which is odd.",
         "misconceptionId": "G4-PARITY:r1-A"
       },
       {
-        "text": "Odd, because the biggest number \\(17\\) is odd, and the biggest number decides.",
+        "text": "Even, because \\(512 − 247\\) is even − odd, and that gives an even number.",
         "correct": false,
-        "feedback": "Chose \"the biggest number decides\". Took the parity from \\(17\\) alone; every number counts — \\(17 + 13 = 30\\), then \\(30 + 10 = 40\\), both even.",
+        "feedback": "Chose \"even − odd is even\". Applied a wrong rule to \\(512 − 247\\); even − odd is odd, because one is left unpaired — \\(512 − 247 = 265\\), which is odd.",
         "misconceptionId": "G4-PARITY:r1-B"
       },
       {
-        "text": "Odd, because a total of three groups is always odd.",
+        "text": "Even, because odd + even is even.",
         "correct": false,
-        "feedback": "Chose \"three groups make odd\". Counted the three groups and took the parity from that count; parity comes from the numbers — \\(17 + 13 + 10 = 40\\), which is even.",
+        "feedback": "Chose \"even, odd + even is even\". Applied a wrong rule; odd + even is odd, so an even score added to \\(247\\) could never give the even total \\(512\\).",
         "misconceptionId": "G4-PARITY:r1-C"
       },
       {
-        "text": "Even, because \\(17 + 13\\) is odd + odd, which is even, and even + \\(10\\) stays even.",
+        "text": "Odd, because \\(247\\) is odd, and only odd + odd gives an even total like \\(512\\).",
         "correct": true,
-        "feedback": "Correct. \\(17\\) and \\(13\\) are odd, so \\(17 + 13 = 30\\) is even; \\(30 + 10\\) is even + even, so the total \\(40\\) is even."
+        "feedback": "Correct. \\(512\\) is even and \\(247\\) is odd; only odd + odd gives an even total, so the other score is odd — in fact \\(512 − 247 = 265\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for deciding if a total added in steps is odd or even.",
+    "backward": "Earlier in this chapter the same skill was used for deciding if a missing number in an addition is odd or even.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PARITY:r1-A",
-        "description": "Chose Odd, because \\(17\\) and \\(13\\) are odd, and odd numbers give odd totals.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Assumed the two odd numbers keep the total odd; odd + odd is even — \\(17 + 13 = 30\\) — and \\(30 + 10 = 40\\) is even.",
+        "description": "Chose Cannot tell, because many different numbers can be added to \\(247\\).",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Thought the other score could be anything; but the total \\(512\\) is fixed, so the other score is \\(512 − 247 = 265\\), which is odd.",
         "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       },
       {
         "misconceptionId": "G4-PARITY:r1-B",
-        "description": "Chose Odd, because the biggest number \\(17\\) is odd, and the biggest number decides.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Took the parity from \\(17\\) alone; every number counts — \\(17 + 13 = 30\\), then \\(30 + 10 = 40\\), both even.",
+        "description": "Chose Even, because \\(512 − 247\\) is even − odd, and that gives an even number.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Applied a wrong rule to \\(512 − 247\\); even − odd is odd, because one is left unpaired — \\(512 − 247 = 265\\), which is odd.",
         "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       },
       {
         "misconceptionId": "G4-PARITY:r1-C",
-        "description": "Chose Odd, because a total of three groups is always odd.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Counted the three groups and took the parity from that count; parity comes from the numbers — \\(17 + 13 + 10 = 40\\), which is even.",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose Even, because odd + even is even.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Odd + even is even\".",
+        "remediation": "Applied a wrong rule; odd + even is odd, so an even score added to \\(247\\) could never give the even total \\(512\\)."
       }
     ]
   },
@@ -1825,52 +1825,52 @@ const recheckItems = [
     "order": 2,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "Lakshmi says every multiple of \\(4\\) is a square number. Which number shows that she is wrong?",
+    "question": "Sita writes four statements about numbers. Which statement is true?",
     "options": [
       {
-        "text": "\\(16\\)",
+        "text": "\\(64\\) is a square number and a factor of \\(16\\)",
         "correct": false,
-        "feedback": "Chose \\(16\\). Picked a multiple of \\(4\\) that IS a square, since \\(16 = 4 × 4\\), so it agrees with Lakshmi instead of showing her wrong. \\(12\\) is a multiple of \\(4\\) but not a square.",
+        "feedback": "Chose the statement about \\(64\\). \\(64 = 8 × 8\\) is square, but \\(64\\) is bigger than \\(16\\), so it cannot divide \\(16\\); it is a multiple of \\(16\\), not a factor. Only the statement about \\(81\\) has both parts true.",
         "misconceptionId": "G4-SQUARE:r2-A"
       },
       {
-        "text": "\\(25\\)",
+        "text": "\\(18\\) is a square number and a factor of \\(54\\)",
         "correct": false,
-        "feedback": "Chose \\(25\\). Reversed the claim and found a square, \\(25 = 5 × 5\\), that is not a multiple of \\(4\\), but her claim starts from multiples of \\(4\\), so the example must be one. \\(12\\) is.",
-        "misconceptionId": "G4-COUNTEREX:r2-B"
+        "feedback": "Chose the statement about \\(18\\). Took \\(18\\) as a square because \\(9 + 9 = 18\\), but adding equal numbers makes a double, and squares multiply: \\(9 × 9 = 81\\). \\(18\\) is a factor of \\(54\\), yet both parts must be true.",
+        "misconceptionId": "G4-SQUARE:r2-B"
       },
       {
-        "text": "\\(12\\)",
+        "text": "\\(81\\) is a square number and a factor of \\(162\\)",
         "correct": true,
-        "feedback": "Correct. \\(12 = 4 × 3\\) is a multiple of \\(4\\), and no number times itself gives \\(12\\), so \\(12\\) is not square and Lakshmi is wrong."
+        "feedback": "Correct. \\(81 = 9 × 9\\), so it is square, and \\(81 × 2 = 162\\), so \\(81\\) is a factor of \\(162\\). Both parts are true."
       },
       {
-        "text": "\\(14\\)",
+        "text": "\\(49\\) is a square number and a factor of \\(100\\)",
         "correct": false,
-        "feedback": "Chose \\(14\\). Picked an even number, but counting \\(4\\); \\(8\\); \\(12\\); \\(16\\) skips \\(14\\), so \\(14\\) is not a multiple of \\(4\\) and cannot test the claim. \\(12\\) is a multiple of \\(4\\) and not square.",
-        "misconceptionId": "G4-COUNTEREX:r2-D"
+        "feedback": "Chose the statement about \\(49\\). Divided \\(100\\) by \\(49\\), got \\(2\\) remainder \\(2\\), and ignored the remainder, so \\(49\\) is not a factor of \\(100\\) even though \\(49 = 7 × 7\\) is square. The statement about \\(81\\) is true.",
+        "misconceptionId": "G4-PARITY:r2-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the number that shows Kiran's claim about squares is wrong.",
+    "backward": "Earlier in this chapter the same skill was used for testing statements about \\(25\\) and \\(50\\).",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-SQUARE:r2-A",
-        "description": "Chose \\(16\\)",
-        "rootCause": "Square Number Confused — Picked a multiple of \\(4\\) that IS a square, since \\(16 = 4 × 4\\), so it agrees with Lakshmi instead of showing her wrong.",
-        "remediation": "\\(12\\) is a multiple of \\(4\\) but not a square."
+        "description": "Chose \\(64\\) is a square number and a factor of \\(16\\)",
+        "rootCause": "Square Number Confused — \\(64 = 8 × 8\\) is square, but \\(64\\) is bigger than \\(16\\), so it cannot divide \\(16\\); it is a multiple of \\(16\\), not a factor.",
+        "remediation": "Only the statement about \\(81\\) has both parts true."
       },
       {
-        "misconceptionId": "G4-COUNTEREX:r2-B",
-        "description": "Chose \\(25\\)",
-        "rootCause": "Claim Accepted Without Checking It — Reversed the claim and found a square, \\(25 = 5 × 5\\), that is not a multiple of \\(4\\), but her claim starts from multiples of \\(4\\), so the example must be one.",
-        "remediation": "\\(12\\) is."
+        "misconceptionId": "G4-SQUARE:r2-B",
+        "description": "Chose \\(18\\) is a square number and a factor of \\(54\\)",
+        "rootCause": "Square Number Confused — Took \\(18\\) as a square because \\(9 + 9 = 18\\), but adding equal numbers makes a double, and squares multiply: \\(9 × 9 = 81\\).",
+        "remediation": "\\(18\\) is a factor of \\(54\\), yet both parts must be true."
       },
       {
-        "misconceptionId": "G4-COUNTEREX:r2-D",
-        "description": "Chose \\(14\\)",
-        "rootCause": "Claim Accepted Without Checking It — Picked an even number, but counting \\(4\\); \\(8\\); \\(12\\); \\(16\\) skips \\(14\\), so \\(14\\) is not a multiple of \\(4\\) and cannot test the claim.",
-        "remediation": "\\(12\\) is a multiple of \\(4\\) and not square."
+        "misconceptionId": "G4-PARITY:r2-D",
+        "description": "Chose \\(49\\) is a square number and a factor of \\(100\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Divided \\(100\\) by \\(49\\), got \\(2\\) remainder \\(2\\), and ignored the remainder, so \\(49\\) is not a factor of \\(100\\) even though \\(49 = 7 × 7\\) is square.",
+        "remediation": "The statement about \\(81\\) is true."
       }
     ]
   },
@@ -1879,52 +1879,52 @@ const recheckItems = [
     "order": 3,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Lakshmi pays a price exactly with only ₹ \\(50\\) notes. The price is more than ₹ \\(560\\) and less than ₹ \\(640\\). What is the price?",
+    "question": "Anil packs mangoes in trays of \\(20\\) exactly. The same mangoes also fill baskets of \\(25\\) exactly. Which number of mangoes works?",
     "options": [
       {
-        "text": "₹ \\(600\\)",
+        "text": "\\(600\\)",
         "correct": true,
-        "feedback": "Correct. Count in fifties: \\(550\\); \\(600\\); \\(650\\). Only \\(600\\) is more than \\(560\\) and less than \\(640\\)."
+        "feedback": "Correct. \\(600 = 20 × 30\\) and \\(600 = 25 × 24\\), so both the trays and the baskets fill exactly."
       },
       {
-        "text": "₹ \\(550\\)",
+        "text": "\\(605\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(550\\). Stopped below the range; \\(550\\) is less than \\(560\\), so it cannot be the price.",
-        "misconceptionId": "G4-ORDER:r3-B"
+        "feedback": "Chose \\(605\\). Took \\(5\\), the number that divides both \\(20\\) and \\(25\\), and chose a multiple of \\(5\\); \\(605\\) ends in \\(5\\), so trays of \\(20\\) leave \\(5\\) mangoes over. The number must be in both counts.",
+        "misconceptionId": "G4-MULTIPLES:r3-B"
       },
       {
-        "text": "₹ \\(650\\)",
+        "text": "\\(480\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(650\\). Went past the range; \\(650\\) is more than \\(640\\), so it cannot be the price.",
-        "misconceptionId": "G4-OTHER:r3-C"
+        "feedback": "Chose \\(480\\). Checked only the trays of \\(20\\) — \\(480 = 20 × 24\\) — and skipped the baskets of \\(25\\); counting in twenty-fives goes \\(475\\); \\(500\\), missing \\(480\\).",
+        "misconceptionId": "G4-MULTIPLES:r3-C"
       },
       {
-        "text": "₹ \\(575\\)",
+        "text": "\\(45\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(575\\). Counted in twenty-fives instead of fifties; ₹ \\(50\\) notes cannot make \\(575\\), because \\(575\\) ends in \\(75\\).",
-        "misconceptionId": "G4-COUNT:r3-D"
+        "feedback": "Chose \\(45\\). Added the two sizes, \\(20 + 25 = 45\\), but a number that fills both exactly must be in both counts; \\(45\\) is in neither the twenties count nor the twenty-fives count.",
+        "misconceptionId": "G4-MULTIPLES:r3-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding a multiple of \\(50\\) between two bounds.",
+    "backward": "Earlier in this chapter the same skill was used for finding a number that fits two multiple conditions.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-ORDER:r3-B",
-        "description": "Chose ₹ \\(550\\)",
-        "rootCause": "Numbers Compared or Ordered Incorrectly — Stopped below the range; \\(550\\) is less than \\(560\\), so it cannot be the price.",
-        "remediation": "Compare the number of digits first, then the digits place by place from the left."
+        "misconceptionId": "G4-MULTIPLES:r3-B",
+        "description": "Chose \\(605\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Took \\(5\\), the number that divides both \\(20\\) and \\(25\\), and chose a multiple of \\(5\\); \\(605\\) ends in \\(5\\), so trays of \\(20\\) leave \\(5\\) mangoes over.",
+        "remediation": "The number must be in both counts."
       },
       {
-        "misconceptionId": "G4-OTHER:r3-C",
-        "description": "Chose ₹ \\(650\\)",
-        "rootCause": "Not Yet Grouped (Grade 4) — Went past the range; \\(650\\) is more than \\(640\\), so it cannot be the price.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "misconceptionId": "G4-MULTIPLES:r3-C",
+        "description": "Chose \\(480\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Checked only the trays of \\(20\\) — \\(480 = 20 × 24\\) — and skipped the baskets of \\(25\\); counting in twenty-fives goes \\(475\\); \\(500\\), missing \\(480\\).",
+        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       },
       {
-        "misconceptionId": "G4-COUNT:r3-D",
-        "description": "Chose ₹ \\(575\\)",
-        "rootCause": "Counting Off-By-One — Counted in twenty-fives instead of fifties; ₹ \\(50\\) notes cannot make \\(575\\), because \\(575\\) ends in \\(75\\).",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "misconceptionId": "G4-MULTIPLES:r3-D",
+        "description": "Chose \\(45\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Added the two sizes, \\(20 + 25 = 45\\), but a number that fills both exactly must be in both counts; \\(45\\) is in neither the twenties count nor the twenty-fives count.",
+        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       }
     ]
   },
@@ -1933,52 +1933,52 @@ const recheckItems = [
     "order": 4,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "The temperature fell by the same amount each hour: \\(17\\); \\(11\\); \\(5\\); \\(−1\\). What will the next reading be?",
+    "question": "A sequence doubles each time. Its 7th term is \\(192\\). What is its 3rd term?",
     "options": [
       {
-        "text": "\\(5\\)",
+        "text": "\\(48\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\). Subtracted \\(1\\) from \\(6\\) instead of \\(6\\) from \\(−1\\), swapping to stay above zero; \\(−1 − 6 = −7\\).",
-        "misconceptionId": "G4-NEGATIVE:r4-A"
+        "feedback": "Chose \\(48\\). Divided \\(192\\) by \\(4\\), the number of steps from the 3rd term to the 7th; going back undoes a doubling four times, so \\(192 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 12\\).",
+        "misconceptionId": "G4-INVERSE:r4-A"
       },
       {
-        "text": "\\(−7\\)",
+        "text": "\\(12\\)",
         "correct": true,
-        "feedback": "Correct. The fall is \\(17 − 11 = 6\\) each hour, so the next reading is \\(−1 − 6 = −7\\)."
+        "feedback": "Correct. From the 7th term to the 3rd is four steps back, each a halving: \\(192\\); \\(96\\); \\(48\\); \\(24\\); \\(12\\) — the 3rd term is \\(12\\)."
       },
       {
-        "text": "\\(0\\)",
+        "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(0\\). Stopped at zero, treating it as the lowest reading; the scale continues below zero, so \\(−1 − 6 = −7\\).",
-        "misconceptionId": "G4-NEGATIVE:r4-C"
+        "feedback": "Chose \\(6\\). Halved five times instead of four, landing on the 2nd term; four halvings back from \\(192\\) give \\(96\\); \\(48\\); \\(24\\); \\(12\\).",
+        "misconceptionId": "G4-WRONGOP:r4-C"
       },
       {
-        "text": "\\(−6\\)",
+        "text": "\\(188\\)",
         "correct": false,
-        "feedback": "Chose \\(−6\\). Counted back \\(6\\) from \\(−1\\) with \\(−1\\) itself as the first count; six whole steps below \\(−1\\) is \\(−7\\).",
-        "misconceptionId": "G4-MULTIPLES:r4-D"
+        "feedback": "Chose \\(188\\). Took away \\(4\\), the number of steps, from \\(192\\); the rule is doubling, so going back means halving four times, which gives \\(12\\).",
+        "misconceptionId": "G4-RULE:r4-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for continuing a pattern across zero.",
+    "backward": "Earlier in this chapter the same skill was used for working backwards along a doubling sequence.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-NEGATIVE:r4-A",
-        "description": "Chose \\(5\\)",
-        "rootCause": "Negative Number Error (Temperature) — Subtracted \\(1\\) from \\(6\\) instead of \\(6\\) from \\(−1\\), swapping to stay above zero; \\(−1 − 6 = −7\\).",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+        "misconceptionId": "G4-INVERSE:r4-A",
+        "description": "Chose \\(48\\)",
+        "rootCause": "Inverse Operation Not Used to Check — Divided \\(192\\) by \\(4\\), the number of steps from the 3rd term to the 7th; going back undoes a doubling four times, so \\(192 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 12\\).",
+        "remediation": "Check a sum by taking one part from the total, and a difference by adding; to work back, undo each change with its inverse."
       },
       {
-        "misconceptionId": "G4-NEGATIVE:r4-C",
-        "description": "Chose \\(0\\)",
-        "rootCause": "Negative Number Error (Temperature) — Stopped at zero, treating it as the lowest reading; the scale continues below zero, so \\(−1 − 6 = −7\\).",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+        "misconceptionId": "G4-WRONGOP:r4-C",
+        "description": "Chose \\(6\\)",
+        "rootCause": "Wrong Operation Substituted — Halved five times instead of four, landing on the 2nd term; four halvings back from \\(192\\) give \\(96\\); \\(48\\); \\(24\\); \\(12\\).",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
       },
       {
-        "misconceptionId": "G4-MULTIPLES:r4-D",
-        "description": "Chose \\(−6\\)",
-        "rootCause": "Multiple Missed When Counting in a Table — Counted back \\(6\\) from \\(−1\\) with \\(−1\\) itself as the first count; six whole steps below \\(−1\\) is \\(−7\\).",
-        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
+        "misconceptionId": "G4-RULE:r4-D",
+        "description": "Chose \\(188\\)",
+        "rootCause": "Sequence Rule Misread — Took away \\(4\\), the number of steps, from \\(192\\); the rule is doubling, so going back means halving four times, which gives \\(12\\).",
+        "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       }
     ]
   },
@@ -1987,52 +1987,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C3",
     "clusterName": "Divisibility rules",
-    "question": "□ stands for the missing digit. Arjun's number \\(83\\)□ must pass both the test for \\(2\\) and the test for \\(5\\). What is □?",
+    "question": "Rekha has between \\(746\\) and \\(756\\) stickers. She can stick them in rows of \\(2\\) exactly and in rows of \\(5\\) exactly. How many stickers does she have?",
     "options": [
       {
-        "text": "\\(7\\)",
+        "text": "\\(751\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). Added the divisors \\(2\\) and \\(5\\) to get a digit; \\(837\\) ends in \\(7\\), which is odd and not \\(0\\) or \\(5\\), so both tests fail. Only the ending \\(0\\) works.",
-        "misconceptionId": "G4-PARITY:r5-A"
+        "feedback": "Chose \\(751\\). Took the middle number of the range; \\(751\\) ends in \\(1\\), so it fails both tests. Only the ending \\(0\\) passes both, and \\(750\\) is the one in the range.",
+        "misconceptionId": "G4-DIVTEST:r5-A"
       },
       {
-        "text": "\\(2\\)",
+        "text": "\\(747\\)",
         "correct": false,
-        "feedback": "Chose \\(2\\). Applied only the test for \\(2\\); \\(832\\) is even but does not end in \\(0\\) or \\(5\\), so the test for \\(5\\) fails. Only the ending \\(0\\) passes both.",
-        "misconceptionId": "G4-DIVTEST:r5-B"
+        "feedback": "Chose \\(747\\). Added the divisors \\(2\\) and \\(5\\) to get the ones digit \\(7\\); \\(747\\) ends in \\(7\\), which is odd and not \\(0\\) or \\(5\\), so both tests fail. \\(750\\) ends in \\(0\\).",
+        "misconceptionId": "G4-PARITY:r5-B"
       },
       {
-        "text": "\\(5\\)",
+        "text": "\\(755\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\). Applied only the test for \\(5\\); \\(835\\) ends in \\(5\\), so it is odd and fails the test for \\(2\\). Only the ending \\(0\\) passes both.",
+        "feedback": "Chose \\(755\\). Applied only the test for \\(5\\); \\(755\\) ends in \\(5\\), so it is odd and rows of \\(2\\) would not be equal. \\(750\\) ends in \\(0\\), passing both tests.",
         "misconceptionId": "G4-DIVTEST:r5-C"
       },
       {
-        "text": "\\(0\\)",
+        "text": "\\(750\\)",
         "correct": true,
-        "feedback": "Correct. The test for \\(5\\) needs the ending \\(0\\) or \\(5\\), and the test for \\(2\\) needs an even ending; only \\(0\\) does both, giving \\(830\\)."
+        "feedback": "Correct. Passing the tests for \\(2\\) and \\(5\\) together needs the ones digit \\(0\\), and the only number between \\(746\\) and \\(756\\) that ends in \\(0\\) is \\(750\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for choosing a ones digit that satisfies two divisibility tests at once.",
+    "backward": "Earlier in this chapter the same skill was used for finding a number in a range that passes the tests for \\(2\\) and \\(5\\) together.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PARITY:r5-A",
-        "description": "Chose \\(7\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Added the divisors \\(2\\) and \\(5\\) to get a digit; \\(837\\) ends in \\(7\\), which is odd and not \\(0\\) or \\(5\\), so both tests fail.",
-        "remediation": "Only the ending \\(0\\) works."
+        "misconceptionId": "G4-DIVTEST:r5-A",
+        "description": "Chose \\(751\\)",
+        "rootCause": "Divisibility Test Misapplied — Took the middle number of the range; \\(751\\) ends in \\(1\\), so it fails both tests.",
+        "remediation": "Only the ending \\(0\\) passes both, and \\(750\\) is the one in the range."
       },
       {
-        "misconceptionId": "G4-DIVTEST:r5-B",
-        "description": "Chose \\(2\\)",
-        "rootCause": "Divisibility Test Misapplied — Applied only the test for \\(2\\); \\(832\\) is even but does not end in \\(0\\) or \\(5\\), so the test for \\(5\\) fails.",
-        "remediation": "Only the ending \\(0\\) passes both."
+        "misconceptionId": "G4-PARITY:r5-B",
+        "description": "Chose \\(747\\)",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Added the divisors \\(2\\) and \\(5\\) to get the ones digit \\(7\\); \\(747\\) ends in \\(7\\), which is odd and not \\(0\\) or \\(5\\), so both tests fail.",
+        "remediation": "\\(750\\) ends in \\(0\\)."
       },
       {
         "misconceptionId": "G4-DIVTEST:r5-C",
-        "description": "Chose \\(5\\)",
-        "rootCause": "Divisibility Test Misapplied — Applied only the test for \\(5\\); \\(835\\) ends in \\(5\\), so it is odd and fails the test for \\(2\\).",
-        "remediation": "Only the ending \\(0\\) passes both."
+        "description": "Chose \\(755\\)",
+        "rootCause": "Divisibility Test Misapplied — Applied only the test for \\(5\\); \\(755\\) ends in \\(5\\), so it is odd and rows of \\(2\\) would not be equal.",
+        "remediation": "\\(750\\) ends in \\(0\\), passing both tests."
       }
     ]
   },
@@ -2041,52 +2041,52 @@ const recheckItems = [
     "order": 6,
     "cluster": "C6",
     "clusterName": "Patterns and testing statements",
-    "question": "Padma strings \\(26\\) beads in the repeating group gold; silver; silver; silver. How many gold beads does she use?",
+    "question": "Vijay says, \"Every square number is a multiple of \\(4\\).\" Which of these numbers can be used to test the claim?",
     "options": [
       {
-        "text": "\\(6\\)",
+        "text": "\\(8\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). Dropped the \\(2\\) leftover beads after the \\(6\\) full groups, but they begin with a gold bead, so one more gold is strung.",
-        "misconceptionId": "G4-REPEAT:r6-A"
+        "feedback": "Chose \\(8\\). Multiplied \\(2 × 2 × 2 = 8\\) and took it as a square, but a square uses the same number twice, not three times; \\(8\\) is not a square, so it cannot test a claim about squares.",
+        "misconceptionId": "G4-COUNTEREX:r6-A"
       },
       {
-        "text": "\\(7\\)",
+        "text": "\\(25\\)",
         "correct": true,
-        "feedback": "Correct. \\(26 ÷ 4 = 6\\) remainder \\(2\\), so \\(6\\) full groups hold one gold each; the leftover pair gold; silver adds one more. \\(6 + 1 = 7\\)."
+        "feedback": "Correct. \\(25 = 5 × 5\\) is a square number, so it can test the claim; and \\(25\\) is not a multiple of \\(4\\), so it even shows the claim is false."
       },
       {
-        "text": "\\(9\\)",
+        "text": "\\(20\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\). Divided \\(26\\) by \\(3\\), missing one silver bead in the group of four; \\(26 ÷ 4 = 6\\) remainder \\(2\\) is the right division.",
-        "misconceptionId": "G4-REPEAT:r6-C"
+        "feedback": "Chose \\(20\\). Picked a multiple of \\(4\\) to match the claim, but the claim is about square numbers; \\(20\\) is not a square, so it cannot test it.",
+        "misconceptionId": "G4-COUNTEREX:r6-C"
       },
       {
-        "text": "\\(19\\)",
+        "text": "\\(35\\)",
         "correct": false,
-        "feedback": "Chose \\(19\\). Counted the silver beads; \\(6\\) groups of \\(3\\) silvers plus \\(1\\) leftover silver makes \\(19\\), but the question asks for gold.",
-        "misconceptionId": "G4-WRONGQ:r6-D"
+        "feedback": "Chose \\(35\\). Took \\(35\\) as a square because it sits next to \\(36 = 6 × 6\\), but a number beside a square is not itself a square; \\(35\\) cannot test the claim.",
+        "misconceptionId": "G4-COUNTEREX:r6-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for counting stars in the first \\(23\\) festival lights.",
+    "backward": "Earlier in this chapter the same skill was used for choosing a number that can test a claim about square numbers.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-REPEAT:r6-A",
-        "description": "Chose \\(6\\)",
-        "rootCause": "Repeating Pattern Position Miscounted — Dropped the \\(2\\) leftover beads after the \\(6\\) full groups, but they begin with a gold bead, so one more gold is strung.",
-        "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
+        "misconceptionId": "G4-COUNTEREX:r6-A",
+        "description": "Chose \\(8\\)",
+        "rootCause": "Claim Accepted Without Checking It — Multiplied \\(2 × 2 × 2 = 8\\) and took it as a square, but a square uses the same number twice, not three times; \\(8\\) is not a square, so it cannot test a claim about squares.",
+        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       },
       {
-        "misconceptionId": "G4-REPEAT:r6-C",
-        "description": "Chose \\(9\\)",
-        "rootCause": "Repeating Pattern Position Miscounted — Divided \\(26\\) by \\(3\\), missing one silver bead in the group of four; \\(26 ÷ 4 = 6\\) remainder \\(2\\) is the right division.",
-        "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
+        "misconceptionId": "G4-COUNTEREX:r6-C",
+        "description": "Chose \\(20\\)",
+        "rootCause": "Claim Accepted Without Checking It — Picked a multiple of \\(4\\) to match the claim, but the claim is about square numbers; \\(20\\) is not a square, so it cannot test it.",
+        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       },
       {
-        "misconceptionId": "G4-WRONGQ:r6-D",
-        "description": "Chose \\(19\\)",
-        "rootCause": "Wrong Value Reported — Counted the silver beads; \\(6\\) groups of \\(3\\) silvers plus \\(1\\) leftover silver makes \\(19\\), but the question asks for gold.",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
+        "misconceptionId": "G4-COUNTEREX:r6-D",
+        "description": "Chose \\(35\\)",
+        "rootCause": "Claim Accepted Without Checking It — Took \\(35\\) as a square because it sits next to \\(36 = 6 × 6\\), but a number beside a square is not itself a square; \\(35\\) cannot test the claim.",
+        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       }
     ]
   },
@@ -2095,52 +2095,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C1",
     "clusterName": "Odd and even numbers",
-    "question": "Two train coaches have numbers that add up to \\(431\\). One coach is numbered \\(258\\). Is the other coach number odd or even, and why?",
+    "question": "Anita counts in fours: \\(4\\); \\(8\\); \\(12\\); and more. She says the 35th number will be even. Is she right, and why?",
     "options": [
       {
-        "text": "Odd, because an even number needs an odd number to make an odd total.",
+        "text": "Yes, because every number you say counting in fours is even.",
         "correct": true,
-        "feedback": "Correct. \\(431\\) is odd and \\(258\\) is even; even + odd is odd, so the other number must be odd — in fact \\(431 − 258 = 173\\)."
+        "feedback": "Correct. Counting in fours adds even \\(4\\) each time, and even + even is even, so every number said is even — the 35th is \\(35 × 4 = 140\\)."
       },
       {
-        "text": "Even, because the other number must match even \\(258\\).",
+        "text": "Cannot tell, because only the first three numbers are shown.",
         "correct": false,
-        "feedback": "Chose \"even, to match \\(258\\)\". Assumed the two numbers must share their parity; even + even gives an even total, not \\(431\\) — the other number is \\(173\\), which is odd.",
+        "feedback": "Chose \"cannot tell\". Thought the pattern might change after three numbers; the rule is fixed, add \\(4\\) each time, and every number it makes is even, including the 35th, which is \\(140\\).",
         "misconceptionId": "G4-PARITY:r7-B"
       },
       {
-        "text": "Odd, because an odd total comes from two odd numbers.",
+        "text": "No, because the last digits keep changing, so an odd digit must come sooner or later.",
         "correct": false,
-        "feedback": "Chose \"odd, two odds needed\". Assumed an odd total comes from odd + odd; odd + odd is even, so two odd numbers could never make \\(431\\) — it is even + odd that is odd.",
+        "feedback": "Chose \"no, an odd digit must come\". Saw the last digits change, \\(4\\); \\(8\\); \\(2\\); \\(6\\); \\(0\\), and thought they would reach an odd digit; they only repeat these five even digits, so every number is even and the 35th is \\(140\\).",
         "misconceptionId": "G4-PARITY:r7-C"
       },
       {
-        "text": "Even, because the other number is \\(431 − 258\\), and odd − even is even.",
+        "text": "No, because \\(35\\) is odd, so the 35th number is odd.",
         "correct": false,
-        "feedback": "Chose \"even, odd − even is even\". Applied a wrong rule to \\(431 − 258\\); odd − even is odd, because one is left unpaired — \\(431 − 258 = 173\\), which is odd.",
+        "feedback": "Chose \"no, \\(35\\) is odd\". Took the parity from the position \\(35\\) instead of the number said; the 35th number is \\(140\\), which ends in even \\(0\\).",
         "misconceptionId": "G4-PARITY:r7-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for deciding if a missing number in an addition is odd or even.",
+    "backward": "Multiples, from Stage 4.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PARITY:r7-B",
-        "description": "Chose Even, because the other number must match even \\(258\\).",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — To match \\(258\\)\".",
-        "remediation": "Assumed the two numbers must share their parity; even + even gives an even total, not \\(431\\) — the other number is \\(173\\), which is odd."
+        "description": "Chose Cannot tell, because only the first three numbers are shown.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Thought the pattern might change after three numbers; the rule is fixed, add \\(4\\) each time, and every number it makes is even, including the 35th, which is \\(140\\).",
+        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       },
       {
         "misconceptionId": "G4-PARITY:r7-C",
-        "description": "Chose Odd, because an odd total comes from two odd numbers.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Two odds needed\".",
-        "remediation": "Assumed an odd total comes from odd + odd; odd + odd is even, so two odd numbers could never make \\(431\\) — it is even + odd that is odd."
+        "description": "Chose No, because the last digits keep changing, so an odd digit must come sooner or later.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — An odd digit must come\".",
+        "remediation": "Saw the last digits change, \\(4\\); \\(8\\); \\(2\\); \\(6\\); \\(0\\), and thought they would reach an odd digit; they only repeat these five even digits, so every number is even and the 35th is \\(140\\)."
       },
       {
         "misconceptionId": "G4-PARITY:r7-D",
-        "description": "Chose Even, because the other number is \\(431 − 258\\), and odd − even is even.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Odd − even is even\".",
-        "remediation": "Applied a wrong rule to \\(431 − 258\\); odd − even is odd, because one is left unpaired — \\(431 − 258 = 173\\), which is odd."
+        "description": "Chose No, because \\(35\\) is odd, so the 35th number is odd.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — \\(35\\) is odd\".",
+        "remediation": "Took the parity from the position \\(35\\) instead of the number said; the 35th number is \\(140\\), which ends in even \\(0\\)."
       }
     ]
   },
@@ -2149,52 +2149,52 @@ const recheckItems = [
     "order": 8,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "Nikhil writes four statements about numbers. Which statement is true?",
+    "question": "How many square numbers are there between \\(20\\) and \\(150\\)?",
     "options": [
       {
-        "text": "\\(30\\) is a square number and a factor of \\(60\\)",
+        "text": "\\(7\\)",
         "correct": false,
-        "feedback": "Chose the statement about \\(30\\). Took \\(30\\) as a square because \\(5 × 6 = 30\\), but the two factors must be equal. \\(30\\) is a factor of \\(60\\), yet both parts must be true; the statement about \\(36\\) is.",
+        "feedback": "Chose \\(7\\). Subtracted the square roots \\(12 − 5 = 7\\), but both ends count: \\(5\\); \\(6\\); \\(7\\); \\(8\\); \\(9\\); \\(10\\); \\(11\\); \\(12\\) is eight numbers, so there are eight squares from \\(25\\) to \\(144\\).",
         "misconceptionId": "G4-SQUARE:r8-A"
       },
       {
-        "text": "\\(25\\) is a square number and a factor of \\(60\\)",
+        "text": "\\(12\\)",
         "correct": false,
-        "feedback": "Chose the statement about \\(25\\). Divided \\(60\\) by \\(25\\), got \\(2\\) remainder \\(10\\), and ignored the remainder, so \\(25\\) is not a factor of \\(60\\) even though \\(25 = 5 × 5\\) is square. The statement about \\(36\\) is true.",
-        "misconceptionId": "G4-PARITY:r8-B"
+        "feedback": "Chose \\(12\\). Counted from \\(1 × 1\\) and ignored the lower limit; \\(1\\); \\(4\\); \\(9\\); \\(16\\) are all below \\(20\\). Only \\(25\\) up to \\(144\\) are between \\(20\\) and \\(150\\) — eight numbers.",
+        "misconceptionId": "G4-COUNT:r8-B"
       },
       {
-        "text": "\\(36\\) is a square number and a factor of \\(72\\)",
+        "text": "\\(8\\)",
         "correct": true,
-        "feedback": "Correct. \\(36 = 6 × 6\\), so it is square, and \\(36 × 2 = 72\\), so \\(36\\) is a factor of \\(72\\). Both parts are true."
+        "feedback": "Correct. The squares from \\(5 × 5 = 25\\) up to \\(12 × 12 = 144\\) all lie between \\(20\\) and \\(150\\): \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\); \\(100\\); \\(121\\); \\(144\\) — eight of them."
       },
       {
-        "text": "\\(18\\) is a square number and a factor of \\(36\\)",
+        "text": "\\(9\\)",
         "correct": false,
-        "feedback": "Chose the statement about \\(18\\). Took \\(18\\) as a square because \\(9 + 9 = 18\\), but adding equal numbers makes a double, and squares multiply: \\(9 × 9 = 81\\). \\(18\\) is a factor of \\(36\\), yet both parts must be true.",
-        "misconceptionId": "G4-SQUARE:r8-D"
+        "feedback": "Chose \\(9\\). Counted \\(16 = 4 × 4\\) as well, but \\(16\\) is less than \\(20\\), so it is outside. Between \\(20\\) and \\(150\\) there are eight: \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\); \\(100\\); \\(121\\); \\(144\\).",
+        "misconceptionId": "G4-COUNT:r8-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for testing statements about \\(25\\) and \\(50\\).",
+    "backward": "Earlier in this chapter the same skill was used for counting the square numbers between two limits.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-SQUARE:r8-A",
-        "description": "Chose \\(30\\) is a square number and a factor of \\(60\\)",
-        "rootCause": "Square Number Confused — Took \\(30\\) as a square because \\(5 × 6 = 30\\), but the two factors must be equal.",
-        "remediation": "\\(30\\) is a factor of \\(60\\), yet both parts must be true; the statement about \\(36\\) is."
+        "description": "Chose \\(7\\)",
+        "rootCause": "Square Number Confused — Subtracted the square roots \\(12 − 5 = 7\\), but both ends count: \\(5\\); \\(6\\); \\(7\\); \\(8\\); \\(9\\); \\(10\\); \\(11\\); \\(12\\) is eight numbers, so there are eight squares from \\(25\\) to \\(144\\).",
+        "remediation": "A square number is a number times itself, like 6 × 6 = 36; the two factors must be equal."
       },
       {
-        "misconceptionId": "G4-PARITY:r8-B",
-        "description": "Chose \\(25\\) is a square number and a factor of \\(60\\)",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Divided \\(60\\) by \\(25\\), got \\(2\\) remainder \\(10\\), and ignored the remainder, so \\(25\\) is not a factor of \\(60\\) even though \\(25 = 5 × 5\\) is square.",
-        "remediation": "The statement about \\(36\\) is true."
+        "misconceptionId": "G4-COUNT:r8-B",
+        "description": "Chose \\(12\\)",
+        "rootCause": "Counting Off-By-One — Counted from \\(1 × 1\\) and ignored the lower limit; \\(1\\); \\(4\\); \\(9\\); \\(16\\) are all below \\(20\\).",
+        "remediation": "Only \\(25\\) up to \\(144\\) are between \\(20\\) and \\(150\\) — eight numbers."
       },
       {
-        "misconceptionId": "G4-SQUARE:r8-D",
-        "description": "Chose \\(18\\) is a square number and a factor of \\(36\\)",
-        "rootCause": "Square Number Confused — Took \\(18\\) as a square because \\(9 + 9 = 18\\), but adding equal numbers makes a double, and squares multiply: \\(9 × 9 = 81\\).",
-        "remediation": "\\(18\\) is a factor of \\(36\\), yet both parts must be true."
+        "misconceptionId": "G4-COUNT:r8-D",
+        "description": "Chose \\(9\\)",
+        "rootCause": "Counting Off-By-One — Counted \\(16 = 4 × 4\\) as well, but \\(16\\) is less than \\(20\\), so it is outside.",
+        "remediation": "Between \\(20\\) and \\(150\\) there are eight: \\(25\\); \\(36\\); \\(49\\); \\(64\\); \\(81\\); \\(100\\); \\(121\\); \\(144\\)."
       }
     ]
   },
@@ -2203,52 +2203,52 @@ const recheckItems = [
     "order": 9,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Sita can pay an amount exactly with only ₹ \\(50\\) notes, and also exactly with only ₹ \\(100\\) notes. Which could be the amount?",
+    "question": "Kavya says every multiple of \\(12\\) is a multiple of \\(6\\). Joy says every multiple of \\(12\\) is a multiple of \\(8\\). Who is right, and why?",
     "options": [
       {
-        "text": "₹ \\(800\\)",
+        "text": "Only Kavya, because \\(12 = 6 × 2\\), but \\(12\\) itself is not a multiple of \\(8\\).",
         "correct": true,
-        "feedback": "Correct. \\(800\\) is eight ₹ \\(100\\) notes, and it ends in \\(00\\), so sixteen ₹ \\(50\\) notes also make it."
+        "feedback": "Correct. \\(12 = 6 × 2\\), so every multiple of \\(12\\) is in the sixes count; but \\(12\\) is a multiple of \\(12\\) and the eights count \\(8\\); \\(16\\); \\(24\\) skips it, so Joy is wrong."
       },
       {
-        "text": "₹ \\(810\\)",
+        "text": "Only Joy, because \\(8\\) is bigger than \\(6\\), so its count must be the stronger one.",
         "correct": false,
-        "feedback": "Chose ₹ \\(810\\). Treated ending in \\(0\\) as enough for both notes, but \\(810\\) is not in the fifties count: \\(800\\); \\(850\\).",
-        "misconceptionId": "G4-DIVTEST:r9-B"
+        "feedback": "Chose \"only Joy\". Judged by the size of \\(8\\) instead of testing the claim; the eights count \\(8\\); \\(16\\); \\(24\\) skips \\(12\\), so Joy is wrong, while every multiple of \\(12\\) is in the sixes count.",
+        "misconceptionId": "G4-COUNTEREX:r9-B"
       },
       {
-        "text": "₹ \\(750\\)",
+        "text": "Both of them, because \\(6\\), \\(8\\) and \\(12\\) are all even numbers.",
         "correct": false,
-        "feedback": "Chose ₹ \\(750\\). Counted in steps of \\(150\\), one note of each kind — \\(150\\); \\(300\\); \\(450\\); \\(600\\); \\(750\\) — but ₹ \\(100\\) notes alone cannot make \\(750\\).",
-        "misconceptionId": "G4-STEPCOUNT:r9-C"
+        "feedback": "Chose \"both of them\". Used the fact that all the numbers are even; being even does not make one count sit inside another, and \\(12\\) is not in the eights count.",
+        "misconceptionId": "G4-PARITY:r9-C"
       },
       {
-        "text": "₹ \\(850\\)",
+        "text": "Neither of them, because \\(12\\) breaks Joy's claim, so both claims fail.",
         "correct": false,
-        "feedback": "Chose ₹ \\(850\\). Checked only the ₹ \\(50\\) notes; \\(850\\) ends in \\(50\\), so ₹ \\(100\\) notes would leave ₹ \\(50\\) unpaid.",
-        "misconceptionId": "G4-INCOMPLETE:r9-D"
+        "feedback": "Chose \"neither\". Found that \\(12\\) breaks Joy's claim and decided that one failure breaks both; \\(12 = 6 × 2\\), so Kavya's claim still holds for every multiple of \\(12\\).",
+        "misconceptionId": "G4-COUNTEREX:r9-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding a number that fits two multiple conditions.",
+    "backward": "Earlier in this chapter the same skill was used for deciding which of two claims about multiples is true.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DIVTEST:r9-B",
-        "description": "Chose ₹ \\(810\\)",
-        "rootCause": "Divisibility Test Misapplied — Treated ending in \\(0\\) as enough for both notes, but \\(810\\) is not in the fifties count: \\(800\\); \\(850\\).",
-        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
+        "misconceptionId": "G4-COUNTEREX:r9-B",
+        "description": "Chose Only Joy, because \\(8\\) is bigger than \\(6\\), so its count must be the stronger one.",
+        "rootCause": "Claim Accepted Without Checking It — Judged by the size of \\(8\\) instead of testing the claim; the eights count \\(8\\); \\(16\\); \\(24\\) skips \\(12\\), so Joy is wrong, while every multiple of \\(12\\) is in the sixes count.",
+        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       },
       {
-        "misconceptionId": "G4-STEPCOUNT:r9-C",
-        "description": "Chose ₹ \\(750\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Counted in steps of \\(150\\), one note of each kind — \\(150\\); \\(300\\); \\(450\\); \\(600\\); \\(750\\) — but ₹ \\(100\\) notes alone cannot make \\(750\\).",
-        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+        "misconceptionId": "G4-PARITY:r9-C",
+        "description": "Chose Both of them, because \\(6\\), \\(8\\) and \\(12\\) are all even numbers.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Used the fact that all the numbers are even; being even does not make one count sit inside another, and \\(12\\) is not in the eights count.",
+        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       },
       {
-        "misconceptionId": "G4-INCOMPLETE:r9-D",
-        "description": "Chose ₹ \\(850\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Checked only the ₹ \\(50\\) notes; \\(850\\) ends in \\(50\\), so ₹ \\(100\\) notes would leave ₹ \\(50\\) unpaid.",
-        "remediation": "Write the steps as a short plan and tick each off; reread the question before giving the answer."
+        "misconceptionId": "G4-COUNTEREX:r9-D",
+        "description": "Chose Neither of them, because \\(12\\) breaks Joy's claim, so both claims fail.",
+        "rootCause": "Claim Accepted Without Checking It — Found that \\(12\\) breaks Joy's claim and decided that one failure breaks both; \\(12 = 6 × 2\\), so Kavya's claim still holds for every multiple of \\(12\\).",
+        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       }
     ]
   },
@@ -2257,52 +2257,52 @@ const recheckItems = [
     "order": 10,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "Asha writes a doubling pattern. Her 5th term is \\(128\\). What was her 1st term?",
+    "question": "A sequence has two hidden terms: \\(5\\); \\(13\\); ?; ?; \\(37\\). Which pair fills the gaps in order?",
     "options": [
       {
-        "text": "\\(4\\)",
+        "text": "\\(25\\); \\(37\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). Halved five times instead of four, going past the 1st term; four halvings back give \\(64\\); \\(32\\); \\(16\\); \\(8\\).",
-        "misconceptionId": "G4-WRONGOP:r10-A"
+        "feedback": "Chose \\(25\\); \\(37\\). Split the jump from \\(13\\) to \\(37\\) into two equal steps of \\(12\\), but three steps are needed to get from the 2nd term to the 5th; the step is \\(13 − 5 = 8\\), so the terms are \\(21\\) and \\(29\\).",
+        "misconceptionId": "G4-RULE:r10-A"
       },
       {
-        "text": "\\(8\\)",
+        "text": "\\(21\\); \\(29\\)",
         "correct": true,
-        "feedback": "Correct. From the 5th term take four halvings: \\(128\\); \\(64\\); \\(32\\); \\(16\\); \\(8\\) — the 1st term is \\(8\\)."
+        "feedback": "Correct. The step is \\(13 − 5 = 8\\): \\(13 + 8 = 21\\), \\(21 + 8 = 29\\), and the check \\(29 + 8 = 37\\) works."
       },
       {
-        "text": "\\(32\\)",
+        "text": "\\(29\\); \\(21\\)",
         "correct": false,
-        "feedback": "Chose \\(32\\). Halved only two times, stopping at the 3rd term; four halvings are needed: \\(128 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 8\\).",
-        "misconceptionId": "G4-INCOMPLETE:r10-C"
+        "feedback": "Chose \\(29\\); \\(21\\). Counted back from \\(37\\) in steps of \\(8\\) and wrote the terms in that order; the sequence goes up, so in order the gaps hold \\(21\\) and then \\(29\\).",
+        "misconceptionId": "G4-RULE:r10-C"
       },
       {
-        "text": "\\(120\\)",
+        "text": "\\(22\\); \\(31\\)",
         "correct": false,
-        "feedback": "Chose \\(120\\). Subtracted \\(2\\) four times instead of halving four times: \\(128 − 8 = 120\\); halving undoes doubling, giving \\(8\\).",
-        "misconceptionId": "G4-OPSWAP:r10-D"
+        "feedback": "Chose \\(22\\); \\(31\\). Counted from \\(5\\) up to \\(13\\) with both ends included, getting a step of \\(9\\); the step is \\(8\\), so the terms are \\(21\\) and \\(29\\).",
+        "misconceptionId": "G4-STEPCOUNT:r10-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for working backwards along a doubling sequence.",
+    "backward": "Earlier in this chapter the same skill was used for filling hidden terms by counting on in equal steps.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:r10-A",
-        "description": "Chose \\(4\\)",
-        "rootCause": "Wrong Operation Substituted — Halved five times instead of four, going past the 1st term; four halvings back give \\(64\\); \\(32\\); \\(16\\); \\(8\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "misconceptionId": "G4-RULE:r10-A",
+        "description": "Chose \\(25\\); \\(37\\)",
+        "rootCause": "Sequence Rule Misread — Split the jump from \\(13\\) to \\(37\\) into two equal steps of \\(12\\), but three steps are needed to get from the 2nd term to the 5th; the step is \\(13 − 5 = 8\\), so the terms are \\(21\\) and \\(29\\).",
+        "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       },
       {
-        "misconceptionId": "G4-INCOMPLETE:r10-C",
-        "description": "Chose \\(32\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Halved only two times, stopping at the 3rd term; four halvings are needed: \\(128 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 8\\).",
-        "remediation": "Write the steps as a short plan and tick each off; reread the question before giving the answer."
+        "misconceptionId": "G4-RULE:r10-C",
+        "description": "Chose \\(29\\); \\(21\\)",
+        "rootCause": "Sequence Rule Misread — Counted back from \\(37\\) in steps of \\(8\\) and wrote the terms in that order; the sequence goes up, so in order the gaps hold \\(21\\) and then \\(29\\).",
+        "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       },
       {
-        "misconceptionId": "G4-OPSWAP:r10-D",
-        "description": "Chose \\(120\\)",
-        "rootCause": "Wrong Operation Substituted — Subtracted \\(2\\) four times instead of halving four times: \\(128 − 8 = 120\\); halving undoes doubling, giving \\(8\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "misconceptionId": "G4-STEPCOUNT:r10-D",
+        "description": "Chose \\(22\\); \\(31\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Counted from \\(5\\) up to \\(13\\) with both ends included, getting a step of \\(9\\); the step is \\(8\\), so the terms are \\(21\\) and \\(29\\).",
+        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]
   },
@@ -2311,52 +2311,52 @@ const recheckItems = [
     "order": 11,
     "cluster": "C3",
     "clusterName": "Divisibility rules",
-    "question": "A hall's chairs make rows of \\(2\\) exactly and rows of \\(5\\) exactly. There are between \\(591\\) and \\(602\\) chairs. How many are there?",
+    "question": "How many of the numbers \\(250\\); \\(416\\); \\(630\\); \\(905\\); \\(718\\) are divisible by \\(10\\)?",
     "options": [
       {
-        "text": "\\(595\\)",
+        "text": "\\(4\\)",
         "correct": false,
-        "feedback": "Chose \\(595\\). Applied only the test for \\(5\\); \\(595\\) ends in \\(5\\), so it is odd and rows of \\(2\\) cannot be equal. \\(600\\) ends in \\(0\\), passing both tests.",
+        "feedback": "Chose \\(4\\). Counted the even numbers; \\(416\\) and \\(718\\) are even but do not end in \\(0\\), so they are not divisible by \\(10\\). Only \\(250\\) and \\(630\\) are.",
         "misconceptionId": "G4-DIVTEST:r11-A"
       },
       {
-        "text": "\\(598\\)",
+        "text": "\\(1\\)",
         "correct": false,
-        "feedback": "Chose \\(598\\). Applied only the test for \\(2\\); \\(598\\) is even but ends in \\(8\\), not \\(0\\) or \\(5\\), so rows of \\(5\\) fail. \\(600\\) ends in \\(0\\), passing both tests.",
+        "feedback": "Chose \\(1\\). Looked at the tens digit instead of the ones digit; \\(905\\) has \\(0\\) in the tens place, but the test for \\(10\\) looks at the ones digit, and \\(250\\) and \\(630\\) end in \\(0\\).",
         "misconceptionId": "G4-DIVTEST:r11-B"
       },
       {
-        "text": "\\(601\\)",
+        "text": "\\(3\\)",
         "correct": false,
-        "feedback": "Chose \\(601\\). Took the largest number in the range; \\(601\\) ends in \\(1\\), so it fails both tests. \\(600\\) is the number ending in \\(0\\).",
+        "feedback": "Chose \\(3\\). Counted the numbers ending in \\(0\\) or \\(5\\); that is the test for \\(5\\), and \\(905\\) ends in \\(5\\), not \\(0\\), so only \\(2\\) numbers pass the test for \\(10\\).",
         "misconceptionId": "G4-DIVTEST:r11-C"
       },
       {
-        "text": "\\(600\\)",
+        "text": "\\(2\\)",
         "correct": true,
-        "feedback": "Correct. Both tests together need the ones digit \\(0\\); between \\(591\\) and \\(602\\) only \\(600\\) ends in \\(0\\), and \\(600 = 300 × 2 = 120 × 5\\)."
+        "feedback": "Correct. Check the ones digits: \\(250\\) and \\(630\\) end in \\(0\\), so \\(2\\) of the numbers are divisible by \\(10\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding a number in a range that passes the tests for \\(2\\) and \\(5\\) together.",
+    "backward": "Earlier in this chapter the same skill was used for counting the numbers in a list that pass the test for \\(10\\).",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-DIVTEST:r11-A",
-        "description": "Chose \\(595\\)",
-        "rootCause": "Divisibility Test Misapplied — Applied only the test for \\(5\\); \\(595\\) ends in \\(5\\), so it is odd and rows of \\(2\\) cannot be equal.",
-        "remediation": "\\(600\\) ends in \\(0\\), passing both tests."
+        "description": "Chose \\(4\\)",
+        "rootCause": "Divisibility Test Misapplied — Counted the even numbers; \\(416\\) and \\(718\\) are even but do not end in \\(0\\), so they are not divisible by \\(10\\).",
+        "remediation": "Only \\(250\\) and \\(630\\) are."
       },
       {
         "misconceptionId": "G4-DIVTEST:r11-B",
-        "description": "Chose \\(598\\)",
-        "rootCause": "Divisibility Test Misapplied — Applied only the test for \\(2\\); \\(598\\) is even but ends in \\(8\\), not \\(0\\) or \\(5\\), so rows of \\(5\\) fail.",
-        "remediation": "\\(600\\) ends in \\(0\\), passing both tests."
+        "description": "Chose \\(1\\)",
+        "rootCause": "Divisibility Test Misapplied — Looked at the tens digit instead of the ones digit; \\(905\\) has \\(0\\) in the tens place, but the test for \\(10\\) looks at the ones digit, and \\(250\\) and \\(630\\) end in \\(0\\).",
+        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
       },
       {
         "misconceptionId": "G4-DIVTEST:r11-C",
-        "description": "Chose \\(601\\)",
-        "rootCause": "Divisibility Test Misapplied — Took the largest number in the range; \\(601\\) ends in \\(1\\), so it fails both tests.",
-        "remediation": "\\(600\\) is the number ending in \\(0\\)."
+        "description": "Chose \\(3\\)",
+        "rootCause": "Divisibility Test Misapplied — Counted the numbers ending in \\(0\\) or \\(5\\); that is the test for \\(5\\), and \\(905\\) ends in \\(5\\), not \\(0\\), so only \\(2\\) numbers pass the test for \\(10\\).",
+        "remediation": "Divisible by 2: even ones digit. By 5: ones digit 0 or 5. By 10: ones digit 0. By 100: last two digits 00."
       }
     ]
   },
@@ -2365,52 +2365,52 @@ const recheckItems = [
     "order": 12,
     "cluster": "C6",
     "clusterName": "Patterns and testing statements",
-    "question": "Nikhil says, \"Every multiple of \\(7\\) is an odd number.\" To check his claim, which number is useful to try?",
+    "question": "Rohan says, \"Every multiple of \\(8\\) is also a multiple of \\(12\\).\" Which number shows he is wrong?",
     "options": [
       {
-        "text": "\\(17\\)",
+        "text": "\\(20\\)",
         "correct": false,
-        "feedback": "Chose \\(17\\). Picked a number with the digit \\(7\\) in it, but \\(17\\) is not in the \\(7\\) times table, so it cannot test a claim about multiples of \\(7\\).",
+        "feedback": "Chose \\(20\\). Added the two numbers, \\(8 + 12 = 20\\), and used the sum; \\(20\\) is not a multiple of \\(8\\), so it cannot show his statement wrong.",
         "misconceptionId": "G4-COUNTEREX:r12-A"
       },
       {
-        "text": "\\(24\\)",
+        "text": "\\(96\\)",
         "correct": false,
-        "feedback": "Chose \\(24\\). Took a number from a different table; \\(24 = 6 × 4\\) is not a multiple of \\(7\\), so it says nothing about the claim.",
+        "feedback": "Chose \\(96\\). Multiplied the two numbers, \\(8 × 12 = 96\\), and used the product; \\(96\\) is a multiple of \\(8\\) and of \\(12\\), so it fits his statement instead of breaking it.",
         "misconceptionId": "G4-COUNTEREX:r12-B"
       },
       {
-        "text": "\\(14\\)",
+        "text": "\\(40\\)",
         "correct": true,
-        "feedback": "Correct. \\(14 = 7 × 2\\) is a multiple of \\(7\\), so it can test the claim; \\(14\\) is even, so the claim is false."
+        "feedback": "Correct. \\(40 = 8 × 5\\) is a multiple of \\(8\\), but \\(40 ÷ 12 = 3\\) remainder \\(4\\), so \\(40\\) is not a multiple of \\(12\\); one such number proves him wrong."
       },
       {
-        "text": "\\(27\\)",
+        "text": "\\(36\\)",
         "correct": false,
-        "feedback": "Chose \\(27\\). Matched the word odd and picked an odd number, but \\(27\\) is not a multiple of \\(7\\), since \\(7 × 4 = 28\\); it cannot test the claim.",
+        "feedback": "Chose \\(36\\). Picked a multiple of \\(12\\), the second number, instead of a multiple of \\(8\\); \\(36\\) is not in the eights count, so his statement says nothing about it. \\(40\\) is a multiple of \\(8\\) and not of \\(12\\).",
         "misconceptionId": "G4-COUNTEREX:r12-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for testing a claim about square numbers.",
+    "backward": "Multiples, from earlier in this chapter.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-COUNTEREX:r12-A",
-        "description": "Chose \\(17\\)",
-        "rootCause": "Claim Accepted Without Checking It — Picked a number with the digit \\(7\\) in it, but \\(17\\) is not in the \\(7\\) times table, so it cannot test a claim about multiples of \\(7\\).",
+        "description": "Chose \\(20\\)",
+        "rootCause": "Claim Accepted Without Checking It — Added the two numbers, \\(8 + 12 = 20\\), and used the sum; \\(20\\) is not a multiple of \\(8\\), so it cannot show his statement wrong.",
         "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       },
       {
         "misconceptionId": "G4-COUNTEREX:r12-B",
-        "description": "Chose \\(24\\)",
-        "rootCause": "Claim Accepted Without Checking It — Took a number from a different table; \\(24 = 6 × 4\\) is not a multiple of \\(7\\), so it says nothing about the claim.",
+        "description": "Chose \\(96\\)",
+        "rootCause": "Claim Accepted Without Checking It — Multiplied the two numbers, \\(8 × 12 = 96\\), and used the product; \\(96\\) is a multiple of \\(8\\) and of \\(12\\), so it fits his statement instead of breaking it.",
         "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
       },
       {
         "misconceptionId": "G4-COUNTEREX:r12-D",
-        "description": "Chose \\(27\\)",
-        "rootCause": "Claim Accepted Without Checking It — Matched the word odd and picked an odd number, but \\(27\\) is not a multiple of \\(7\\), since \\(7 × 4 = 28\\); it cannot test the claim.",
-        "remediation": "To show a claim is wrong, find one number that fits the start of the claim but breaks the end of it."
+        "description": "Chose \\(36\\)",
+        "rootCause": "Claim Accepted Without Checking It — Picked a multiple of \\(12\\), the second number, instead of a multiple of \\(8\\); \\(36\\) is not in the eights count, so his statement says nothing about it.",
+        "remediation": "\\(40\\) is a multiple of \\(8\\) and not of \\(12\\)."
       }
     ]
   }

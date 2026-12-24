@@ -1,0 +1,1887 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Angle types and estimating"
+    },
+    {
+      "id": "C2",
+      "name": "Measuring angles and angles on a line"
+    },
+    {
+      "id": "C3",
+      "name": "Line symmetry"
+    },
+    {
+      "id": "C4",
+      "name": "Rotational symmetry and regular polygons"
+    },
+    {
+      "id": "C5",
+      "name": "Coordinates"
+    },
+    {
+      "id": "C6",
+      "name": "Reflection and translation"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with questions that take two steps instead of one, such as a missing angle, a count of lines of symmetry, or the place a point lands after a reflection. It is untimed. Write your working on paper before you choose. Many questions have a picture to look at, and the rest are described in words. Angles are written in degrees, for example 65 degrees, and a position on a grid is written as a pair such as (3, 4): the first number says how far across and the second how far up.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "W1_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270.402 160.3\" width=\"270.402\" height=\"160.3\" role=\"img\" aria-label=\"2 rays from one point, drawn in order round the point; no angle is marked.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 rays from one point, drawn in order round the point; no angle is marked.</title>\n<line class=\"ray\" x1=\"129.802\" y1=\"100.3\" x2=\"210.402\" y2=\"100.3\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"129.802\" y1=\"100.3\" x2=\"60\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>",
+    "W4_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 9 at px 286; y = 9 at py 34, y = 0 at py 286 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 363 320\" width=\"363\" height=\"320\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 9 and up from 0 to 9; point B is plotted at a grid point, for its coordinates to be read from the picture; point N is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 9 and up from 0 to 9; point B is plotted at a grid point, for its coordinates to be read from the picture; point N is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"286\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"286\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"286\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"286\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"286\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"286\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"286\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"286\" x2=\"298\" y2=\"286\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"304,286 295,281 295,291\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"296\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"302\" y=\"306\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"301\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"origin\" x=\"29\" y=\"301\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"230\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"237\" y=\"192\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-N\" cx=\"146\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"139\" y=\"82\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">N</text>\n</svg>",
+    "W6_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 10 at px 314; y = 10 at py 34, y = 0 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 391 348\" width=\"391\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 10 and up from 0 to 10; point T at (4, 8); a broken straight line labelled mirror line passes through (0, 5) and (10, 5).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 10 and up from 0 to 10; point T at (4, 8); a broken straight line labelled mirror line passes through (0, 5) and (10, 5).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"314\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"314\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"314\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"314\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"314\" x2=\"326\" y2=\"314\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,314 323,309 323,319\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"324\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"334\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"origin\" x=\"29\" y=\"329\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#1f4fa3\" stroke-width=\"2.5\" stroke-dasharray=\"9 6\"/>\n<text class=\"line-label\" x=\"308\" y=\"168\" text-anchor=\"end\" font-size=\"14\" font-weight=\"bold\" fill=\"#1f4fa3\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">mirror line</text>\n<circle class=\"pt\" id=\"pt-T\" cx=\"146\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"82\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">T</text>\n</svg>",
+    "W8_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 9 at px 286; y = 7 at py 34, y = 0 at py 230 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 363 264\" width=\"363\" height=\"264\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 9 and up from 0 to 7; point T is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 9 and up from 0 to 7; point T is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"286\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"286\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"286\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"286\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"286\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"286\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"286\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"230\" x2=\"298\" y2=\"230\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"304,230 295,225 295,235\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"240\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"302\" y=\"250\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"origin\" x=\"29\" y=\"245\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-T\" cx=\"90\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"194\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">T</text>\n</svg>",
+    "D2_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285.134 292.95\" width=\"285.134\" height=\"292.95\" role=\"img\" aria-label=\"A polygon ABCDEFGH with eight sides; a dashed line through A and E.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A polygon ABCDEFGH with eight sides; a dashed line through A and E.</title>\n<polygon class=\"shape\" data-names=\"ABCDEFGH\" points=\"115.702,211.331 169.431,211.331 207.423,173.34 207.423,119.611 169.431,81.619 115.702,81.619 77.71,119.611 77.71,173.34\" fill=\"none\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"mirror\" x1=\"106.748\" y1=\"232.95\" x2=\"178.386\" y2=\"60\" stroke=\"#0b7a9e\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"110.728\" y=\"223.342\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"174.406\" y=\"223.342\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"219.434\" y=\"178.314\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"219.434\" y=\"114.636\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n<text class=\"vertex\" x=\"174.406\" y=\"69.608\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text>\n<text class=\"vertex\" x=\"110.728\" y=\"69.608\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">F</text>\n<text class=\"vertex\" x=\"65.7\" y=\"114.636\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">G</text>\n<text class=\"vertex\" x=\"65.7\" y=\"178.314\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">H</text>\n</svg>",
+    "D4_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 12 at px 370; y = 10 at py 34, y = 0 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 348\" width=\"447\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 12 and up from 0 to 10; point I is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 12 and up from 0 to 10; point I is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"314\" x2=\"382\" y2=\"314\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,314 379,309 379,319\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"324\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"334\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"xt\" x=\"342\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"xt\" x=\"370\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"origin\" x=\"29\" y=\"329\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-I\" cx=\"118\" cy=\"258\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"125\" y=\"276\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">I</text>\n</svg>",
+    "D5_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 309.093 309.093\" width=\"309.093\" height=\"309.093\" role=\"img\" aria-label=\"A square ABCD with four sides; a dashed line through A and C.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A square ABCD with four sides; a dashed line through A and C.</title>\n<polygon class=\"shape\" data-names=\"ABCD\" points=\"76.546,232.546 232.546,232.546 232.546,76.546 76.546,76.546\" fill=\"none\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"mirror\" x1=\"60\" y1=\"249.093\" x2=\"249.093\" y2=\"60\" stroke=\"#0b7a9e\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"67.354\" y=\"241.739\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"241.739\" y=\"241.739\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"241.739\" y=\"67.354\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"67.354\" y=\"67.354\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D6_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 12 at px 370; y = 8 at py 34, y = 0 at py 258 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 292\" width=\"447\" height=\"292\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 12 and up from 0 to 8; point P at (3, 2); point Q at (9, 2).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 12 and up from 0 to 8; point P at (3, 2); point Q at (9, 2).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"382\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,258 379,253 379,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"268\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"xt\" x=\"342\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"xt\" x=\"370\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"29\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-P\" cx=\"118\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"111\" y=\"194\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n<circle class=\"pt\" id=\"pt-Q\" cx=\"286\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"293\" y=\"194\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">Q</text>\n</svg>",
+    "D12_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 8 at px 258; y = 12 at py 34, y = 0 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 404\" width=\"335\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 8 and up from 0 to 12; point A at (2, 8); point B at (6, 8); point C at (2, 6); a broken straight line labelled mirror line passes through (0, 5) and (8, 5); the object shape with vertices A, B, C is drawn.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 8 and up from 0 to 12; point A at (2, 8); point B at (6, 8); point C at (2, 6); a broken straight line labelled mirror line passes through (0, 5) and (8, 5); the object shape with vertices A, B, C is drawn.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"258\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"258\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"258\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"258\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"258\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"258\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<polygon class=\"shape-object\" points=\"90,146 202,146 90,202\" fill=\"#1f4fa3\" fill-opacity=\"0.16\" stroke=\"#1f4fa3\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"370\" x2=\"270\" y2=\"370\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"276,370 267,365 267,375\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"380\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"274\" y=\"390\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"origin\" x=\"29\" y=\"385\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#1f4fa3\" stroke-width=\"2.5\" stroke-dasharray=\"9 6\"/>\n<text class=\"line-label\" x=\"252\" y=\"224\" text-anchor=\"end\" font-size=\"14\" font-weight=\"bold\" fill=\"#1f4fa3\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">mirror line</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"90\" cy=\"146\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"138\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"202\" cy=\"146\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"209\" y=\"138\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n<circle class=\"pt\" id=\"pt-C\" cx=\"90\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"220\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">C</text>\n</svg>",
+    "D16_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 10 at px 314; y = 12 at py 34, y = 0 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 391 404\" width=\"391\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 10 and up from 0 to 12; point A is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 10 and up from 0 to 12; point A is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"314\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"314\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"314\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"314\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"314\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"370\" x2=\"326\" y2=\"370\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,370 323,365 323,375\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"380\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"390\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"origin\" x=\"29\" y=\"385\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"230\" cy=\"286\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"237\" y=\"304\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n</svg>",
+    "D18_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 12 at px 370; y = 8 at py 34, y = 0 at py 258 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 292\" width=\"447\" height=\"292\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 12 and up from 0 to 8; point A at (10, 3); point B at (3, 3).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 12 and up from 0 to 8; point A at (10, 3); point B at (3, 3).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"382\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,258 379,253 379,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"268\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"xt\" x=\"342\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"xt\" x=\"370\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"29\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"314\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"321\" y=\"166\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n<circle class=\"pt\" id=\"pt-B\" cx=\"118\" cy=\"174\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"111\" y=\"166\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">B</text>\n</svg>",
+    "D19_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 221.461 197.854\" width=\"221.461\" height=\"197.854\" role=\"img\" aria-label=\"2 rays from one point, drawn in order round the point; no angle is marked.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 rays from one point, drawn in order round the point; no angle is marked.</title>\n<line class=\"ray\" x1=\"80.861\" y1=\"137.854\" x2=\"161.461\" y2=\"137.854\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"80.861\" y1=\"137.854\" x2=\"60\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>",
+    "D24_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 8 at px 258; y = 12 at py 34, y = 0 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 404\" width=\"335\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 8 and up from 0 to 12; point M at (6, 10); point N at (6, 2).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 8 and up from 0 to 12; point M at (6, 10); point N at (6, 2).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"258\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"258\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"258\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"258\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"258\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"258\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"370\" x2=\"270\" y2=\"370\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"276,370 267,365 267,375\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"380\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"274\" y=\"390\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"origin\" x=\"29\" y=\"385\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-M\" cx=\"202\" cy=\"90\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"209\" y=\"82\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">M</text>\n<circle class=\"pt\" id=\"pt-N\" cx=\"202\" cy=\"314\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"209\" y=\"306\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">N</text>\n</svg>",
+    "R2_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 297.8 282.12\" width=\"297.8\" height=\"282.12\" role=\"img\" aria-label=\"A polygon ABCDEF with six sides; a dashed line through A and D.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A polygon ABCDEF with six sides; a dashed line through A and D.</title>\n<polygon class=\"shape\" data-names=\"ABCDEF\" points=\"113.8,201.855 184,201.855 219.1,141.06 184,80.265 113.8,80.265 78.7,141.06\" fill=\"none\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"mirror\" x1=\"102.1\" y1=\"222.12\" x2=\"195.7\" y2=\"60\" stroke=\"#0b7a9e\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"107.3\" y=\"213.113\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"190.5\" y=\"213.113\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"232.1\" y=\"141.06\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"190.5\" y=\"69.007\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n<text class=\"vertex\" x=\"107.3\" y=\"69.007\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text>\n<text class=\"vertex\" x=\"65.7\" y=\"141.06\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1d2a3a\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">F</text>\n</svg>",
+    "R4_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 12 at px 370; y = 12 at py 34, y = 0 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 404\" width=\"447\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 12 and up from 0 to 12; point Z is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 12 and up from 0 to 12; point Z is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"370\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"370\" x2=\"382\" y2=\"370\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,370 379,365 379,375\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"380\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"390\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"xt\" x=\"342\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"xt\" x=\"370\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"origin\" x=\"29\" y=\"385\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-Z\" cx=\"146\" cy=\"202\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"139\" y=\"194\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">Z</text>\n</svg>",
+    "R6_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 10 at px 314; y = 12 at py 34, y = 0 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 391 404\" width=\"391\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 10 and up from 0 to 12; point T at (4, 1); point W at (4, 9).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 10 and up from 0 to 12; point T at (4, 1); point W at (4, 9).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"314\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"314\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"314\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"314\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"314\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"370\" x2=\"326\" y2=\"370\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,370 323,365 323,375\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"380\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"390\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"385\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"origin\" x=\"29\" y=\"385\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-T\" cx=\"146\" cy=\"342\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"334\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">T</text>\n<circle class=\"pt\" id=\"pt-W\" cx=\"146\" cy=\"118\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"153\" y=\"110\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">W</text>\n</svg>",
+    "R7_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 278.454 140.861\" width=\"278.454\" height=\"140.861\" role=\"img\" aria-label=\"2 rays from one point, drawn in order round the point; no angle is marked.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 rays from one point, drawn in order round the point; no angle is marked.</title>\n<line class=\"ray\" x1=\"137.854\" y1=\"80.861\" x2=\"218.454\" y2=\"80.861\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"137.854\" y1=\"80.861\" x2=\"60\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>",
+    "R10_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 8 at px 258; y = 10 at py 34, y = 0 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 348\" width=\"335\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 8 and up from 0 to 10; point W is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 8 and up from 0 to 10; point W is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"258\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"258\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"258\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"258\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"258\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"314\" x2=\"270\" y2=\"314\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"276,314 267,309 267,319\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"324\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"274\" y=\"334\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"329\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"origin\" x=\"29\" y=\"329\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-W\" cx=\"118\" cy=\"258\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"125\" y=\"276\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">W</text>\n</svg>",
+    "R12_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 12 at px 370; y = 8 at py 34, y = 0 at py 258 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 292\" width=\"447\" height=\"292\" role=\"img\" aria-label=\"A coordinate grid with across from 0 to 12 and up from 0 to 8; point D at (11, 5); point E at (2, 5).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with across from 0 to 12 and up from 0 to 8; point D at (11, 5); point E at (2, 5).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"382\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,258 379,253 379,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"268\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">across</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">up</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"xt\" x=\"342\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">11</text>\n<text class=\"xt\" x=\"370\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"29\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-D\" cx=\"342\" cy=\"118\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"349\" y=\"110\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">D</text>\n<circle class=\"pt\" id=\"pt-E\" cx=\"90\" cy=\"118\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"83\" y=\"110\" text-anchor=\"end\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">E</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "diagram": "W1_angleFigure",
+      "stem": "Diya pushes her window wide open, and the picture shows the angle between the window and the wall. That angle is bigger than a right angle of \\(90\\) degrees, and it is nearly as big as a half turn of \\(180\\) degrees. Which of these is the best estimate of the angle shown?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(45\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(95\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(150\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(125\\) degrees"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(45\\) degrees. Read \"nearly as big as a half turn\" as nearly half of a right angle and halved the \\(90\\) degrees. Half of a right angle is far below the angle in the picture."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(95\\) degrees. Used the first clue on its own and stopped just past the right angle of \\(90\\) degrees. The angle also has to be nearly as big as \\(180\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The angle is well past \\(90\\) degrees and close to \\(180\\) degrees, and \\(150\\) degrees is the only estimate that is both. (bw: right angles, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(125\\) degrees. Settled on a size that is comfortably over a right angle but stopped well below the half turn. \\(125\\) degrees is \\(55\\) degrees away from \\(180\\) degrees, so it is not nearly as big as a half turn."
+        }
+      ],
+      "retry_hint": "Hold the angle against a half turn first and then against a right angle, and keep the estimate that fits both clues."
+    },
+    {
+      "id": "W2",
+      "stem": "A ceiling fan has three equal blades spaced evenly, so it fits onto its own outline in \\(3\\) positions in one full turn, counting the position it starts in. A full turn is \\(360\\) degrees. What is the smallest turn that fits the fan onto its own outline?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(60\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(180\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A full turn of \\(360\\) degrees shared by the \\(3\\) positions gives \\(120\\) degrees, and that is the smallest turn that fits the fan onto its own outline. (bw: sharing into equal groups, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) degrees. Added the starting position to the three positions to make four and shared \\(360\\) degrees by \\(4\\), but the starting position is already one of the \\(3\\) counted."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(60\\) degrees. Shared \\(180\\) degrees by the fan's \\(3\\) positions instead of sharing the full turn of \\(360\\) degrees, so every answer came out half the size it should be."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(180\\) degrees. Shared \\(360\\) degrees by \\(2\\), taking a half turn to be the smallest turn that fits any shape onto its own outline."
+        }
+      ],
+      "retry_hint": "Share the full turn of \\(360\\) degrees by the number of positions in which the fan fits onto its own outline."
+    },
+    {
+      "id": "W3",
+      "stem": "Rohan measures how far a door has been pushed open. His protractor shows two scales, an outer one running \\(0\\) to \\(180\\) from the left and an inner one running \\(0\\) to \\(180\\) from the right. The wall's edge lies along the \\(0\\) mark of the outer scale. The door's edge lies \\(2\\) small steps past the \\(40\\) mark on the outer scale, and the small steps count one degree each. Rohan writes the angle down as \\(45\\) degrees, to the nearest \\(5\\) degrees. What should he have written?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(45\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(140\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(45\\) degrees. Kept Rohan's own answer, which moved up to the next mark whatever the small steps said, as though a reading between marks always goes up. \\(40\\) and \\(2\\) more make \\(42\\), and \\(42\\) is nearer to \\(40\\) than to \\(45\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(140\\) degrees. Read the inner scale at the door's edge and rounded that, giving \\(180\\) take away \\(42\\) and then the nearest \\(5\\). The zero in use is on the outer scale, so the reading starts from \\(40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\) degrees. Rounded on to the next multiple of ten past the mark, taking \\(42\\) up to \\(50\\). The nearest multiple of \\(5\\) to \\(42\\) is \\(40\\), not \\(50\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(40\\) and \\(2\\) more make \\(42\\), which is \\(2\\) away from \\(40\\) but \\(3\\) away from \\(45\\), so to the nearest \\(5\\) degrees the angle is \\(40\\) degrees. (bw: multiples of \\(5\\) and \\(10\\), from Chapter 4.)"
+        }
+      ],
+      "retry_hint": "Add the small steps to the mark to get Rohan's reading, then ask which multiple of \\(5\\) that reading is closest to; \\(1\\) or \\(2\\) steps past a mark stay at the mark."
+    },
+    {
+      "id": "W4",
+      "diagram": "W4_coordinateGrid",
+      "stem": "The picture shows a park map on a grid, with the gate corner at the bottom left. The bench is at point B and the bin is at point N. The first number says how far across and the second how far up. Which statement about the bench and the bin is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The bench is higher up the grid than the bin."
+        },
+        {
+          "label": "B",
+          "text": "The bench is further across the grid than the bin."
+        },
+        {
+          "label": "C",
+          "text": "The bench and the bin stand in the same row."
+        },
+        {
+          "label": "D",
+          "text": "The bench and the bin stand in the same column."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the higher bench. Read the first number of each place as how far up, which turns the bench's \\(7\\) into a height and lifts it above the bin, when the first number says how far across and the bench is only \\(4\\) up."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bench is \\(7\\) steps across and the bin is \\(4\\) steps across, so the bench is the one further across; going up it is the other way round, \\(4\\) for the bench and \\(7\\) for the bin. (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the same row. Set the bench's across number \\(7\\) beside the bin's up number \\(7\\) and called the match a row, but places in one row share the number that says how far up, and these are \\(4\\) up and \\(7\\) up."
+        },
+        {
+          "label": "D",
+          "text": "Chose the same column. Set the bench's up number \\(4\\) beside the bin's across number \\(4\\) and called the match a column, but places in one column share the number that says how far across, and these are \\(7\\) across and \\(4\\) across."
+        }
+      ],
+      "retry_hint": "Read the bench's two numbers off the picture and then the bin's two numbers, write them one under the other, and compare the across numbers first."
+    },
+    {
+      "id": "W5",
+      "stem": "Rohan folds a square sheet of coloured paper in half once, so there are two layers. He cuts one small triangle out of the middle of the folded paper, away from every fold. Then he opens the paper flat again. How many holes are in it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The paper has \\(1\\) hole when opened."
+        },
+        {
+          "label": "B",
+          "text": "The paper has \\(4\\) holes when opened."
+        },
+        {
+          "label": "C",
+          "text": "The paper has \\(3\\) holes when opened."
+        },
+        {
+          "label": "D",
+          "text": "The paper has \\(2\\) holes when opened."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\) hole. Counted the cuts rather than the layers, but one cut through two layers takes a piece out of each layer."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) holes. Worked with four layers, as though the paper had been folded in half twice, when Rohan folded it in half only once."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) holes. Added the single cut to the two layers instead of giving each layer one hole of its own."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One fold makes two layers and the cut goes through both of them, so the opened paper shows \\(2\\) holes. (bw: halves and quarters, from Chapter 5.)"
+        }
+      ],
+      "retry_hint": "Count how many layers the cut has to pass through, then give each layer one hole."
+    },
+    {
+      "id": "W6",
+      "diagram": "W6_coordinateGrid",
+      "stem": "The flat surface of a still lake lies along the horizontal mirror line shown in the picture, the grid line \\(5\\) steps up, on a grid that runs from \\(0\\) to \\(10\\) across and \\(0\\) to \\(10\\) up. The top of a tree on the bank is at the point T. The first number says how far across and the second how far up. Which pair names the place of the treetop's reflection in the water?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(1\\), \\(8\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(4\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(4\\), \\(2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(3\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(1\\), \\(8\\)). Took the \\(3\\) steps off the across number and kept the up number at \\(8\\), but a horizontal mirror line changes how far up a point is and leaves how far across it is untouched."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(4\\), \\(5\\)). Brought the treetop down to the water line and stopped, counting the \\(3\\) steps to the surface once; the reflection must go the same \\(3\\) steps below the surface as well."
+        },
+        {
+          "label": "C",
+          "text": "Correct. T is \\(8 − 5 = 3\\) steps above the water, so the reflection is \\(3\\) steps below it: \\(5 − 3 = 2\\) up, with the across number still \\(4\\), giving (\\(4\\), \\(2\\)). (bw: symmetry, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(3\\)). Took the water line's number away from the treetop's up number, \\(8 − 5 = 3\\), and used that difference as the answer, though \\(3\\) is only how far the treetop is above the water."
+        }
+      ],
+      "retry_hint": "Count the steps from the treetop down to the water line, then count that same number of steps on below the line, and keep the across number unchanged."
+    },
+    {
+      "id": "W7",
+      "stem": "Tara's protractor has its two scales printed one above the other, so each arm of an angle crosses both: the outer scale counts \\(0\\) to \\(180\\) from the left and the inner scale counts \\(0\\) to \\(180\\) from the right. She measures the angle between a laptop screen and its keyboard. The keyboard's edge lies along the \\(0\\) mark of the outer scale, and the screen's edge passes the \\(70\\) mark on the inner scale. How big is the angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(110\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(70\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(105\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(140\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The \\(0\\) mark in use is on the outer scale, so the outer scale must be read, and where the inner scale shows \\(70\\) the outer scale shows \\(180\\) take away \\(70\\), which is \\(110\\) degrees. (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(70\\) degrees. Took the number the screen's edge passes without checking which scale carries the zero. The keyboard lies on the outer scale's zero, so the outer number, \\(110\\), is the angle."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(105\\) degrees. Took the mark after the one named, the marks being \\(5\\) degrees apart, and worked \\(180\\) take away \\(75\\). The screen's edge passes the \\(70\\) mark, so the outer scale shows \\(110\\) there."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(140\\) degrees. Doubled the inner number, reading each small space on the scale as two degrees. A small space counts one degree, and the outer scale shows \\(110\\) at that arm."
+        }
+      ],
+      "retry_hint": "Find which scale carries the \\(0\\) mark the first arm lies on, because that is the scale to read; the two scales always make \\(180\\) degrees together at any arm."
+    },
+    {
+      "id": "W8",
+      "diagram": "W8_coordinateGrid",
+      "stem": "The picture shows a treasure hunt grid. Kabir's first clue is at point T. The next clue is \\(4\\) steps across to the right of T, in the same row. The first number says how far across and the second how far up. At which pair is the next clue?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(2\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(6\\), \\(1\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(1\\), \\(6\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(5\\), \\(1\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(2\\), \\(5\\)). Moved the \\(4\\) steps upwards rather than to the right, so the up number grew and the across number stayed still. A move to the right changes the first number."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The first clue is at \\(2\\) across and \\(1\\) up, and \\(4\\) steps to the right makes \\(2 + 4 = 6\\) across with the up number unchanged, giving (\\(6\\), \\(1\\)). (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(1\\), \\(6\\)). Made the move correctly and then wrote the up number in front of the across number, turning the pair round."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(5\\), \\(1\\)). Counted the line the first clue stands on as the first of the \\(4\\) steps, so the clue was placed one grid line short of where it belongs."
+        }
+      ],
+      "retry_hint": "Decide which of the two numbers a move to the right changes, then add the steps to that number only."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "At \\(3\\) o'clock the two hands of the classroom clock make a right angle of \\(90\\) degrees. At \\(6\\) o'clock the same two hands make a straight line of \\(180\\) degrees. How many right angles bigger is the \\(6\\) o'clock angle than the \\(3\\) o'clock angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) right angles"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\) right angles"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\) right angle"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) right angles"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) right angles. Added the right angles of the two times, \\(2\\) and \\(1\\), instead of taking the smaller away from the bigger. The question asks for the difference between them."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\) right angles. Gave the \\(2\\) right angles of the whole \\(6\\) o'clock angle in place of the amount by which it beats the \\(3\\) o'clock angle. Taking away the one right angle of \\(3\\) o'clock leaves one."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(180\\) degrees take away \\(90\\) degrees leaves \\(90\\) degrees, and \\(90\\) degrees is one right angle. (bw: right angles, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) right angles. Counted the right angles all the way round the clock face instead of between the two hand positions named. Only those two angles are being compared."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "diagram": "D2_shapeFigure",
+      "stem": "The picture shows a stop sign with every side the same length, and one dashed fold line that runs from one corner of the sign to the corner opposite it. A full turn is \\(360\\) degrees, and the sign fits onto its own outline in as many positions as it has sides, counting the position it starts in. What is the smallest turn that fits the sign shown onto its own outline?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(90\\) degrees"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(60\\) degrees. Shared \\(360\\) degrees by \\(6\\), taking the sign for a six-sided shape like a hexagonal nut instead of counting its sides one by one."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The sign has eight equal sides, so it fits onto its own outline in \\(8\\) positions, and \\(360\\) degrees shared by \\(8\\) gives a smallest turn of \\(45\\) degrees. (bw: sharing into equal groups, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\) degrees. Counted nine positions by adding the position the sign starts in to the eight turns that move it, and then shared \\(360\\) degrees by \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(90\\) degrees. Shared \\(360\\) degrees by \\(4\\), taking the sign's eight corners two at a time and allowing one position for every two of them."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Kavya measures the angle between a service lane and the main road it joins. The outer scale of her protractor counts \\(0\\) to \\(180\\) from the left; the inner scale counts \\(0\\) to \\(180\\) from the right. The road's edge lies along the \\(0\\) mark of the outer scale. The lane's edge lies exactly halfway between the \\(80\\) mark and the \\(90\\) mark of the outer scale, and those marks are \\(10\\) degrees apart. How big is the angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(95\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(85\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(90\\) degrees. Moved on to the mark above, taking a reading between two marks up to the bigger one. Halfway between \\(80\\) and \\(90\\) is \\(5\\) degrees past \\(80\\), which is \\(85\\) degrees."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(95\\) degrees. Added the half step to the bigger mark, \\(90\\), instead of to the smaller one. Counting half of the \\(10\\) degree gap up from \\(80\\) gives \\(85\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(80\\) degrees. Dropped back to the mark below, as though a reading between two marks always keeps the smaller number. The arm lies half a gap higher, at \\(85\\) degrees."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The marks are \\(10\\) degrees apart, so halfway between the \\(80\\) mark and the \\(90\\) mark is \\(5\\) degrees past \\(80\\), which is \\(85\\) degrees. (bw: multiples of \\(5\\) and \\(10\\), from Chapter 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "diagram": "D4_coordinateGrid",
+      "stem": "The picture shows a classroom seating plan on a grid, with the door corner at the bottom left. Ishaan sits at point I. Meera sits in the same row as Ishaan, \\(9\\) steps across from the door corner. The first number says how far across and the second how far up. Which pair names Meera's seat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(9\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(9\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(9\\), \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(12\\), \\(2\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The same row means the same up number, and Ishaan's up number is \\(2\\), so Meera's seat is \\(9\\) across and \\(2\\) up, giving (\\(9\\), \\(2\\)). (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(2\\), \\(9\\)). Wrote the up number first and the across number second, so the \\(9\\) steps across were recorded as \\(9\\) steps up."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(9\\), \\(3\\)). Took Ishaan's across number \\(3\\) to be the row number, when it is his up number \\(2\\) that tells you the row."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(12\\), \\(2\\)). Counted the \\(9\\) steps across starting from Ishaan's seat instead of from the door corner, giving \\(3 + 9 = 12\\) across."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "diagram": "D5_shapeFigure",
+      "stem": "A paper napkin is the square ABCD, with its corners named in order round the edge. The picture shows one dashed line on the napkin. The napkin is folded along that dashed line and the two halves fit exactly. Which corner lands on which?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Corner B of the napkin lands on corner C."
+        },
+        {
+          "label": "B",
+          "text": "Corner A of the napkin lands on corner C."
+        },
+        {
+          "label": "C",
+          "text": "Corner B of the napkin lands on corner D."
+        },
+        {
+          "label": "D",
+          "text": "Corner A of the napkin lands on corner B."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose B onto C. Paired each corner with the next one round the edge, which is what sliding the napkin along would do, not what folding it along the line through A and C does."
+        },
+        {
+          "label": "B",
+          "text": "Chose A onto C. Paired up the two corners that the fold line passes through, but a corner sitting on a fold line does not travel anywhere at all."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A and C lie on the fold itself, so they stay where they are, and the fold carries B straight across onto D. (bw: symmetry, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose A onto B. Matched the first two letters of the square's name, but A sits on the fold and stays still while B swings over the fold onto the far side."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "diagram": "D6_coordinateGrid",
+      "stem": "Two dancers stand at the points P and Q shown in the picture, on a studio floor grid that runs from \\(0\\) to \\(12\\) across and \\(0\\) to \\(8\\) up. The first number says how far across and the second how far up. The studio mirror stands along a grid line, and each dancer is the same distance from the mirror as the other, on opposite sides of it. Which line is the mirror line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The horizontal line \\(6\\) steps up"
+        },
+        {
+          "label": "B",
+          "text": "The vertical line \\(12\\) steps across"
+        },
+        {
+          "label": "C",
+          "text": "The vertical line \\(3\\) steps across"
+        },
+        {
+          "label": "D",
+          "text": "The vertical line \\(6\\) steps across"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the horizontal line \\(6\\) steps up. Found the halfway number correctly but ran the line the wrong way: a horizontal mirror line would change the dancers' up numbers, and here it is their across numbers that differ."
+        },
+        {
+          "label": "B",
+          "text": "Chose the vertical line \\(12\\) steps across. Added the two across numbers, \\(3 + 9\\), instead of finding the line halfway between them, which puts the mirror beyond both dancers at the edge of the grid."
+        },
+        {
+          "label": "C",
+          "text": "Chose the vertical line \\(3\\) steps across. Named the line that P is standing on, taking the mirror to pass through the first dancer, but then Q would be \\(6\\) steps away while P was none."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The dancers are \\(9 − 3 = 6\\) steps apart along the row, so the mirror is half of \\(6\\), that is \\(3\\) steps, from each of them: \\(3 + 3 = 6\\) steps across. (bw: halves and quarters, from Chapter 5.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Kavya keeps four angle cards in her school bag, and each card has one angle size written on it. An obtuse angle is bigger than a right angle and smaller than a straight line. Which card's angle is obtuse?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(135\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(85\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(180\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A right angle is \\(90\\) degrees and a straight line is \\(180\\) degrees, and \\(135\\) degrees is the only card between them, so it is the obtuse one. (bw: right angles, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(85\\) degrees. Picked the card nearest in size to a right angle without checking which side of \\(90\\) degrees it falls on. \\(85\\) degrees is under \\(90\\) degrees, so that card is acute."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90\\) degrees. Called \\(90\\) degrees obtuse on the grounds that it is not a small angle. \\(90\\) degrees is exactly a right angle, which is neither acute nor obtuse."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(180\\) degrees. Took the biggest size among the four cards to be the obtuse one. \\(180\\) degrees is a straight line, and an obtuse angle stops short of a straight line."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Dev has four paper shapes: an equilateral triangle, a square, a rectangle that is not a square, and a regular pentagon with five equal sides. A regular shape has as many lines of symmetry as it has sides. Which of the four shapes has the most lines of symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The square has the most lines of symmetry."
+        },
+        {
+          "label": "B",
+          "text": "The regular pentagon has the most lines of symmetry."
+        },
+        {
+          "label": "C",
+          "text": "The rectangle has the most lines of symmetry."
+        },
+        {
+          "label": "D",
+          "text": "The equilateral triangle has the most lines of symmetry."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the square. Counted a fold line through each of the square's four corners and another through each of its four sides, making eight, which beat the pentagon's five. A square's fold line through two opposite corners is one line, not two."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The triangle folds along \\(3\\) lines, the square along \\(4\\) and the rectangle along \\(2\\), while the pentagon's five equal sides give it \\(5\\) lines of symmetry, the most of the four. (bw: symmetry, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the rectangle. Counted the rectangle's two diagonals as fold lines beside its two middle lines, making four, and gave the pentagon only the one upright line through its top corner. A rectangle folded along a diagonal leaves one half sticking out past the other."
+        },
+        {
+          "label": "D",
+          "text": "Chose the equilateral triangle. Counted the triangle's three fold lines and then added its three corners to that count, making six, more than the pentagon's five sides allow."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "A main road runs straight. A lane and a footpath both join it at the same place on the same side, so three angles lie together on the straight road and add up to \\(180\\) degrees. Going round in order from the road, the angle between the road and the lane is \\(95\\) degrees, the angle between the lane and the footpath is \\(35\\) degrees, and the angle between the footpath and the road on the far side is called \\(x\\). How big is the angle \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(85\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(130\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(95\\) and \\(35\\) make \\(130\\), and \\(180\\) take away \\(130\\) leaves \\(50\\) degrees. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(85\\) degrees. Left the \\(35\\) degrees out and took only the \\(95\\) degrees away from \\(180\\) degrees. All three angles share the road, so both given angles must come off the \\(180\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(130\\) degrees. Added the two given angles and offered their total instead of what is left of the road. That total is what comes away from \\(180\\), which leaves \\(50\\) degrees."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) degrees. Shared the \\(180\\) degrees equally between the three angles because three angles meet the road. Two of them are already fixed at \\(95\\) and \\(35\\), so the third is \\(50\\) degrees."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "On a village map the start corner is at the bottom left of the grid. The clinic is \\(4\\) steps across and \\(11\\) steps up. The post office is \\(11\\) steps across and \\(4\\) steps up. The dairy is \\(11\\) steps across and \\(7\\) steps up. The first number says how far across and the second how far up. Which pair tells where the post office is?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(4\\), \\(11\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(11\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(11\\), \\(7\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(12\\), \\(5\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(4\\), \\(11\\)). Took the post office's two counts in the order up first and across second, which is the clinic's place and not the post office's."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The post office is \\(11\\) steps across and \\(4\\) steps up, and across comes first, so the pair is (\\(11\\), \\(4\\)). (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(11\\), \\(7\\)). Picked the wrong one of the two places that stand \\(11\\) steps across, and gave the dairy's up number of \\(7\\) instead of the post office's \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(12\\), \\(5\\)). Counted the start corner's own grid line as the first step in each direction, which pushed both of the post office's counts up by one."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Tara colours in half of a kolam pattern on squared paper. Her half has \\(13\\) coloured squares, and \\(3\\) of those squares lie on the vertical mirror line. The other half of the pattern is the mirror of her half in that line. How many coloured squares are in the whole pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The whole pattern has \\(26\\) coloured squares."
+        },
+        {
+          "label": "B",
+          "text": "The whole pattern has \\(13\\) coloured squares."
+        },
+        {
+          "label": "C",
+          "text": "The whole pattern has \\(20\\) coloured squares."
+        },
+        {
+          "label": "D",
+          "text": "The whole pattern has \\(23\\) coloured squares."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\) squares. Doubled the \\(13\\) straight off, which counts each of the \\(3\\) squares on the mirror line a second time even though they belong to both halves at once."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13\\) squares. Read Tara's coloured half as the finished pattern and never carried any of it across the mirror line."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) squares. Took the \\(3\\) squares on the mirror line out of the pattern altogether and doubled only the \\(10\\) that lie off the line."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(10\\) squares off the line come twice and the \\(3\\) on the line come once, so \\(10\\) and \\(10\\) and \\(3\\) make \\(23\\) coloured squares. (bw: halves and quarters, from Chapter 5.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "diagram": "D12_coordinateGrid",
+      "stem": "Diya's kolam has a triangle with corners A, B and C, shown in the picture on a dot grid that runs from \\(0\\) to \\(8\\) across and \\(0\\) to \\(12\\) up. She folds the whole pattern along the horizontal mirror line shown, the grid line \\(5\\) steps up. The first number says how far across and the second how far up. Which of these pairs is the place where corner A lands?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(2\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(5\\), \\(8\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(2\\), \\(11\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(2\\), \\(5\\)). Folded corner A down as far as the fold line and left it resting there, counting the \\(3\\) steps to the line once; a fold carries the corner \\(3\\) steps past the line as well."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(5\\), \\(8\\)). Added the \\(3\\) steps to the across number and kept the up number at \\(8\\), but folding along a horizontal line sends a corner down the grid and never along its row."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A is \\(8 − 5 = 3\\) steps above the fold line, so it lands \\(3\\) steps below it: \\(5 − 3 = 2\\) up, with the across number still \\(2\\), giving (\\(2\\), \\(2\\)). (bw: symmetry, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(2\\), \\(11\\)). Added the \\(3\\) steps to corner A's own up number, carrying it further above the fold line instead of across to the other side of it."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Rohan stands at the signpost facing north. He makes a quarter turn to his right, and then he makes a second quarter turn to his right. A quarter turn is a right angle of \\(90\\) degrees. How big is the turn from the direction he began in to the direction he faces at the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A quarter turn, which is \\(1\\) right angle"
+        },
+        {
+          "label": "B",
+          "text": "Three quarter turns, which is \\(3\\) right angles"
+        },
+        {
+          "label": "C",
+          "text": "A full turn, which is \\(4\\) right angles"
+        },
+        {
+          "label": "D",
+          "text": "A half turn, which is \\(2\\) right angles"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a quarter turn. Counted the first of the two turns made and left the second one out. Both quarter turns belong to the turn from his first direction to his last."
+        },
+        {
+          "label": "B",
+          "text": "Chose three quarter turns. Counted the three directions he faces, north, east and south, instead of the two turns between those directions. Two quarter turns make a half turn."
+        },
+        {
+          "label": "C",
+          "text": "Chose a full turn. Treated two turns to the right as going the whole way round to the start. He ends up facing south, which is opposite north, not north itself."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Two quarter turns to the right take Rohan from north to east and then on to south, and \\(90\\) degrees and \\(90\\) degrees make a half turn of \\(180\\) degrees. (bw: left and right turns, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Aarav spins a pinwheel toy with \\(4\\) equal bent vanes. Which statement about the pinwheel is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The pinwheel fits onto itself after a quarter turn and has \\(4\\) lines of symmetry."
+        },
+        {
+          "label": "B",
+          "text": "The pinwheel has \\(4\\) lines of symmetry but does not fit onto itself after any turn smaller than a full turn."
+        },
+        {
+          "label": "C",
+          "text": "The pinwheel fits onto itself after a quarter turn and has no line of symmetry."
+        },
+        {
+          "label": "D",
+          "text": "The pinwheel has no line of symmetry and does not fit onto itself after any turn smaller than a full turn."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a quarter turn with \\(4\\) lines of symmetry. Counted one fold line along each of the four equal vanes, but every vane bends the same way round, so a fold lays a vane bending one way on top of a vane bending the other way."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) lines of symmetry with no turn. Took the four equal vanes to give four fold lines and then ruled out every turn, as though a shape with fold lines could not also fit onto itself after a turn."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A quarter turn carries each vane onto the next vane, which bends the same way, so the outline matches, and no fold lays one half of the toy on the other. (bw: symmetry, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose no line of symmetry with no turn. Ruled out the quarter turn as well as the fold lines because the vanes are bent, but a quarter turn leaves each bent vane exactly where the vane before it was."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Zoya measures the angle between a ladder and the wall it leans on. Her protractor's outer scale numbers run \\(0\\) to \\(180\\) from the left and its inner scale numbers run \\(0\\) to \\(180\\) from the right. This time she lines the protractor up badly, so neither arm lies on a \\(0\\) mark: the wall's edge lies along the \\(60\\) mark of the outer scale and the ladder's edge passes the \\(80\\) mark of that same outer scale. How big is the angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Both arms are read on the outer scale, so the angle is the gap between the two marks: \\(80\\) take away \\(60\\) leaves \\(20\\) degrees. (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\) degrees. Slid one mark too far along the outer scale and read the ladder's edge at \\(85\\), the marks there being \\(5\\) degrees apart. From the \\(60\\) mark to the \\(80\\) mark is \\(20\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(80\\) degrees. Read off the number the ladder's edge passes as though the wall's edge lay on a \\(0\\) mark, so the \\(60\\) mark it really lies along was never used. The angle is the gap between the two marks."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) degrees. Counted on from the ladder's \\(80\\) mark to the \\(90\\) mark instead of back to the wall's \\(60\\) mark. The angle reaches from one arm to the other, which is \\(80\\) take away \\(60\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "diagram": "D16_coordinateGrid",
+      "stem": "The picture shows a library shelf grid, with the corner of the room at the bottom left. The atlas is at point A. The globe stands in the same column as the atlas, \\(10\\) steps up from the room corner. The first number says how far across and the second how far up. What is the pair for the globe?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(10\\), \\(7\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(7\\), \\(10\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(10\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(6\\), \\(10\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(10\\), \\(7\\)). Wrote the \\(10\\) steps up as the first number of the pair, so the globe's two numbers came out swapped."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The same column means the same across number, and the atlas is \\(7\\) across, so the globe is at (\\(7\\), \\(10\\)). (bw: perpendicular and parallel lines, from Chapter 9.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(3\\), \\(10\\)). Used the atlas's up number \\(3\\) as the across number, when it is the atlas's across number \\(7\\) that the column shares."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(6\\), \\(10\\)). Counted the grid lines across to the atlas without counting the line the atlas itself stands on, so the across number fell one short."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Sneha writes the block capital letter X on the school board in a plain font. The letter is taller than it is wide, and its four arms are all the same length. How many lines of symmetry does the letter X have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The letter X has \\(4\\) lines of symmetry."
+        },
+        {
+          "label": "B",
+          "text": "The letter X has \\(1\\) line of symmetry."
+        },
+        {
+          "label": "C",
+          "text": "The letter X has no line of symmetry."
+        },
+        {
+          "label": "D",
+          "text": "The letter X has \\(2\\) lines of symmetry."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) lines. Counted one fold line along each of the four arms of the X, but each fold runs along two opposite arms at the same time, so four arms give only two folds."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) line. Found the upright fold down the middle of the X and stopped there, leaving out the fold across the middle, which matches the two upper arms to the two lower ones."
+        },
+        {
+          "label": "C",
+          "text": "Chose no line. Took a letter built only from slanting strokes to have no fold at all, since neither stroke stands upright, and never tested the line down the middle."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The X folds down the middle, swapping left and right arms, and across the middle, swapping upper and lower arms, so it has \\(2\\) lines of symmetry. (bw: symmetry, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "diagram": "D18_coordinateGrid",
+      "stem": "A robot toy is at the point A and has to reach the point B, both shown in the picture on a floor grid that runs from \\(0\\) to \\(12\\) across and \\(0\\) to \\(8\\) up. The first number says how far across and the second how far up. The robot can slide right, left, up or down, and one straight slide is enough. Which slide takes it from A to B?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) steps to the left"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) steps to the left"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) steps to the left"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) steps to the right"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) steps to the left. Counted the grid line the robot starts on as the first step, so one step of the seven went missing and the robot would stop one line short of B."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A and B are on the same row, and the across number falls from \\(10\\) to \\(3\\), so the robot slides \\(10 − 3 = 7\\) steps to the left. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) steps to the left. Added the two across numbers, \\(10 + 3\\), rather than taking the smaller from the larger, which sends the robot far past the edge of the grid."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) steps to the right. Worked out the gap of \\(7\\) correctly but slid the robot away from B, towards the larger across numbers, when B lies at the smaller across number."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "diagram": "D19_angleFigure",
+      "stem": "The angle shown in the picture is the one between Tara's open door and its frame. It is bigger than a right angle of \\(90\\) degrees and smaller than a straight line of \\(180\\) degrees, and it lies nearer to the right angle than to the straight line. Which is the best estimate of that angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(105\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(135\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(85\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(170\\) degrees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Of the sizes above \\(90\\) degrees, only \\(105\\) degrees is closer to \\(90\\) degrees than to \\(180\\) degrees: it is \\(15\\) degrees from one and \\(75\\) degrees from the other. (bw: right angles, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(135\\) degrees. Chose the size midway between the two benchmarks without testing which benchmark the angle sits closer to. \\(135\\) degrees is \\(45\\) degrees from each of them."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(85\\) degrees. Read \"nearer to the right angle\" as \"just below the right angle\" and chose a size under \\(90\\) degrees. The question says the angle is bigger than a right angle."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(170\\) degrees. Read \"nearer to\" as \"close up to the straight line\" and picked a size just short of \\(180\\) degrees. That size is nearest the straight line, not the right angle."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Sneha lays four tiles in a rangoli: an equilateral triangle, a square, a regular hexagon with six equal sides, and an isosceles triangle with exactly two equal sides. Counting the position each shape starts in, which of the four fits onto its own outline in the fewest positions in one full turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The equilateral triangle fits onto itself in the fewest positions."
+        },
+        {
+          "label": "B",
+          "text": "The square fits onto itself in the fewest positions."
+        },
+        {
+          "label": "C",
+          "text": "The isosceles triangle fits onto itself in the fewest positions."
+        },
+        {
+          "label": "D",
+          "text": "The regular hexagon fits onto itself in the fewest positions."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the equilateral triangle. Took the three turns that fit the equilateral triangle to be one and the same turn made again, giving it one position, and allowed the isosceles triangle a second position for its fold line."
+        },
+        {
+          "label": "B",
+          "text": "Chose the square. Counted only the half turn for the square, as a rectangle fits, giving it two positions, and gave the isosceles triangle three, one for each of its corners."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The equilateral triangle fits in \\(3\\) positions, the square in \\(4\\) and the hexagon in \\(6\\), while the isosceles triangle has no turn smaller than a full turn that fits it, so it fits in \\(1\\) position. (bw: naming triangles, from Chapter 9.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the regular hexagon. Took the shape with the smallest turn to be the shape with the fewest positions, and the hexagon's turn of \\(60\\) degrees is the smallest of the four; a small turn means more positions, not fewer."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "A folding chair's seat bar is straight, and the chair's back and one side strut are fixed on it at the same place, both on the same side. A right angle is \\(90\\) degrees. Three angles lie together on the straight bar and add up to \\(180\\) degrees. Going round in order from the bar, the angle between the bar and the chair's back is a right angle, the angle between the back and the strut is \\(35\\) degrees, and the angle between the strut and the bar on the far side is called \\(x\\). How big is the angle \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(125\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(55\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50\\) degrees. Rounded the \\(35\\) degrees up to \\(40\\) before taking the two angles off the bar. Using \\(35\\) itself leaves \\(55\\) degrees."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) degrees. Left the \\(35\\) degrees out and took only the right angle off the bar, so \\(180\\) take away \\(90\\) was worked out. The strut's angle sits beyond the back, so both angles come off the \\(180\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(125\\) degrees. Put the right angle and the \\(35\\) degrees together and gave their total as the answer. That total is what the bar loses, leaving \\(55\\) degrees for the strut."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(90\\) and \\(35\\) make \\(125\\), and \\(180\\) take away \\(125\\) leaves \\(55\\) degrees. (bw: right angles, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "On a school ground map the corner of the field is at the bottom left of the grid. A cone stands at (\\(4\\), \\(5\\)). Vihaan moves the cone \\(4\\) steps up, keeping it in the same column. The first number says how far across and the second how far up. Which pair gives the cone's new place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(8\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(9\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(4\\), \\(9\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(8\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(8\\), \\(5\\)). Added the \\(4\\) steps to the across number, as though the cone had been moved sideways, so the up number never changed at all."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(9\\), \\(4\\)). Worked out the new up number of \\(9\\) correctly and then wrote it in front of the across number, turning the pair round."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A move up changes only the second number, and \\(5 + 4 = 9\\), so the cone's new place is (\\(4\\), \\(9\\)). (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(8\\)). Counted the grid line the cone starts on as the first of the \\(4\\) steps up, which stops the cone one line below its new place."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Meera folds a square paper napkin in half and then in half again, so there are four layers. She cuts some small shapes out of the middle of the folded napkin, away from every fold, and opens it flat. The opened napkin has \\(12\\) holes. How many shapes did she cut out of the folded napkin?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Meera cut out \\(3\\) shapes from the folded napkin."
+        },
+        {
+          "label": "B",
+          "text": "Meera cut out \\(6\\) shapes from the folded napkin."
+        },
+        {
+          "label": "C",
+          "text": "Meera cut out \\(12\\) shapes from the folded napkin."
+        },
+        {
+          "label": "D",
+          "text": "Meera cut out \\(8\\) shapes from the folded napkin."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Two folds make \\(4\\) layers and each shape leaves one hole per layer, so \\(4\\) threes make \\(12\\) and \\(3\\) shapes were cut. (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) shapes. Shared the \\(12\\) holes between two layers only, counting the first fold and leaving the second fold out of the layer count."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) shapes. Gave each hole a cut of its own, so the four layers played no part and every hole was treated as a separate shape."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) shapes. Took the \\(4\\) layers away from the \\(12\\) holes instead of sharing the holes equally among the layers."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "diagram": "D24_coordinateGrid",
+      "stem": "A photograph is pinned at the point M on the notice board grid shown in the picture, which runs from \\(0\\) to \\(8\\) across and \\(0\\) to \\(12\\) up, and an empty pin waits at the point N. The first number says how far across and the second how far up. Sneha moves the photograph to the empty pin with one straight slide, up, down, left or right. Which slide does she use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\) steps up"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) steps down"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) steps to the left"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) steps down"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\) steps up. Counted the gap of \\(8\\) along the column correctly but slid the photograph towards the top of the board, away from N, which sits lower down than M."
+        },
+        {
+          "label": "B",
+          "text": "Correct. M and N are in the same column, and the up number falls from \\(10\\) to \\(2\\), so the photograph slides \\(10 − 2 = 8\\) steps down. (bw: reading a scale, from Chapter 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) steps to the left. Used the right number of steps but changed the across number, although M and N share the across number \\(6\\) and differ only in how far up they are."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) steps down. Read N's up number \\(2\\) as the number of steps to slide, when that \\(2\\) tells how high N is above the bottom of the board, not how far the photograph must travel."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Ananya is putting away the four angle cards that came in her set-square box, and every card carries an angle size. An acute angle is smaller than a right angle. Which card's angle is acute?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(105\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(180\\) degrees"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(90\\) degrees. Counted the right angle itself as acute, taking acute to mean \"up to a right angle\". A right angle of \\(90\\) degrees is neither acute nor obtuse."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A right angle is \\(90\\) degrees, and \\(15\\) degrees is the only card below that, so it is the acute one. (bw: earlier in this chapter the same skill was used for sorting angle sizes written in degrees into types against a right angle.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(105\\) degrees. Picked the card just past the right angle, swapping acute for obtuse. \\(105\\) degrees is bigger than \\(90\\) degrees, so that card is obtuse."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(180\\) degrees. Took the straight line to be the smallest type because its two arms lie flat along one line. \\(180\\) degrees is the biggest size on the four cards."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "diagram": "R2_shapeFigure",
+      "stem": "The picture shows the nut that holds a bicycle wheel in place, and every side of the nut is the same length. A dashed fold line is marked across it. Call \\(x\\) the turn that carries one corner of the nut round onto the corner next to it; no smaller turn lays the nut back on its own outline, and turns of that size, one after another, bring the nut round to where it began. A full turn is \\(360\\) degrees. How big is the turn \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(180\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(30\\) degrees. Shared \\(360\\) degrees by \\(12\\), counting one turn for every corner of the nut and one more for every side, so twelve turns were shared out where the nut makes only six."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(180\\) degrees. Counted two positions only, the one the nut is in and the one the marked turn carries it to, and shared \\(360\\) degrees by \\(2\\), although the marked turn can be made again and again before the nut is round."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90\\) degrees. Gave a right angle straight off without counting the sides of the nut at all; a nut of six equal sides turns through less than a right angle to carry one corner onto the next."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The nut has six equal sides, so six turns of the marked size carry it right round, and \\(360\\) degrees shared by \\(6\\) makes the turn marked \\(x\\) \\(60\\) degrees. (bw: earlier in this chapter the same skill was used for finding the smallest turn that fits a regular shape onto its own outline by sharing a full turn of \\(360\\) degrees by the number of sides it is shown to have.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A ladder and a plank lean against the same wall with their feet at the same place on flat ground, and the ground runs straight away from that place. Three angles lie together on the straight ground and add up to \\(180\\) degrees. Taken in order from the ground up past the ladder to the plank, the angle between the ground and the ladder is \\(70\\) degrees, the angle between the ladder and the plank is \\(15\\) degrees, and the angle between the plank and the ground on the far side is called \\(x\\). How big is the angle \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(110\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(95\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(100\\) degrees"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(110\\) degrees. Stopped after taking the ladder's \\(70\\) degrees off the ground and never used the \\(15\\) degrees between the ladder and the plank. Those two angles make \\(85\\) together, and that is what the \\(180\\) loses."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) degrees. Gave a right angle for the plank without using either given angle, as though anything leaning on a wall stands square to the ground. The working is \\(180\\) take away \\(85\\), which is \\(95\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(70\\) and \\(15\\) make \\(85\\), and \\(180\\) take away \\(85\\) leaves \\(95\\) degrees. (bw: earlier in this chapter the same skill was used for finding the third of three angles that lie together on one straight line.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(100\\) degrees. Rounded the \\(15\\) degrees down to \\(10\\) before adding, so \\(80\\) was taken from \\(180\\) instead of \\(85\\). Keeping \\(15\\) as it is leaves \\(95\\) degrees."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "diagram": "R4_coordinateGrid",
+      "stem": "The picture shows a kolam dot grid, with the corner dot at the bottom left. Zoya's dot is at point Z. Arjun's dot is in the same row as Zoya's dot, \\(11\\) steps across from the corner dot. The first number says how far across and the second how far up. At which pair is Arjun's dot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(11\\), \\(6\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(6\\), \\(11\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(11\\), \\(0\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(7\\), \\(6\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Dots in one row share the up number, and Zoya's dot is \\(6\\) up, so Arjun's dot is at (\\(11\\), \\(6\\)). (bw: earlier in this chapter the same skill was used for finding the missing number of a point that lies in the same row as a given point.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(6\\), \\(11\\)). Recorded the up number in front of the across number, so the \\(11\\) steps across were written as \\(11\\) steps up."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(11\\), \\(0\\)). Used only the count given in words and put \\(0\\) for the up number, as though a dot with no stated up count must sit on the bottom line of the grid."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(7\\), \\(6\\)). Took Zoya's across number away from the \\(11\\) steps, as though the \\(11\\) steps had been counted on from Zoya's dot rather than from the corner dot."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Aarav marks half of a window grille pattern on squared paper. His half has \\(9\\) marked points, and \\(4\\) of those points lie on the horizontal mirror line. The other half of the pattern is the mirror of his half in that line. How many marked points are in the whole pattern?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The whole pattern has \\(13\\) marked points."
+        },
+        {
+          "label": "B",
+          "text": "The whole pattern has \\(14\\) marked points."
+        },
+        {
+          "label": "C",
+          "text": "The whole pattern has \\(18\\) marked points."
+        },
+        {
+          "label": "D",
+          "text": "The whole pattern has \\(22\\) marked points."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) points. Carried only the \\(4\\) points on the mirror line across to the far half and added them to the \\(9\\), when it is the \\(5\\) points off the line that need a partner."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(5\\) points off the line appear twice and the \\(4\\) on the line appear once, so \\(5\\) and \\(5\\) and \\(4\\) make \\(14\\) marked points. (bw: earlier in this chapter the same skill was used for completing a half pattern in a stated mirror line when some of its squares lie on that line.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\) points. Doubled the \\(9\\) marked points and so gave the \\(4\\) points on the mirror line a partner each, although a point on the line already serves both halves."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(22\\) points. Doubled the \\(9\\) to get \\(18\\) and then added the \\(4\\) points on the mirror line once more, counting those four points three times over."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "diagram": "R6_coordinateGrid",
+      "stem": "On a village map grid that runs from \\(0\\) to \\(10\\) across and \\(0\\) to \\(12\\) up, a temple stands at the point T and a well at the point W, both shown in the picture. The first number says how far across and the second how far up. A long straight hedge lies along a grid line, and the temple and the well are reflections of each other in it. Which line is the hedge?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The horizontal line \\(5\\) steps up"
+        },
+        {
+          "label": "B",
+          "text": "The horizontal line \\(4\\) steps up"
+        },
+        {
+          "label": "C",
+          "text": "The vertical line \\(4\\) steps across"
+        },
+        {
+          "label": "D",
+          "text": "The horizontal line \\(10\\) steps up"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The temple and the well are \\(9 − 1 = 8\\) steps apart up the column, so the hedge lies half of \\(8\\), that is \\(4\\) steps, from each: \\(1 + 4 = 5\\) steps up. (bw: earlier in this chapter the same skill was used for finding the mirror line that lies halfway between a point and its reflection.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the horizontal line \\(4\\) steps up. Halved the gap of \\(8\\) to get \\(4\\) and used that as the line's own number, forgetting to count those \\(4\\) steps on from the temple's line at \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose the vertical line \\(4\\) steps across. Picked the line that runs through both the temple and the well, since both have the across number \\(4\\), but that line joins them instead of lying halfway between them."
+        },
+        {
+          "label": "D",
+          "text": "Chose the horizontal line \\(10\\) steps up. Added the two up numbers, \\(1 + 9\\), instead of finding the line midway between them, which places the hedge above the well rather than between the two places."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "diagram": "R7_angleFigure",
+      "stem": "Kabir's book lies open on the desk, and the picture shows the angle at its spine. Measured from one cover across to the other, that angle is more than a right angle of \\(90\\) degrees, and it falls only a little short of a straight line of \\(180\\) degrees. Which estimate fits it best?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(95\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(130\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(45\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(165\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(95\\) degrees. Took the first clue alone and chose a size just over the right angle. An angle just over \\(90\\) degrees is nowhere near a straight line."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(130\\) degrees. Picked a size sitting between the two benchmarks rather than one pressed up against the straight line. \\(130\\) degrees is \\(50\\) degrees short of \\(180\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(45\\) degrees. Read \"a little short of a straight line\" as a little short of half a right angle and halved the \\(90\\) degrees. That size is below a right angle, which the question rules out."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(165\\) degrees is past \\(90\\) degrees and only \\(15\\) degrees short of \\(180\\) degrees, so it is the one that is a little less than a straight line. (bw: earlier in this chapter the same skill was used for choosing the best estimate of an angle shown in a picture by comparing it with a right angle and a straight line.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Kavya prints the block capital letter N on a tile. Which statement about the letter N is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The letter N fits onto itself after a quarter turn and has \\(1\\) line of symmetry."
+        },
+        {
+          "label": "B",
+          "text": "The letter N has \\(1\\) line of symmetry and does not fit onto itself after any turn smaller than a full turn."
+        },
+        {
+          "label": "C",
+          "text": "The letter N fits onto itself after a half turn and has no line of symmetry."
+        },
+        {
+          "label": "D",
+          "text": "The letter N fits onto itself after a half turn and has \\(2\\) lines of symmetry."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a quarter turn with \\(1\\) line of symmetry. Matched the two upright strokes after a quarter turn because they stand the same height, and counted the slanting stroke as a fold line; a quarter turn lays both uprights flat."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) line of symmetry with no turn. Counted the line down the middle of the N as a fold line; folding there lays the slanting stroke against an upright stroke, which it does not match."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A half turn carries the top of each upright stroke to the bottom of the other and the slanting stroke onto itself, while no fold lays one half of the N on the other. (bw: earlier in this chapter the same skill was used for deciding whether a shape that fits onto itself after a turn also has a line of symmetry.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose a half turn with \\(2\\) lines of symmetry. Counted a fold line down the middle of the N and another across it, taking the letter to match in both directions as the letter H does."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Meera lays a set square and a ruler on a straight line in her notebook, with both meeting the line at the same place and on the same side. A right angle measures \\(90\\) degrees. Her three angles lie together on the straight line and add up to \\(180\\) degrees. Taken in order from the line round to the ruler, the angle between the line and the set square is a right angle, the angle between the set square and the ruler is \\(25\\) degrees, and the angle between the ruler and the line is called \\(x\\). How big is that angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(70\\) degrees"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) degrees"
+        },
+        {
+          "label": "C",
+          "text": "\\(155\\) degrees"
+        },
+        {
+          "label": "D",
+          "text": "\\(65\\) degrees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(70\\) degrees. Used \\(20\\) degrees for the gap between the two tools instead of the \\(25\\) degrees given, so \\(110\\) came off the \\(180\\). With \\(25\\) the total taken off is \\(115\\), leaving \\(65\\) degrees."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) degrees. Stopped after taking the set square's right angle off the line, so the \\(25\\) degree gap never entered the working. The ruler sits beyond the set square, which leaves \\(65\\) degrees."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(155\\) degrees. Took only the \\(25\\) degrees away from \\(180\\) degrees and left the right angle standing. Both the \\(90\\) and the \\(25\\) lie on the line, so \\(115\\) comes off the \\(180\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(90\\) and \\(25\\) make \\(115\\), and \\(180\\) take away \\(115\\) leaves \\(65\\) degrees. (bw: earlier in this chapter the same skill was used for finding the third angle on a straight line when one of the other two is a right angle.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "diagram": "R10_coordinateGrid",
+      "stem": "The picture shows a park map on a grid, with the gate corner at the bottom left. The bird bath is at point W. The slide stands in the same column as the bird bath, \\(8\\) steps up from the gate corner. The first number says how far across and the second how far up. Which pair names the slide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(8\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(10\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(8\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(6\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(8\\), \\(3\\)). Put the \\(8\\) steps up at the front of the pair, so the slide's across and up numbers changed places."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(10\\)). Counted the \\(8\\) steps up starting at the bird bath instead of at the gate corner, giving \\(2 + 8 = 10\\) up."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Points in one column share the across number, and the bird bath is \\(3\\) across, so the slide is at (\\(3\\), \\(8\\)). (bw: earlier in this chapter the same skill was used for finding the missing number of a point that lies in the same column as a given point.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(6\\)). Took the bird bath's own up number off the \\(8\\) steps, \\(8 − 2 = 6\\), instead of using \\(8\\) as the slide's up number."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Zoya makes a paper-cut Diwali decoration. She folds a square sheet in half the same way one or more times, cuts \\(3\\) small shapes out of the middle of the folded sheet, away from every fold, and opens the sheet flat. The opened sheet has \\(12\\) holes in it. How many times did she fold the sheet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Zoya folded the sheet \\(4\\) times."
+        },
+        {
+          "label": "B",
+          "text": "Zoya folded the sheet \\(2\\) times."
+        },
+        {
+          "label": "C",
+          "text": "Zoya folded the sheet \\(3\\) times."
+        },
+        {
+          "label": "D",
+          "text": "Zoya folded the sheet \\(1\\) time."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) times. Worked out that there were \\(4\\) layers and then reported the layers as the folds, although the first fold already gives two layers."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3\\) shapes left \\(12\\) holes, so each shape passed through \\(4\\) layers, and folding a sheet in half twice is what makes \\(4\\) layers. (bw: earlier in this chapter the same skill was used for working back from the holes in an opened paper to what was cut from the folded paper.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) times. Read the \\(3\\) cut shapes as the number of folds, as though every shape had come from a fold of its own."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) time. Settled on a single fold because one fold already puts a second layer under the cut, without checking that \\(3\\) shapes through \\(2\\) layers leave only \\(6\\) holes."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "diagram": "R12_coordinateGrid",
+      "stem": "A dancer starts at the point D and must finish at the point E, both shown in the picture on a studio floor grid that runs from \\(0\\) to \\(12\\) across and \\(0\\) to \\(8\\) up. The first number says how far across and the second how far up. She crosses the floor in one straight slide to the left. How many steps is her slide?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) steps to the left"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) steps to the left"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\) steps to the left"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) steps to the left"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. D and E lie on the same row, and the across number falls from \\(11\\) to \\(2\\), so the slide is \\(11 − 2 = 9\\) steps to the left. (bw: earlier in this chapter the same skill was used for naming the single slide that takes one point to another along the same row.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) steps to the left. Counted the grid line the dancer begins on as the first step of the slide, so the count finished one line before E."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11\\) steps to the left. Used the dancer's own across number \\(11\\) as the length of the slide, which would carry her past E and off the left-hand edge of the floor."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) steps to the left. Read the up number \\(5\\) that both places share as the number of steps, but that number tells how far up the row is, not how long the slide across it must be."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // Multiplication and Division — Grade 4, Level 4 (Speed & Strategy).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch03-multiplication-division-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch03-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch3MultiplicationDivisionL4.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -41,8 +41,8 @@ const warmupItems = [
       {
         "text": "\\(49\\)",
         "correct": false,
-        "feedback": "Chose \\(49\\). Used \\(7 × 7 = 49\\) in place of \\(6 × 7\\). \\(6 × 7 = 42\\).",
-        "misconceptionId": "G4-TABLES:w1-B"
+        "feedback": "Chose \\(49\\). That uses the fact one row up or down the table. \\(6 × 7 = 42\\).",
+        "misconceptionId": "G4-MULTIPLES:w1-B"
       },
       {
         "text": "\\(42\\)",
@@ -52,12 +52,12 @@ const warmupItems = [
       {
         "text": "\\(43\\)",
         "correct": false,
-        "feedback": "Chose \\(43\\). Took \\(6 × 7\\) as \\(43\\). \\(6 × 7 = 42\\).",
+        "feedback": "Chose \\(43\\). That recalls the table fact wrongly, so one digit of the product is out. \\(6 × 7 = 42\\).",
         "misconceptionId": "G4-TABLES:w1-D"
       }
     ],
     "retryHint": "Say the table fact first; if a number carries zeros, put them back at the end.",
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Knowing that six sevens make \\(42\\) from the \\(6\\) times table, from earlier years.",
     "forward": "In Chapter 4 these tables become factors and multiples.",
     "misconceptions": [
       {
@@ -67,15 +67,15 @@ const warmupItems = [
         "remediation": "\\(6 × 7 = 42\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:w1-B",
+        "misconceptionId": "G4-MULTIPLES:w1-B",
         "description": "Chose \\(49\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Used \\(7 × 7 = 49\\) in place of \\(6 × 7\\).",
+        "rootCause": "Multiple Missed When Counting in a Table — That uses the fact one row up or down the table.",
         "remediation": "\\(6 × 7 = 42\\)."
       },
       {
         "misconceptionId": "G4-TABLES:w1-D",
         "description": "Chose \\(43\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(6 × 7\\) as \\(43\\).",
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls the table fact wrongly, so one digit of the product is out.",
         "remediation": "\\(6 × 7 = 42\\)."
       }
     ]
@@ -102,18 +102,18 @@ const warmupItems = [
       {
         "text": "\\(153\\)",
         "correct": false,
-        "feedback": "Chose \\(153\\). Took \\(3\\) into \\(6\\) as \\(3\\) at the last step. \\(6 ÷ 3 = 2\\), so \\(456 ÷ 3 = 152\\).",
-        "misconceptionId": "G4-TABLES:w2-C"
+        "feedback": "Chose \\(153\\). That gets the last division step wrong, so the final digit of the answer is one out. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-STEPCOUNT:w2-C"
       },
       {
         "text": "\\(252\\)",
         "correct": false,
-        "feedback": "Chose \\(252\\). Took \\(3\\) into \\(4\\) as \\(2\\) in the hundreds, so the answer began with a \\(2\\) and read \\(252\\). \\(3\\) goes into \\(4\\) once with \\(1\\) over, so \\(456 ÷ 3 = 152\\).",
+        "feedback": "Chose \\(252\\). That recalls one table fact wrongly at one step. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover.",
         "misconceptionId": "G4-TABLES:w2-D"
       }
     ],
     "retryHint": "Divide place by place from the left, carrying each leftover to the next place.",
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Dividing a three-digit number by \\(3\\) one place at a time with table facts, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -123,16 +123,16 @@ const warmupItems = [
         "remediation": "\\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
       },
       {
-        "misconceptionId": "G4-TABLES:w2-C",
+        "misconceptionId": "G4-STEPCOUNT:w2-C",
         "description": "Chose \\(153\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(3\\) into \\(6\\) as \\(3\\) at the last step.",
-        "remediation": "\\(6 ÷ 3 = 2\\), so \\(456 ÷ 3 = 152\\)."
+        "rootCause": "Counting Pattern Step Misapplied — That gets the last division step wrong, so the final digit of the answer is one out.",
+        "remediation": "\\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
       },
       {
         "misconceptionId": "G4-TABLES:w2-D",
         "description": "Chose \\(252\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(3\\) into \\(4\\) as \\(2\\) in the hundreds, so the answer began with a \\(2\\) and read \\(252\\).",
-        "remediation": "\\(3\\) goes into \\(4\\) once with \\(1\\) over, so \\(456 ÷ 3 = 152\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly at one step.",
+        "remediation": "\\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
       }
     ]
   },
@@ -169,7 +169,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Multiply the ones first, carry if needed, then the tens, then the hundreds.",
-    "backward": "Adding with carrying in columns, from Ch2.",
+    "backward": "Adding in columns with carrying across the ones and tens and hundreds places, from Ch2.",
     "forward": "In Chapter 12 the column method sits inside problems with several steps.",
     "misconceptions": [
       {
@@ -203,8 +203,8 @@ const warmupItems = [
       {
         "text": "\\(2332\\)",
         "correct": false,
-        "feedback": "Chose \\(2332\\). Added the carry wrongly in the tens column, taking \\(48 + 4\\) as \\(53\\). \\(6 × 8 = 48\\) and \\(48 + 4 = 52\\), so \\(6 × 387 = 2322\\).",
-        "misconceptionId": "G4-CARRY:w4-A"
+        "feedback": "Chose \\(2332\\). That writes one digit of the product wrong, so the answer is out in one place. \\(6 × 387 = 2322\\).",
+        "misconceptionId": "G4-TABLES:w4-A"
       },
       {
         "text": "\\(2328\\)",
@@ -215,8 +215,8 @@ const warmupItems = [
       {
         "text": "\\(2709\\)",
         "correct": false,
-        "feedback": "Chose \\(2709\\). Counted \\(7\\) groups instead of \\(6\\), \\(7 × 387 = 2709\\). \\(6 × 387 = 2322\\).",
-        "misconceptionId": "G4-COUNT:w4-C"
+        "feedback": "Chose \\(2709\\). That counts one group too many or too few. \\(6 × 387 = 2322\\).",
+        "misconceptionId": "G4-TABLES:w4-C"
       },
       {
         "text": "\\(2322\\)",
@@ -225,14 +225,14 @@ const warmupItems = [
       }
     ],
     "retryHint": "Multiply the number of groups by the size of one group.",
-    "backward": "Adding the same number again and again, from earlier years.",
+    "backward": "Adding the same three-digit number six times as equal groups before using multiplication, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:w4-A",
+        "misconceptionId": "G4-TABLES:w4-A",
         "description": "Chose \\(2332\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Added the carry wrongly in the tens column, taking \\(48 + 4\\) as \\(53\\).",
-        "remediation": "\\(6 × 8 = 48\\) and \\(48 + 4 = 52\\), so \\(6 × 387 = 2322\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That writes one digit of the product wrong, so the answer is out in one place.",
+        "remediation": "\\(6 × 387 = 2322\\)."
       },
       {
         "misconceptionId": "G4-COUNT:w4-B",
@@ -241,9 +241,9 @@ const warmupItems = [
         "remediation": "\\(6 × 387 = 2322\\)."
       },
       {
-        "misconceptionId": "G4-COUNT:w4-C",
+        "misconceptionId": "G4-TABLES:w4-C",
         "description": "Chose \\(2709\\)",
-        "rootCause": "Counting Off-By-One — Counted \\(7\\) groups instead of \\(6\\), \\(7 × 387 = 2709\\).",
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That counts one group too many or too few.",
         "remediation": "\\(6 × 387 = 2322\\)."
       }
     ]
@@ -259,7 +259,7 @@ const warmupItems = [
       {
         "text": "\\(300\\)",
         "correct": false,
-        "feedback": "Chose \\(300\\). Rounded \\(42\\) up to \\(50\\) instead of down to \\(40\\). \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\).",
+        "feedback": "Chose \\(300\\). That rounds up where the number rounds down, or the reverse. \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\).",
         "misconceptionId": "G4-ROUND:w5-A"
       },
       {
@@ -281,13 +281,13 @@ const warmupItems = [
       }
     ],
     "retryHint": "Round each number as asked, then multiply the rounded numbers.",
-    "backward": "Rounding to the nearest ten and hundred, from Ch1.",
+    "backward": "Rounding \\(42\\) to the nearest ten by using the ones digit before multiplying by \\(6\\), from Ch1.",
     "forward": "In Chapter 12 an estimate is how you check a long answer is sensible.",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:w5-A",
         "description": "Chose \\(300\\)",
-        "rootCause": "Rounding or Significant Figures Error — Rounded \\(42\\) up to \\(50\\) instead of down to \\(40\\).",
+        "rootCause": "Rounding or Significant Figures Error — That rounds up where the number rounds down, or the reverse.",
         "remediation": "\\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\)."
       },
       {
@@ -332,12 +332,12 @@ const warmupItems = [
       {
         "text": "The two products are equal",
         "correct": false,
-        "feedback": "Chose \"The two products are equal\". Recalled \\(8 × 5\\) as \\(42\\), which makes the two sides look equal. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\), so \\(7 × 6\\) is the greater.",
-        "misconceptionId": "G4-ORDER:w6-D"
+        "feedback": "Chose \"The two products are equal\". That calls the two products equal after a slip in one of them. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\).",
+        "misconceptionId": "G4-ARITH:w6-D"
       }
     ],
     "retryHint": "Find each product, or compare them by size before working them out.",
-    "backward": "Comparing and ordering numbers by place value, from Ch1.",
+    "backward": "Comparing two two-digit numbers by reading the tens first and then the ones, from Ch1.",
     "forward": "",
     "misconceptions": [
       {
@@ -353,10 +353,10 @@ const warmupItems = [
         "remediation": "\\(7 × 6 = 42\\) and \\(8 × 5 = 40\\)."
       },
       {
-        "misconceptionId": "G4-ORDER:w6-D",
+        "misconceptionId": "G4-ARITH:w6-D",
         "description": "Chose The two products are equal",
-        "rootCause": "Numbers Compared or Ordered Incorrectly — Recalled \\(8 × 5\\) as \\(42\\), which makes the two sides look equal.",
-        "remediation": "\\(7 × 6 = 42\\) and \\(8 × 5 = 40\\), so \\(7 × 6\\) is the greater."
+        "rootCause": "Computation Error — That calls the two products equal after a slip in one of them.",
+        "remediation": "\\(7 × 6 = 42\\) and \\(8 × 5 = 40\\)."
       }
     ]
   },
@@ -377,7 +377,7 @@ const warmupItems = [
       {
         "text": "\\(260\\)",
         "correct": false,
-        "feedback": "Chose \\(260\\). Took \\(9 × 3\\) as \\(26\\) in front of the zero, giving \\(26\\) tens. \\(9 × 3 = 27\\), so \\(90 × 3 = 270\\).",
+        "feedback": "Chose \\(260\\). That recalls the table fact in front of the zeros wrongly. \\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back.",
         "misconceptionId": "G4-TABLES:w7-B"
       },
       {
@@ -393,7 +393,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Multiply the plain numbers first, then count every zero back on.",
-    "backward": "Place value: a digit moved one place is worth ten times more, from Ch1.",
+    "backward": "Reading \\(90\\) as nine tens and using the \\(9\\) times table fact for \\(9 × 3\\), from Ch1.",
     "forward": "In Chapter 12 this shift keeps long calculations in the right place.",
     "misconceptions": [
       {
@@ -405,8 +405,8 @@ const warmupItems = [
       {
         "misconceptionId": "G4-TABLES:w7-B",
         "description": "Chose \\(260\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(9 × 3\\) as \\(26\\) in front of the zero, giving \\(26\\) tens.",
-        "remediation": "\\(9 × 3 = 27\\), so \\(90 × 3 = 270\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls the table fact in front of the zeros wrongly.",
+        "remediation": "\\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back."
       },
       {
         "misconceptionId": "G4-PLACEVALUE:w7-C",
@@ -449,7 +449,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Shift the number to one the divisor fits exactly, then divide.",
-    "backward": "Rounding to the nearest ten and hundred, from Ch1.",
+    "backward": "Rounding a three-digit number to a nearby ten that a times table fact divides exactly, from Ch1.",
     "forward": "In Chapter 12 estimating a quotient keeps longer divisions in check.",
     "misconceptions": [
       {
@@ -486,7 +486,7 @@ const diagnosticItems = [
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose Step 1. Takes \\(6\\) into \\(17\\) as \\(3\\) at the last step of the division, getting \\(143\\), so Step 1's \\(142\\) looks wrong. \\(6 × 142 = 852\\) and \\(857 − 852 = 5\\), so \\(142\\) is right; the first mistake is Step 2, where the leftover is \\(5\\), not \\(4\\).",
+        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\).",
         "misconceptionId": "G4-STEP:d1-A"
       },
       {
@@ -503,18 +503,18 @@ const diagnosticItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Blames the last line because the test lands on \\(856\\) instead of \\(857\\). Step 3 multiplies and adds exactly what was recorded; the first mistake is Step 2, where \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\).",
-        "misconceptionId": "G4-WRONGOP:d1-D"
+        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\).",
+        "misconceptionId": "G4-STEP:d1-D"
       }
     ],
-    "backward": "Checking a written calculation line by line, from Ch2.",
+    "backward": "Subtracting full groups from a three-digit number to find what is left over, from Ch2.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:d1-A",
         "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Takes \\(6\\) into \\(17\\) as \\(3\\) at the last step of the division, getting \\(143\\), so Step 1's \\(142\\) looks wrong.",
-        "remediation": "\\(6 × 142 = 852\\) and \\(857 − 852 = 5\\), so \\(142\\) is right; the first mistake is Step 2, where the leftover is \\(5\\), not \\(4\\)."
+        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:d1-B",
@@ -523,10 +523,10 @@ const diagnosticItems = [
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
-        "misconceptionId": "G4-WRONGOP:d1-D",
+        "misconceptionId": "G4-STEP:d1-D",
         "description": "Chose Step 3",
-        "rootCause": "Wrong Operation Substituted — Blames the last line because the test lands on \\(856\\) instead of \\(857\\).",
-        "remediation": "Step 3 multiplies and adds exactly what was recorded; the first mistake is Step 2, where \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\)."
+        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
   },
@@ -562,7 +562,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGOP:d2-D"
       }
     ],
-    "backward": "Breaking a number into hundreds, tens and ones, from earlier years.",
+    "backward": "Writing a three-digit number as hundreds plus a two-digit rest so each part is worked separately, from earlier years.",
     "forward": "In Chapter 12 this split is written with brackets.",
     "misconceptions": [
       {
@@ -617,7 +617,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d3-D"
       }
     ],
-    "backward": "Choosing a quick way to add or subtract, from Ch2.",
+    "backward": "Multiplying by \\(4\\) through doubling twice because \\(4\\) is \\(2 × 2\\), from earlier years.",
     "forward": "In Chapter 12 choosing the method comes before every long calculation.",
     "misconceptions": [
       {
@@ -656,14 +656,14 @@ const diagnosticItems = [
       {
         "text": "\\(7106\\)",
         "correct": false,
-        "feedback": "Chose \\(7106\\). Read the \\(91\\) as \\(92\\) in the ones partial product, so \\(92 × 8 = 736\\) and \\(6370 + 736 = 7106\\). \\(91 × 8 = 728\\), so the total is \\(7098\\).",
-        "misconceptionId": "G4-SPLIT:d4-B"
+        "feedback": "Chose \\(7106\\). That recalls one table fact wrongly inside a partial product. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\).",
+        "misconceptionId": "G4-TABLES:d4-B"
       },
       {
         "text": "\\(6098\\)",
         "correct": false,
-        "feedback": "Chose \\(6098\\). Added \\(6370 + 728\\) without carrying the thousand out of the hundreds column. \\(3\\) hundreds and \\(7\\) hundreds make \\(10\\) hundreds, so the total is \\(7098\\), not \\(6098\\).",
-        "misconceptionId": "G4-CARRY:d4-C"
+        "feedback": "Chose \\(6098\\). That gets the last addition of the two partial products wrong. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\).",
+        "misconceptionId": "G4-SPLIT:d4-C"
       },
       {
         "text": "\\(1365\\)",
@@ -672,20 +672,20 @@ const diagnosticItems = [
         "misconceptionId": "G4-SPLIT:d4-D"
       }
     ],
-    "backward": "Adding two partial sums in columns, from Ch2.",
+    "backward": "Adding two partial answers in columns when one of them is a four-digit number, from Ch2.",
     "forward": "In Chapter 12 two-digit products appear inside longer problems.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-SPLIT:d4-B",
+        "misconceptionId": "G4-TABLES:d4-B",
         "description": "Chose \\(7106\\)",
-        "rootCause": "Partial Product Missed or Misplaced — Read the \\(91\\) as \\(92\\) in the ones partial product, so \\(92 × 8 = 736\\) and \\(6370 + 736 = 7106\\).",
-        "remediation": "\\(91 × 8 = 728\\), so the total is \\(7098\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly inside a partial product.",
+        "remediation": "\\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:d4-C",
+        "misconceptionId": "G4-SPLIT:d4-C",
         "description": "Chose \\(6098\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Added \\(6370 + 728\\) without carrying the thousand out of the hundreds column.",
-        "remediation": "\\(3\\) hundreds and \\(7\\) hundreds make \\(10\\) hundreds, so the total is \\(7098\\), not \\(6098\\)."
+        "rootCause": "Partial Product Missed or Misplaced — That gets the last addition of the two partial products wrong.",
+        "remediation": "\\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\)."
       },
       {
         "misconceptionId": "G4-SPLIT:d4-D",
@@ -727,7 +727,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d5-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Using the \\(4\\) times table and \\(7\\) times table to find which pair makes \\(28\\), from earlier years.",
     "forward": "In Chapter 4 a pair like this is called a factor pair.",
     "misconceptions": [
       {
@@ -772,17 +772,17 @@ const diagnosticItems = [
       {
         "text": "\\(90\\)",
         "correct": false,
-        "feedback": "Chose \\(90\\). Wrote a zero after the \\(9\\), as if \\(24 × 90 = 216\\). \\(24 × 9 = 216\\), so \\(216 ÷ 24 = 9\\).",
-        "misconceptionId": "G4-ZERO:d6-C"
+        "feedback": "Chose \\(90\\). That is ten times too large or too small. \\(24 × 9 = 216\\), so the answer is \\(9\\).",
+        "misconceptionId": "G4-PLACEVALUE:d6-C"
       },
       {
         "text": "\\(11\\)",
         "correct": false,
-        "feedback": "Chose \\(11\\). Took \\(24 × 11\\) as \\(216\\). \\(24 × 11\\) is \\(264\\), and it is \\(24 × 9\\) that makes \\(216\\), so the answer is \\(9\\).",
+        "feedback": "Chose \\(11\\). That recalls one table fact wrongly at one step. \\(24 × 9 = 216\\), so the answer is \\(9\\).",
         "misconceptionId": "G4-TABLES:d6-D"
       }
     ],
-    "backward": "Counting on in equal jumps along the number line, from Ch1.",
+    "backward": "Building up a two-digit number in equal jumps until a target total is reached, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -792,16 +792,16 @@ const diagnosticItems = [
         "remediation": "\\(24 × 9 = 216\\), so the answer is \\(9\\)."
       },
       {
-        "misconceptionId": "G4-ZERO:d6-C",
+        "misconceptionId": "G4-PLACEVALUE:d6-C",
         "description": "Chose \\(90\\)",
-        "rootCause": "Zeros Placed Wrongly (Place Value) — Wrote a zero after the \\(9\\), as if \\(24 × 90 = 216\\).",
-        "remediation": "\\(24 × 9 = 216\\), so \\(216 ÷ 24 = 9\\)."
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large or too small.",
+        "remediation": "\\(24 × 9 = 216\\), so the answer is \\(9\\)."
       },
       {
         "misconceptionId": "G4-TABLES:d6-D",
         "description": "Chose \\(11\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(24 × 11\\) as \\(216\\).",
-        "remediation": "\\(24 × 11\\) is \\(264\\), and it is \\(24 × 9\\) that makes \\(216\\), so the answer is \\(9\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly at one step.",
+        "remediation": "\\(24 × 9 = 216\\), so the answer is \\(9\\)."
       }
     ]
   },
@@ -816,7 +816,7 @@ const diagnosticItems = [
       {
         "text": "\\(120\\)",
         "correct": false,
-        "feedback": "Chose \\(120\\). Counted \\(10\\) dozen instead of \\(11\\), \\(10 × 12 = 120\\). \\(11 × 12 = 132\\).",
+        "feedback": "Chose \\(120\\). That counts one dozen too many or too few. \\(11\\) dozen is \\(11 × 12 = 132\\).",
         "misconceptionId": "G4-DOZEN:d7-A"
       },
       {
@@ -827,8 +827,8 @@ const diagnosticItems = [
       {
         "text": "\\(142\\)",
         "correct": false,
-        "feedback": "Chose \\(142\\). Took \\(12 × 10\\) as \\(130\\) and then added the last \\(12\\). \\(12 × 10 = 120\\), and \\(120 + 12 = 132\\).",
-        "misconceptionId": "G4-TABLES:d7-C"
+        "feedback": "Chose \\(142\\). That writes one digit of the answer wrong, so it is out in one place. \\(11\\) dozen is \\(11 × 12 = 132\\).",
+        "misconceptionId": "G4-DOZEN:d7-C"
       },
       {
         "text": "\\(23\\)",
@@ -837,20 +837,20 @@ const diagnosticItems = [
         "misconceptionId": "G4-OPSWAP:d7-D"
       }
     ],
-    "backward": "Counting in twelves, from earlier years.",
+    "backward": "Knowing that a dozen means twelve and counting in twelves, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-DOZEN:d7-A",
         "description": "Chose \\(120\\)",
-        "rootCause": "Dozen Counted as Ten (Unit Conversion) — Counted \\(10\\) dozen instead of \\(11\\), \\(10 × 12 = 120\\).",
-        "remediation": "\\(11 × 12 = 132\\)."
+        "rootCause": "Dozen Counted as Ten (Unit Conversion) — That counts one dozen too many or too few.",
+        "remediation": "\\(11\\) dozen is \\(11 × 12 = 132\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:d7-C",
+        "misconceptionId": "G4-DOZEN:d7-C",
         "description": "Chose \\(142\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(12 × 10\\) as \\(130\\) and then added the last \\(12\\).",
-        "remediation": "\\(12 × 10 = 120\\), and \\(120 + 12 = 132\\)."
+        "rootCause": "Dozen Counted as Ten (Unit Conversion) — That writes one digit of the answer wrong, so it is out in one place.",
+        "remediation": "\\(11\\) dozen is \\(11 × 12 = 132\\)."
       },
       {
         "misconceptionId": "G4-OPSWAP:d7-D",
@@ -871,13 +871,13 @@ const diagnosticItems = [
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose Step 1. Multiplies \\(36 × 5\\) as \\(150\\) by dropping the carry, so Step 1's \\(180\\) looks wrong. \\(6 × 5 = 30\\) carries \\(3\\) and \\(3 × 5 + 3 = 18\\), so \\(36 × 5 = 180\\); the first mistake is Step 3, where the \\(540\\) from Step 2 is written as \\(550\\).",
+        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\).",
         "misconceptionId": "G4-STEP:d8-A"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose Step 2. Trebles \\(180\\) without carrying the \\(2\\) out of the tens column, getting \\(340\\), so Step 2's \\(540\\) looks wrong. \\(8 × 3 = 24\\) carries \\(2\\), so \\(180 × 3 = 540\\); the first mistake is Step 3, where \\(540\\) is written as \\(550\\).",
+        "feedback": "Chose Step 2. Step 2 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\).",
         "misconceptionId": "G4-STEP:d8-B"
       },
       {
@@ -892,20 +892,20 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEP:d8-D"
       }
     ],
-    "backward": "Checking each step of a worked calculation, from Ch2.",
+    "backward": "Reading the result of one line carefully and carrying it correctly into the next line, from Ch2.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:d8-A",
         "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Multiplies \\(36 × 5\\) as \\(150\\) by dropping the carry, so Step 1's \\(180\\) looks wrong.",
-        "remediation": "\\(6 × 5 = 30\\) carries \\(3\\) and \\(3 × 5 + 3 = 18\\), so \\(36 × 5 = 180\\); the first mistake is Step 3, where the \\(540\\) from Step 2 is written as \\(550\\)."
+        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:d8-B",
         "description": "Chose Step 2",
-        "rootCause": "Error Location Misidentified — Trebles \\(180\\) without carrying the \\(2\\) out of the tens column, getting \\(340\\), so Step 2's \\(540\\) looks wrong.",
-        "remediation": "\\(8 × 3 = 24\\) carries \\(2\\), so \\(180 × 3 = 540\\); the first mistake is Step 3, where \\(540\\) is written as \\(550\\)."
+        "rootCause": "Error Location Misidentified — Step 2 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:d8-D",
@@ -943,11 +943,11 @@ const diagnosticItems = [
       {
         "text": "₹ \\(203\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(203\\). Took \\(81 ÷ 3\\) as \\(29\\) and multiplied that, \\(7 × 29 = 203\\). \\(81 ÷ 3 = 27\\), so \\(7\\) of them cost \\(7 × 27 = 189\\).",
+        "feedback": "Chose ₹ \\(203\\). That recalls one table fact wrongly in the first step. One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\).",
         "misconceptionId": "G4-TABLES:d9-D"
       }
     ],
-    "backward": "Working with money in whole rupees, from earlier years.",
+    "backward": "Dividing a total price by the number of items to find the cost of one, from earlier years.",
     "forward": "In Chapter 12 rates appear inside multi-step problems.",
     "misconceptions": [
       {
@@ -965,8 +965,8 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-TABLES:d9-D",
         "description": "Chose ₹ \\(203\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(81 ÷ 3\\) as \\(29\\) and multiplied that, \\(7 × 29 = 203\\).",
-        "remediation": "\\(81 ÷ 3 = 27\\), so \\(7\\) of them cost \\(7 × 27 = 189\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly in the first step.",
+        "remediation": "One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\)."
       }
     ]
   },
@@ -998,11 +998,11 @@ const diagnosticItems = [
       {
         "text": "Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)\". Compares with the multiplier \\(7\\) instead of with the \\(48\\) that was multiplied. \\(346 ÷ 7\\) should give back \\(48\\) if \\(48 × 7 = 346\\) is right.",
+        "feedback": "Chose \"Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)\". That is the right kind of check, but it compares with the claimed answer instead of with the number you started from. Undo the multiplication with a division to test the claimed answer.",
         "misconceptionId": "G4-COMPARE:d10-D"
       }
     ],
-    "backward": "Choosing a check that finds an error, from Ch2.",
+    "backward": "Checking an addition by taking one part away to see whether the other part is left, from Ch2.",
     "forward": "In Chapter 12 checking the answer is the last step of every problem.",
     "misconceptions": [
       {
@@ -1020,8 +1020,8 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-COMPARE:d10-D",
         "description": "Chose Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)",
-        "rootCause": "Values Not Actually Compared — Compares with the multiplier \\(7\\) instead of with the \\(48\\) that was multiplied.",
-        "remediation": "\\(346 ÷ 7\\) should give back \\(48\\) if \\(48 × 7 = 346\\) is right."
+        "rootCause": "Values Not Actually Compared — That is the right kind of check, but it compares with the claimed answer instead of with the number you started from.",
+        "remediation": "Undo the multiplication with a division to test the claimed answer."
       }
     ]
   },
@@ -1036,7 +1036,7 @@ const diagnosticItems = [
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose Step 2. Carries \\(7\\) from the correct \\(9 × 8 = 72\\) and finds \\(6 × 8 + 7 = 55\\), so Step 2's \\(56\\) looks wrong. The \\(8\\) it carried came from Step 1, which is already wrong: \\(9 × 8 = 72\\), not \\(81\\).",
+        "feedback": "Chose Step 2. Step 2 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\).",
         "misconceptionId": "G4-STEP:d11-A"
       },
       {
@@ -1048,8 +1048,8 @@ const diagnosticItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Multiplies \\(569 × 8\\) independently, gets \\(4552\\), and blames the final line. Steps \\(1\\) and \\(2\\) as recorded do give \\(4561\\); the first mistake is Step 1, where \\(9 × 8 = 72\\), not \\(81\\).",
-        "misconceptionId": "G4-WRONGOP:d11-C"
+        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\).",
+        "misconceptionId": "G4-STEP:d11-C"
       },
       {
         "text": "Step 1",
@@ -1057,14 +1057,14 @@ const diagnosticItems = [
         "feedback": "Correct. The first wrong step is Step 1: \\(9 × 8\\) is \\(72\\), not \\(81\\)."
       }
     ],
-    "backward": "Checking a written sum line by line, from Ch2.",
+    "backward": "Carrying tens to the next column when a column total goes above nine, from Ch2.",
     "forward": "In Chapter 12 the column method is used inside problems with several steps.",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:d11-A",
         "description": "Chose Step 2",
-        "rootCause": "Error Location Misidentified — Carries \\(7\\) from the correct \\(9 × 8 = 72\\) and finds \\(6 × 8 + 7 = 55\\), so Step 2's \\(56\\) looks wrong.",
-        "remediation": "The \\(8\\) it carried came from Step 1, which is already wrong: \\(9 × 8 = 72\\), not \\(81\\)."
+        "rootCause": "Error Location Misidentified — Step 2 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:d11-B",
@@ -1073,10 +1073,10 @@ const diagnosticItems = [
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
-        "misconceptionId": "G4-WRONGOP:d11-C",
+        "misconceptionId": "G4-STEP:d11-C",
         "description": "Chose Step 3",
-        "rootCause": "Wrong Operation Substituted — Multiplies \\(569 × 8\\) independently, gets \\(4552\\), and blames the final line.",
-        "remediation": "Steps \\(1\\) and \\(2\\) as recorded do give \\(4561\\); the first mistake is Step 1, where \\(9 × 8 = 72\\), not \\(81\\)."
+        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
   },
@@ -1112,7 +1112,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGOP:d12-D"
       }
     ],
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Writing a related multiplication fact to match a division as a fact family, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1167,7 +1167,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d13-D"
       }
     ],
-    "backward": "Checking a finished answer by working it out again, from Ch2.",
+    "backward": "Rounding to \\(70 × 3\\) to tell which of two answers is sensible, from Ch1.",
     "forward": "In Chapter 12 you will check longer workings the same way.",
     "misconceptions": [
       {
@@ -1206,7 +1206,7 @@ const diagnosticItems = [
       {
         "text": "\\(272\\)",
         "correct": false,
-        "feedback": "Chose \\(272\\). Doubled at the second step instead of trebling, \\(136 × 2 = 272\\). \\(34 × 4 = 136\\), then \\(136 × 3 = 408\\).",
+        "feedback": "Chose \\(272\\). That doubles where the second step trebles, or the reverse. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\).",
         "misconceptionId": "G4-STEPCOUNT:d14-B"
       },
       {
@@ -1218,18 +1218,18 @@ const diagnosticItems = [
       {
         "text": "\\(405\\)",
         "correct": false,
-        "feedback": "Chose \\(405\\). Took \\(34 × 4\\) as \\(135\\) and trebled that, \\(135 × 3 = 405\\). \\(34 × 4 = 136\\), so \\(136 × 3 = 408\\).",
-        "misconceptionId": "G4-TABLES:d14-D"
+        "feedback": "Chose \\(405\\). That recalls the first multiplication wrongly. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\).",
+        "misconceptionId": "G4-OTHER:d14-D"
       }
     ],
-    "backward": "Multiplying in easy steps through factors, from earlier years.",
+    "backward": "Multiplying by \\(4\\) through repeated doubling and then multiplying by \\(3\\) in easy steps, from earlier years.",
     "forward": "In Chapter 4 the factors you use here are listed for every number.",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEPCOUNT:d14-B",
         "description": "Chose \\(272\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Doubled at the second step instead of trebling, \\(136 × 2 = 272\\).",
-        "remediation": "\\(34 × 4 = 136\\), then \\(136 × 3 = 408\\)."
+        "rootCause": "Counting Pattern Step Misapplied — That doubles where the second step trebles, or the reverse.",
+        "remediation": "\\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
       },
       {
         "misconceptionId": "G4-FACTORS:d14-C",
@@ -1238,10 +1238,10 @@ const diagnosticItems = [
         "remediation": "\\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:d14-D",
+        "misconceptionId": "G4-OTHER:d14-D",
         "description": "Chose \\(405\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(34 × 4\\) as \\(135\\) and trebled that, \\(135 × 3 = 405\\).",
-        "remediation": "\\(34 × 4 = 136\\), so \\(136 × 3 = 408\\)."
+        "rootCause": "Not Yet Grouped (Grade 4) — That recalls the first multiplication wrongly.",
+        "remediation": "\\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
       }
     ]
   },
@@ -1262,7 +1262,7 @@ const diagnosticItems = [
       {
         "text": "\\(84\\)",
         "correct": false,
-        "feedback": "Chose \\(84\\). Multiplied by \\(4\\) instead of \\(5\\), leaving one term out. The list holds five of them, so \\(5 × 21 = 105\\).",
+        "feedback": "Chose \\(84\\). That multiplies by one more or one fewer than the number of terms. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\).",
         "misconceptionId": "G4-WRONGOP:d15-B"
       },
       {
@@ -1273,11 +1273,11 @@ const diagnosticItems = [
       {
         "text": "\\(115\\)",
         "correct": false,
-        "feedback": "Chose \\(115\\). Added the tens column as eleven tens instead of ten. The five tens digits make \\(10\\) tens, so \\(5 × 21 = 105\\).",
+        "feedback": "Chose \\(115\\). That adds one of the equal numbers wrongly, so the total is out by a little. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\).",
         "misconceptionId": "G4-WRONGOP:d15-D"
       }
     ],
-    "backward": "Adding the same number again and again, from earlier years.",
+    "backward": "Adding five equal groups of \\(21\\) as repeated addition to see the link with multiplying, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1289,14 +1289,14 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-WRONGOP:d15-B",
         "description": "Chose \\(84\\)",
-        "rootCause": "Wrong Operation Substituted — Multiplied by \\(4\\) instead of \\(5\\), leaving one term out.",
-        "remediation": "The list holds five of them, so \\(5 × 21 = 105\\)."
+        "rootCause": "Wrong Operation Substituted — That multiplies by one more or one fewer than the number of terms.",
+        "remediation": "\\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:d15-D",
         "description": "Chose \\(115\\)",
-        "rootCause": "Wrong Operation Substituted — Added the tens column as eleven tens instead of ten.",
-        "remediation": "The five tens digits make \\(10\\) tens, so \\(5 × 21 = 105\\)."
+        "rootCause": "Wrong Operation Substituted — That adds one of the equal numbers wrongly, so the total is out by a little.",
+        "remediation": "\\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\)."
       }
     ]
   },
@@ -1317,8 +1317,8 @@ const diagnosticItems = [
       {
         "text": "\\(222\\)",
         "correct": false,
-        "feedback": "Chose \\(222\\). Took the \\(6\\) loose sticks away instead of adding them, \\(228 − 6 = 222\\). \\(6 × 38 = 228\\), and adding the \\(6\\) gives \\(234\\).",
-        "misconceptionId": "G4-OPSWAP:d16-B"
+        "feedback": "Chose \\(222\\). That adds where the second step takes away, or the reverse. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\).",
+        "misconceptionId": "G4-STEPCOUNT:d16-B"
       },
       {
         "text": "\\(50\\)",
@@ -1332,7 +1332,7 @@ const diagnosticItems = [
         "feedback": "Correct. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
       }
     ],
-    "backward": "Adding and subtracting in columns, from Ch2.",
+    "backward": "Adding a loose number to a three-digit total with carrying in columns, from Ch2.",
     "forward": "In Chapter 12 stories like this take three or four steps.",
     "misconceptions": [
       {
@@ -1342,10 +1342,10 @@ const diagnosticItems = [
         "remediation": "\\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:d16-B",
+        "misconceptionId": "G4-STEPCOUNT:d16-B",
         "description": "Chose \\(222\\)",
-        "rootCause": "Wrong Operation Substituted — Took the \\(6\\) loose sticks away instead of adding them, \\(228 − 6 = 222\\).",
-        "remediation": "\\(6 × 38 = 228\\), and adding the \\(6\\) gives \\(234\\)."
+        "rootCause": "Counting Pattern Step Misapplied — That adds where the second step takes away, or the reverse.",
+        "remediation": "\\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
       },
       {
         "misconceptionId": "G4-OTHER:d16-C",
@@ -1383,11 +1383,11 @@ const diagnosticItems = [
       {
         "text": "₹ \\(33\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(33\\). Took \\(3\\) into \\(3\\) as \\(3\\) at the last step of the division. \\(105 − 12 = 93\\) and \\(93 ÷ 3 = 31\\).",
-        "misconceptionId": "G4-TABLES:d17-D"
+        "feedback": "Chose ₹ \\(33\\). That writes one digit of the answer wrong, so it is out in one place. Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\).",
+        "misconceptionId": "G4-INVERSE:d17-D"
       }
     ],
-    "backward": "Undoing a calculation by the inverse, from Ch2.",
+    "backward": "Taking away the added amount first because subtraction undoes addition on three-digit numbers, from Ch2.",
     "forward": "In Chapter 12 working backwards solves problems with several steps.",
     "misconceptions": [
       {
@@ -1403,10 +1403,10 @@ const diagnosticItems = [
         "remediation": "Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:d17-D",
+        "misconceptionId": "G4-INVERSE:d17-D",
         "description": "Chose ₹ \\(33\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(3\\) into \\(3\\) as \\(3\\) at the last step of the division.",
-        "remediation": "\\(105 − 12 = 93\\) and \\(93 ÷ 3 = 31\\)."
+        "rootCause": "Inverse Operation Not Used to Check — That writes one digit of the answer wrong, so it is out in one place.",
+        "remediation": "Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\)."
       }
     ]
   },
@@ -1426,7 +1426,7 @@ const diagnosticItems = [
       {
         "text": "Step 1",
         "correct": false,
-        "feedback": "Chose Step 1. Multiplies \\(5 × 38\\) as \\(150\\) by dropping the carry, so Step 1's \\(190\\) looks wrong. \\(5 × 8 = 40\\) carries \\(4\\) and \\(5 × 3 + 4 = 19\\), so \\(5 × 38 = 190\\); the first mistake is Step 2, where the change takes the cost away: \\(200 − 190 = 10\\).",
+        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added.",
         "misconceptionId": "G4-STEP:d18-B"
       },
       {
@@ -1438,18 +1438,18 @@ const diagnosticItems = [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Blames the last line because \\(390\\) cannot be change from \\(200\\). Step 3 only copies the \\(390\\) found in Step 2; the first mistake is Step 2, where the change takes the cost away: \\(200 − 190 = 10\\).",
+        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added.",
         "misconceptionId": "G4-STEP:d18-D"
       }
     ],
-    "backward": "Checking a written calculation line by line, from Ch2.",
+    "backward": "Finding change by subtracting the cost from the money paid with three-digit amounts, from Ch2.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:d18-B",
         "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Multiplies \\(5 × 38\\) as \\(150\\) by dropping the carry, so Step 1's \\(190\\) looks wrong.",
-        "remediation": "\\(5 × 8 = 40\\) carries \\(4\\) and \\(5 × 3 + 4 = 19\\), so \\(5 × 38 = 190\\); the first mistake is Step 2, where the change takes the cost away: \\(200 − 190 = 10\\)."
+        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:d18-C",
@@ -1460,8 +1460,8 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-STEP:d18-D",
         "description": "Chose Step 3",
-        "rootCause": "Error Location Misidentified — Blames the last line because \\(390\\) cannot be change from \\(200\\).",
-        "remediation": "Step 3 only copies the \\(390\\) found in Step 2; the first mistake is Step 2, where the change takes the cost away: \\(200 − 190 = 10\\)."
+        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added.",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
   },
@@ -1476,8 +1476,8 @@ const diagnosticItems = [
       {
         "text": "\\(9\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\). Mistook the leftover in the tens column for the box digit: \\(5 × 9 = 45\\) against the \\(50\\) shown, so the box was read as \\(5\\) and \\(5 + 4 = 9\\). \\(56 × 9 = 504\\), so the box is \\(6\\) and \\(6 + 4 = 10\\).",
-        "misconceptionId": "G4-REMAINDER:d19-A"
+        "feedback": "Chose \\(9\\). That gets the carry from the column to the right wrong. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\).",
+        "misconceptionId": "G4-CARRY:d19-A"
       },
       {
         "text": "\\(11\\)",
@@ -1497,14 +1497,14 @@ const diagnosticItems = [
         "feedback": "Correct. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\)."
       }
     ],
-    "backward": "Finding hidden digits in a written sum, from Ch2.",
+    "backward": "Finding a missing digit by using the \\(9\\) times table on the ones digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-REMAINDER:d19-A",
+        "misconceptionId": "G4-CARRY:d19-A",
         "description": "Chose \\(9\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — Mistook the leftover in the tens column for the box digit: \\(5 × 9 = 45\\) against the \\(50\\) shown, so the box was read as \\(5\\) and \\(5 + 4 = 9\\).",
-        "remediation": "\\(56 × 9 = 504\\), so the box is \\(6\\) and \\(6 + 4 = 10\\)."
+        "rootCause": "Carry Missed or Doubled When Adding — That gets the carry from the column to the right wrong.",
+        "remediation": "\\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\)."
       },
       {
         "misconceptionId": "G4-CARRY:d19-B",
@@ -1528,30 +1528,30 @@ const recheckItems = [
     "order": 1,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "Two workings of \\(32 × 5\\) end at \\(170\\) and \\(160\\). Which one is right, and why?",
+    "question": "Two workings of \\(74 × 4\\) end at \\(296\\) and \\(286\\). Which one is right, and why?",
     "options": [
       {
-        "text": "Both workings are right",
+        "text": "Neither working is right",
         "correct": false,
-        "feedback": "Chose \"Both workings are right\". That says both workings are right when one is not. \\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much.",
+        "feedback": "Chose \"Neither working is right\". That throws out both workings when one of them is right. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little.",
         "misconceptionId": "G4-COUNTEREX:r1-A"
       },
       {
-        "text": "The first working",
+        "text": "The second working",
         "correct": false,
-        "feedback": "Chose \"The first working\". That picks the working that has the mistake. \\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much.",
+        "feedback": "Chose \"The second working\". That picks the working that has the mistake. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little.",
         "misconceptionId": "G4-COUNTEREX:r1-B"
       },
       {
-        "text": "The second working, because it gives the larger of the two answers",
+        "text": "The first working, because it is the one written first",
         "correct": false,
-        "feedback": "Chose \"The second working, because it gives the larger of the two answers\". That picks the right working but gives a reason that is not true of it. \\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much.",
-        "misconceptionId": "G4-COMPARE:r1-C"
+        "feedback": "Chose \"The first working, because it is the one written first\". That picks the right working but gives a reason that is not true of it. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little.",
+        "misconceptionId": "G4-OTHER:r1-C"
       },
       {
-        "text": "The second working",
+        "text": "The first working",
         "correct": true,
-        "feedback": "Correct. \\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much."
+        "feedback": "Correct. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for judging which of two complete workings is right.",
@@ -1559,21 +1559,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-COUNTEREX:r1-A",
-        "description": "Chose Both workings are right",
-        "rootCause": "Claim Accepted Without Checking It — That says both workings are right when one is not.",
-        "remediation": "\\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much."
+        "description": "Chose Neither working is right",
+        "rootCause": "Claim Accepted Without Checking It — That throws out both workings when one of them is right.",
+        "remediation": "\\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
       },
       {
         "misconceptionId": "G4-COUNTEREX:r1-B",
-        "description": "Chose The first working",
+        "description": "Chose The second working",
         "rootCause": "Claim Accepted Without Checking It — That picks the working that has the mistake.",
-        "remediation": "\\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much."
+        "remediation": "\\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
       },
       {
-        "misconceptionId": "G4-COMPARE:r1-C",
-        "description": "Chose The second working, because it gives the larger of the two answers",
-        "rootCause": "Values Not Actually Compared — Because it gives the larger of the two answers\".",
-        "remediation": "That picks the right working but gives a reason that is not true of it. \\(32 × 5 = 160\\), so the second working is the right one and the other is \\(10\\) too much."
+        "misconceptionId": "G4-OTHER:r1-C",
+        "description": "Chose The first working, because it is the one written first",
+        "rootCause": "Not Yet Grouped (Grade 4) — Because it is the one written first\".",
+        "remediation": "That picks the right working but gives a reason that is not true of it. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
       }
     ]
   },
@@ -1587,7 +1587,7 @@ const recheckItems = [
       {
         "text": "₹ \\(175\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(175\\). Multiplied \\(3 × 45\\) as \\(125\\), dropping the carry out of the ones column. \\(3 × 45 = 135\\), and \\(300 − 135 = 165\\).",
+        "feedback": "Chose ₹ \\(175\\). That writes one digit of the product wrong, so the answer is out in one place. \\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\).",
         "misconceptionId": "G4-TABLES:r2-A"
       },
       {
@@ -1614,8 +1614,8 @@ const recheckItems = [
       {
         "misconceptionId": "G4-TABLES:r2-A",
         "description": "Chose ₹ \\(175\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Multiplied \\(3 × 45\\) as \\(125\\), dropping the carry out of the ones column.",
-        "remediation": "\\(3 × 45 = 135\\), and \\(300 − 135 = 165\\)."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That writes one digit of the product wrong, so the answer is out in one place.",
+        "remediation": "\\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\)."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r2-B",
@@ -1636,30 +1636,30 @@ const recheckItems = [
     "order": 3,
     "cluster": "C1",
     "clusterName": "Facts and meaning",
-    "question": "At speed: how many dozens make \\(240\\)? (A dozen is \\(12\\).)",
+    "question": "At speed: \\(9\\) dozen is how many? (A dozen is \\(12\\).)",
     "options": [
       {
-        "text": "\\(20\\)",
+        "text": "\\(108\\)",
         "correct": true,
-        "feedback": "Correct. \\(240 ÷ 12 = 20\\) dozens."
+        "feedback": "Correct. \\(9\\) dozen is \\(9 × 12 = 108\\)."
+      },
+      {
+        "text": "\\(90\\)",
+        "correct": false,
+        "feedback": "Chose \\(90\\). That counts a dozen as ten. \\(9\\) dozen is \\(9 × 12 = 108\\).",
+        "misconceptionId": "G4-DOZEN:r3-B"
+      },
+      {
+        "text": "\\(98\\)",
+        "correct": false,
+        "feedback": "Chose \\(98\\). That forgets to carry the ten from \\(9 × 2 = 18\\), so the tens digit is one short. \\(9\\) dozen is \\(9 × 12 = 108\\).",
+        "misconceptionId": "G4-CARRY:r3-C"
       },
       {
         "text": "\\(21\\)",
         "correct": false,
-        "feedback": "Chose \\(21\\). Counted \\(21\\) dozen instead of \\(20\\): \\(21 × 12 = 252\\), which is past \\(240\\). \\(240 ÷ 12 = 20\\).",
-        "misconceptionId": "G4-DOZEN:r3-B"
-      },
-      {
-        "text": "\\(24\\)",
-        "correct": false,
-        "feedback": "Chose \\(24\\). That counts a dozen as ten. \\(240 ÷ 12 = 20\\) dozens.",
-        "misconceptionId": "G4-DOZEN:r3-C"
-      },
-      {
-        "text": "\\(22\\)",
-        "correct": false,
-        "feedback": "Chose \\(22\\). Counted two dozen too many: \\(22 × 12 = 264\\), which is past \\(240\\). \\(240 ÷ 12 = 20\\).",
-        "misconceptionId": "G4-DOZEN:r3-D"
+        "feedback": "Chose \\(21\\). That adds \\(12\\) instead of multiplying by it. \\(9\\) dozen is \\(9 × 12 = 108\\).",
+        "misconceptionId": "G4-OPSWAP:r3-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting in dozens.",
@@ -1667,21 +1667,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-DOZEN:r3-B",
-        "description": "Chose \\(21\\)",
-        "rootCause": "Dozen Counted as Ten (Unit Conversion) — Counted \\(21\\) dozen instead of \\(20\\): \\(21 × 12 = 252\\), which is past \\(240\\).",
-        "remediation": "\\(240 ÷ 12 = 20\\)."
-      },
-      {
-        "misconceptionId": "G4-DOZEN:r3-C",
-        "description": "Chose \\(24\\)",
+        "description": "Chose \\(90\\)",
         "rootCause": "Dozen Counted as Ten (Unit Conversion) — That counts a dozen as ten.",
-        "remediation": "\\(240 ÷ 12 = 20\\) dozens."
+        "remediation": "\\(9\\) dozen is \\(9 × 12 = 108\\)."
       },
       {
-        "misconceptionId": "G4-DOZEN:r3-D",
-        "description": "Chose \\(22\\)",
-        "rootCause": "Dozen Counted as Ten (Unit Conversion) — Counted two dozen too many: \\(22 × 12 = 264\\), which is past \\(240\\).",
-        "remediation": "\\(240 ÷ 12 = 20\\)."
+        "misconceptionId": "G4-CARRY:r3-C",
+        "description": "Chose \\(98\\)",
+        "rootCause": "Carry Missed or Doubled When Adding — That forgets to carry the ten from \\(9 × 2 = 18\\), so the tens digit is one short.",
+        "remediation": "\\(9\\) dozen is \\(9 × 12 = 108\\)."
+      },
+      {
+        "misconceptionId": "G4-OPSWAP:r3-D",
+        "description": "Chose \\(21\\)",
+        "rootCause": "Wrong Operation Substituted — That adds \\(12\\) instead of multiplying by it.",
+        "remediation": "\\(9\\) dozen is \\(9 × 12 = 108\\)."
       }
     ]
   },
@@ -1690,29 +1690,29 @@ const recheckItems = [
     "order": 4,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "A dispute: does \\(104 ÷ 4\\) equal \\(24\\)? Pick the working that settles it.",
+    "question": "Arjun says \\(63 × 9 = 576\\). Pick the working that settles whether he is right.",
     "options": [
       {
-        "text": "Work out \\(4 × 24\\) and see whether it gives \\(104\\)",
+        "text": "Work out \\(576 ÷ 9\\) and see whether it gives \\(63\\)",
         "correct": true,
-        "feedback": "Correct. Multiply the claimed answer back by the divisor to test it."
+        "feedback": "Correct. Undo the multiplication with a division to test the claimed answer."
       },
       {
-        "text": "Work out \\(24 − 4\\) and see whether it gives \\(104\\)",
+        "text": "Round \\(63\\) to \\(60\\), work out \\(60 × 9\\) and see whether it is near \\(576\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(24 − 4\\) and see whether it gives \\(104\\)\". That subtracts instead of multiplying back, so it checks nothing. Multiply the claimed answer back by the divisor to test it.",
-        "misconceptionId": "G4-OPSWAP:r4-B"
+        "feedback": "Chose \"Round \\(63\\) to \\(60\\), work out \\(60 × 9\\) and see whether it is near \\(576\\)\". That is an estimate, and being near does not show that the exact answer is right. Undo the multiplication with a division to test the claimed answer.",
+        "misconceptionId": "G4-ARITH:r4-B"
       },
       {
-        "text": "Work out \\(4 × 104\\) and see whether it gives \\(24\\)",
+        "text": "Work out \\(576 × 9\\) and see whether it gives \\(63\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(4 × 104\\) and see whether it gives \\(24\\)\". That claims a result the check does not give. Multiply the claimed answer back by the divisor to test it.",
-        "misconceptionId": "G4-COUNTEREX:r4-C"
+        "feedback": "Chose \"Work out \\(576 × 9\\) and see whether it gives \\(63\\)\". That multiplies the claimed answer again instead of dividing it back. Undo the multiplication with a division to test the claimed answer.",
+        "misconceptionId": "G4-OPSWAP:r4-C"
       },
       {
-        "text": "Work out \\(104 ÷ 4\\) again, more carefully",
+        "text": "Work out \\(63 × 9\\) again, more carefully",
         "correct": false,
-        "feedback": "Chose \"Work out \\(104 ÷ 4\\) again, more carefully\". That is a check that repeats the working instead of undoing it. Multiply the claimed answer back by the divisor to test it.",
+        "feedback": "Chose \"Work out \\(63 × 9\\) again, more carefully\". That is a check that repeats the working instead of undoing it. Undo the multiplication with a division to test the claimed answer.",
         "misconceptionId": "G4-INVERSE:r4-D"
       }
     ],
@@ -1720,22 +1720,22 @@ const recheckItems = [
     "forward": "In Chapter 12 checking the answer is the last step of every problem.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-OPSWAP:r4-B",
-        "description": "Chose Work out \\(24 − 4\\) and see whether it gives \\(104\\)",
-        "rootCause": "Wrong Operation Substituted — That subtracts instead of multiplying back, so it checks nothing.",
-        "remediation": "Multiply the claimed answer back by the divisor to test it."
+        "misconceptionId": "G4-ARITH:r4-B",
+        "description": "Chose Round \\(63\\) to \\(60\\), work out \\(60 × 9\\) and see whether it is near \\(576\\)",
+        "rootCause": "Computation Error — Work out \\(60 × 9\\) and see whether it is near \\(576\\)\".",
+        "remediation": "That is an estimate, and being near does not show that the exact answer is right. Undo the multiplication with a division to test the claimed answer."
       },
       {
-        "misconceptionId": "G4-COUNTEREX:r4-C",
-        "description": "Chose Work out \\(4 × 104\\) and see whether it gives \\(24\\)",
-        "rootCause": "Claim Accepted Without Checking It — That claims a result the check does not give.",
-        "remediation": "Multiply the claimed answer back by the divisor to test it."
+        "misconceptionId": "G4-OPSWAP:r4-C",
+        "description": "Chose Work out \\(576 × 9\\) and see whether it gives \\(63\\)",
+        "rootCause": "Wrong Operation Substituted — That multiplies the claimed answer again instead of dividing it back.",
+        "remediation": "Undo the multiplication with a division to test the claimed answer."
       },
       {
         "misconceptionId": "G4-INVERSE:r4-D",
-        "description": "Chose Work out \\(104 ÷ 4\\) again, more carefully",
+        "description": "Chose Work out \\(63 × 9\\) again, more carefully",
         "rootCause": "Inverse Operation Not Used to Check — More carefully\".",
-        "remediation": "That is a check that repeats the working instead of undoing it. Multiply the claimed answer back by the divisor to test it."
+        "remediation": "That is a check that repeats the working instead of undoing it. Undo the multiplication with a division to test the claimed answer."
       }
     ]
   },
@@ -1744,52 +1744,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C4",
     "clusterName": "Division",
-    "question": "Pick the working that tests \\(194 ÷ 9 = 21\\) \\(r\\) \\(5\\) without dividing again.",
+    "question": "Zoya shares \\(144\\) stickers equally among \\(8\\) friends and says each friend gets \\(18\\). Pick the working that checks her answer.",
     "options": [
       {
-        "text": "Work out \\(9 × 26\\) and compare with \\(194\\)",
+        "text": "Work out \\(8 × 18\\) and compare with \\(8\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(9 × 26\\) and compare with \\(194\\)\". That puts the remainder into the multiplication instead of adding it after. \\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\).",
-        "misconceptionId": "G4-OPSWAP:r5-A"
+        "feedback": "Chose \"Work out \\(8 × 18\\) and compare with \\(8\\)\". That multiplies back but compares with the number of friends instead of the starting number. \\(8 × 18 = 144\\), which matches the starting number.",
+        "misconceptionId": "G4-COMPARE:r5-A"
       },
       {
-        "text": "Work out \\(9 × 21\\) and compare with \\(194\\)",
+        "text": "Work out \\(144 − 8\\) and compare with \\(18\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(9 × 21\\) and compare with \\(194\\)\". That multiplies back but leaves out the remainder. \\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\).",
-        "misconceptionId": "G4-REMAINDER:r5-B"
+        "feedback": "Chose \"Work out \\(144 − 8\\) and compare with \\(18\\)\". That takes the divisor away from the starting number instead of multiplying back. \\(8 × 18 = 144\\), which matches the starting number.",
+        "misconceptionId": "G4-OPSWAP:r5-B"
       },
       {
-        "text": "Work out \\(9 × 21\\), then add \\(5\\), and compare with \\(194\\)",
+        "text": "Work out \\(8 × 18\\) and compare with \\(144\\)",
         "correct": true,
-        "feedback": "Correct. \\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\)."
+        "feedback": "Correct. \\(8 × 18 = 144\\), which matches the starting number."
       },
       {
-        "text": "Work out \\(9 × 194\\) and compare with \\(21\\)",
+        "text": "Work out \\(8 × 18\\) and compare with \\(18\\)",
         "correct": false,
-        "feedback": "Chose \"Work out \\(9 × 194\\) and compare with \\(21\\)\". That multiplies by the starting number instead of the answer. \\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\).",
-        "misconceptionId": "G4-WRONGOP:r5-D"
+        "feedback": "Chose \"Work out \\(8 × 18\\) and compare with \\(18\\)\". That multiplies back but compares with the claimed answer itself, which can never settle anything. \\(8 × 18 = 144\\), which matches the starting number.",
+        "misconceptionId": "G4-COMPARE:r5-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for choosing the multiplication that checks a division.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-OPSWAP:r5-A",
-        "description": "Chose Work out \\(9 × 26\\) and compare with \\(194\\)",
-        "rootCause": "Wrong Operation Substituted — That puts the remainder into the multiplication instead of adding it after.",
-        "remediation": "\\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\)."
+        "misconceptionId": "G4-COMPARE:r5-A",
+        "description": "Chose Work out \\(8 × 18\\) and compare with \\(8\\)",
+        "rootCause": "Values Not Actually Compared — That multiplies back but compares with the number of friends instead of the starting number.",
+        "remediation": "\\(8 × 18 = 144\\), which matches the starting number."
       },
       {
-        "misconceptionId": "G4-REMAINDER:r5-B",
-        "description": "Chose Work out \\(9 × 21\\) and compare with \\(194\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — That multiplies back but leaves out the remainder.",
-        "remediation": "\\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\)."
+        "misconceptionId": "G4-OPSWAP:r5-B",
+        "description": "Chose Work out \\(144 − 8\\) and compare with \\(18\\)",
+        "rootCause": "Wrong Operation Substituted — That takes the divisor away from the starting number instead of multiplying back.",
+        "remediation": "\\(8 × 18 = 144\\), which matches the starting number."
       },
       {
-        "misconceptionId": "G4-WRONGOP:r5-D",
-        "description": "Chose Work out \\(9 × 194\\) and compare with \\(21\\)",
-        "rootCause": "Wrong Operation Substituted — That multiplies by the starting number instead of the answer.",
-        "remediation": "\\(9 × 21 = 189\\), and adding the remainder \\(5\\) gives \\(194\\)."
+        "misconceptionId": "G4-COMPARE:r5-D",
+        "description": "Chose Work out \\(8 × 18\\) and compare with \\(18\\)",
+        "rootCause": "Values Not Actually Compared — That multiplies back but compares with the claimed answer itself, which can never settle anything.",
+        "remediation": "\\(8 × 18 = 144\\), which matches the starting number."
       }
     ]
   },
@@ -1798,52 +1798,52 @@ const recheckItems = [
     "order": 6,
     "cluster": "C2",
     "clusterName": "Written multiplication",
-    "question": "A workbook shows \\(8\\)□ × \\(7 = 57\\)△. Find □ and △, then add them.",
+    "question": "A workbook shows \\(3\\)□ × \\(8 = 26\\)△. Find □ and △, then add them.",
     "options": [
       {
-        "text": "\\(7\\)",
+        "text": "\\(4\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). That counts the carry as one where the column needs none, so the digit is one out. \\(82 × 7 = 574\\), so □ is \\(2\\) and △ is \\(4\\), and \\(2 + 4 = 6\\).",
-        "misconceptionId": "G4-CARRY:r6-A"
+        "feedback": "Chose \\(4\\). That gives the digit of the product only and forgets to add the box. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\).",
+        "misconceptionId": "G4-INCOMPLETE:r6-A"
       },
       {
-        "text": "\\(6\\)",
+        "text": "\\(7\\)",
         "correct": true,
-        "feedback": "Correct. \\(82 × 7 = 574\\), so □ is \\(2\\) and △ is \\(4\\), and \\(2 + 4 = 6\\)."
+        "feedback": "Correct. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
+      },
+      {
+        "text": "\\(9\\)",
+        "correct": false,
+        "feedback": "Chose \\(9\\). That counts a carry of two where the column needs none, so the digit is two out. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\).",
+        "misconceptionId": "G4-CARRY:r6-C"
       },
       {
         "text": "\\(8\\)",
         "correct": false,
-        "feedback": "Chose \\(8\\). That counts a carry of two where the column needs none, so the digit is two out. \\(82 × 7 = 574\\), so □ is \\(2\\) and △ is \\(4\\), and \\(2 + 4 = 6\\).",
-        "misconceptionId": "G4-CARRY:r6-C"
-      },
-      {
-        "text": "\\(5\\)",
-        "correct": false,
-        "feedback": "Chose \\(5\\). Mistook the leftover in the tens column for the box digit: \\(8 × 7 = 56\\) against the \\(57\\) shown, so the box was read as \\(1\\) and \\(1 + 4 = 5\\). \\(82 × 7 = 574\\), so the box is \\(2\\) and \\(2 + 4 = 6\\).",
-        "misconceptionId": "G4-REMAINDER:r6-D"
+        "feedback": "Chose \\(8\\). That counts the carry as one where the column needs none, so the digit is one out. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\).",
+        "misconceptionId": "G4-CARRY:r6-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding hidden digits in a product.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:r6-A",
-        "description": "Chose \\(7\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — That counts the carry as one where the column needs none, so the digit is one out.",
-        "remediation": "\\(82 × 7 = 574\\), so □ is \\(2\\) and △ is \\(4\\), and \\(2 + 4 = 6\\)."
+        "misconceptionId": "G4-INCOMPLETE:r6-A",
+        "description": "Chose \\(4\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That gives the digit of the product only and forgets to add the box.",
+        "remediation": "\\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
       },
       {
         "misconceptionId": "G4-CARRY:r6-C",
-        "description": "Chose \\(8\\)",
+        "description": "Chose \\(9\\)",
         "rootCause": "Carry Missed or Doubled When Adding — That counts a carry of two where the column needs none, so the digit is two out.",
-        "remediation": "\\(82 × 7 = 574\\), so □ is \\(2\\) and △ is \\(4\\), and \\(2 + 4 = 6\\)."
+        "remediation": "\\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
       },
       {
-        "misconceptionId": "G4-REMAINDER:r6-D",
-        "description": "Chose \\(5\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — Mistook the leftover in the tens column for the box digit: \\(8 × 7 = 56\\) against the \\(57\\) shown, so the box was read as \\(1\\) and \\(1 + 4 = 5\\).",
-        "remediation": "\\(82 × 7 = 574\\), so the box is \\(2\\) and \\(2 + 4 = 6\\)."
+        "misconceptionId": "G4-CARRY:r6-D",
+        "description": "Chose \\(8\\)",
+        "rootCause": "Carry Missed or Doubled When Adding — That counts the carry as one where the column needs none, so the digit is one out.",
+        "remediation": "\\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
       }
     ]
   },
@@ -1852,52 +1852,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C1",
     "clusterName": "Facts and meaning",
-    "question": "\\(35\\) library books are shelved in equal rows, with between \\(2\\) and \\(12\\) rows and between \\(2\\) and \\(12\\) books in each row. Which pair multiplies to \\(35\\)?",
+    "question": "\\(45\\) chairs are set out in equal rows, with between \\(2\\) and \\(12\\) rows and between \\(2\\) and \\(12\\) chairs in each row. Which pair multiplies to \\(45\\)?",
     "options": [
       {
-        "text": "\\(5\\) and \\(7\\)",
+        "text": "\\(5\\) and \\(9\\)",
         "correct": true,
-        "feedback": "Correct. \\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\)."
+        "feedback": "Correct. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
       },
       {
-        "text": "\\(6\\) and \\(6\\)",
+        "text": "\\(6\\) and \\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\) and \\(6\\). That takes one number of the pair up and the other down, which changes the product. \\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\).",
-        "misconceptionId": "G4-PAIRS:r7-B"
+        "feedback": "Chose \\(6\\) and \\(10\\). That takes both numbers of the pair one step up, so the product is too big. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\).",
+        "misconceptionId": "G4-STEPCOUNT:r7-B"
+      },
+      {
+        "text": "\\(3\\) and \\(15\\)",
+        "correct": false,
+        "feedback": "Chose \\(3\\) and \\(15\\). That makes \\(45\\) but one number is outside the range of \\(2\\) to \\(12\\). \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\).",
+        "misconceptionId": "G4-ORDER:r7-C"
       },
       {
         "text": "\\(5\\) and \\(8\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\) and \\(8\\). That picks a pair one table row off, so the product is close but wrong. \\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\).",
-        "misconceptionId": "G4-TABLES:r7-C"
-      },
-      {
-        "text": "\\(6\\) and \\(8\\)",
-        "correct": false,
-        "feedback": "Chose \\(6\\) and \\(8\\). That takes both numbers of the pair one step up, so the product is too big. \\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\).",
-        "misconceptionId": "G4-STEPCOUNT:r7-D"
+        "feedback": "Chose \\(5\\) and \\(8\\). That picks a pair one table row off, so the product is close but wrong. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\).",
+        "misconceptionId": "G4-TABLES:r7-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a pair of numbers that multiply to a given number.",
     "forward": "In Chapter 4 a pair like this is called a factor pair.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r7-B",
-        "description": "Chose \\(6\\) and \\(6\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That takes one number of the pair up and the other down, which changes the product.",
-        "remediation": "\\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\)."
+        "misconceptionId": "G4-STEPCOUNT:r7-B",
+        "description": "Chose \\(6\\) and \\(10\\)",
+        "rootCause": "Counting Pattern Step Misapplied — That takes both numbers of the pair one step up, so the product is too big.",
+        "remediation": "\\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:r7-C",
+        "misconceptionId": "G4-ORDER:r7-C",
+        "description": "Chose \\(3\\) and \\(15\\)",
+        "rootCause": "Numbers Compared or Ordered Incorrectly — That makes \\(45\\) but one number is outside the range of \\(2\\) to \\(12\\).",
+        "remediation": "\\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
+      },
+      {
+        "misconceptionId": "G4-TABLES:r7-D",
         "description": "Chose \\(5\\) and \\(8\\)",
         "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That picks a pair one table row off, so the product is close but wrong.",
-        "remediation": "\\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\)."
-      },
-      {
-        "misconceptionId": "G4-STEPCOUNT:r7-D",
-        "description": "Chose \\(6\\) and \\(8\\)",
-        "rootCause": "Counting Pattern Step Misapplied — That takes both numbers of the pair one step up, so the product is too big.",
-        "remediation": "\\(5 × 7 = 35\\), and no other pair between \\(2\\) and \\(12\\) makes \\(35\\)."
+        "remediation": "\\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
       }
     ]
   },
@@ -1906,52 +1906,52 @@ const recheckItems = [
     "order": 8,
     "cluster": "C3",
     "clusterName": "Strategies and estimating",
-    "question": "Pick the quickest method for the exact product \\(57 × 3\\), and the reason why.",
+    "question": "Pick the quickest method for the exact product \\(59 × 7\\), and the reason why.",
     "options": [
       {
-        "text": "Use the column method, because it is the first method that was taught",
+        "text": "Estimate by rounding \\(59\\) to \\(60\\), because an estimate is quick to find",
         "correct": false,
-        "feedback": "Chose \"Use the column method, because it is the first method that was taught\". That is the right method with a reason that does not fit these numbers. Neither number has a special shape, so the column method is the sound choice.",
-        "misconceptionId": "G4-PAIRS:r8-A"
+        "feedback": "Chose \"Estimate by rounding \\(59\\) to \\(60\\), because an estimate is quick to find\". That is an estimate where the exact answer is asked for. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\).",
+        "misconceptionId": "G4-ROUND:r8-A"
       },
       {
-        "text": "Estimate by rounding both numbers, because an estimate is quick to find",
+        "text": "Add \\(59\\) seven times, because adding is the simplest operation",
         "correct": false,
-        "feedback": "Chose \"Estimate by rounding both numbers, because an estimate is quick to find\". That is an estimate where the exact answer is asked for. Neither number has a special shape, so the column method is the sound choice.",
-        "misconceptionId": "G4-ROUND:r8-B"
+        "feedback": "Chose \"Add \\(59\\) seven times, because adding is the simplest operation\". That is a long method, not the quickest, when a round number is close by. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\).",
+        "misconceptionId": "G4-REPEAT:r8-B"
       },
       {
         "text": "Split into factors and multiply in easy steps, because every number breaks into small factors",
         "correct": false,
-        "feedback": "Chose \"Split into factors and multiply in easy steps, because every number breaks into small factors\". That splits into factors on the claim that every number breaks into small factors, which is not so. Neither number has a special shape, so the column method is the sound choice.",
+        "feedback": "Chose \"Split into factors and multiply in easy steps, because every number breaks into small factors\". That splits into factors on the claim that every number breaks into small factors, which is not so. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\).",
         "misconceptionId": "G4-FACTORS:r8-C"
       },
       {
-        "text": "Use the column method, because neither number is within two of a round number and neither breaks into two small factors",
+        "text": "Use the near multiple: multiply by \\(60\\) and take away one group of \\(7\\), because \\(59\\) is one less than \\(60\\)",
         "correct": true,
-        "feedback": "Correct. Neither number has a special shape, so the column method is the sound choice."
+        "feedback": "Correct. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for choosing the quickest method for a product.",
     "forward": "In Chapter 12 choosing the method comes before every long calculation.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r8-A",
-        "description": "Chose Use the column method, because it is the first method that was taught",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Because it is the first method that was taught\".",
-        "remediation": "That is the right method with a reason that does not fit these numbers. Neither number has a special shape, so the column method is the sound choice."
+        "misconceptionId": "G4-ROUND:r8-A",
+        "description": "Chose Estimate by rounding \\(59\\) to \\(60\\), because an estimate is quick to find",
+        "rootCause": "Rounding or Significant Figures Error — Because an estimate is quick to find\".",
+        "remediation": "That is an estimate where the exact answer is asked for. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
       },
       {
-        "misconceptionId": "G4-ROUND:r8-B",
-        "description": "Chose Estimate by rounding both numbers, because an estimate is quick to find",
-        "rootCause": "Rounding or Significant Figures Error — Because an estimate is quick to find\".",
-        "remediation": "That is an estimate where the exact answer is asked for. Neither number has a special shape, so the column method is the sound choice."
+        "misconceptionId": "G4-REPEAT:r8-B",
+        "description": "Chose Add \\(59\\) seven times, because adding is the simplest operation",
+        "rootCause": "Repeating Pattern Position Miscounted — Because adding is the simplest operation\".",
+        "remediation": "That is a long method, not the quickest, when a round number is close by. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
       },
       {
         "misconceptionId": "G4-FACTORS:r8-C",
         "description": "Chose Split into factors and multiply in easy steps, because every number breaks into small factors",
         "rootCause": "Factor Left Off the List (or a Non-factor Added) — Because every number breaks into small factors\".",
-        "remediation": "That splits into factors on the claim that every number breaks into small factors, which is not so. Neither number has a special shape, so the column method is the sound choice."
+        "remediation": "That splits into factors on the claim that every number breaks into small factors, which is not so. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
       }
     ]
   },
@@ -1960,29 +1960,29 @@ const recheckItems = [
     "order": 9,
     "cluster": "C5",
     "clusterName": "Problems in context",
-    "question": "A classmate totalled \\(3\\) crates of \\(47\\) apples and \\(7\\) loose apples like this. Step 1: crates first, recorded as \\(3 × 47 = 141\\); Step 2: loose ones next, recorded as \\(141 + 7 = 148\\); Step 3: result recorded: \\(158\\). Which step is the first one that is wrong, if any?",
+    "question": "A classmate worked out the change for \\(9\\) pens at ₹ \\(18\\) each, paid with ₹ \\(200\\). Step 1: cost first, recorded as \\(9 × 15 = 135\\); Step 2: change next, recorded as \\(200 − 135 = 65\\); Step 3: result recorded: ₹ \\(65\\). Which step is the first one that is wrong, if any?",
     "options": [
       {
-        "text": "Step 3",
-        "correct": true,
-        "feedback": "Correct. The first wrong step is Step 3: the total found was \\(148\\), but the answer written is \\(158\\)."
-      },
-      {
         "text": "Step 1",
-        "correct": false,
-        "feedback": "Chose Step 1. Multiplies \\(3 × 47\\) as \\(121\\) by dropping the carry, so Step 1's \\(141\\) looks wrong. \\(3 × 7 = 21\\) carries \\(2\\) and \\(3 × 4 + 2 = 14\\), so \\(3 × 47 = 141\\); the first mistake is Step 3, where the \\(148\\) from Step 2 is written as \\(158\\).",
-        "misconceptionId": "G4-STEP:r9-B"
+        "correct": true,
+        "feedback": "Correct. The first wrong step is Step 1: each pen costs ₹ \\(18\\), not \\(15\\), so the cost is \\(9 × 18 = 162\\)."
       },
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 3 is wrong: the total found was \\(148\\), but the answer written is \\(158\\).",
+        "feedback": "Chose \"There is no mistake\". That checks only that each sum works (\\(9 × 15 = 135\\) and \\(200 − 135 = 65\\)) and not that the figures match the story. Step 1 is wrong: each pen costs ₹ \\(18\\), not \\(15\\), so the cost is \\(9 × 18 = 162\\).",
+        "misconceptionId": "G4-INCOMPLETE:r9-B"
+      },
+      {
+        "text": "Step 3",
+        "correct": false,
+        "feedback": "Chose Step 3. Step 3 correctly copies the result of Step 2; the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\).",
         "misconceptionId": "G4-STEP:r9-C"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose Step 2. Adds the \\(7\\) loose apples under the tens, \\(141 + 70 = 211\\), so Step 2's \\(148\\) looks wrong. \\(141 + 7 = 148\\); the first mistake is Step 3, where \\(148\\) is written as \\(158\\).",
+        "feedback": "Chose Step 2. That doubts a subtraction that works for the figures it was given, \\(200 − 135 = 65\\); the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\).",
         "misconceptionId": "G4-STEP:r9-D"
       }
     ],
@@ -1990,22 +1990,22 @@ const recheckItems = [
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-STEP:r9-B",
-        "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Multiplies \\(3 × 47\\) as \\(121\\) by dropping the carry, so Step 1's \\(141\\) looks wrong.",
-        "remediation": "\\(3 × 7 = 21\\) carries \\(2\\) and \\(3 × 4 + 2 = 14\\), so \\(3 × 47 = 141\\); the first mistake is Step 3, where the \\(148\\) from Step 2 is written as \\(158\\)."
+        "misconceptionId": "G4-INCOMPLETE:r9-B",
+        "description": "Chose There is no mistake",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That checks only that each sum works (\\(9 × 15 = 135\\) and \\(200 − 135 = 65\\)) and not that the figures match the story.",
+        "remediation": "Step 1 is wrong: each pen costs ₹ \\(18\\), not \\(15\\), so the cost is \\(9 × 18 = 162\\)."
       },
       {
         "misconceptionId": "G4-STEP:r9-C",
-        "description": "Chose There is no mistake",
-        "rootCause": "Error Location Misidentified — Step 3 is wrong: the total found was \\(148\\), but the answer written is \\(158\\).",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 correctly copies the result of Step 2; the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\).",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r9-D",
         "description": "Chose Step 2",
-        "rootCause": "Error Location Misidentified — Adds the \\(7\\) loose apples under the tens, \\(141 + 70 = 211\\), so Step 2's \\(148\\) looks wrong.",
-        "remediation": "\\(141 + 7 = 148\\); the first mistake is Step 3, where \\(148\\) is written as \\(158\\)."
+        "rootCause": "Error Location Misidentified — That doubts a subtraction that works for the figures it was given, \\(200 − 135 = 65\\); the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\).",
+        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
   },
@@ -2014,52 +2014,52 @@ const recheckItems = [
     "order": 10,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "Deepa multiplied a number by \\(3\\), then added \\(9\\), and wrote down \\(132\\). Undo the steps: what number did the working start from?",
+    "question": "The number of seats in a hall is multiplied by \\(4\\) and then \\(8\\) seats are taken away, leaving \\(92\\). How many seats were there at the start?",
     "options": [
       {
-        "text": "\\(43\\)",
+        "text": "\\(31\\)",
         "correct": false,
-        "feedback": "Chose \\(43\\). Took \\(3\\) away instead of \\(9\\) before dividing, \\(132 − 3 = 129\\) and \\(129 ÷ 3 = 43\\). Undoing in reverse, \\(132 − 9 = 123\\) and \\(123 ÷ 3 = 41\\).",
-        "misconceptionId": "G4-REARRANGE:r10-A"
+        "feedback": "Chose \\(31\\). That undoes the steps in story order, not reverse order. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\).",
+        "misconceptionId": "G4-INVERSE:r10-A"
       },
       {
-        "text": "\\(35\\)",
+        "text": "\\(21\\)",
         "correct": false,
-        "feedback": "Chose \\(35\\). That undoes the steps in story order, not reverse order. Undo in reverse: \\(132 − 9 = 123\\), then ÷ \\(3\\) gives \\(41\\).",
-        "misconceptionId": "G4-INVERSE:r10-B"
+        "feedback": "Chose \\(21\\). That takes away again where the step must be undone by adding. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\).",
+        "misconceptionId": "G4-STEPCOUNT:r10-B"
       },
       {
-        "text": "\\(369\\)",
+        "text": "\\(100\\)",
         "correct": false,
-        "feedback": "Chose \\(369\\). That undoes a multiplication with another multiplication. Undo in reverse: \\(132 − 9 = 123\\), then ÷ \\(3\\) gives \\(41\\).",
+        "feedback": "Chose \\(100\\). That undoes only the last step and stops. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\).",
         "misconceptionId": "G4-INVERSE:r10-C"
       },
       {
-        "text": "\\(41\\)",
+        "text": "\\(25\\)",
         "correct": true,
-        "feedback": "Correct. Undo in reverse: \\(132 − 9 = 123\\), then ÷ \\(3\\) gives \\(41\\)."
+        "feedback": "Correct. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for working back from a result through inverse steps.",
     "forward": "In Chapter 12 working backwards solves problems with several steps.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-REARRANGE:r10-A",
-        "description": "Chose \\(43\\)",
-        "rootCause": "Inverse Operations Applied in Wrong Order — Took \\(3\\) away instead of \\(9\\) before dividing, \\(132 − 3 = 129\\) and \\(129 ÷ 3 = 43\\).",
-        "remediation": "Undoing in reverse, \\(132 − 9 = 123\\) and \\(123 ÷ 3 = 41\\)."
+        "misconceptionId": "G4-INVERSE:r10-A",
+        "description": "Chose \\(31\\)",
+        "rootCause": "Inverse Operation Not Used to Check — That undoes the steps in story order, not reverse order.",
+        "remediation": "Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
       },
       {
-        "misconceptionId": "G4-INVERSE:r10-B",
-        "description": "Chose \\(35\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That undoes the steps in story order, not reverse order.",
-        "remediation": "Undo in reverse: \\(132 − 9 = 123\\), then ÷ \\(3\\) gives \\(41\\)."
+        "misconceptionId": "G4-STEPCOUNT:r10-B",
+        "description": "Chose \\(21\\)",
+        "rootCause": "Counting Pattern Step Misapplied — That takes away again where the step must be undone by adding.",
+        "remediation": "Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
       },
       {
         "misconceptionId": "G4-INVERSE:r10-C",
-        "description": "Chose \\(369\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That undoes a multiplication with another multiplication.",
-        "remediation": "Undo in reverse: \\(132 − 9 = 123\\), then ÷ \\(3\\) gives \\(41\\)."
+        "description": "Chose \\(100\\)",
+        "rootCause": "Inverse Operation Not Used to Check — That undoes only the last step and stops.",
+        "remediation": "Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
       }
     ]
   },
@@ -2068,30 +2068,30 @@ const recheckItems = [
     "order": 11,
     "cluster": "C2",
     "clusterName": "Written multiplication",
-    "question": "The partial products of \\(64 × 27\\) are \\(448\\) and \\(1280\\). What is \\(64 × 27\\)?",
+    "question": "A factory packs \\(87\\) bolts in each of \\(64\\) boxes. How many bolts is that?",
     "options": [
       {
-        "text": "\\(576\\)",
+        "text": "\\(348\\)",
         "correct": false,
-        "feedback": "Chose \\(576\\). That writes the tens partial product without its end zero. \\(64 × 7 = 448\\) and \\(64 × 20 = 1280\\); added, \\(1728\\).",
+        "feedback": "Chose \\(348\\). That multiplies by the ones digit only. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\).",
         "misconceptionId": "G4-SPLIT:r11-A"
       },
       {
-        "text": "\\(1735\\)",
+        "text": "\\(5468\\)",
         "correct": false,
-        "feedback": "Chose \\(1735\\). Read the \\(64\\) as \\(65\\) in the ones partial product, so \\(65 × 7 = 455\\) and \\(1280 + 455 = 1735\\). \\(64 × 7 = 448\\), so the total is \\(1728\\).",
+        "feedback": "Chose \\(5468\\). That gets the last addition of the two partial products wrong. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\).",
         "misconceptionId": "G4-SPLIT:r11-B"
       },
       {
-        "text": "\\(1728\\)",
+        "text": "\\(5568\\)",
         "correct": true,
-        "feedback": "Correct. \\(64 × 7 = 448\\) and \\(64 × 20 = 1280\\); added, \\(1728\\)."
+        "feedback": "Correct. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
       },
       {
-        "text": "\\(448\\)",
+        "text": "\\(5220\\)",
         "correct": false,
-        "feedback": "Chose \\(448\\). That multiplies by the ones digit only. \\(64 × 7 = 448\\) and \\(64 × 20 = 1280\\); added, \\(1728\\).",
-        "misconceptionId": "G4-SPLIT:r11-D"
+        "feedback": "Chose \\(5220\\). That multiplies by the tens digit only. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\).",
+        "misconceptionId": "G4-INCOMPLETE:r11-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for multiplying two two-digit numbers by partial products.",
@@ -2099,21 +2099,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-SPLIT:r11-A",
-        "description": "Chose \\(576\\)",
-        "rootCause": "Partial Product Missed or Misplaced — That writes the tens partial product without its end zero.",
-        "remediation": "\\(64 × 7 = 448\\) and \\(64 × 20 = 1280\\); added, \\(1728\\)."
+        "description": "Chose \\(348\\)",
+        "rootCause": "Partial Product Missed or Misplaced — That multiplies by the ones digit only.",
+        "remediation": "\\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
       },
       {
         "misconceptionId": "G4-SPLIT:r11-B",
-        "description": "Chose \\(1735\\)",
-        "rootCause": "Partial Product Missed or Misplaced — Read the \\(64\\) as \\(65\\) in the ones partial product, so \\(65 × 7 = 455\\) and \\(1280 + 455 = 1735\\).",
-        "remediation": "\\(64 × 7 = 448\\), so the total is \\(1728\\)."
+        "description": "Chose \\(5468\\)",
+        "rootCause": "Partial Product Missed or Misplaced — That gets the last addition of the two partial products wrong.",
+        "remediation": "\\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
       },
       {
-        "misconceptionId": "G4-SPLIT:r11-D",
-        "description": "Chose \\(448\\)",
-        "rootCause": "Partial Product Missed or Misplaced — That multiplies by the ones digit only.",
-        "remediation": "\\(64 × 7 = 448\\) and \\(64 × 20 = 1280\\); added, \\(1728\\)."
+        "misconceptionId": "G4-INCOMPLETE:r11-D",
+        "description": "Chose \\(5220\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That multiplies by the tens digit only.",
+        "remediation": "\\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
       }
     ]
   }

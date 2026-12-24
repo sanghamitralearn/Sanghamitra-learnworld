@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Letters, terms and notation"
+    },
+    {
+      "id": "C2",
+      "name": "Building expressions and formulae from words"
+    },
+    {
+      "id": "C3",
+      "name": "Substituting and using formulae"
+    },
+    {
+      "id": "C4",
+      "name": "Collecting like terms and expanding brackets"
+    },
+    {
+      "id": "C5",
+      "name": "Equations and inequalities"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working back to a missing number, deciding which method is better, finding the first wrong step in a worked solution, and checking an answer another way. Many questions join two ideas, so write your working before you choose. It is untimed. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which expression has \\(7\\) as its constant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7m + 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "7m"
+        },
+        {
+          "label": "C",
+          "text": "\\(3m + 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "m/\\(7\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7m + 3\\). Picked the expression whose \\(7\\) is written first, taking position rather than role; here \\(7\\) multiplies m, so its constant is \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose 7m. Took the \\(7\\) wherever it appeared; in 7m the \\(7\\) is a coefficient, and this expression has no constant term at all."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Its terms are 3m and \\(7\\), and \\(7\\) has no letter in it, so \\(7\\) is the constant. (bw: the word constant has no Stage 6 source; extended here beyond 6Ps5's stating of a rule in letters.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose m/\\(7\\). Took the \\(7\\) below the line as a constant; there the \\(7\\) divides m, and this expression has no constant term."
+        }
+      ],
+      "retry_hint": "In each expression, look for a term with no letter in it."
+    },
+    {
+      "id": "W2",
+      "stem": "Which bracket expands to \\(6n + 12\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6(n + 12)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2(n + 6)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6(n + 6)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6(n + 2)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6(n + 12)\\). Copied the \\(12\\) straight into the bracket; expanding it gives \\(6 × 12 = 72\\), so the bracket would be \\(6n + 72\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2(n + 6)\\). Exchanged the multiplier and the number inside; expanding gives \\(2n + 12\\), and the letter term is then wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6(n + 6)\\). Halved the \\(12\\) instead of dividing it by the multiplier \\(6\\); expanding gives \\(6 × 6 = 36\\), that is \\(6n + 36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. the \\(6\\) multiplies the \\(n\\) to give \\(6n\\), and \\(6 × 2 = 12\\), so \\(6(n + 2)\\) expands to \\(6n + 12\\). (bw: new in this chapter; no Stage 6 source covers expanding a bracket that holds a letter.)"
+        }
+      ],
+      "retry_hint": "Multiply out each bracket offered and compare both terms with \\(6n + 12\\)."
+    },
+    {
+      "id": "W3",
+      "stem": "Which wording matches \\(5m − 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) fewer than five times m"
+        },
+        {
+          "label": "B",
+          "text": "Five times \\(4\\) fewer than m"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) fewer than four times m"
+        },
+        {
+          "label": "D",
+          "text": "Five times m, then \\(4\\) more"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. 5m is five times m, and the minus takes \\(4\\) from it, so it reads \\(4\\) fewer than five times m. (bw: 6Ps5, making a rule with letters, from earlier years, covers a simple expression built from one letter.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Five times \\(4\\) fewer than m. Subtracted first and multiplied afterwards; that wording is \\(5(m − 4)\\), which takes away \\(20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) fewer than four times m. Exchanged the \\(5\\) and the \\(4\\); that wording is \\(4m − 5\\), a different expression."
+        },
+        {
+          "label": "D",
+          "text": "Chose Five times m, then \\(4\\) more. Added \\(4\\) where the sign subtracts; that wording is \\(5m + 4\\)."
+        }
+      ],
+      "retry_hint": "Decide which numeral multiplies the letter before you read the rest."
+    },
+    {
+      "id": "W4",
+      "stem": "Which equation has \\(m = 6\\) as its solution?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4m = 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4m = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(m + 4 = 24\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{m}{4} = 24\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4m = 10\\). Added the coefficient to the value instead of multiplying: \\(4 + 6 = 10\\), but 4m with \\(m = 6\\) is \\(24\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. 4m with \\(m = 6\\) is \\(4 × 6 = 24\\), so both sides come to \\(24\\). (bw: no Stage 6 source — solving by inverse operations is an extension here.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(m + 4 = 24\\). Read 4m as \\(m + 4\\); that equation is true at \\(m = 20\\), not at \\(m = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{m}{4} = 24\\). Read the division as a multiplication and checked \\(4 × 6 = 24\\); m/\\(4\\) with \\(m = 6\\) means \\(6 ÷ 4\\)."
+        }
+      ],
+      "retry_hint": "Put \\(6\\) in place of m in each option and work out its left side."
+    },
+    {
+      "id": "W5",
+      "stem": "Complete the table for \\(3n + 5\\). \\(n = 2\\): \\(11\\); \\(n = 9\\): \\(32\\); \\(n = 12\\): ☐",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(51\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\). Added the coefficient to the value, \\(3 + 12 = 15\\), then added \\(5\\) to get \\(20\\); \\(3n\\) is \\(3 × 12 = 36\\), so the value is \\(36 + 5 = 41\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(51\\). Multiplied the constant as well by working \\(3 × (12 + 5) = 51\\); only \\(n\\) is multiplied by \\(3\\), so the value is \\(36 + 5 = 41\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3n\\) at \\(n = 12\\) is \\(3 × 12 = 36\\), and \\(36 + 5 = 41\\). (bw: new in this chapter; no Stage 6 source covers putting a number into an expression.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\). Multiplied \\(3 × 12 = 36\\) and left the + \\(5\\) out; the constant belongs in the value, so it is \\(36 + 5 = 41\\)."
+        }
+      ],
+      "retry_hint": "Multiply the input by the coefficient first, then deal with the constant."
+    },
+    {
+      "id": "W6",
+      "stem": "Which expression has the same value as \\(3(x + 5)\\) at \\(x = 2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3x + 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3x + 8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3x + 15\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3x + 5\\). Multiplied only the \\(x\\) by \\(3\\) and left the \\(5\\), so at \\(x = 2\\) it gives \\(6 + 5 = 11\\), not \\(21\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3x + 8\\). Added the \\(3\\) and the \\(5\\) instead of multiplying, so at \\(x = 2\\) it gives \\(6 + 8 = 14\\), not \\(21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8x\\). Collected the \\(3\\) and the \\(5\\) into one coefficient, so at \\(x = 2\\) it gives \\(8 × 2 = 16\\), not \\(21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bracket gives \\(3x + 15\\), and at \\(x = 2\\) both it and \\(3(2 + 5)\\) equal \\(21\\)."
+        }
+      ],
+      "retry_hint": "Work out \\(3(x + 5)\\) at \\(x = 2\\) first, then test each option at \\(x = 2\\)."
+    },
+    {
+      "id": "W7",
+      "stem": "C = \\(3n + 20\\) gives cost in ₹. Find C when \\(n = 9\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "C = ₹\\(47\\)"
+        },
+        {
+          "label": "B",
+          "text": "C = ₹\\(32\\)"
+        },
+        {
+          "label": "C",
+          "text": "C = ₹\\(27\\)"
+        },
+        {
+          "label": "D",
+          "text": "C = ₹\\(87\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3n\\) at \\(n = 9\\) is \\(3 × 9 = 27\\), and C = \\(27 + 20 =\\) ₹\\(47\\). (bw: new in this chapter; no Stage 6 source covers putting a number into a formula.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose C = ₹\\(32\\). Added the \\(3\\) to the value instead of multiplying, \\(3 + 9 = 12\\), then \\(12 + 20 = 32\\); \\(3n\\) is \\(27\\), so C = ₹\\(47\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose C = ₹\\(27\\). Worked \\(3 × 9 = 27\\) and left the + \\(20\\) out; the formula adds \\(20\\), so C = \\(27 + 20 =\\) ₹\\(47\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose C = ₹\\(87\\). Added inside first and worked \\(3 × (9 + 20) = 87\\); only \\(n\\) is multiplied by \\(3\\), so C = \\(27 + 20 =\\) ₹\\(47\\)."
+        }
+      ],
+      "retry_hint": "Find the part that the coefficient makes before you add the fixed amount."
+    },
+    {
+      "id": "W8",
+      "stem": "Which claim is true for every \\(n\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3(n + 2) = 3n + 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4(n + 1) = 4n + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n + 5 = 5n\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2n = n + 2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3(n + 2) = 3n + 2\\). Multiplied only the \\(n\\) by \\(3\\) and left the \\(2\\), so at \\(n = 1\\) the sides are \\(9\\) and \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket gives \\(4n + 4\\), so both sides match at every \\(n\\); at \\(n = 1\\) both are \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n + 5 = 5n\\). Read \\(n + 5\\) as if it were \\(5\\) lots of \\(n\\), so at \\(n = 1\\) the sides are \\(6\\) and \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2n = n + 2\\). Read \\(n + 2\\) as \\(2\\) lots of \\(n\\), swapping the plus for a product, so at \\(n = 1\\) the sides are \\(2\\) and \\(3\\)."
+        }
+      ],
+      "retry_hint": "Put the same value of \\(n\\) into both sides of each claim, then try a second value."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Which is right about \\(4s + 3\\) at \\(s = 2\\) and at \\(s = 5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is \\(11\\) both times."
+        },
+        {
+          "label": "B",
+          "text": "It is \\(11\\) and \\(23\\)."
+        },
+        {
+          "label": "C",
+          "text": "It is \\(9\\) and \\(12\\)."
+        },
+        {
+          "label": "D",
+          "text": "It is \\(20\\) and \\(32\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose It is \\(11\\) both times. Kept the letter at \\(2\\) after using it once, so the second value copied the first; s may hold any number, and at \\(s = 5\\) the value is \\(4 × 5 + 3 = 23\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. At \\(s = 2\\) the value is \\(4 × 2 + 3 = 11\\), and at \\(s = 5\\) it is \\(4 × 5 + 3 = 23\\); the letter holds a different number each time. (bw: 6Ps5 from earlier years covers a letter standing for a number in an expression such as \\(2n + 5\\), extended here beyond stating a rule to finding its value at two numbers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose It is \\(9\\) and \\(12\\). Read 4s as \\(4\\) added to s, giving \\(4 + 2 + 3 = 9\\) and \\(4 + 5 + 3 = 12\\); 4s means \\(4\\) times s."
+        },
+        {
+          "label": "D",
+          "text": "Chose It is \\(20\\) and \\(32\\). Multiplied the \\(3\\) by \\(4\\) as well, giving \\(4 × (2 + 3) = 20\\) and \\(4 × (5 + 3) = 32\\); only s is multiplied by \\(4\\), and the \\(3\\) is added after."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Simplify \\(2(x + 3) + 4x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6x + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6x + 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5x + 3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2(x + 3) = 2x + 6\\), then \\(2x + 4x = 6x\\), so the answer is \\(6x + 6\\). (bw: new in this chapter; no Stage 6 source covers expanding a bracket that holds a letter. fw: later in this chapter the same expanding step opens the bracket in an equation such as \\(2(x + 3) = 16\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6x + 3\\). Expanded the bracket as \\(2x + 3\\), multiplying only the \\(x\\), then collected \\(2x + 4x\\) correctly; the \\(3\\) must be multiplied too, giving \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12x\\). Swept the \\(6\\) in with the \\(x\\) terms after expanding, \\(2 + 6 + 4 = 12\\); the \\(6\\) counts no \\(x\\) and stays separate."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5x + 3\\). Removed the bracket without multiplying anything, leaving \\(x + 3 + 4x\\); the \\(2\\) multiplies both terms inside."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "C = \\(4n + 10\\) is the cost in ₹ of \\(n\\) tickets. Which is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Each ticket costs ₹\\(4\\); \\(5\\) tickets cost ₹\\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Each ticket costs ₹\\(10\\); \\(5\\) tickets cost ₹\\(54\\)."
+        },
+        {
+          "label": "C",
+          "text": "Each ticket costs ₹\\(4\\); \\(5\\) tickets cost ₹\\(70\\)."
+        },
+        {
+          "label": "D",
+          "text": "Each ticket costs ₹\\(4\\); \\(5\\) tickets cost ₹\\(30\\)."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Each ticket costs ₹\\(4\\); \\(5\\) tickets cost ₹\\(20\\). Left out the fixed ₹\\(10\\), so only \\(4 × 5 = 20\\) was counted; the \\(10\\) is added to the cost of the tickets, giving \\(30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Each ticket costs ₹\\(10\\); \\(5\\) tickets cost ₹\\(54\\). Swapped the \\(4\\) and the \\(10\\), so \\(10 × 5 + 4 = 54\\); the number in front of \\(n\\) is the price of one ticket."
+        },
+        {
+          "label": "C",
+          "text": "Chose Each ticket costs ₹\\(4\\); \\(5\\) tickets cost ₹\\(70\\). Added \\(4\\) and \\(10\\) before multiplying by \\(5\\), so \\((4 + 10) × 5 = 70\\); only the \\(4\\) is multiplied by \\(n\\), and the \\(10\\) is added once."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In \\(4n\\) each ticket adds ₹\\(4\\) and the \\(10\\) is a fixed amount, so for \\(5\\) tickets C = \\(4 × 5 + 10 = 30\\). (bw: 6Ps5, making a rule with letters, from earlier years, covers a letter standing for a number in a rule such as \\(2n + 5\\), extended here beyond that to reading the parts of a cost formula and using it. fw: Chapter 11 states area and volume formulae, where every letter must be named before the formula is used.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A number doubled, plus \\(5\\), is \\(21\\). Which equation and solution fit?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + 5 = 21\\), so \\(x = 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x − 5 = 21\\), so \\(x = 13\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2x + 5 = 21\\), so \\(x = 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2x + 5 = 21\\), so \\(x = 18\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x + 5 = 21\\), so \\(x = 16\\). Left out the doubling, so \\(x + 5 = 21\\) gave \\(21 − 5 = 16\\); the number is doubled first, so \\(16\\) is the value of \\(2x\\) and not of \\(x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x − 5 = 21\\), so \\(x = 13\\). Built a subtraction where the words add \\(5\\), then solved that equation correctly: \\(2x = 21 + 5 = 26\\) and \\(x = 13\\); but \\(2 × 13 + 5\\) is \\(31\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Doubling gives \\(2x\\) and adding \\(5\\) gives \\(2x + 5 = 21\\), so \\(2x = 21 − 5 = 16\\) and \\(x = 8\\). (bw: 6Ps6 — making sense of and representing a word problem, from earlier years, extended here beyond representing it to solving the equation. fw: Grade \\(6\\) Chapter 8 states rules for patterns using the same letter for a number.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2x + 5 = 21\\), so \\(x = 18\\). Built the equation correctly and took the \\(5\\) away to reach \\(16\\), then added \\(2\\) instead of dividing by \\(2\\); \\(16 ÷ 2 = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Find the value of \\(3(n + 2) − n\\) when \\(n = 10\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(22\\). Multiplied only the first term inside the bracket, \\(3 × 10 = 30\\), then added \\(2\\) and took off \\(10\\) to get \\(22\\); the bracket is worked out first, giving \\(36 − 10 = 26\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Worked \\(3 × 12 = 36\\) and left the − \\(n\\) out; \\(n\\) is subtracted at the end, so the value is \\(36 − 10 = 26\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The bracket gives \\(10 + 2 = 12\\), then \\(3 × 12 = 36\\), and \\(36 − 10 = 26\\). (bw: 6Nc22, the laws of arithmetic, from Stage 6, for the order of operations, extended here beyond numbers to an expression with a letter.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Subtracted \\(n\\) inside the bracket first, \\(10 + 2 − 10 = 2\\), then multiplied by \\(3\\) to get \\(6\\); only the bracket's own terms are inside, so it is \\(36 − 10 = 26\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "\\(3n + 6 = 69\\). Find the value of \\(2n\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(46\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(50\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3n = 69 − 6 = 63\\), so \\(n = 21\\) and \\(2n = 42\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21\\). Stopped at the value of \\(n\\) and never doubled it, so \\(n = 21\\) was given as the answer; \\(2n = 2 × 21 = 42\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(46\\). Divided \\(69\\) by \\(3\\) and left the \\(6\\) alone, so \\(n\\) became \\(23\\) and \\(2 × 23 = 46\\); the \\(6\\) comes off first, giving \\(63\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(50\\). Added the \\(6\\) instead of subtracting it, so \\(69 + 6 = 75\\), \\(n = 25\\) and \\(2 × 25 = 50\\); subtracting gives \\(n = 21\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "\\(n = 5\\). Write \\(3\\) times \\(n\\) the usual way, then find its value.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\), the two digits joined."
+        },
+        {
+          "label": "B",
+          "text": "\\(3n\\), which is \\(15\\)."
+        },
+        {
+          "label": "C",
+          "text": "\\(3 + n\\), which is \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "\\(3n\\), which is \\(8\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(35\\), the two digits joined. Joined the \\(3\\) and the \\(5\\) into one number; the letter stands for \\(5\\), and \\(3n\\) means \\(3\\) times \\(n\\), which is \\(15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A numeral in front of a letter, with no sign, means multiply, so \\(3\\) times \\(n\\) is \\(3n\\), and \\(3 × 5 = 15\\). (bw: 6Nc22 from Stage 6 covers the commutative law over numbers, extended here beyond numbers to a product of a numeral and a letter, and its value.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3 + n\\), which is \\(8\\). Added the two symbols because they sit side by side, so \\(3 + 5 = 8\\); side by side means multiply, so \\(3\\) times \\(n\\) is \\(3n\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3n\\), which is \\(8\\). Wrote \\(3n\\) correctly but found its value by adding, so \\(3 + 5 = 8\\); \\(3n\\) means \\(3 × 5 = 15\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Simplify \\(7x + 2y − 3x\\). Which line is first wrong? Line \\(1\\): \\(7x − 3x + 2y\\) Line \\(2\\): \\(4x + 2y\\) Line \\(3\\): \\(6xy\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\): \\(7x − 3x + 2y\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\): \\(4x + 2y\\)"
+        },
+        {
+          "label": "C",
+          "text": "No line is wrong"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(3\\): \\(6xy\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\): \\(7x − 3x + 2y\\). Read the reordering as the mistake because the terms moved; moving terms with their signs changes nothing, as \\(7x − 3x + 2y\\) is the same expression."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\): \\(4x + 2y\\). Judged the correct collection to be the error; \\(7x − 3x = 4x\\) is right, and \\(2y\\) is left alone because it is unlike."
+        },
+        {
+          "label": "C",
+          "text": "Chose No line is wrong. Accepted \\(4x + 2y\\) becoming \\(6xy\\), adding \\(4\\) and \\(2\\) across two different letters; only terms with the same letter may be collected."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(4x\\) and \\(2y\\) are unlike, so they cannot be joined; the simplest form is \\(4x + 2y\\) and Line \\(3\\) is where it first goes wrong. (bw: new in this chapter; no Stage 6 source covers collecting like terms.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "A pen costs ₹\\(5\\) more than twice a pencil's. Which line is first wrong? Line \\(1\\): Let \\(p\\) be the cost of one pencil in rupees. Line \\(2\\): Five rupees more than \\(p\\) is \\(p + 5\\). Line \\(3\\): Twice that is \\(2(p + 5)\\). Line \\(4\\): So the pen costs \\(2p + 10\\) rupees.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\), choosing the letter"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(4\\), the pen's cost"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\), the doubling"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(2\\), the five rupees more"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\), choosing the letter. Rejected the choice of letter; naming \\(p\\) for one pencil's cost is exactly what a letter is for, so Line \\(1\\) is sound."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(4\\), the pen's cost. Checked the bracket and judged it wrong; at \\(p = 7\\), \\(2(p + 5)\\) gives \\(24\\) and \\(2p + 10\\) gives \\(24\\), so Line \\(4\\) follows from Line \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\), the doubling. Judged the doubling wrong; doubling \\(p + 5\\) really does give \\(2(p + 5)\\), so Line \\(3\\) follows from Line \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Line \\(2\\) adds ₹\\(5\\) before doubling, but the pen is ₹\\(5\\) more than \\(2p\\), so the cost is \\(2p + 5\\). (bw: 6Ps6, making sense of and representing a word problem, from earlier years, covers representing this cost in symbols, extended here beyond writing the symbols to finding the first wrong line of a worked translation.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Which value is the root of \\(2n − 6 = 14\\), and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = 4\\), because \\(14 − 6 = 8\\) and \\(8 ÷ 2 = 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 13\\), because \\(14 ÷ 2 = 7\\) and \\(7 + 6 = 13\\)."
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 10\\), because \\(2 × 10 − 6 = 14\\)."
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 20\\), because \\(20 − 6 = 14\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = 4\\), on \\(14 − 6 = 8\\) and \\(8 ÷ 2 = 4\\). Subtracted the \\(6\\) that the equation already subtracts; undoing − \\(6\\) adds it, so \\(14 + 6 = 20\\) and \\(20 ÷ 2 = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 13\\), on \\(14 ÷ 2 = 7\\) and \\(7 + 6 = 13\\). Divided before undoing the \\(6\\), so the operations came in the wrong order; \\(2 × 13 − 6\\) is \\(20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(14 + 6 = 20\\) and \\(20 ÷ 2 = 10\\); testing gives \\(2 × 10 − 6 = 14\\). (bw: no Stage 6 source — the words solution and root are an extension here.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 20\\), on \\(20 − 6 = 14\\). Dropped the coefficient from the check, so the \\(2\\) was never used; \\(2 × 20 − 6\\) is \\(34\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "\\(4n + 1\\) at \\(n = 10\\) and at \\(n = −3\\): what is the difference?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(52\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(28\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. At \\(n = 10\\) the value is \\(41\\), at \\(n = −3\\) it is \\(−12 + 1 = −11\\), and \\(41 − (−11) = 41 + 11 = 52\\). (bw: from Chapter 2 of this grade, where a negative number is subtracted.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(41\\). Worked out the first value, \\(40 + 1 = 41\\), and stopped there; the question asks for the difference, which is \\(41 − (−11) = 52\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). Treated the second value as \\(11\\) instead of \\(−11\\) and worked \\(41 − 11 = 30\\); taking away \\(−11\\) adds \\(11\\), so the difference is \\(52\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28\\). Dropped the minus sign before substituting and made the second value \\(4 × 3 + 1 = 13\\), then \\(41 − 13 = 28\\); at \\(n = −3\\) the value is \\(−11\\), so the difference is \\(52\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "After simplifying, how do \\(2(n + 3) + n\\) and \\(3n + 6\\) compare?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are never equal."
+        },
+        {
+          "label": "B",
+          "text": "They are equal for every \\(n\\)."
+        },
+        {
+          "label": "C",
+          "text": "They are equal only when \\(n = 0\\)."
+        },
+        {
+          "label": "D",
+          "text": "They are equal only when \\(n = 1\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose They are never equal. Multiplied only the \\(n\\) by \\(2\\), so the left side became \\(3n + 3\\), always \\(3\\) less than \\(3n + 6\\); the bracket also multiplies the \\(3\\), giving \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket gives \\(2n + 6\\) and adding \\(n\\) gives \\(3n + 6\\), the same as the right side; at \\(n = 4\\) both sides are \\(18\\). (bw: earlier in this chapter the same skill was used for expanding a bracket and then collecting like terms.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose They are equal only when \\(n = 0\\). Treated the claim as an equation and cancelled \\(3n + 6\\) from both sides, leaving \\(0 = 0\\), then read it as \\(n = 0\\); the sides match at every \\(n\\), and at \\(n = 4\\) both are \\(18\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose They are equal only when \\(n = 1\\). Tested \\(n = 1\\), where both sides give \\(9\\), and stopped; at \\(n = 4\\) both sides give \\(18\\) as well."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "\\(6x + 7 − 2y\\): how many terms, and its value at \\(x = 2\\), \\(y = 1\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) terms; value \\(17\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) terms; value \\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) terms; value \\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) terms; value \\(21\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) terms; value \\(17\\). Grouped \\(7 − 2y\\) as one term, so the minus sign did not start a new term; the value \\(17\\) is right, but the signs split it into \\(3\\) terms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) terms; value \\(15\\). Gave \\(y\\) the value \\(2\\), which is the value of \\(x\\), so \\(2y\\) became \\(4\\) and \\(12 + 7 − 4 = 15\\); \\(y\\) is \\(1\\), so \\(2y\\) is \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The signs split it into \\(6x\\); \\(7\\) and \\(−2y\\), which is \\(3\\) terms, and the value is \\(6 × 2 + 7 − 2 × 1 = 17\\). (bw: the word term has no Stage 6 source; extended here beyond 6Ps5's stating of a rule in letters to counting terms and finding a value. fw: Chapter 8 writes a rule for a pattern using these same parts.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\) terms; value \\(21\\). Added the last term instead of subtracting it, so \\(12 + 7 + 2 = 21\\); the sign in front of \\(2y\\) is minus, giving \\(12 + 7 − 2 = 17\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Simplify \\(2(x + 3) + 3(x + 1)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5x + 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5x + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2x + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7x + 9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5x + 4\\). Multiplied only the letter in each bracket, leaving \\(2x + 3 + 3x + 1\\); the constants must be multiplied as well, giving \\(6\\) and \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(2(x + 3) = 2x + 6\\) and \\(3(x + 1) = 3x + 3\\), so \\(5x\\) and \\(6 + 3 = 9\\) give \\(5x + 9\\). (bw: new in this chapter; no Stage 6 source covers expanding a bracket that holds a letter.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2x + 4\\). Dropped both brackets without multiplying, leaving \\(x + 3 + x + 1\\); each bracket must be multiplied out first."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7x + 9\\). Added each multiplier to the \\(1\\) in front of \\(x\\) instead of multiplying, so \\(3x + 4x = 7x\\); multiplying gives \\(2x + 3x = 5x\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Is \\(100 − 8q\\) the change from ₹\\(100\\) for \\(8\\) pens at ₹\\(q\\) each?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(8\\) pens cost \\(8q\\) and the change is \\(100\\) minus that"
+        },
+        {
+          "label": "B",
+          "text": "No, because it should be \\(8q − 100\\), the cost minus the ₹\\(100\\)"
+        },
+        {
+          "label": "C",
+          "text": "No, because it should be \\(100 − 8 + q\\), as \\(8\\) pens cost \\(8 + q\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, because it should be \\(100 − q\\), as each pen costs \\(q\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(8\\) pens at ₹\\(q\\) each cost \\(8\\) lots of \\(q\\), which is \\(8q\\), and the change is what is left of the ₹\\(100\\), so \\(100 − 8q\\). (bw: 6Ps6, making sense of and representing a word problem, from earlier years, covers representing this cost in symbols.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because it should be \\(8q − 100\\), the cost minus the ₹\\(100\\). Took the ₹\\(100\\) away from the cost, which would show how much more is owed; the change is what is left of the ₹\\(100\\), so \\(100 − 8q\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because it should be \\(100 − 8 + q\\), as \\(8\\) pens cost \\(8 + q\\). Added the \\(8\\) and the \\(q\\) for the cost of the pens; \\(8\\) lots of \\(q\\) is \\(8q\\), so the cost is \\(8q\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because it should be \\(100 − q\\), as each pen costs \\(q\\). Counted the cost of one pen only; \\(8\\) pens cost \\(8\\) times as much, which is \\(8q\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Write 'm is at most \\(12\\)' in symbols. Does \\(m = 3n\\) fit at \\(n = 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(m &gt; 12\\), and it does not fit."
+        },
+        {
+          "label": "B",
+          "text": "\\(m &lt; 12\\), and it does not fit."
+        },
+        {
+          "label": "C",
+          "text": "\\(m ≥ 12\\), and it fits."
+        },
+        {
+          "label": "D",
+          "text": "\\(m ≤ 12\\), and it fits."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(m &gt; 12\\), and it does not fit. Turned the bound round and made it strict as well, leaving only values above \\(12\\); 'at most \\(12\\)' includes \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(m &lt; 12\\), and it does not fit. Wrote a strict sign for 'at most', which shuts \\(12\\) out; 'at most \\(12\\)' lets m take the value \\(12\\), and \\(3 × 4 = 12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(m ≥ 12\\), and it fits. Turned the bound round, so the statement allows every value above \\(12\\); 'at most' makes \\(12\\) the ceiling."
+        },
+        {
+          "label": "D",
+          "text": "Correct. 'At most \\(12\\)' allows \\(12\\) itself, which is \\(m ≤ 12\\), and at \\(n = 4\\) the value \\(3 × 4 = 12\\) is not more than \\(12\\), so it fits. (bw: no Stage 6 source — writing a bound in symbols is an extension here.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "A learner substitutes \\(a = −3\\) into \\(20 − 4a\\). Which line is first wrong? Line \\(1\\): \\(20 − 4 × (−3)\\) Line \\(2\\): \\(20 − (−12)\\) Line \\(3\\): \\(20 − 12\\) Line \\(4\\): \\(8\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Lines \\(1\\) and \\(2\\) are right, and \\(20 − (−12) = 20 + 12 = 32\\), so Line \\(3\\) is first wrong. (bw: from Chapter 2 of this grade, where a negative number is subtracted.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\). Doubted the bracketed negative, but \\(4 × (−3) = −12\\) is right; the first wrong line is Line \\(3\\), because taking away \\(−12\\) adds \\(12\\), giving \\(32\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(1\\). Doubted the substitution itself, but \\(4a\\) with \\(a = −3\\) really is \\(4 × (−3)\\); the first wrong line is Line \\(3\\), where \\(20 − (−12)\\) was changed to \\(20 − 12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\). Checked only the last step, but \\(20 − 12 = 8\\) does follow Line \\(3\\); the error is one line earlier, so the true value is \\(32\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "True or false: \\(4(m + 2) − m = 3m + 2\\). Correct the right side if false.",
+      "options": [
+        {
+          "label": "A",
+          "text": "False; the right side is \\(3m + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "True; the bracket gives \\(4m + 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "False; the right side is \\(5m + 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "False; the right side is \\(3m + 8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose False; the right side is \\(3m + 6\\). Added the \\(4\\) and the \\(2\\) instead of multiplying them, so the constant became \\(6\\) instead of \\(8\\); at \\(m = 1\\) that gives \\(9\\), not \\(11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose True; the bracket gives \\(4m + 2\\). Multiplied only the m by \\(4\\) and left the \\(2\\), so the left side looked like \\(3m + 2\\); at \\(m = 1\\) the left side is really \\(11\\), not \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose False; the right side is \\(5m + 8\\). Added the m instead of subtracting it, so \\(4m + m = 5m\\); at \\(m = 1\\) that gives \\(13\\), not \\(11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bracket gives \\(4m + 8\\), and \\(4m − m\\) is 3m, so the left side is \\(3m + 8\\); at \\(m = 1\\) both \\(4 × 3 − 1 = 11\\) and \\(3 + 8 = 11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Two terms, coefficient \\(5\\), constant \\(8\\). What is its value at \\(x = 3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is \\(29\\)."
+        },
+        {
+          "label": "B",
+          "text": "It is \\(23\\)."
+        },
+        {
+          "label": "C",
+          "text": "It is \\(39\\)."
+        },
+        {
+          "label": "D",
+          "text": "It is \\(13\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose It is \\(29\\). Swapped the coefficient and the constant, giving \\(8x + 5\\), which is \\(8 × 3 + 5 = 29\\); the coefficient is the \\(5\\) in front of the letter."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The expression is \\(5x + 8\\), with \\(5\\) multiplying \\(x\\) and \\(8\\) holding no letter, so at \\(x = 3\\) it is \\(5 × 3 + 8 = 23\\). (bw: the words term, coefficient and constant have no Stage 6 source; extended here beyond 6Ps5's stating of a rule in letters to building from named parts and finding a value.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose It is \\(39\\). Added \\(5\\) and \\(8\\) first and then multiplied by \\(3\\), so \\((5 + 8) × 3 = 39\\); only the coefficient multiplies \\(x\\), and the constant is added after."
+        },
+        {
+          "label": "D",
+          "text": "Chose It is \\(13\\). Never put \\(3\\) in for \\(x\\), so \\(5 + 8 = 13\\); the letter takes the value \\(3\\), giving \\(5 × 3 = 15\\) before the \\(8\\) is added."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Which number makes \\(3\\)(\\(x\\) + ☐) = \\(3x + 27\\) true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\). Subtracted the multiplier from \\(27\\) instead of dividing by it, \\(27 − 3 = 24\\); expanding \\(3(x + 24)\\) would give \\(3x + 72\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\). Copied the multiplier into the blank; expanding \\(3(x + 3)\\) gives \\(3x + 9\\), not \\(3x + 27\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Expanding gives \\(3x + 3\\) lots of the blank, so \\(3\\) × ☐ = \\(27\\) and the blank is \\(9\\). (bw: new in this chapter; no Stage 6 source covers expanding a bracket that holds a letter.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\). Added the multiplier to \\(27\\), \\(27 + 3 = 30\\); expanding \\(3(x + 30)\\) would give \\(3x + 90\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Which wording gives \\(3(y + 2)\\), not \\(3y + 2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two more than three times \\(y\\)"
+        },
+        {
+          "label": "B",
+          "text": "Three times two more than \\(y\\)"
+        },
+        {
+          "label": "C",
+          "text": "Three more than twice \\(y\\)"
+        },
+        {
+          "label": "D",
+          "text": "Two times three more than \\(y\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Two more than three times \\(y\\). Trebled \\(y\\) first and added \\(2\\) after; that wording is \\(3y + 2\\), the expression the question rules out."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket adds \\(2\\) to \\(y\\) first and then trebles, so \\(3(y + 2)\\) is three times two more than \\(y\\). (bw: 6Ps6, making sense of and representing a word problem, from earlier years, covers using brackets to show the order of the calculations.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Three more than twice \\(y\\). Doubled \\(y\\) and added \\(3\\), exchanging both numerals; that wording is \\(2y + 3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Two times three more than \\(y\\). Added \\(3\\) inside the bracket and doubled; that wording is \\(2(y + 3)\\), which comes to \\(2y + 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Which first step solves \\(4x − 12 = 16\\), and what is the root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Add \\(12\\) to both sides; \\(x = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Divide the R.H.S by \\(4\\) first; \\(x = 16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Subtract \\(12\\) from both sides; \\(x = 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Subtract \\(16\\) from both sides; \\(x = −1\\)."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Adding \\(12\\) to both sides gives \\(4x = 28\\), then \\(28 ÷ 4 = 7\\); check \\(4 × 7 − 12 = 16\\). (bw: no Stage 6 source — solving by inverse operations is an extension here.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Divide the R.H.S by \\(4\\) first; \\(x = 16\\). Divided only the R.H.S and left \\(4x\\) alone: \\(16 ÷ 4 = 4\\) and \\(4 + 12 = 16\\), but \\(4 × 16 − 12\\) is \\(52\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Subtract \\(12\\) from both sides; \\(x = 1\\). Took \\(12\\) off the R.H.S where undoing − \\(12\\) adds it: \\(16 − 12 = 4\\) and \\(4 ÷ 4 = 1\\), and \\(4 × 1 − 12\\) is \\(−8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Subtract \\(16\\) from both sides; \\(x = −1\\). Moved the R.H.S instead of the constant: \\(12 − 16 = −4\\) and \\(−4 ÷ 4 = −1\\), and \\(4 × (−1) − 12\\) is \\(−16\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "\\(4n + 8\\) gives \\(40\\). Which \\(n\\) was substituted?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 28\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = 10\\). Divided \\(40\\) by \\(4\\) and ignored the + \\(8\\); testing it gives \\(4 × 10 + 8 = 48\\), not \\(40\\), while \\(n = 8\\) gives \\(40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 12\\). Added the \\(8\\) before dividing, \\(48 ÷ 4 = 12\\); testing it gives \\(4 × 12 + 8 = 56\\), not \\(40\\), while \\(n = 8\\) gives \\(40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Testing \\(n = 8\\) gives \\(4 × 8 + 8 = 32 + 8 = 40\\), so \\(n = 8\\) is the value substituted. (bw: new in this chapter; no Stage 6 source covers putting a number into an expression. fw: later in this chapter the same value is found by inverse operations instead of testing.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 28\\). Took the \\(8\\) off and then the \\(4\\) off as well, \\(40 − 8 − 4 = 28\\), as though the coefficient were added; testing \\(n = 28\\) gives \\(120\\), while \\(n = 8\\) gives \\(40\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Solve \\(3\\)(z + \\(4\\)) + z = \\(36\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "z = \\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "z = \\(9\\)"
+        },
+        {
+          "label": "C",
+          "text": "z = \\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "z = \\(6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose z = \\(8\\). Multiplied only the z by \\(3\\) and left the \\(4\\), so 3z + \\(4\\) + z = \\(36\\) gives 4z = \\(32\\) and z = \\(8\\); the \\(4\\) is multiplied too, giving \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose z = \\(9\\). Divided \\(36\\) by the \\(4\\) lots of z and never took the \\(12\\) off, so \\(36 ÷ 4 = 9\\); the \\(12\\) comes off first."
+        },
+        {
+          "label": "C",
+          "text": "Chose z = \\(24\\). Subtracted the \\(12\\) correctly but never divided by the \\(4\\), so \\(36 − 12 = 24\\) was given as the answer; dividing gives \\(24 ÷ 4 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bracket gives 3z + \\(12\\), so 4z + \\(12 = 36\\), then 4z = \\(36 − 12 = 24\\) and z = \\(24 ÷ 4 = 6\\). (fw: Chapter 8 writes rules such as 4z + \\(12\\) for patterns.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Which expression has \\(3\\) terms, constant \\(9\\) and two letters?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4a + 9b − 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4a + 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4a + 9 − 2a\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4a + 9 − b\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4a + 9b − 2\\). Read the \\(9\\) as the constant although it multiplies b; the constant here is \\(−2\\), so this expression does not match."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4a + 9\\). Counted the \\(4\\) as a term of its own to reach three terms; \\(4a\\) is one term, so this expression has \\(2\\) terms and one letter."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4a + 9 − 2a\\). Counted a twice over as two letters because it appears in two terms; a is one letter, so this expression uses one."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Its three terms are \\(4a\\); \\(9\\) and −b, the \\(9\\) holds no letter, and a and b are two different letters. (bw: earlier in this chapter the same skill was used for matching an expression to a count and a named part.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Expanding ☐\\((x + 3)\\) gave \\(6x + 18\\). Find the multiplier.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\). Collected \\(6x\\) and \\(18\\) into one number, \\(6 + 18 = 24\\), although \\(6x\\) counts lots of \\(x\\) and \\(18\\) does not."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The multiplier times \\(x\\) gives \\(6x\\), so it is \\(6\\), and \\(6 × 3 = 18\\) confirms it. (bw: earlier in this chapter the same skill was used for finding the missing number in \\(3\\)(\\(x\\) + ☐) = \\(3x + 27\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\). Subtracted the \\(6\\) from the \\(18\\); the \\(18\\) comes from the multiplier times \\(3\\), and \\(18 ÷ 3 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\). Read the number inside the bracket as the multiplier; \\(3(x + 3)\\) expands to \\(3x + 9\\), not \\(6x + 18\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A total cost is \\(4(m − 3)\\) rupees. Which situation gives it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Four items each ₹m, plus ₹\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "Four items each ₹m, with ₹\\(3\\) off the total"
+        },
+        {
+          "label": "C",
+          "text": "Four items each ₹\\(3\\) less than ₹m"
+        },
+        {
+          "label": "D",
+          "text": "One item at ₹m, with ₹\\(3\\) off four times"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Four items each ₹m, plus ₹\\(3\\). Added ₹\\(3\\) instead of taking it off; that total is \\(4m + 3\\), which is ₹\\(15\\) more."
+        },
+        {
+          "label": "B",
+          "text": "Chose Four items each ₹m, with ₹\\(3\\) off the total. Took ₹\\(3\\) off once instead of off each item; that total is \\(4m − 3\\), which is ₹\\(9\\) more."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each of the four items costs ₹\\(3\\) less than ₹m, so the total is \\(4(m − 3)\\), which comes to \\(4m − 12\\). (bw: earlier in this chapter the same skill was used for telling two expressions apart.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose One item at ₹m, with ₹\\(3\\) off four times. Multiplied only the ₹\\(3\\) by four; that total is \\(m − 12\\), one item's price less ₹\\(12\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "For \\(3x + 9 = 24\\), which step comes first, and what is the root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Subtract \\(9\\) from both sides; \\(x = 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Divide the R.H.S by \\(3\\) first; \\(x = −1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Add \\(9\\) to both sides; \\(x = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Multiply both sides by \\(3\\); \\(x = 45\\)."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Subtracting \\(9\\) from both sides gives \\(3x = 15\\), then \\(15 ÷ 3 = 5\\); check \\(3 × 5 + 9 = 24\\). (bw: earlier in this chapter the same skill was used for choosing the first step in a two-step equation.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Divide the R.H.S by \\(3\\) first; \\(x = −1\\). Divided only the R.H.S and left \\(3x\\) alone: \\(24 ÷ 3 = 8\\) and \\(8 − 9 = −1\\), and \\(3 × (−1) + 9\\) is \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Add \\(9\\) to both sides; \\(x = 11\\). Added \\(9\\) where undoing + \\(9\\) subtracts it: \\(24 + 9 = 33\\) and \\(33 ÷ 3 = 11\\), and \\(3 × 11 + 9\\) is \\(42\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Multiply both sides by \\(3\\); \\(x = 45\\). Undid the product by multiplying instead of dividing: \\(15 × 3 = 45\\), and \\(3 × 45 + 9\\) is \\(144\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "\\(3n + 6\\): \\(n = 1\\) gives \\(9\\); \\(n = 4\\) gives \\(18\\). Which \\(n\\) gives \\(36\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 27\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Testing \\(n = 10\\) gives \\(3 × 10 + 6 = 30 + 6 = 36\\), so \\(n = 10\\) is the input. (bw: earlier in this chapter the same skill was used for finding which \\(n\\) gives \\(40\\) in \\(4n + 8\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 5\\). Took the \\(6\\) off and then divided by \\(6\\) instead of by the coefficient \\(3\\), \\(30 ÷ 6 = 5\\); testing it gives \\(21\\), while \\(n = 10\\) gives \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n = 12\\). Divided \\(36\\) by \\(3\\) and ignored the + \\(6\\); testing it gives \\(3 × 12 + 6 = 42\\), not \\(36\\), while \\(n = 10\\) gives \\(36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 27\\). Took the \\(6\\) off and then subtracted the coefficient instead of dividing, \\(30 − 3 = 27\\); testing it gives \\(87\\), while \\(n = 10\\) gives \\(36\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Solve \\(3t + 2(t + 5) = 40\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(t = 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(t = 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(t = 15\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(t = 10\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(t = 7\\). Multiplied only the t by \\(2\\) and left the \\(5\\), so \\(5t + 5 = 40\\) gives \\(5t = 35\\) and \\(t = 7\\); the \\(5\\) is multiplied too, giving \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket gives \\(2t + 10\\), so \\(5t + 10 = 40\\), then \\(5t = 40 − 10 = 30\\) and \\(t = 30 ÷ 5 = 6\\). (bw: earlier in this chapter the same skill was used for expanding, collecting and solving.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(t = 15\\). Ignored the \\(3t\\) when collecting, so \\(2t + 10 = 40\\) gives \\(2t = 30\\) and \\(t = 15\\); the \\(3t\\) joins the \\(2t\\) to make \\(5t\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(t = 10\\). Added the \\(10\\) to the total instead of taking it off, so \\(40 + 10 = 50\\) and \\(50 ÷ 5 = 10\\); subtracting gives \\(30 ÷ 5 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Which statement about writing a number divided by \\(6\\) is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6n\\) is right; writing the two side by side shows the division."
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{6}{n}\\) is right; the number you divide by is written first."
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{n}{6}\\) is right; \\(\\frac{6}{n}\\) divides the other way."
+        },
+        {
+          "label": "D",
+          "text": "Both \\(\\frac{n}{6}\\) and \\(\\frac{6}{n}\\) are right; order does not matter in a division."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6n\\). Wrote the numeral and the letter side by side, which shows a product and not a division; a number divided by \\(6\\) is \\(\\frac{n}{6}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{6}{n}\\) is right; the number you divide by is written first. Placed the \\(6\\) above the line because it is the number you divide by; the number being divided goes above, giving \\(\\frac{n}{6}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The number being divided goes above the line, so a number divided by \\(6\\) is \\(\\frac{n}{6}\\), while \\(\\frac{6}{n}\\) divides \\(6\\) by that number. (bw: earlier in this chapter the same skill was used for judging how a product is written.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Both \\(\\frac{n}{6}\\) and \\(\\frac{6}{n}\\) are right; order does not matter in a division. Applied the commutative law to a division; \\(12 ÷ 3\\) is \\(4\\) while \\(3 ÷ 12\\) is not \\(4\\), so order does matter and only \\(\\frac{n}{6}\\) is right."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Simplify \\(4(m + 2) + 3m\\). Which line is first wrong? Line \\(1\\): \\(4m + 2 + 3m\\) Line \\(2\\): \\(4m + 3m + 2\\) Line \\(3\\): \\(7m + 2\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "No line is wrong"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\): \\(4m + 3m + 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\): \\(7m + 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(1\\): \\(4m + 2 + 3m\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No line is wrong. Accepted \\(4(m + 2)\\) as \\(4m + 2\\), multiplying only the first term; \\(4 × 2 = 8\\), so the bracket gives \\(4m + 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\): \\(4m + 3m + 2\\). Took the reordering for the error because the \\(2\\) moved to the end; terms may be written in any order with their signs."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\): \\(7m + 2\\). Blamed the last line because the answer is wrong, but \\(4m + 3m = 7m\\) follows correctly from Line \\(1\\); the mistake is earlier."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(4\\) multiplies both terms in the bracket, so Line \\(1\\) should read \\(4m + 8 + 3m\\); the answer is \\(7m + 8\\). (bw: earlier in this chapter the same skill was used for finding the first wrong line in \\(7x + 2y − 3x\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A teacher gives \\(6\\) pencils to each of \\(p\\) students. Which line is first wrong? Line \\(1\\): Let \\(p\\) be the number of students. Line \\(2\\): Each student is given \\(6\\) pencils. Line \\(3\\): The total number of pencils is \\(p + 6\\). Line \\(4\\): So \\(10\\) students need \\(16\\) pencils.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(3\\), the total in symbols"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\), the pencils per student"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(1\\), naming the letter"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\), the count for \\(10\\) students"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Line \\(3\\) adds \\(6\\) to \\(p\\) instead of taking \\(6\\) \\(p\\) times over, so the total is \\(6p\\). (bw: earlier in this chapter the same skill was used for checking a cost built line by line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\), the pencils per student. Judged the restatement wrong; the question does give each student \\(6\\) pencils, so Line \\(2\\) repeats it correctly."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(1\\), naming the letter. Rejected the letter as a count of students; naming \\(p\\) for the number of students is correct, so Line \\(1\\) is sound."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\), the count for \\(10\\) students. Checked the arithmetic and judged it wrong; \\(10 + 6 = 16\\), so Line \\(4\\) follows from Line \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which candidate makes both sides of \\(5p + 2 = 17\\) equal, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p = 19\\), because \\(17 + 2 = 19\\)."
+        },
+        {
+          "label": "B",
+          "text": "\\(p = 10\\), because \\(5 + 10 + 2 = 17\\)."
+        },
+        {
+          "label": "C",
+          "text": "\\(p = 3\\), because \\(5 × 3 + 2 = 17\\)."
+        },
+        {
+          "label": "D",
+          "text": "\\(p = 7\\), because \\(5 + 2 = 7\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(p = 19\\), on \\(17 + 2 = 19\\). Added the \\(2\\) that the equation already adds, and never divided by \\(5\\); undoing + \\(2\\) subtracts it, so \\(17 − 2 = 15\\) and \\(15 ÷ 5 = 3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(p = 10\\), on \\(5 + 10 + 2 = 17\\). Added the coefficient to the candidate instead of multiplying by it; \\(5p\\) with \\(p = 10\\) is \\(50\\), so that L.H.S is \\(52\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(17 − 2 = 15\\) and \\(15 ÷ 5 = 3\\); testing gives \\(5 × 3 + 2 = 17\\). (bw: earlier in this chapter the same skill was used for testing candidates in a two-step equation.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(p = 7\\), on \\(5 + 2 = 7\\). Added the two numbers standing in the equation and read the total as the root; \\(5 × 7 + 2\\) is \\(37\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "\\(7n − 4\\) at \\(n = 5\\) is how much larger than at \\(n = −3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(60\\). Left the − \\(4\\) out of the first value and worked \\(35 − (−25) = 60\\); at \\(n = 5\\) the value is \\(31\\), so the answer is \\(31 + 25 = 56\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. At \\(n = 5\\) the value is \\(35 − 4 = 31\\), at \\(n = −3\\) it is \\(−21 − 4 = −25\\), and \\(31 − (−25) = 56\\). (bw: earlier in this chapter the same skill was used for the difference between two values of \\(4n + 1\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Treated the second value as \\(25\\) instead of \\(−25\\) and worked \\(31 − 25 = 6\\); taking away \\(−25\\) adds \\(25\\), so the answer is \\(56\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). Found the difference between the two inputs, \\(5 − (−3) = 8\\), instead of between the two values; the values are \\(31\\) and \\(−25\\), so the answer is \\(56\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "After simplifying, how do \\(3(m + 2) + m\\) and \\(4m + 2\\) compare?",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are equal for every m."
+        },
+        {
+          "label": "B",
+          "text": "They are equal only when \\(m = 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "They are equal only when \\(m = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "They are never equal; the left is always \\(4\\) more."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose They are equal for every m. Multiplied only the m by \\(3\\), so the left side became \\(4m + 2\\), the same as the right; the bracket also multiplies the \\(2\\), giving \\(4m + 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose They are equal only when \\(m = 2\\). Took the printed \\(2\\) as the value of m; at \\(m = 2\\) the sides are \\(14\\) and \\(10\\), which differ."
+        },
+        {
+          "label": "C",
+          "text": "Chose They are equal only when \\(m = 4\\). Took the gap between \\(6\\) and \\(2\\) as the value of m; at \\(m = 4\\) the sides are \\(22\\) and \\(18\\), which differ."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bracket gives \\(3m + 6\\) and adding m gives \\(4m + 6\\), which is always \\(4\\) more than \\(4m + 2\\); at \\(m = 2\\) the sides are \\(14\\) and \\(10\\). (bw: earlier in this chapter the same skill was used for expanding a bracket and then collecting like terms.)"
+        }
+      ]
+    }
+  ]
+}

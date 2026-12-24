@@ -1,6 +1,6 @@
 // Fractions — Grade 4, Level 3 (Synthesis).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch05-fractions-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch05-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch5FractionsL3.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -99,9 +99,9 @@ const warmupItems = [
         "misconceptionId": "G4-COMPAREFRAC:w2-B"
       },
       {
-        "text": "Riya, because \\(5\\) is less than \\(10\\), so fifths must be the bigger pieces and \\(\\frac{2}{5}\\) wins",
+        "text": "Sam, because a pizza cut into \\(10\\) slices has bigger slices than one cut into \\(5\\)",
         "correct": false,
-        "feedback": "Chose Riya, because fifths must be the bigger pieces. Compared the two bottom numbers on their own, \\(5\\) against \\(10\\), and crowned the share with the smaller bottom number without counting how many pieces each child ate. The right name came out by luck here: in tenths it is \\(\\frac{4}{10}\\) against \\(\\frac{3}{10}\\), while the same rule would hand \\(\\frac{1}{5}\\) the win over \\(\\frac{3}{10}\\).",
+        "feedback": "Chose Sam, because \\(10\\) slices means bigger slices. Read the bigger bottom number as the bigger slice, but cutting one pizza into more slices makes every slice smaller, and \\(\\frac{2}{5}\\) is \\(\\frac{4}{10}\\).",
         "misconceptionId": "G4-COMPARE:w2-C"
       },
       {
@@ -128,9 +128,9 @@ const warmupItems = [
       },
       {
         "misconceptionId": "G4-COMPARE:w2-C",
-        "description": "Chose Riya, because \\(5\\) is less than \\(10\\), so fifths must be the bigger pieces and \\(\\frac{2}{5}\\) wins",
-        "rootCause": "Values Not Actually Compared — Because fifths must be the bigger pieces.",
-        "remediation": "Compared the two bottom numbers on their own, \\(5\\) against \\(10\\), and crowned the share with the smaller bottom number without counting how many pieces each child ate. The right name came out by luck here: in tenths it is \\(\\frac{4}{10}\\) against \\(\\frac{3}{10}\\), while the same rule would hand \\(\\frac{1}{5}\\) the win over \\(\\frac{3}{10}\\)."
+        "description": "Chose Sam, because a pizza cut into \\(10\\) slices has bigger slices than one cut into \\(5\\)",
+        "rootCause": "Values Not Actually Compared — Because \\(10\\) slices means bigger slices.",
+        "remediation": "Read the bigger bottom number as the bigger slice, but cutting one pizza into more slices makes every slice smaller, and \\(\\frac{2}{5}\\) is \\(\\frac{4}{10}\\)."
       }
     ]
   },
@@ -540,10 +540,10 @@ const diagnosticItems = [
         "misconceptionId": "G4-COMPARE:d2-B"
       },
       {
-        "text": "They take the same, because Dev's pieces are smaller but he takes more of them, and a smaller piece always balances an extra piece",
+        "text": "Dev, because \\(2\\) pieces are more than \\(1\\) piece",
         "correct": false,
-        "feedback": "Chose that they take the same, because a smaller piece always balances an extra piece. Offset the smaller piece size against the extra piece by eye, with neither share worked out, a rule which would also call \\(\\frac{1}{3}\\) and \\(\\frac{5}{6}\\) equal. Doubling both numbers of Meena's \\(\\frac{1}{3}\\) gives \\(\\frac{2}{6}\\), and \\(\\frac{2}{6}\\) is exactly Dev's share, so the verdict needs that working behind it.",
-        "misconceptionId": "G4-COMPARE:d2-C"
+        "feedback": "Chose Dev, because \\(2\\) pieces beat \\(1\\) piece. Counted the pieces and left their sizes out of it, but Dev's pieces are half the size of Meena's, and \\(\\frac{1}{3}\\) is \\(\\frac{2}{6}\\).",
+        "misconceptionId": "G4-UNEQUAL:d2-C"
       },
       {
         "text": "Dev, because \\(6\\) is double \\(3\\), so Dev's share is double Meena's",
@@ -562,10 +562,10 @@ const diagnosticItems = [
         "remediation": "Weighed up the size of one piece only and ignored how many pieces each child took. One piece out of \\(3\\) equals two pieces out of \\(6\\), since \\(1 × 2 = 2\\) over \\(3 × 2 = 6\\)."
       },
       {
-        "misconceptionId": "G4-COMPARE:d2-C",
-        "description": "Chose They take the same, because Dev's pieces are smaller but he takes more of them, and a smaller piece always balances an extra piece",
-        "rootCause": "Values Not Actually Compared — Because a smaller piece always balances an extra piece.",
-        "remediation": "Offset the smaller piece size against the extra piece by eye, with neither share worked out, a rule which would also call \\(\\frac{1}{3}\\) and \\(\\frac{5}{6}\\) equal. Doubling both numbers of Meena's \\(\\frac{1}{3}\\) gives \\(\\frac{2}{6}\\), and \\(\\frac{2}{6}\\) is exactly Dev's share, so the verdict needs that working behind it."
+        "misconceptionId": "G4-UNEQUAL:d2-C",
+        "description": "Chose Dev, because \\(2\\) pieces are more than \\(1\\) piece",
+        "rootCause": "Parts Not Checked for Equal Size — Because \\(2\\) pieces beat \\(1\\) piece.",
+        "remediation": "Counted the pieces and left their sizes out of it, but Dev's pieces are half the size of Meena's, and \\(\\frac{1}{3}\\) is \\(\\frac{2}{6}\\)."
       },
       {
         "misconceptionId": "G4-COMPAREFRAC:d2-D",
@@ -688,7 +688,7 @@ const diagnosticItems = [
     "order": 5,
     "cluster": "C3",
     "clusterName": "Comparing, adding and subtracting with the same denominator",
-    "question": "A bar of dark chocolate has \\(8\\) equal squares. Dev eats \\(\\frac{2}{8}\\) of the bar on Monday and three squares of the same bar on Tuesday. He wants to finish the bar on Wednesday. What fraction of the bar must he eat on Wednesday?",
+    "question": "The strip shown is a bar of dark chocolate. Dev eats the parts shaded in the first step on Monday and the parts shaded in the second step on Tuesday. He wants to finish the bar on Wednesday. What fraction of the bar must he eat on Wednesday?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip; it is divided into equal parts, with some of the parts shaded brick red and some shaded light orange, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip; it is divided into equal parts, with some of the parts shaded brick red and some shaded light orange, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"-\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"#c55347\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"#c55347\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h2\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{5}{8}\\) of the bar",
@@ -1507,9 +1507,9 @@ const diagnosticItems = [
         "misconceptionId": "G4-COMPAREFRAC:d20-A"
       },
       {
-        "text": "Ravi, because \\(1\\) slice is left on his pizza and \\(3\\) slices are left on Nina's, and whoever has fewer slices left has eaten more",
+        "text": "They eat the same, because each of them eats more than half of their own pizza",
         "correct": false,
-        "feedback": "Chose Ravi, because fewer slices are left on his pizza. Counted the uneaten slices, \\(4\\) - \\(3 = 1\\) on Ravi's pizza against \\(8\\) - \\(5 = 3\\) on Nina's, and ranked the two eaters by that count alone, although \\(1\\) slice left from a pizza cut into \\(2\\) would be half a pizza. Match the sizes first: Ravi's leftover slice is \\(\\frac{2}{8}\\) of a pizza against Nina's \\(\\frac{3}{8}\\), so Ravi has eaten \\(\\frac{6}{8}\\) and Nina \\(\\frac{5}{8}\\).",
+        "feedback": "Chose that they eat the same. Measured each share against half a pizza, found both of them above it, and stopped at that. Two shares above a half need not match: \\(\\frac{6}{8}\\) is one eighth more than \\(\\frac{5}{8}\\).",
         "misconceptionId": "G4-COMPAREFRAC:d20-B"
       },
       {
@@ -1535,9 +1535,9 @@ const diagnosticItems = [
       },
       {
         "misconceptionId": "G4-COMPAREFRAC:d20-B",
-        "description": "Chose Ravi, because \\(1\\) slice is left on his pizza and \\(3\\) slices are left on Nina's, and whoever has fewer slices left has eaten more",
-        "rootCause": "Fractions Compared by One Number Only — Because fewer slices are left on his pizza.",
-        "remediation": "Counted the uneaten slices, \\(4\\) - \\(3 = 1\\) on Ravi's pizza against \\(8\\) - \\(5 = 3\\) on Nina's, and ranked the two eaters by that count alone, although \\(1\\) slice left from a pizza cut into \\(2\\) would be half a pizza. Match the sizes first: Ravi's leftover slice is \\(\\frac{2}{8}\\) of a pizza against Nina's \\(\\frac{3}{8}\\), so Ravi has eaten \\(\\frac{6}{8}\\) and Nina \\(\\frac{5}{8}\\)."
+        "description": "Chose They eat the same, because each of them eats more than half of their own pizza",
+        "rootCause": "Fractions Compared by One Number Only — Measured each share against half a pizza, found both of them above it, and stopped at that.",
+        "remediation": "Two shares above a half need not match: \\(\\frac{6}{8}\\) is one eighth more than \\(\\frac{5}{8}\\)."
       },
       {
         "misconceptionId": "G4-COMPAREFRAC:d20-D",
@@ -2436,7 +2436,7 @@ const chapterDocs = [{
   subtitle: "Grade 4 · Level 3 · Synthesis",
   description: "Equal parts and naming a fraction, fractions on a number line, comparing, adding and subtracting with the same denominator, equivalence, fractions of a quantity, and mixed numbers and proportion — warm-up, diagnostic, and spaced recheck for synthesis.",
   clusterNames: CLUSTER_NAMES,
-  gateReviewHTML: "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from a part to the whole, using an equivalent fraction to compare two fractions, and testing whether a statement is true. Many questions join two ideas, so write your working before you choose. It is untimed. A fraction is written like 3/4. A mixed number is written like 1 3/4, meaning one whole and three quarters. An improper fraction like 7/4 is more than one whole.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  gateReviewHTML: "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from a part to the whole, using an equivalent fraction to compare two fractions, and testing whether a statement is true. Many questions join two ideas, so write your working before you choose. It is untimed. A fraction is written like 3/4. A mixed number is written like 1 3/4, meaning one whole and three quarters. An improper fraction like 7/4 is more than one whole. Some questions show a picture: look at the picture before you choose.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
   timedSeconds: 0
 }];
 

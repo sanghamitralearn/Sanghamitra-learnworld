@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Brackets and the order of operations"
+    },
+    {
+      "id": "C2",
+      "name": "One-step and two-step word problems"
+    },
+    {
+      "id": "C3",
+      "name": "Multi-step problems with money and measures"
+    },
+    {
+      "id": "C4",
+      "name": "Strategies and systems"
+    },
+    {
+      "id": "C5",
+      "name": "Checking"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from an answer, using ideas from earlier chapters in one problem, finding the step where a solution goes wrong, and testing whether a statement is true. Many questions join two ideas, so write your working before you choose. It is untimed. Brackets are written round a calculation, like (3 + 4) × 2, and you work the bracket first. Every number is a whole number, money is in whole rupees, and every question is described in words: there are no pictures.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Kavya's quiz sheet has brackets round \\(6\\), a missing sign and \\(3\\). The bracket is then taken away from \\(20\\) to give \\(11\\). Which sign is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "×"
+        },
+        {
+          "label": "B",
+          "text": "−"
+        },
+        {
+          "label": "C",
+          "text": "+"
+        },
+        {
+          "label": "D",
+          "text": "÷"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ×. Tried \\(20 − (6 × 3) = 2\\), which is less than \\(11\\), because multiplying makes the bracket too big."
+        },
+        {
+          "label": "B",
+          "text": "Chose −. Tried \\(20 − (6 − 3) = 17\\), which is more than \\(11\\), because taking away makes the bracket too small."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(20 − 11 = 9\\), so the bracket must be worth \\(9\\), and \\(6 + 3 = 9\\); check \\(20 − (6 + 3) = 11\\). (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ÷. Tried \\(20 − (6 ÷ 3) = 18\\), which is far more than \\(11\\), because dividing makes the bracket too small."
+        }
+      ],
+      "retry_hint": "Take \\(11\\) away from \\(20\\) to find what the bracket must be worth, and then see which sign turns \\(6\\) and \\(3\\) into it."
+    },
+    {
+      "id": "W2",
+      "stem": "Sana scored \\(9\\) runs. Ishaan scored \\(4\\) more runs than Sana. The club pays ₹ \\(5\\) for each run. How much does the club pay for both children?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(65\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(45\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(130\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(110\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(65\\). Paid only for Ishaan's \\(13\\) runs, \\(13 × 5 = 65\\), and left Sana's runs out."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(45\\). Paid only for Sana's \\(9\\) runs, \\(9 × 5 = 45\\), and left Ishaan's runs out."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(130\\). Counted the \\(4\\) more runs as a third lot, \\(9 + 13 + 4 = 26\\), and then \\(26 × 5 = 130\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Ishaan scored \\(9 + 4 = 13\\) runs, together they scored \\(9 + 13 = 22\\) runs, and \\(22 × 5 = 110\\) rupees. (bw: multiplying and dividing, from Chapter 3.)"
+        }
+      ],
+      "retry_hint": "Find Ishaan's runs first, then the runs of both, then the money."
+    },
+    {
+      "id": "W3",
+      "stem": "Priya buys \\(3\\) bus tickets at ₹ \\(35\\) each and pays with ₹ \\(250\\). How much change does she get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(145\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(215\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(105\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(160\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The tickets cost \\(3 × 35 = 105\\) rupees, and the change is \\(250 − 105 = 145\\) rupees. (bw: word problems, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(215\\). Paid for one ticket only, \\(250 − 35 = 215\\), though \\(3\\) tickets were bought."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(105\\). Found the cost of the tickets, \\(3 × 35 = 105\\), and gave it as the change."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(160\\). Rounded \\(35\\) down to \\(30\\), worked \\(3 × 30 = 90\\), and \\(250 − 90 = 160\\), giving the estimate as the exact change."
+        }
+      ],
+      "retry_hint": "Find what all the tickets cost, then see how much of the note is left."
+    },
+    {
+      "id": "W4",
+      "stem": "Priya's farm has \\(4\\) sacks of \\(38\\) kilograms each. Rounding \\(38\\) to the nearest ten first, about how many kilograms is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(160\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(152\\) kilograms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\) kilograms. Rounded \\(38\\) down to \\(30\\) instead of up to \\(40\\), so \\(4 × 30 = 120\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(38\\) rounds to \\(40\\), so \\(4 × 40 = 160\\) kilograms. (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(42\\) kilograms. Added \\(4\\) and \\(38\\) instead of multiplying them, so \\(4 + 38 = 42\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(152\\) kilograms. Multiplied the exact numbers, \\(4 × 38 = 152\\), but the question asks for an estimate with \\(38\\) rounded first."
+        }
+      ],
+      "retry_hint": "Round \\(38\\) to the nearest ten first, then multiply the rounded number by \\(4\\)."
+    },
+    {
+      "id": "W5",
+      "stem": "A milk can holds \\(40\\) litres. Ravi pours out \\(2\\) buckets of \\(7\\) litres each. How many litres are left in the can?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(33\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(54\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(33\\) litres. Took away one bucket only, \\(40 − 7 = 33\\), and did not take away the second bucket."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(54\\) litres. Added the milk poured out to the can, \\(14 + 40 = 54\\), where the milk left must be less than \\(40\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The buckets hold \\(2 × 7 = 14\\) litres, so \\(40 − 14 = 26\\) litres are left. (bw: length, mass and capacity, from Chapter 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) litres. Multiplied \\(2 × 7 = 14\\) for the milk poured out and gave that as the milk left."
+        }
+      ],
+      "retry_hint": "First find how much milk the buckets take out, then think about what is left in the can."
+    },
+    {
+      "id": "W6",
+      "stem": "Asha's maths exam lasts \\(95\\) minutes. How long is that in hours and minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) hours \\(5\\) minutes"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) hour \\(5\\) minutes"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) hours \\(35\\) minutes"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) hour \\(35\\) minutes"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) hours \\(5\\) minutes. Read the digits \\(9\\) and \\(5\\) of the number \\(95\\) as separate hours and minutes."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) hour \\(5\\) minutes. Took \\(90\\) minutes away as if an hour had \\(90\\) minutes, \\(95 − 90 = 5\\), so the minutes left are wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) hours \\(35\\) minutes. Counted the \\(35\\) leftover minutes as a second hour as well as keeping the \\(35\\) minutes, \\(1 + 1 = 2\\) hours."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(60\\) minutes make \\(1\\) hour, and \\(95 − 60 = 35\\) minutes are left, so \\(95\\) minutes is \\(1\\) hour \\(35\\) minutes. (bw: time and the calendar, from Chapter 8.)"
+        }
+      ],
+      "retry_hint": "Take away one whole hour of \\(60\\) minutes and see what is left over."
+    },
+    {
+      "id": "W7",
+      "stem": "Meera's school play starts at \\(4{:}30\\) p.m. The first act lasts \\(25\\) minutes and the second act lasts \\(35\\) minutes. At what time does the play end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5{:}30\\) p.m."
+        },
+        {
+          "label": "B",
+          "text": "\\(5{:}05\\) p.m."
+        },
+        {
+          "label": "C",
+          "text": "\\(5{:}20\\) p.m."
+        },
+        {
+          "label": "D",
+          "text": "\\(4{:}55\\) p.m."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The acts take \\(25 + 35 = 60\\) minutes, which is \\(1\\) hour, so the play ends \\(1\\) hour after \\(4{:}30\\) p.m., at \\(5{:}30\\) p.m. (bw: time and the calendar, from Chapter 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5{:}05\\) p.m. Added the second act only, \\(35\\) minutes, and did not add the first act's \\(25\\) minutes."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5{:}20\\) p.m. Counted the first act twice, \\(25 + 25 = 50\\) minutes, instead of adding the \\(35\\) minutes of the second act."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4{:}55\\) p.m. Added the first act only, \\(25\\) minutes, and did not add the second act's \\(35\\) minutes."
+        }
+      ],
+      "retry_hint": "Add the two acts in minutes first, then count that time on from the start of the play."
+    },
+    {
+      "id": "W8",
+      "stem": "Meera measures a floor that is \\(8\\) metres long and \\(5\\) metres wide. How far is it once all the way round the floor?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) metres. Added the length and the width, \\(8 + 5 = 13\\), and never doubled it for the other two sides."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two sides added are \\((8 + 5) = 13\\) metres, and both pairs of sides make \\(13 × 2 = 26\\) metres. (bw: perimeter and area, from Chapter 9.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\) metres. Ignored the brackets, \\(5 × 2 = 10\\) and \\(8 + 10 = 18\\), so the length was counted only once."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) metres. Multiplied the length by the width, \\(8 × 5 = 40\\), which is the area and not a distance round the floor."
+        }
+      ],
+      "retry_hint": "Go round the floor side by side and think how many lengths and how many widths you pass."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Sneha's notebook has \\((7 + 5) × 4\\) for the cost of four sets of items. Which calculation has the same value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7 × 4 + 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7 × 4 + 5 × 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7 + 5 × 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7 × 5 + 4\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7 × 4 + 5\\). Multiplied only the \\(7\\) by \\(4\\), \\(7 × 4 = 28\\), and then added \\(5\\), \\(28 + 5 = 33\\), so the \\(5\\) never gets multiplied by \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((7 + 5) × 4 = 48\\), and sharing the \\(4\\) between the two numbers, \\(7 × 4 = 28\\) and \\(5 × 4 = 20\\), gives \\(28 + 20 = 48\\). (bw: multiples and factors, from Chapter 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7 + 5 × 4\\). Dropped the brackets, so \\(5 × 4 = 20\\) is worked first and \\(7 + 20 = 27\\), which is not \\(48\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7 × 5 + 4\\). Multiplied the two numbers that were inside the bracket, \\(7 × 5 = 35\\), and then added the \\(4\\), \\(35 + 4 = 39\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Asha's library had some books. It bought as many again, gave \\(8\\) books to a school and then received \\(5\\) books. Now it has \\(51\\) books. How many books did it start with?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(46\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(54\\) books"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undo in the reverse order: take away \\(5\\), \\(51 − 5 = 46\\), add back \\(8\\), \\(46 + 8 = 54\\), then halve, \\(54 ÷ 2 = 27\\) books. (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(46\\) books. Undid only the last step, \\(51 − 5 = 46\\), and stopped there."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(19\\) books. Took away the \\(8\\) instead of adding it back, \\(46 − 8 = 38\\), and then halved, \\(38 ÷ 2 = 19\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(54\\) books. Undid the last two steps, \\(51 − 5 = 46\\) and \\(46 + 8 = 54\\), and never halved to undo buying as many again."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "The canteen has \\(5\\) boxes of \\(12\\) laddus. It sells \\(9\\) laddus in the morning and \\(7\\) in the evening. Ananya writes \\(5 × 12 − 9 + 7\\) for the laddus left. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(5 × 12\\) is worked first and then the laddus are taken away"
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(5 × 12\\) must be worked last"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because the laddus sold are taken away one after the other"
+        },
+        {
+          "label": "D",
+          "text": "No, because the \\(9\\) and the \\(7\\) sold must be added first, as \\((9 + 7)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because \\(5 × 12\\) is worked first. Worked \\(5 × 12 = 60\\), then \\(60 − 9 = 51\\) and \\(51 + 7 = 58\\), so the \\(7\\) sold laddus were added back."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(5 × 12\\) must be worked last. Worked the take-aways first, \\(12 − 9 = 3\\) and \\(3 + 7 = 10\\), then \\(5 × 10 = 50\\), which is not the \\(44\\) left either."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because the laddus sold are taken away one after the other. Took \\(9\\) away and then \\(7\\) away in the story, but her sentence adds the \\(7\\), and \\(60 − 9 + 7 = 58\\) is not the \\(44\\) left."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Both sales are taken away, so the sentence is \\(5 × 12 − (9 + 7) = 44\\), while hers gives \\(60 − 9 + 7 = 58\\). (bw: word problems, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Meera sells \\(38\\) tickets at ₹ \\(52\\) each and says the fair earns about ₹ \\(200\\). Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(4 × 5 = 20\\) and a zero makes it \\(200\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because \\(40 × 5 = 200\\)"
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(40 × 50 = 2\\),\\(000\\), which is far more than ₹ \\(200\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(30 × 50 = 1\\),\\(500\\), so about ₹ \\(1\\),\\(500\\) is earned"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, with \\(4 × 5 = 20\\). Rounded to \\(4\\) tens and \\(5\\) tens, multiplied \\(4 × 5 = 20\\) and added one zero, but \\(40 × 50\\) has two zeros after the \\(20\\), so it is \\(2\\),\\(000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, with \\(40 × 5\\). Used \\(5\\) in place of \\(52\\) instead of the rounded \\(50\\), so \\(40 × 5 = 200\\) came out ten times too small."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(38\\) rounds to \\(40\\) and \\(52\\) rounds to \\(50\\), so \\(40 × 50 = 2\\),\\(000\\), which is far more than ₹ \\(200\\). (bw: place value in whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No, with \\(30 × 50\\). Rounded \\(38\\) down to \\(30\\) instead of up to \\(40\\), so the estimate came to \\(30 × 50 = 1\\),\\(500\\); rounding to \\(40\\) gives \\(2\\),\\(000\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Rohan has a drum of \\(220\\) litres of milk. He fills \\(3\\) cans of \\(20\\) litres each. He pours the rest into bottles of \\(2\\) litres. How many bottles does he fill?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(160\\) bottles"
+        },
+        {
+          "label": "B",
+          "text": "\\(110\\) bottles"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\) bottles"
+        },
+        {
+          "label": "D",
+          "text": "\\(100\\) bottles"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(160\\) bottles. Found the milk left, \\(220 − 60 = 160\\) litres, and gave the litres as the number of bottles without dividing by \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(110\\) bottles. Divided the whole drum into bottles, \\(220 ÷ 2 = 110\\), and forgot the milk that went into the cans."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The cans take \\(3 × 20 = 60\\) litres, the rest is \\(220 − 60 = 160\\) litres, and \\(160 ÷ 2 = 80\\) bottles. (bw: length, mass and capacity, from Chapter 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(100\\) bottles. Took out one can only, \\(220 − 20 = 200\\), and then \\(200 ÷ 2 = 100\\), which forgets the other two cans."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "At school, Ravi's bell rings every \\(6\\) minutes and Asha's bell rings every \\(9\\) minutes. They ring together at \\(9{:}00\\) a.m. How many more times do they ring together in the next \\(100\\) minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) times"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\) times"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\) times"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) time"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The multiples of \\(6\\) and \\(9\\) first meet at \\(18\\), and the multiples of \\(18\\) up to \\(100\\) are \\(18\\), \\(36\\), \\(54\\), \\(72\\) and \\(90\\), which is \\(5\\) times. (bw: multiples and factors, from Chapter 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\) times. Added the rings of the two bells, \\(16 + 11 = 27\\), which counts each bell separately and not the times they ring together."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\) times. Listed only the multiples of \\(6\\) up to \\(100\\), \\(6\\), \\(12\\), \\(18\\) and so on to \\(96\\), which is \\(16\\) numbers, and ignored the other bell."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) time. Multiplied \\(6 × 9 = 54\\) and took it as the first time they ring together, so only the \\(54\\) fits within \\(100\\) minutes."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Ananya says \\(20 − (8 − 3)\\) gives the same answer as \\((20 − 8) − 3\\). Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because both use the same numbers and signs."
+        },
+        {
+          "label": "B",
+          "text": "No, because the first gives \\(15\\) and the second gives \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "No, because the first gives \\(9\\) and the second gives \\(15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because both give \\(9\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes. Compared only the numbers and signs and never worked out either answer, but \\(20 − 5 = 15\\) and \\(12 − 3 = 9\\) are different."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In the first, \\(8 − 3 = 5\\) and \\(20 − 5 = 15\\); in the second, \\(20 − 8 = 12\\) and \\(12 − 3 = 9\\); \\(15\\) is not \\(9\\). (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No, with the answers swapped. Worked \\(20 − 5 = 15\\) and \\(12 − 3 = 9\\) correctly, but wrote \\(9\\) against the first calculation and \\(15\\) against the second."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes. Dropped the brackets and subtracted from the left, \\(20 − 8 = 12\\) and \\(12 − 3 = 9\\), so the first calculation was also given \\(9\\) instead of \\(20 − 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Aarav scored \\(24\\) runs. Kabir scored \\(9\\) more than Aarav. The team made \\(102\\) runs, and the other \\(3\\) batters shared the rest equally. How many runs did each of them score?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\) runs"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) runs"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) runs"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) runs"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\) runs. Used only Aarav's score, \\(102 − 24 = 78\\) and \\(78 ÷ 3 = 26\\), and forgot Kabir's runs."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) runs. Found the runs that were left, \\(102 − 57 = 45\\), and forgot to share them among the \\(3\\) batters."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) runs. Counted the \\(9\\) more as a third score, \\(24 + 33 + 9 = 66\\), and then \\(102 − 66 = 36\\) and \\(36 ÷ 3 = 12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Kabir scored \\(24 + 9 = 33\\), the two together \\(24 + 33 = 57\\), the rest \\(102 − 57 = 45\\), and \\(45 ÷ 3 = 15\\) runs each. (bw: word problems, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "At a cricket camp, Kabir counts \\(4\\) teams of \\(11\\) players. Then \\(6\\) players leave and \\(9\\) new players join. Each player pays ₹ \\(50\\) a day. Which number is not needed to find how many players are at the camp now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the \\(4\\) teams"
+        },
+        {
+          "label": "B",
+          "text": "the \\(6\\) players who leave"
+        },
+        {
+          "label": "C",
+          "text": "the \\(9\\) new players"
+        },
+        {
+          "label": "D",
+          "text": "the ₹ \\(50\\) each player pays"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the \\(4\\) teams. Multiplied the teams by the \\(11\\) players in each, \\(4 × 11 = 44\\), so the number of teams is needed."
+        },
+        {
+          "label": "B",
+          "text": "Chose the \\(6\\) players who leave. Took them away from the \\(44\\) players, \\(44 − 6 = 38\\), so they are needed."
+        },
+        {
+          "label": "C",
+          "text": "Chose the \\(9\\) new players. Added them to the \\(38\\) players who stay, \\(38 + 9 = 47\\), so they are needed."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The players are \\(4 × 11 = 44\\), then \\(44 − 6 = 38\\), and \\(38 + 9 = 47\\), and the ₹ \\(50\\) is never used. (bw: word problems, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Dev works out his savings after \\(3\\) weeks in rupees as \\((45 − 15) × 3 + 20\\). Step 1: \\(45 − 15 = 30\\). Step 2: \\(30 + 20 = 50\\). Step 3: \\(50 × 3 = 150\\). Which step is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1, where \\(45 − 15\\) is worked"
+        },
+        {
+          "label": "B",
+          "text": "Step 3, where \\(50 × 3\\) is worked"
+        },
+        {
+          "label": "C",
+          "text": "Step 2, where \\(30 + 20\\) is worked"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. The bracket is worked first and \\(45 − 15 = 30\\) is right, so this step is not the error."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 3. Found the answer \\(150\\) too large and blamed the last line, yet \\(50 × 3 = 150\\) is true; the fault is in the step before it."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 2 adds \\(20\\) before multiplying by \\(3\\), but multiplying comes before adding: \\(30 × 3 = 90\\) and \\(90 + 20 = 110\\), so the answer is \\(110\\) and not \\(150\\). (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Tested that each line is a true sum but not the order in which they are worked; \\((45 − 15) × 3 + 20 = 110\\) needs the multiplying before the adding."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Meera bought \\(3\\) kilograms of tomatoes at ₹ \\(25\\) a kilogram and \\(2\\) kilograms of beans at ₹ \\(32\\) a kilogram. She has ₹ \\(43\\) left. How much money did she start with?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(182\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(118\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(105\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(139\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Working back, the tomatoes cost \\(3 × 25 = 75\\) and the beans \\(2 × 32 = 64\\), so \\(75 + 64 + 43 = 182\\) rupees at the start. (bw: word problems, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(118\\). Left out the beans, \\(3 × 25 = 75\\) and \\(75 + 43 = 118\\), so the cost of the beans was never added back."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(105\\). Added every number in the story, \\(3 + 25 + 2 + 32 + 43 = 105\\), instead of finding the cost of each vegetable first."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(139\\). Added the cost of the vegetables, \\(75 + 64 = 139\\), and did not add the ₹ \\(43\\) that was left."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Ravi buys \\(3\\) tickets at ₹ \\(40\\) each and \\(3\\) snacks at ₹ \\(15\\) each for a sports day match. Kabir says \\((40 + 15) × 3\\) and \\(40 + 15 × 3\\) give the same total. Is Kabir right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because both add \\(40\\) and \\(15\\) first and then multiply, so both give ₹ \\(165\\)."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\((40 + 15) × 3 = 165\\) but \\(40 + 15 × 3 = 40 + 45 = 85\\)."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because both multiply \\(15\\) by \\(3\\) first and then add \\(40\\), so both give ₹ \\(85\\)."
+        },
+        {
+          "label": "D",
+          "text": "No, because \\((40 + 15)\\) is only \\(55\\), while \\(40 + 15 × 3 = 40 + 45 = 85\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes with ₹ \\(165\\). Worked \\(40 + 15 × 3\\) from left to right, \\(40 + 15 = 55\\) and \\(55 × 3 = 165\\), though multiplying comes before adding when there are no brackets."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The bracket makes \\((40 + 15) = 55\\) first and \\(55 × 3 = 165\\), but without brackets \\(15 × 3 = 45\\) comes first and \\(40 + 45 = 85\\). (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes with ₹ \\(85\\). Ignored the brackets in the first one, \\(15 × 3 = 45\\) and \\(40 + 45 = 85\\), so it looked the same as the second."
+        },
+        {
+          "label": "D",
+          "text": "Chose No with ₹ \\(55\\). Worked the bracket, \\((40 + 15) = 55\\), but never multiplied it by the \\(3\\) tickets and snacks."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Dev's scoreboard shows \\(3 + 8 × 6 − 4\\). He wants it to equal \\(62\\). Which way of putting in one pair of brackets works?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 + 8 × (6 − 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 + (8 × 6) − 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((3 + 8) × 6 − 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((3 + 8) × (6 − 4)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3 + 8 × (6 − 4)\\). Worked the bracket, \\(6 − 4 = 2\\), then \\(8 × 2 = 16\\) and \\(3 + 16 = 19\\), which is far below \\(62\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3 + (8 × 6) − 4\\). Put the bracket round the multiplication, which is worked first anyway, so \\(3 + 48 − 4 = 47\\) and nothing changes."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Work the bracket first, \\(3 + 8 = 11\\), then multiply, \\(11 × 6 = 66\\), and take away \\(4\\), \\(66 − 4 = 62\\). (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((3 + 8) × (6 − 4)\\). Used two pairs of brackets where the question allows one, and \\(11 × 2 = 22\\) is too small."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Tara and Imran have ₹ \\(20\\) together. When their two amounts are multiplied, the answer is \\(96\\). Tara has more than Imran. How much more does Tara have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(12\\). Found the pair \\(8\\) and \\(12\\) and gave the larger amount, Tara's, without finding the difference."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Try pairs that make \\(20\\): \\(7\\) and \\(13\\) give \\(91\\), \\(8\\) and \\(12\\) give \\(96\\). Tara has \\(12\\) and Imran has \\(8\\), so Tara has \\(12 − 8 = 4\\) rupees more. (bw: multiples and factors, from Chapter 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(8\\). Found the pair \\(8\\) and \\(12\\) and gave the smaller amount, Imran's, without finding the difference."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(6\\). Stopped at \\(7\\) and \\(13\\) because \\(7 × 13 = 91\\) is close to \\(96\\), and gave their difference, \\(13 − 7 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Asha writes \\((60 − 12) ÷ 4 + 7\\). Which story matches her sentence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "She has \\(60\\) oranges and gives away \\(12\\). She shares the rest equally among \\(4\\) baskets, then puts \\(7\\) more oranges in each basket."
+        },
+        {
+          "label": "B",
+          "text": "She has \\(60\\) oranges and gives away \\(12\\). She shares the rest equally among \\(4\\) baskets."
+        },
+        {
+          "label": "C",
+          "text": "She puts \\(60\\) oranges equally into \\(4\\) baskets, takes \\(12\\) oranges out of one basket and puts \\(7\\) oranges in."
+        },
+        {
+          "label": "D",
+          "text": "She has \\(60\\) oranges and her aunt gives her \\(12\\) more. She shares all of them equally among \\(4\\) baskets, then puts \\(7\\) more oranges in each basket."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(60 − 12 = 48\\) oranges are shared into \\(4\\) baskets, \\(48 ÷ 4 = 12\\), and \\(12 + 7 = 19\\) oranges in a basket. (bw: word problems, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the story that stops after the sharing. Worked \\((60 − 12) ÷ 4 = 12\\) and left out the \\(7\\) more oranges, so the last step is missing."
+        },
+        {
+          "label": "C",
+          "text": "Chose the story that shares \\(60\\) into \\(4\\) baskets first. Worked \\(60 ÷ 4 = 15\\), then \\(15 − 12 = 3\\) and \\(3 + 7 = 10\\), which is the sentence \\(60 ÷ 4 − 12 + 7\\), not hers."
+        },
+        {
+          "label": "D",
+          "text": "Chose the story with \\(12\\) oranges given to her. Added the \\(12\\) oranges where they were taken away, \\((60 + 12) ÷ 4 = 18\\) and then \\(18 + 7 = 25\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Sneha buys \\(4\\) notebooks at ₹ \\(25\\) each and \\(2\\) pens at ₹ \\(9\\) each. She pays ₹ \\(200\\) and writes ₹ \\(118\\) as her change. What should her change be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(64\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(118\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(100\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(82\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(64\\). Took the pens off twice, \\(200 − 100 = 100\\), \\(100 − 18 = 82\\) and \\(82 − 18 = 64\\), though the pens are paid for once."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(118\\). Stopped after adding the cost of the notebooks and the pens, \\(100 + 18 = 118\\), and gave the bill as the change; the last step takes it from ₹ \\(200\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(100\\). Took only the notebooks from the ₹ \\(200\\), \\(200 − 100 = 100\\), and left the pens out of the bill."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Notebooks \\(4 × 25 = 100\\), pens \\(2 × 9 = 18\\), bill \\(100 + 18 = 118\\), change \\(200 − 118 = 82\\). (bw: word problems, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Arjun's train leaves at \\(9{:}40\\) a.m. It halts \\(4\\) times for \\(8\\) minutes each and runs for \\(3\\) hours \\(5\\) minutes. At what time does it arrive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1{:}17\\) p.m."
+        },
+        {
+          "label": "B",
+          "text": "\\(12{:}45\\) p.m."
+        },
+        {
+          "label": "C",
+          "text": "\\(12{:}53\\) p.m."
+        },
+        {
+          "label": "D",
+          "text": "\\(3{:}17\\) p.m."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The halts take \\(4 × 8 = 32\\) minutes and the run is \\(185\\) minutes, so the journey is \\(32 + 185 = 217\\) minutes, which is \\(3\\) hours \\(37\\) minutes, and \\(9{:}40\\) a.m. plus that is \\(1{:}17\\) p.m. (bw: time and the calendar, from Chapter 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12{:}45\\) p.m. Counted only the run of \\(185\\) minutes, which is \\(3\\) hours \\(5\\) minutes, and left out the four halts."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12{:}53\\) p.m. Counted one halt only, \\(8 + 185 = 193\\) minutes, where the train halts \\(4\\) times."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3{:}17\\) p.m. Took \\(3\\) hours as \\(300\\) minutes, so the journey was \\(300 + 5 + 32 = 337\\) minutes, which is \\(5\\) hours \\(37\\) minutes."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A wedding snack stall lists: dosa ₹ \\(35\\), vada ₹ \\(20\\), tea ₹ \\(10\\). Meera buys a dosa and a vada for each of \\(5\\) cousins. How much does she pay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(135\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(55\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(325\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(275\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(135\\). Ignored the brackets, \\(20 × 5 = 100\\) and \\(35 + 100 = 135\\), so only the vadas were counted for all \\(5\\) cousins."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(55\\). Added a dosa and a vada, \\((35 + 20) = 55\\), which pays for one cousin and never multiplied by the \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(325\\). Added the tea price as well, \\(35 + 20 = 55\\) and \\(55 + 10 = 65\\), then \\(65 × 5 = 325\\), though no tea was bought."
+        },
+        {
+          "label": "D",
+          "text": "Correct. From the list, one dosa and one vada cost \\((35 + 20) = 55\\) rupees, and \\(5\\) cousins cost \\(55 × 5 = 275\\) rupees. (bw: reading a table, from Chapter 11.)"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Sana's canteen sheet has brackets round \\(12\\), a missing sign and \\(4\\). The bracket is then multiplied by \\(3\\) to give \\(24\\). Which sign is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+, because \\((12 + 4) × 3 = 24\\)"
+        },
+        {
+          "label": "B",
+          "text": "−, because \\((12 − 4) × 3 = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "×, because \\((12 × 4) × 3 = 24\\)"
+        },
+        {
+          "label": "D",
+          "text": "÷, because \\((12 ÷ 4) × 3 = 24\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose +. Worked \\((12 + 4) × 3\\) as \\(16 × 3 = 48\\), which is twice \\(24\\), so adding makes the bracket too big."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(24 ÷ 3 = 8\\), so the bracket must be worth \\(8\\), and \\(12 − 4 = 8\\); check \\((12 − 4) × 3 = 24\\). (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ×. Worked \\((12 × 4) × 3\\) as \\(48 × 3 = 144\\), which is far more than \\(24\\), so multiplying makes the bracket much too big."
+        },
+        {
+          "label": "D",
+          "text": "Chose ÷. Worked \\((12 ÷ 4) × 3\\) as \\(3 × 3 = 9\\), which is less than \\(24\\), so dividing makes the bracket too small."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A wedding hall has \\(4\\) tables with \\(12\\) chairs each. Then \\(5\\) chairs are taken away from the hall altogether. Dev plans to find the chairs left with \\((12 − 5) × 4\\). Is his plan right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, the bracket \\((12 − 5)\\) shows the chairs left, which is \\(7\\)"
+        },
+        {
+          "label": "B",
+          "text": "No, the \\(5\\) chairs are added to each table, \\((12 + 5) × 4 = 68\\)"
+        },
+        {
+          "label": "C",
+          "text": "No, the \\(5\\) chairs come off all \\(48\\) chairs, so \\(4 × 12 = 48\\) and \\(48 − 5 = 43\\)"
+        },
+        {
+          "label": "D",
+          "text": "Yes, the \\(5\\) chairs leave every table, so \\((12 − 5) × 4 = 28\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes with \\(7\\) chairs. Worked the bracket, \\(12 − 5 = 7\\), and gave its value as the answer, forgetting the plan also multiplies by \\(4\\) tables."
+        },
+        {
+          "label": "B",
+          "text": "Chose No with \\(68\\) chairs. Added the \\(5\\) chairs to each table, \\(12 + 5 = 17\\) and \\(17 × 4 = 68\\), where the story takes chairs away."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The \\(5\\) chairs come off the whole hall, so find the chairs first, \\(4 × 12 = 48\\), and then take away \\(5\\), \\(48 − 5 = 43\\) chairs. (bw: multiplying and dividing, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes with \\(28\\) chairs. Took \\(5\\) chairs from every table, \\((12 − 5) × 4 = 28\\), but only \\(5\\) chairs leave the whole hall."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Aarav's wedding feast has \\(9\\) tables with \\(8\\) guests at each table. Tara's feast has \\(5\\) tables with \\(7\\) guests at each table. How many more guests does Aarav's feast have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(32\\) guests"
+        },
+        {
+          "label": "B",
+          "text": "\\(37\\) guests"
+        },
+        {
+          "label": "C",
+          "text": "\\(72\\) guests"
+        },
+        {
+          "label": "D",
+          "text": "\\(107\\) guests"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(32\\) guests. Subtracted the tables first, \\(9 − 5 = 4\\), and multiplied by Aarav's \\(8\\) guests, \\(4 × 8 = 32\\), which mixes the two feasts."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Aarav has \\(9 × 8 = 72\\) guests and Tara has \\(5 × 7 = 35\\) guests, so \\(72 − 35 = 37\\) more. (bw: word problems, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(72\\) guests. Found Aarav's guests, \\(9 × 8 = 72\\), and gave them as the difference without taking away Tara's."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(107\\) guests. Added the guests of the two feasts, \\(72 + 35 = 107\\), where the difference is needed."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Aarav adds the school's attendance for three days: \\(48 + 45 + 39 = 132\\). Which check would catch a wrong total of \\(132\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Take \\(39\\), then \\(45\\), then \\(48\\) away from \\(132\\) and see whether nothing is left"
+        },
+        {
+          "label": "B",
+          "text": "Add \\(48 + 45 + 39\\) again, in the same order"
+        },
+        {
+          "label": "C",
+          "text": "Round to \\(50 + 50 + 40 = 140\\) and see whether that matches \\(132\\)"
+        },
+        {
+          "label": "D",
+          "text": "Take \\(39\\) away from \\(132\\) and see whether \\(48\\) is left"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Taking away undoes the adding: \\(132 − 39 = 93\\), \\(93 − 45 = 48\\) and \\(48 − 48 = 0\\), so nothing is left and the total holds. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose adding again. Repeated the same sum in the same order, so a wrong working would be repeated too and nothing is proved."
+        },
+        {
+          "label": "C",
+          "text": "Chose rounding. Added the rounded numbers, \\(50 + 50 + 40 = 140\\), but an estimate only shows the size and would not match \\(132\\) even when the total is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose taking away \\(39\\) only. Took away just the last number, \\(132 − 39 = 93\\), and looked for \\(48\\), but \\(93\\) is what is left when the total is right."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Tara, a tailor, has \\(60\\) metres of lace. She uses \\(2\\) pieces of \\(6\\) metres on sleeves and \\(2\\) pieces of \\(8\\) metres on a border. How much lace is left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(44\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\) metres. Added up the lace used, \\(12 + 16 = 28\\), and gave that as the lace left instead of taking it from the \\(60\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\) metres. Took away only the \\(6\\)-metre pieces, \\(60 − 12 = 48\\), and did not take away the two \\(8\\)-metre pieces."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The pieces use \\(2 × 6 = 12\\) and \\(2 × 8 = 16\\) metres, which is \\(28\\) metres, so \\(60 − 28 = 32\\) metres are left. (bw: length, mass and capacity, from Chapter 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(44\\) metres. Took \\(16\\) metres off the \\(60\\), \\(60 − 16 = 44\\), so the \\(12\\) metres on the sleeves stayed in the lace left."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Rohan books vans for a wedding. \\(30\\) guests from the bride's side and \\(12\\) from the groom's side travel to the hall. Each van seats \\(6\\) and costs ₹ \\(425\\). Tolls cost ₹ \\(600\\). How much does Rohan pay in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(2\\),\\(975\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(2\\),\\(725\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(14\\),\\(200\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(3\\),\\(575\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(2\\),\\(975\\). Found the cost of the vans, \\(7 × 425 = 2\\),\\(975\\), and stopped there without adding the tolls."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(2\\),\\(725\\). Counted only the bride's side, \\(30 ÷ 6 = 5\\) vans and \\(5 × 425 = 2\\),\\(125\\), then added the tolls, \\(2\\),\\(125 + 600 = 2\\),\\(725\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(14\\),\\(200\\). Ignored the brackets, \\(12 ÷ 6 = 2\\) and \\(30 + 2 = 32\\) vans, so \\(32 × 425 = 13\\),\\(600\\) and \\(13\\),\\(600 + 600 = 14\\),\\(200\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. All guests first: \\((30 + 12) = 42\\), \\(42 ÷ 6 = 7\\) vans, \\(7 × 425 = 2\\),\\(975\\) rupees, and \\(2\\),\\(975 + 600 = 3\\),\\(575\\) rupees. (bw: multiplying and dividing, from Chapter 3.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Diya's marks card reads \\(24 + 12 ÷ 3 × 4\\). For a total of \\(25\\), where does the one pair of brackets go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((24 + 12) ÷ (3 × 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((24 + 12) ÷ 3 × 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(24 + (12 ÷ 3) × 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(24 + 12 ÷ (3 × 4)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((24 + 12) ÷ (3 × 4)\\). Worked two brackets, \\(36\\) and \\(12\\), and divided, \\(36 ÷ 12 = 3\\); only one pair is allowed."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((24 + 12) ÷ 3 × 4\\). Added \\(24 + 12 = 36\\) inside the bracket and then went left to right, \\(36 ÷ 3 = 12\\) and \\(12 × 4 = 48\\), so the total is \\(48\\) and not \\(25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24 + (12 ÷ 3) × 4\\). Wrapped \\(12 ÷ 3\\) in the bracket, but dividing already comes before adding, so \\(4 × 4 = 16\\) and \\(24 + 16 = 40\\) as before."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Work the bracket first, \\(3 × 4 = 12\\), then divide, \\(12 ÷ 12 = 1\\), and add, \\(24 + 1 = 25\\). (bw: earlier in this chapter the same skill was used for finding where one pair of brackets makes a statement true.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Meera saved ₹ \\(45\\). Sneha saved ₹ \\(12\\) less than Meera. They put their money together, spend ₹ \\(18\\) on a gift and share the rest equally among \\(3\\) friends. How much does each friend get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(28\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(26\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(60\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(28\\). Added the \\(12\\) to Meera's savings instead of taking it away, \\(45 + 57 = 102\\), then \\(102 − 18 = 84\\) and \\(84 ÷ 3 = 28\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Sneha saved \\(45 − 12 = 33\\), together \\(45 + 33 = 78\\), after the gift \\(78 − 18 = 60\\), and \\(60 ÷ 3 = 20\\) rupees each. (bw: earlier in this chapter the same skill was used for finding one person's amount from a clue and then sharing what is left.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(26\\). Forgot the gift, \\(45 + 33 = 78\\), and shared the whole amount, \\(78 ÷ 3 = 26\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(60\\). Found the money left after the gift, \\(78 − 18 = 60\\), and forgot to share it among the \\(3\\) friends."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A caterer pays ₹ \\(120\\) for flowers and ₹ \\(40\\) for lights. Four families share this cost equally, and each also pays ₹ \\(15\\) for sweets. Sana writes \\(120 + 40 ÷ 4 + 15\\) for each family's cost. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because the ₹ \\(120\\) and the ₹ \\(15\\) are both added to the share"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because adding is worked before dividing"
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(120 + 40\\) must be added first, as \\((120 + 40)\\), before the sharing"
+        },
+        {
+          "label": "D",
+          "text": "No, because the ₹ \\(15\\) must be taken away"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because the ₹ \\(120\\) and the ₹ \\(15\\) are both added to the share. Shared only the lights, \\(40 ÷ 4 = 10\\), then \\(120 + 10 = 130\\) and \\(130 + 15 = 145\\), though the flowers are shared too."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because adding is worked before dividing. Put the order the wrong way round, since dividing is worked before adding, so \\(40 ÷ 4 = 10\\) comes first in her sentence."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The flowers and lights are added before sharing, so \\((120 + 40) ÷ 4 = 40\\) and \\(40 + 15 = 55\\), while hers gives \\(120 + 40 ÷ 4 + 15 = 145\\). (bw: earlier in this chapter the same skill was used for testing a child's number sentence where the things taken away need brackets.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because the ₹ \\(15\\) must be taken away. Subtracted the sweets from the share, \\((120 + 40) ÷ 4 = 40\\) and \\(40 − 15 = 25\\), but every family pays for the sweets as well."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Anil buys \\(3\\) bus tickets at ₹ \\(48\\) each and \\(2\\) at ₹ \\(44\\) each. Four friends share the cost equally. He writes ₹ \\(232\\) as each friend's share. What should each share be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(58\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(116\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(47\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(232\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Tickets \\(3 × 48 = 144\\) and \\(2 × 44 = 88\\), total \\(144 + 88 = 232\\), share \\(232 ÷ 4 = 58\\). (bw: earlier in this chapter the same skill was used for correcting a wrong answer by redoing every step of a bill.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(116\\). Divided the total by \\(2\\) instead of by \\(4\\), so \\(232 ÷ 2 = 116\\), which is twice the share."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(47\\). Counted only one of the \\(2\\) tickets at ₹ \\(44\\), so \\(144 + 44 = 188\\) and \\(188 ÷ 4 = 47\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(232\\). Added the ticket costs, \\(144 + 88 = 232\\), and stopped without sharing the total among the four friends."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Imran paid his share of a ₹ \\(96\\) auto fare, split equally among \\(4\\) friends. He then bought \\(3\\) mugs at ₹ \\(45\\) each and has ₹ \\(53\\) left. How much did he start with?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(212\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(77\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(164\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(284\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The share is \\(96 ÷ 4 = 24\\) and the mugs cost \\(3 × 45 = 135\\), so working back \\(24 + 135 + 53 = 212\\) rupees at the start. (bw: earlier in this chapter the same skill was used for working back from the money left to the money at the start.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(77\\). Added the share and the money left, \\(24 + 53 = 77\\), and left out the cost of the mugs."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(164\\). Took the share away from the mugs, \\(135 − 24 = 111\\), instead of adding it, and then \\(111 + 53 = 164\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(284\\). Used the whole fare instead of his share, \\(96 + 135 = 231\\), and then \\(231 + 53 = 284\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Two buses leave the market stand, one every \\(10\\) minutes and one every \\(15\\) minutes. Ishaan sees them leave together at \\(7{:}00\\) a.m. How many more times do they leave together in the next \\(100\\) minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) times"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) times"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) times"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) time"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) times. Counted the departures of each bus, \\(10\\) and \\(6\\), and added them, \\(10 + 6 = 16\\), which is not the times they leave together."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The multiples of \\(10\\) and \\(15\\) first meet at \\(30\\), and the multiples of \\(30\\) up to \\(100\\) are \\(30\\), \\(60\\) and \\(90\\), which is \\(3\\) times. (bw: earlier in this chapter the same skill was used for finding the first common multiple of two times and counting its multiples in a period.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) times. Listed the multiples of \\(30\\) as \\(30\\), \\(60\\), \\(90\\) and \\(120\\), and counted \\(120\\) although it is past the \\(100\\) minutes."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) time. Found the first common multiple, \\(30\\), and stopped there without counting \\(60\\) and \\(90\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "On Imran's team card, \\(9\\) is added to a bracket round \\(12\\), a missing sign and \\(3\\). The total comes to \\(45\\). Which sign is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "+, because \\((12 + 3) + 9 = 45\\)"
+        },
+        {
+          "label": "B",
+          "text": "−, because \\((12 − 3) + 9 = 45\\)"
+        },
+        {
+          "label": "C",
+          "text": "×, because \\((12 × 3) + 9 = 45\\)"
+        },
+        {
+          "label": "D",
+          "text": "÷, because \\((12 ÷ 3) + 9 = 45\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose +. Added \\(12 + 3 = 15\\) for the bracket, so the line came to \\(15 + 9 = 24\\), which is less than \\(45\\), and adding gives a bracket that is too small."
+        },
+        {
+          "label": "B",
+          "text": "Chose −. Took \\(3\\) from \\(12\\), \\(12 − 3 = 9\\), so the line came to \\(9 + 9 = 18\\), far below \\(45\\), and taking away makes the bracket too small."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(45 − 9 = 36\\), so the bracket must be worth \\(36\\), and \\(12 × 3 = 36\\); check \\((12 × 3) + 9 = 45\\). (bw: earlier in this chapter the same skill was used for finding the missing sign in a bracket.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ÷. Divided \\(12 ÷ 3 = 4\\), so the line came to \\(4 + 9 = 13\\), far below \\(45\\), and dividing shrinks the bracket."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Ananya packs two library boxes with \\(28\\) books together. Multiplying the two numbers of books gives \\(187\\). The box with more books gives \\(6\\) books to a class. How many books does that box now hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(23\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(22\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) books"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\) books. Found the larger box, \\(11 × 17 = 187\\), and forgot to take away the \\(6\\) books it gives."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(23\\) books. Found the larger box of \\(17\\) books and added the \\(6\\) books instead of taking them away, \\(17 + 6 = 23\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(22\\) books. Took the \\(6\\) books from the total of \\(28\\), \\(28 − 6 = 22\\), instead of from the box with more books."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Try pairs that make \\(28\\): \\(10\\) and \\(18\\) give \\(180\\), \\(11\\) and \\(17\\) give \\(187\\). The box with more has \\(17\\), and \\(17 − 6 = 11\\) books. (bw: earlier in this chapter the same skill was used for finding two numbers from their sum and product by trial and improvement.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Rohan's cricket club has \\(5\\) junior teams and \\(3\\) senior teams of \\(11\\) players each. Imran's club has \\(69\\) players. How many more players does Rohan's club have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) players"
+        },
+        {
+          "label": "B",
+          "text": "\\(88\\) players"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\) players"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) players"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. All the teams first, \\((5 + 3) = 8\\) teams, and \\(8 × 11 = 88\\) players, so \\(88 − 69 = 19\\) more. (bw: earlier in this chapter the same skill was used for finding how many more by working out two totals and subtracting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(88\\) players. Found Rohan's players, \\(8 × 11 = 88\\), and stopped before comparing with Imran's \\(69\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31\\) players. Ignored the brackets and multiplied first, \\(3 × 11 = 33\\), so \\(5 + 33 = 38\\), and then took \\(69 − 38 = 31\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) players. Rounded \\(69\\) up to \\(70\\) and took \\(88 − 70 = 18\\), giving the estimate as the exact difference."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Arjun puts ₹ \\(35\\) in his savings box each week for \\(6\\) weeks and works \\(6 × 35 = 210\\). Which check would catch a wrong answer of ₹ \\(210\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Work out \\(6 × 35\\) again, the same way"
+        },
+        {
+          "label": "B",
+          "text": "Divide \\(210\\) by \\(35\\) and see whether \\(5\\) comes out"
+        },
+        {
+          "label": "C",
+          "text": "Divide \\(210\\) by \\(6\\) and see whether \\(35\\) comes out"
+        },
+        {
+          "label": "D",
+          "text": "Multiply \\(210\\) by \\(6\\) and see whether \\(35\\) comes out"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose working it again. Repeated the same multiplication the same way, so the same error would appear again and nothing is proved."
+        },
+        {
+          "label": "B",
+          "text": "Chose dividing by \\(35\\). Divided by \\(35\\) but looked for \\(5\\) weeks, whereas \\(210 ÷ 35 = 6\\), so this check would fail even a right answer."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Multiplying is undone by dividing, and \\(210 ÷ 6 = 35\\) gives back the weekly saving, so the answer holds. (bw: earlier in this chapter the same skill was used for choosing the check that can catch a wrong total.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose multiplying again. Multiplied \\(210\\) by \\(6\\) instead of dividing, so \\(210 × 6 = 1\\),\\(260\\), which is never \\(35\\), right answer or not."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Ananya leaves home at \\(4{:}25\\) p.m. She walks for \\(15\\) minutes, waits \\(12\\) minutes for each of \\(2\\) buses and rides for \\(1\\) hour \\(10\\) minutes in all. At what time does she arrive?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5{:}34\\) p.m."
+        },
+        {
+          "label": "B",
+          "text": "\\(6{:}14\\) p.m."
+        },
+        {
+          "label": "C",
+          "text": "\\(6{:}54\\) p.m."
+        },
+        {
+          "label": "D",
+          "text": "\\(6{:}02\\) p.m."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5{:}34\\) p.m. Read the \\(109\\) minutes as \\(1\\) hour \\(9\\) minutes, writing the minutes beside the hour, and so added only \\(69\\) minutes."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The waits take \\(2 × 12 = 24\\) minutes and the ride is \\(70\\) minutes, so the journey is \\(15 + 24 + 70 = 109\\) minutes, which is \\(1\\) hour \\(49\\) minutes, and \\(4{:}25\\) p.m. plus that is \\(6{:}14\\) p.m. (bw: earlier in this chapter the same skill was used for adding halts and journey time in minutes to a starting clock time.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6{:}54\\) p.m. Took \\(1\\) hour \\(10\\) minutes as \\(110\\) minutes, so the journey was \\(15 + 24 + 110 = 149\\) minutes."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6{:}02\\) p.m. Counted one wait of \\(12\\) minutes only, so the journey was \\(15 + 12 + 70 = 97\\) minutes, where she waits for \\(2\\) buses."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Dev takes \\(32\\) workers and \\(8\\) supervisors to a building site in lorries. Each lorry seats \\(8\\) and costs ₹ \\(550\\). A ₹ \\(300\\) discount is taken off the total. How much does Dev pay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(1\\),\\(250\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(3\\),\\(050\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(17\\),\\(850\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(2\\),\\(450\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(1\\),\\(250\\). Took the discount off the price of one lorry, \\((550 − 300) = 250\\), and then multiplied by the \\(5\\) lorries, \\(250 × 5 = 1\\),\\(250\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(3\\),\\(050\\). Found the lorries' cost, \\(5 × 550 = 2\\),\\(750\\), and added the discount instead of taking it off, \\(2\\),\\(750 + 300 = 3\\),\\(050\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(17\\),\\(850\\). Ignored the brackets, \\(8 ÷ 8 = 1\\) and \\(32 + 1 = 33\\) lorries, so \\(33 × 550 = 18\\),\\(150\\) and \\(18\\),\\(150 − 300 = 17\\),\\(850\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. All people first: \\((32 + 8) = 40\\), \\(40 ÷ 8 = 5\\) lorries, \\(5 × 550 = 2\\),\\(750\\) rupees, and \\(2\\),\\(750 − 300 = 2\\),\\(450\\) rupees. (bw: earlier in this chapter the same skill was used for adding two groups first, then finding the vehicles and the cost.)"
+        }
+      ]
+    }
+  ]
+}

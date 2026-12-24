@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Sequences and term-to-term rules"
+    },
+    {
+      "id": "C2",
+      "name": "The nth term"
+    },
+    {
+      "id": "C3",
+      "name": "Functions"
+    },
+    {
+      "id": "C4",
+      "name": "Words and functions in two variables"
+    },
+    {
+      "id": "C5",
+      "name": "Coordinates, straight-line graphs and rates"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: number sequences and their rules, the nth term, functions and function machines, words and rules in two variables, ordered pairs and straight-line graphs, and problems that need several of these at once. Write your working on paper before you choose. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which two numbers are \\(4\\) apart?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) and \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) and \\(24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) and \\(10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) and \\(11\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) and \\(9\\). Subtracted \\(6\\) from \\(9\\) and got a gap of \\(3\\), which is one short of \\(4\\); \\(10 − 6 = 4\\) is the gap wanted."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) and \\(24\\). Multiplied \\(6\\) by \\(4\\) to get \\(24\\), \\(6 × 4 = 24\\); apart means a gap between the numbers, and \\(6 + 4 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(10 − 6 = 4\\), so \\(6\\) and \\(10\\) are \\(4\\) apart. (bw: 6Nn1 from earlier years covers counting on in steps of whole numbers.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) and \\(11\\). Subtracted \\(6\\) from \\(11\\) and got a gap of \\(5\\), which is one more than \\(4\\); \\(10 − 6 = 4\\) is the gap wanted."
+        }
+      ],
+      "retry_hint": "Subtract the smaller number from the larger one and check the gap."
+    },
+    {
+      "id": "W2",
+      "stem": "Ravi is \\(7\\). Mira is \\(4\\) years older. How old is Mira?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) years old"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) years old"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\) years old"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) years old"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) years old. Subtracted \\(4\\) from \\(7\\) as if Mira were the younger one; older means more, so the sum is \\(7 + 4 = 11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Mira is \\(4\\) years more than Ravi, so her age is \\(7 + 4 = 11\\) years."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\) years old. Multiplied \\(7\\) by \\(4\\) because both numbers appear in the story; a gap in age is added, so \\(7 + 4 = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) years old. Gave the size of the gap as Mira's age and left Ravi's \\(7\\) out; her age is Ravi's age plus the gap, \\(7 + 4 = 11\\)."
+        }
+      ],
+      "retry_hint": "Decide whether older means taking years away or putting years on."
+    },
+    {
+      "id": "W3",
+      "stem": "Work out \\(7n\\) when \\(n = 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(77\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(56\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The letter \\(n\\) is replaced by \\(7\\), so \\(7n = 7 × 7 = 49\\). (bw: from Chapter 7 covers substituting a number into an expression.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\). Added \\(7 + 7\\) as though \\(7n\\) meant \\(7\\) plus \\(n\\); \\(7n\\) means \\(7\\) times \\(n\\), so \\(7 × 7 = 49\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(77\\). Wrote the \\(7\\) and the \\(7\\) side by side as one number; \\(7n\\) means \\(7\\) times \\(n\\), so \\(7 × 7 = 49\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(56\\). Counted the gaps instead of the terms: added \\(7\\) steps of \\(7\\) to the first term \\(7\\), so \\(7 + 7 × 7 = 56\\); the term itself is \\(7 × 7 = 49\\)."
+        }
+      ],
+      "retry_hint": "Replace the letter by its number, then work out the product."
+    },
+    {
+      "id": "W4",
+      "stem": "What is \\(x + 2\\) when \\(x = 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\). Multiplied \\(4\\) by \\(2\\), \\(4 × 2 = 8\\), because the two numbers sit together; the sign is +, so the answer is \\(4 + 2 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42\\). Wrote the \\(4\\) and the \\(2\\) side by side as one numeral instead of adding them; the sign is +, so \\(4 + 2 = 6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). Gave back the number that is added and left \\(x\\) out; \\(x\\) is \\(4\\), so the answer is \\(4 + 2 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(4\\) replaces \\(x\\), and \\(4 + 2 = 6\\). (bw: 6Ps5 from earlier years covers a letter standing for a number, extended here beyond that to putting a value in place of \\(x\\).)"
+        }
+      ],
+      "retry_hint": "Put the number in place of \\(x\\), then follow the + sign."
+    },
+    {
+      "id": "W5",
+      "stem": "Work out \\(29 + 12\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\). Subtracted \\(12\\) from \\(29\\) instead of adding, \\(29 − 12 = 17\\), but the sum needs \\(29 + 12 = 41\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The ones make \\(9 + 2 = 11\\), the tens make \\(20 + 10 = 30\\), and \\(30 + 11 = 41\\). (bw: no Stage 6 source covers a function machine; this warm-up only prepares the adding that the machine items use.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31\\). Added the ones as \\(9 + 2 = 11\\), wrote \\(1\\) and forgot to carry the ten, so the tens made \\(2 + 1 = 3\\); with the carry they make \\(2 + 1 + 1 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\). Added only the ones, \\(9 + 2 = 11\\), and left the tens out; the tens count too, \\(20 + 10 = 30\\), and \\(30 + 11 = 41\\)."
+        }
+      ],
+      "retry_hint": "Add the ones first, then the tens, and carry when the ones pass ten."
+    },
+    {
+      "id": "W6",
+      "stem": "What is \\(y\\) in \\(y = 5x\\) when \\(x = 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 54\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 25\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 9\\). Added \\(5\\) and \\(4\\) because \\(5x\\) looks like two parts joined by a sum; \\(5x\\) is \\(5\\) times \\(x\\), so \\(y = 5 × 4 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 54\\). Wrote the \\(5\\) and the \\(4\\) side by side as \\(54\\); the \\(4\\) replaces \\(x\\) and the two are multiplied, so \\(y = 5 × 4 = 20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(5x\\) means \\(5\\) times \\(x\\), so with \\(x = 4\\) the output is \\(y = 5 × 4 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 25\\). Multiplied \\(5\\) by \\(5\\), putting the multiplier where the input \\(4\\) belongs; the \\(4\\) replaces \\(x\\), so \\(y = 5 × 4 = 20\\)."
+        }
+      ],
+      "retry_hint": "Put the given number in place of \\(x\\), then do the multiplication shown."
+    },
+    {
+      "id": "W7",
+      "stem": "How many numbers are in \\(3\\), \\(6\\), \\(9\\), \\(12\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) numbers"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) numbers. Counted the spaces between the numbers and not the numbers; the list has \\(3\\) spaces but \\(4\\) numbers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\) numbers. Counted only the first and last numbers, \\(3\\) and \\(12\\); every number in the list counts, so there are \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) numbers. Added the numbers, \\(3 + 6 + 9 + 12 = 30\\), instead of counting them; counting them gives \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Counting them one at a time gives \\(3\\), \\(6\\), \\(9\\) and \\(12\\), which is \\(4\\) numbers. (bw: 6Ps4 from earlier years covers listing terms in order, extended here beyond listing to counting the terms of a finite list.)"
+        }
+      ],
+      "retry_hint": "Point to each number once as you count, and count none twice."
+    },
+    {
+      "id": "W8",
+      "stem": "Pens cost ₹\\(6\\) each. What do \\(5\\) pens cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(65\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(6\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each of the \\(5\\) pens costs ₹\\(6\\), so the cost is \\(5 × 6 =\\) ₹\\(30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(11\\). Added \\(6\\) and \\(5\\) instead of finding \\(5\\) lots of \\(6\\); the price is repeated for each pen, so \\(5 × 6 = 30\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(65\\). Wrote the \\(5\\) next to the \\(6\\) as if they made one two-digit number; \\(5\\) lots of \\(6\\) is \\(5 × 6 = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(6\\). Gave the price of a single pen as the cost of five pens; five pens cost \\(5 × 6 = 30\\) rupees."
+        }
+      ],
+      "retry_hint": "Think about how the cost changes each time one more pen is bought."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Find the next term of \\(5\\), \\(9\\), \\(13\\), \\(17\\), …",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(22\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\). Added the step twice to \\(17\\), \\(17 + 4 + 4 = 25\\), which is one step too many; the next term is one step on, \\(17 + 4 = 21\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The step is \\(9 − 5 = 4\\), so the next term is \\(17 + 4 = 21\\). (bw: 6Nn15 from earlier years covers continuing a number sequence.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(22\\). Added the first term \\(5\\) to \\(17\\), \\(17 + 5 = 22\\), taking \\(5\\) for the step; the step is \\(9 − 5 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\). Wrote the last term again and took no step; one step on from \\(17\\) is \\(17 + 4 = 21\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Dev is \\(x\\). Asha is \\(y\\), \\(6\\) years older. Which rule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 6x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = y + 6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = x + 6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 6x\\). Multiplied \\(x\\) by the \\(6\\) because \\(6\\) is the number in the story; an age gap is added, so Dev at \\(10\\) gives Asha at \\(10 + 6 = 16\\), not \\(60\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 6\\). Wrote only the gap and dropped \\(x\\); Asha's age changes with Dev's, so \\(y = 6\\) cannot hold when Dev is \\(10\\) and she is \\(16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = y + 6\\). Swapped the letters, so Dev became the one with \\(6\\) added; Asha is the older, so with Dev at \\(10\\) she is \\(y = 10 + 6 = 16\\), and \\(x = y + 6\\) would put Dev at \\(22\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Asha is \\(6\\) years more than Dev, so her age \\(y\\) is Dev's age \\(x\\) plus \\(6\\), which is \\(y = x + 6\\). (bw: 6Ps5 from earlier years covers stating a relationship in letters, extended here beyond one letter to a rule linking two quantities.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "The nth term is \\(8n\\). What is the 5th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(48\\). Counted the gaps instead of the terms: added \\(5\\) steps of \\(8\\) to the first term \\(8\\), so \\(8 + 5 × 8 = 48\\); the 5th term is \\(8 × 5 = 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13\\). Added \\(8 + 5\\) as though \\(8n\\) meant \\(n + 8\\); \\(8n\\) means \\(8\\) times \\(n\\), so the 5th term is \\(8 × 5 = 40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The 5th term has \\(n = 5\\), so \\(8n = 8 × 5 = 40\\). (bw: from Chapter 7 covers substituting a number into a rule; the nth term and the position number have no Stage 6 source, extended here.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\). Gave the position as the term; the \\(5\\) in 5th is the position, and the term is \\(8 × 5 = 40\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A pair is (\\(x\\), \\(y\\)). Find \\(x\\) in (\\(3\\), \\(5\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In a pair the first number is \\(x\\) and the second is \\(y\\), so \\(x\\) is \\(3\\) in (\\(3\\), \\(5\\)). (bw: ordered pairs have no Stage 6 source; extended here beyond 6Ps4's ordered lists to a point written as a pair.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\). Read the second number of the pair as \\(x\\); in (\\(x\\), \\(y\\)) the \\(x\\)-value comes first, so \\(x\\) is \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\). Added the two numbers of the pair, \\(3 + 5 = 8\\), as if a total were wanted; the question asks for \\(x\\) alone, which is \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\). Multiplied the two numbers of the pair, \\(3 × 5 = 15\\), as if they were to be combined; \\(x\\) is only the first number, \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Find the output of input → × \\(4\\) for input \\(11\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(44\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\). Added \\(4\\) to \\(11\\) instead of multiplying, \\(11 + 4 = 15\\), but the machine multiplies, so \\(11 × 4 = 44\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\). Handed the input back as the output without using the machine; the machine still has to act, so \\(11 × 4 = 44\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\). Multiplied only the \\(10\\) of \\(11\\) by \\(4\\), \\(10 × 4 = 40\\), and left out the \\(1 × 4 = 4\\); the whole is \\(40 + 4 = 44\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The machine multiplies the input by \\(4\\), so \\(11 × 4 = 44\\). (bw: new in this chapter; no Stage 6 source covers a function machine.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "In \\(y = 4x\\), which \\(x\\) matches the 5th term of \\(4n\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 4\\). Took the \\(4\\) written in front of \\(x\\) as the input; \\(x = 4\\) gives \\(4 × 4 = 16\\), but the 5th term of \\(4n\\) is \\(4 × 5 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The 5th term of \\(4n\\) is \\(4 × 5 = 20\\), and \\(y = 4x\\) gives \\(20\\) when \\(x = 5\\), so the position is the input. (bw: new in this chapter; no Stage 6 source covers reading a position as the input of a rule.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 20\\). Gave the term \\(20\\) as the input; \\(x = 20\\) gives \\(y = 4 × 20 = 80\\), while the 5th term is \\(4 × 5 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 9\\). Added the \\(4\\) and the \\(5\\) instead of multiplying them; \\(x = 9\\) gives \\(y = 4 × 9 = 36\\), while the 5th term is \\(4 × 5 = 20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Which rule fits \\(20\\), \\(17\\), \\(14\\), \\(11\\), …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "subtract \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "subtract \\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "subtract \\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "add \\(3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each term is \\(3\\) less than the one before: \\(20 − 17 = 3\\), \\(17 − 14 = 3\\) and \\(14 − 11 = 3\\). (bw: 6Nn1 from earlier years covers counting back in repeated steps, extended here beyond counting to naming the term-to-term rule.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose subtract \\(6\\). Subtracted terms two apart, \\(20 − 14 = 6\\), and used that as one step; one step is \\(20 − 17 = 3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose subtract \\(20\\). Used the first term \\(20\\) as the step; the step is the gap between neighbours, \\(20 − 17 = 3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose add \\(3\\). Took the size of the gap, \\(20 − 17 = 3\\), and read it as an increase; the terms fall, so the rule is subtract \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "\\(y\\) rupees for \\(x\\) notebooks: \\(y = 15x\\). What is \\(15\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the total cost in rupees"
+        },
+        {
+          "label": "B",
+          "text": "the number of notebooks"
+        },
+        {
+          "label": "C",
+          "text": "the cost of \\(1\\) notebook"
+        },
+        {
+          "label": "D",
+          "text": "the rupees paid before buying"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the total cost in rupees. Read the \\(15\\) as the output; the total is \\(y\\), which changes with \\(x\\), and \\(15\\) is the same for every \\(x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose the number of notebooks. Read the \\(15\\) as the input; the number of notebooks is the letter \\(x\\), which can change, while \\(15\\) stays fixed."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In \\(y = 15x\\) the cost \\(y\\) is \\(15\\) times the number \\(x\\), so \\(x = 1\\) gives \\(y = 15\\), the cost of \\(1\\) notebook. (bw: 6Ps5 from earlier years covers a letter standing for a number, extended here beyond one letter to naming the number in a rule of two letters.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the rupees paid before buying. Treated \\(15\\) as an amount that is added at the start; here \\(15\\) multiplies \\(x\\), so with \\(x = 0\\) notebooks the cost is \\(15 × 0 = 0\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "What is the nth term of \\(3\\), \\(6\\), \\(9\\), \\(12\\), …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n + 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12n\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3n\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4n\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n + 3\\). Read the step add \\(3\\) as the nth term; \\(n + 3\\) would give \\(4\\), \\(5\\), \\(6\\), not \\(3\\), \\(6\\), \\(9\\), and the terms are \\(3\\) times the position, so the rule is \\(3n\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12n\\). Took the last term shown as the multiplier; \\(12n\\) would give \\(12\\), \\(24\\), \\(36\\), not \\(3\\), \\(6\\), \\(9\\), and the multiplier is the step \\(3\\), so the rule is \\(3n\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each term is \\(3\\) more than the one before, so the rule starts \\(3n\\), and \\(3 × 1 = 3\\), \\(3 × 2 = 6\\), \\(3 × 3 = 9\\), \\(3 × 4 = 12\\) match the terms. (bw: 6Ps5 from earlier years covers stating a relationship between numbers in letters, extended here beyond that to finding the nth term of a sequence by method.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4n\\). Counted the four terms shown and used \\(4\\) as the multiplier; \\(4n\\) would give \\(4\\), \\(8\\), \\(12\\), not \\(3\\), \\(6\\), \\(9\\), and the multiplier is the step \\(3\\), so the rule is \\(3n\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Which pair lies on \\(y = x + 2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(4\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(6\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(4\\), \\(8\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(6\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(4\\), \\(2\\)). Subtracted \\(2\\) from \\(x\\), \\(4 − 2 = 2\\), although the rule adds \\(2\\); so \\(y = 4 + 2 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(6\\), \\(4\\)). Swapped the numbers so that \\(x\\) is \\(6\\) and \\(y\\) is \\(4\\); then \\(6 + 2 = 8\\), not \\(4\\), so \\(x\\) must come first, giving (\\(4\\), \\(6\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(4\\), \\(8\\)). Doubled \\(x\\) instead of adding \\(2\\): \\(4 × 2 = 8\\), which belongs to \\(y = 2x\\); this rule adds \\(2\\), so \\(y = 4 + 2 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. For \\(x = 4\\) the rule gives \\(y = 4 + 2 = 6\\), so (\\(4\\), \\(6\\)) lies on the line. (bw: ordered pairs and straight-line graphs have no Stage 6 source; extended here beyond 6Ps5's rule in letters to testing a pair against a rule.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "input → + \\(8\\) gives output \\(55\\). Find the input.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(63\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(47\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(55\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(53\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(63\\). Added \\(8\\) to the output, \\(55 + 8 = 63\\), which runs the machine again instead of undoing it; undoing + \\(8\\) means \\(55 − 8 = 47\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The machine adds \\(8\\), so undo it by taking \\(8\\) away from the output: \\(55 − 8 = 47\\). (bw: new in this chapter; no Stage 6 source covers a function machine.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(55\\). Gave the output back as the input; the input is the number before + \\(8\\), so \\(55 − 8 = 47\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(53\\). Took \\(8\\) from \\(55\\) in the ones column by subtracting the smaller digit from the larger, \\(8 − 5 = 3\\), which gives \\(53\\); the true result is \\(55 − 8 = 47\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Is every term of \\(3n + 1\\) even?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(n = 2\\) gives \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(n = 1\\) gives \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because each term is \\(1\\) more than a multiple of \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because \\(n = 1\\) gives \\(4\\)."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(n = 2\\) gives \\(3 × 2 + 1 = 7\\), an odd term, so one counterexample shows that not every term is even. (bw: new in this chapter; no Stage 6 source covers testing a claim about every term with one term.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(n = 1\\) gives \\(4\\). Gave the right verdict with a term that is even, which cannot disprove the claim; the term that does is \\(3 × 2 + 1 = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because each term is \\(1\\) more than a multiple of \\(3\\). Took a true fact about the rule as proof of evenness; \\(3 × 2 + 1 = 7\\) is \\(1\\) more than \\(6\\) and is odd."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because \\(n = 1\\) gives \\(4\\). Tested only \\(n = 1\\), where \\(3 × 1 + 1 = 4\\) is even, and assumed every term is; \\(n = 2\\) gives \\(3 × 2 + 1 = 7\\), which is odd."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "How many terms has \\(3\\), \\(6\\), \\(9\\), \\(12\\), \\(15\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) terms"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) terms"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) terms"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) terms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) terms. Counted the spaces between the terms and not the terms; the list has \\(4\\) spaces but \\(5\\) terms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) terms. Added the terms, \\(3 + 6 + 9 + 12 + 15 = 45\\), instead of counting them; counting them gives \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) terms. Took the step \\(6 − 3 = 3\\) as the number of terms; the step says nothing about how many numbers the list holds."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Counting the numbers one at a time gives \\(3\\), \\(6\\), \\(9\\), \\(12\\) and \\(15\\), which is \\(5\\) terms. (bw: 6Nn15 from earlier years covers recognising a number sequence, extended here beyond continuing it to counting its terms.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "\\(y = x + 7\\). Which \\(y\\) values go with \\(x = 1\\), \\(2\\), \\(3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\), \\(14\\), \\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\), \\(9\\), \\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\), \\(5\\), \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\), \\(8\\), \\(9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\), \\(14\\), \\(21\\). Multiplied each \\(x\\) by \\(7\\) instead of adding it, giving \\(7 × 1 = 7\\), \\(7 × 2 = 14\\) and \\(7 × 3 = 21\\); the rule adds \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Add \\(7\\) to each \\(x\\): \\(1 + 7 = 8\\), \\(2 + 7 = 9\\) and \\(3 + 7 = 10\\). (bw: 6Ps4 from earlier years covers listing inputs and outputs in order, extended here beyond listing to a table of values for a rule in letters.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\), \\(5\\), \\(4\\). Took each \\(x\\) away from \\(7\\), giving \\(7 − 1 = 6\\), \\(7 − 2 = 5\\) and \\(7 − 3 = 4\\); the rule puts \\(7\\) on to \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\), \\(8\\), \\(9\\). Started the list at the \\(7\\) for \\(x = 1\\), one step too soon, and went up by \\(1\\) each time; \\(x = 1\\) gives \\(1 + 7 = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Which position holds \\(22\\) when the nth term is \\(n + 7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = 15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 29\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 22\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 14\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(n + 7 = 22\\), so \\(n = 22 − 7 = 15\\); check \\(15 + 7 = 22\\). (bw: from Chapter 7 covers substituting a number into a rule; working back from a term to its position has no Stage 6 source, extended here.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 29\\). Added the \\(7\\) to \\(22\\) instead of taking it away; \\(n = 29\\) would make the term \\(29 + 7 = 36\\), not \\(22\\), so the position is \\(22 − 7 = 15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n = 22\\). Gave the term as the position; \\(n = 22\\) would make the term \\(22 + 7 = 29\\), so the position is \\(22 − 7 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 14\\). Subtracted the first term \\(8\\) from \\(22\\) to count the steps, \\(22 − 8 = 14\\), and gave the steps as the position; the first term is position \\(1\\), so the position is \\(14 + 1 = 15\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Write the point with \\(x = −3\\) and \\(y = 5\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(−3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−3\\), \\(5\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−3\\), \\(−5\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(5\\), \\(−3\\)). Wrote \\(y\\) first and then \\(x\\), so the pair is the wrong way round; \\(x\\) goes first, which gives (\\(−3\\), \\(5\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(5\\)). Dropped the minus sign from \\(x\\), so the first number became \\(3\\); \\(x\\) is \\(−3\\), which gives (\\(−3\\), \\(5\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A pair is written with \\(x\\) first and \\(y\\) second, so \\(x = −3\\) and \\(y = 5\\) give (\\(−3\\), \\(5\\)). (bw: from Chapter 2 negative numbers are used here, and ordered pairs have no Stage 6 source, extended here beyond 6Ps4's ordered lists to a point written as a pair.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−3\\), \\(−5\\)). Put the minus sign on both numbers because it was written once; only \\(x\\) is \\(−3\\) and \\(y\\) is \\(5\\), so the pair is (\\(−3\\), \\(5\\))."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Find the output of input → − \\(9\\) for input \\(6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\). Took \\(6\\) from \\(9\\), \\(9 − 6 = 3\\), and dropped the minus sign; the machine takes \\(9\\) from \\(6\\), which goes below zero: \\(6 − 9 = −3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\). Added \\(9\\) to \\(6\\), \\(6 + 9 = 15\\), instead of taking \\(9\\) away; the machine subtracts, so \\(6 − 9 = −3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Handed the input back as the output; the machine still takes away \\(9\\), so \\(6 − 9 = −3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The machine takes \\(9\\) away from \\(6\\), and \\(6 − 9 = −3\\), which is below zero. (bw: no Stage 6 source covers a function machine, so this is new in this chapter; negative numbers are from Chapter 2 of this grade.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Which position holds \\(28\\) in \\(4\\), \\(8\\), \\(12\\), \\(16\\), …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = 32\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = 6\\). Counted the \\(6\\) steps of \\(4\\) from the first term instead of counting the terms; \\(4 + 6 × 4 = 28\\) is the 7th term, not the 6th."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 24\\). Subtracted the first term \\(4\\) from \\(28\\) and gave the \\(24\\) as the position; the position is \\(28 ÷ 4 = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each term is \\(4\\) times its position, so \\(28 = 4 × 7\\) and \\(28\\) is in position \\(n = 7\\). (bw: new in this chapter; no Stage 6 source covers finding the position of a term.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = 32\\). Added the \\(4\\) to \\(28\\) and gave the \\(32\\) as the position; the position is \\(28 ÷ 4 = 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Patterns use \\(2\\), \\(5\\), \\(8\\) sticks. How many in Pattern \\(4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\). Added the pattern number \\(4\\) to the last count, \\(8 + 4 = 12\\); the step is \\(5 − 2 = 3\\), not \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The counts rise by \\(5 − 2 = 3\\) each time, so Pattern \\(4\\) uses \\(8 + 3 = 11\\) sticks. (bw: 6Nn15 from earlier years covers continuing a number sequence, extended here beyond a list of numbers to counts of sticks.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\). Added the step twice to \\(8\\), \\(8 + 3 + 3 = 14\\), which is one step too many; Pattern \\(4\\) is one step on, \\(8 + 3 = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). Wrote the last count again and took no step; Pattern \\(4\\) is one step on from \\(8\\), so \\(8 + 3 = 11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Which situation fits \\(y = 5x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x\\) pens at ₹\\(5\\) each cost \\(y\\) rupees"
+        },
+        {
+          "label": "B",
+          "text": "Dev is \\(x\\); Asha is \\(y\\), \\(5\\) years older"
+        },
+        {
+          "label": "C",
+          "text": "\\(y\\) pens at ₹\\(5\\) each cost \\(x\\) rupees"
+        },
+        {
+          "label": "D",
+          "text": "\\(y\\) rupees is ₹\\(5\\) less than \\(x\\) rupees"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In \\(y = 5x\\) the cost \\(y\\) is \\(5\\) times the number \\(x\\), which is \\(x\\) pens at ₹\\(5\\) each; \\(x = 2\\) gives \\(y = 10\\). (bw: 6Ps5 from earlier years covers stating a relationship in letters, extended here beyond writing a rule to reading one as a situation.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Dev is \\(x\\); Asha is \\(y\\), \\(5\\) years older. Added the \\(5\\) to \\(x\\) because \\(5\\) is a gap in the story; \\(y = 5x\\) multiplies, so \\(x = 2\\) gives \\(y = 10\\), while this story gives \\(y = 2 + 5 = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y\\) pens at ₹\\(5\\) each cost \\(x\\) rupees. Swapped the letters, so the pens became \\(y\\) and the cost became \\(x\\); in \\(y = 5x\\) it is \\(y\\) that is \\(5\\) times \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y\\) rupees is ₹\\(5\\) less than \\(x\\) rupees. Took \\(5\\) away from \\(x\\) to get \\(y\\); \\(y = 5x\\) multiplies, so \\(x = 2\\) gives \\(y = 10\\) and not \\(y = 2 − 5 = −3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Which sequence has nth term \\(6n\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0\\), \\(6\\), \\(12\\), \\(18\\), …"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\), \\(8\\), \\(9\\), \\(10\\), …"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\), \\(12\\), \\(18\\), \\(24\\), …"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\), \\(7\\), \\(13\\), \\(19\\), …"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0\\), \\(6\\), \\(12\\), \\(18\\), …. Started the positions at \\(0\\), so the first term was \\(6 × 0 = 0\\); positions start at \\(1\\), so the first term is \\(6 × 1 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\), \\(8\\), \\(9\\), \\(10\\), …. Read \\(6n\\) as \\(n + 6\\) and added \\(6\\) to each position, \\(1 + 6 = 7\\); \\(6n\\) means \\(6\\) times \\(n\\), so the terms are \\(6 × 1 = 6\\), \\(6 × 2 = 12\\) and so on."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Put \\(n = 1\\), \\(2\\), \\(3\\), \\(4\\) into \\(6n\\): \\(6 × 1 = 6\\), \\(6 × 2 = 12\\), \\(6 × 3 = 18\\), \\(6 × 4 = 24\\). (bw: 6Ps4 from earlier years covers listing terms in order, extended here beyond that to matching a rule to its list.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\), \\(7\\), \\(13\\), \\(19\\), …. Started at \\(1\\) and counted on in steps of \\(6\\); the rule \\(6n\\) gives \\(6 × 1 = 6\\) as the first term, not \\(1\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Which pair is in the table for \\(y = 3x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(9\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(9\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(9\\), \\(3\\)). Swapped the numbers so that \\(9\\) is \\(x\\) and \\(3\\) is \\(y\\); a pair lists \\(x\\) first, and \\(3 × 3 = 9\\) gives (\\(3\\), \\(9\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(3\\), \\(6\\)). Added \\(3\\) to \\(x\\) instead of multiplying: \\(3 + 3 = 6\\), which is \\(y = x + 3\\); the rule is \\(y = 3x\\), so \\(y = 3 × 3 = 9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(3\\), \\(1\\)). Divided \\(x\\) by \\(3\\), \\(3 ÷ 3 = 1\\), instead of multiplying by it; \\(y = 3x\\) means \\(y = 3 × 3 = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. For \\(x = 3\\) the rule gives \\(y = 3 × 3 = 9\\), so (\\(3\\), \\(9\\)) is in the table. (bw: 6Ps4 from earlier years covers using ordered lists and tables, extended here beyond that to the pairs a rule gives.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "input → + \\(15\\) gives output \\(6\\). Find the input.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undo + \\(15\\) by taking \\(15\\) from the output: \\(6 − 15 = −9\\), and check: \\(−9 + 15 = 6\\). (bw: no Stage 6 source covers a function machine, so this is new in this chapter; negative numbers are from Chapter 2 of this grade.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21\\). Added \\(15\\) to the output, \\(6 + 15 = 21\\), which runs the machine forward instead of undoing it; undoing + \\(15\\) means \\(6 − 15 = −9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\). Took \\(6\\) from \\(15\\), \\(15 − 6 = 9\\), and lost the minus sign; taking \\(15\\) from \\(6\\) goes below zero: \\(6 − 15 = −9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Gave the output back as the input; the input is the number before + \\(15\\), so \\(6 − 15 = −9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "True or false: the 6th term of \\(5n\\) is \\(11\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "True, because \\(5 + 6 = 11\\)."
+        },
+        {
+          "label": "B",
+          "text": "False, the 6th term is \\(30\\)."
+        },
+        {
+          "label": "C",
+          "text": "False, the 6th term is \\(56\\)."
+        },
+        {
+          "label": "D",
+          "text": "False, the 6th term is \\(25\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose True, because \\(5 + 6 = 11\\). Added the \\(5\\) and the \\(6\\) as if \\(5n\\) meant \\(5\\) plus \\(n\\); \\(5n\\) is \\(5\\) times \\(n\\), so the 6th term is \\(5 × 6 = 30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5n\\) is \\(5\\) times \\(n\\), so the 6th term is \\(5 × 6 = 30\\), not \\(11\\), and the claim is false. (bw: new in this chapter; no Stage 6 source covers judging a claim about a term of a rule in letters.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose False, the 6th term is \\(56\\). Wrote the \\(5\\) and the \\(6\\) side by side as \\(56\\); \\(5n\\) is a product, so the 6th term is \\(5 × 6 = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose False, the 6th term is \\(25\\). Multiplied \\(5\\) by \\(5\\), using the coefficient where the position \\(6\\) belongs; the 6th term is \\(5 × 6 = 30\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Patterns use \\(3\\), \\(7\\), \\(11\\), \\(15\\) tiles. How many in Pattern \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(23\\). Added the step twice to \\(15\\), \\(15 + 4 + 4 = 23\\), which is one step too many; Pattern \\(5\\) is one step on, \\(15 + 4 = 19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\). Added the first count \\(3\\) to \\(15\\), \\(15 + 3 = 18\\), taking \\(3\\) for the step; the step is \\(7 − 3 = 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(26\\). Added the last two counts, \\(11 + 15 = 26\\), and gave the total as the next count; the next count is one step on, \\(15 + 4 = 19\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The counts rise by \\(7 − 3 = 4\\) each time, so Pattern \\(5\\) uses \\(15 + 4 = 19\\) tiles. (bw: earlier in this chapter the same skill was used for finding the next count in a pattern.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Which sentence fits \\(y = 9x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x\\) is \\(9\\) times \\(y\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y\\) is \\(9\\) times \\(x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y\\) is always \\(9\\), whatever \\(x\\) is"
+        },
+        {
+          "label": "D",
+          "text": "\\(y\\) is \\(9\\) with \\(x\\) written beside it, such as \\(95\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x\\) is \\(9\\) times \\(y\\). Swapped the two letters, so \\(x\\) became the one multiplied; in \\(y = 9x\\) it is \\(y\\) that is \\(9\\) times \\(x\\), and \\(x = 2\\) gives \\(y = 18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(y = 9x\\) says \\(y\\) is \\(9\\) times \\(x\\), so \\(x = 2\\) gives \\(y = 18\\). (bw: earlier in this chapter the same skill was used for reading a rule as a situation.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y\\) is always \\(9\\), whatever \\(x\\) is. Took the \\(9\\) as the value of \\(y\\) and left \\(x\\) out; \\(y = 9x\\) changes with \\(x\\), so \\(x = 2\\) gives \\(y = 18\\) and \\(x = 3\\) gives \\(y = 27\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y\\) is \\(9\\) with \\(x\\) written beside it, such as \\(95\\). Joined the \\(9\\) and the letter as digits in one numeral; \\(9x\\) means \\(9\\) times \\(x\\), so \\(x = 5\\) gives \\(y = 45\\) and not \\(95\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Which list shows the first four terms of \\(n + 9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\), \\(11\\), \\(12\\), \\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\), \\(18\\), \\(27\\), \\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\), \\(10\\), \\(11\\), \\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\), \\(20\\), \\(30\\), \\(40\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(n = 1\\), \\(2\\), \\(3\\), \\(4\\) give \\(1 + 9 = 10\\), \\(2 + 9 = 11\\), \\(3 + 9 = 12\\), \\(4 + 9 = 13\\). (bw: earlier in this chapter the same skill was used for matching a rule to its list.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\), \\(18\\), \\(27\\), \\(36\\). Multiplied each position by \\(9\\) as though \\(n + 9\\) meant \\(9n\\); \\(n + 9\\) adds \\(9\\) to the position, so the terms are \\(10\\), \\(11\\), \\(12\\), \\(13\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\), \\(10\\), \\(11\\), \\(12\\). Started the positions at \\(0\\), so \\(n = 0\\) gave the first term \\(0 + 9 = 9\\); positions start at \\(1\\), and \\(n = 1\\) gives \\(1 + 9 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\), \\(20\\), \\(30\\), \\(40\\). Found the first term \\(1 + 9 = 10\\) and then multiplied it by each position; the rule adds \\(9\\) to each position, so the terms are \\(10\\), \\(11\\), \\(12\\), \\(13\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Rule \\(y = 5x\\). What pair has \\(x = 2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(10\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(10\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(2\\), \\(3\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(10\\), \\(2\\)). Swapped the numbers so that \\(y\\) comes first; \\(x\\) goes first, so the pair is (\\(2\\), \\(10\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(2\\), \\(5\\)). Wrote the \\(5\\) from the rule as the \\(y\\)-value and left out the multiplying; \\(y = 5 × 2 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. For \\(x = 2\\) the rule gives \\(y = 5 × 2 = 10\\), so the pair is (\\(2\\), \\(10\\)). (bw: earlier in this chapter the same skill was used for the pair a rule \\(y\\) = mx gives.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(2\\), \\(3\\)). Subtracted \\(2\\) from \\(5\\), \\(5 − 2 = 3\\), instead of multiplying them; \\(5x\\) means \\(5 × 2 = 10\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "input → + \\(18\\) maps ☐ to \\(3\\). Find the missing input.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−18\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\). Added \\(18\\) to the \\(3\\), \\(3 + 18 = 21\\), which runs the machine forward; undoing + \\(18\\) means \\(3 − 18 = −15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Undo + \\(18\\) by taking \\(18\\) from the output: \\(3 − 18 = −15\\), and check: \\(−15 + 18 = 3\\). (bw: earlier in this chapter the same skill was used for undoing + \\(15\\) when the input is below zero.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−21\\). Added \\(18\\) and \\(3\\) to get \\(21\\), \\(18 + 3 = 21\\), and put a minus sign in front; the sign belongs on the result of \\(3 − 18 = −15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−18\\). Wrote the opposite of the step, \\(−18\\), as the answer without using the output \\(3\\); the input is \\(3 − 18 = −15\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "True or false: when \\(x = 5\\) in \\(y = 3x\\), \\(y = 8\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "True, because \\(3 + 5 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "False, \\(y = 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "False, \\(y = 18\\)."
+        },
+        {
+          "label": "D",
+          "text": "False, \\(y = 15\\)."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose True, because \\(3 + 5 = 8\\). Added \\(3\\) and \\(5\\) instead of multiplying them, reading \\(3x\\) as \\(3\\) plus \\(x\\); \\(3x\\) is \\(3\\) times \\(x\\), so \\(y = 3 × 5 = 15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose False, \\(y = 2\\). Subtracted \\(3\\) from \\(5\\) to correct the claim, but \\(3x\\) is a product; \\(y = 3 × 5 = 15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose False, \\(y = 18\\). Counted on in threes six times instead of five, so \\(6 × 3 = 18\\); five threes make \\(5 × 3 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(3x\\) means \\(3\\) times \\(x\\), so \\(y = 3 × 5 = 15\\), not \\(8\\). (bw: earlier in this chapter the same skill was used for correcting a false claim about a value.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Which rule fits \\(7\\), \\(2\\), \\(−3\\), \\(−8\\), …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "subtract \\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "add \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "subtract \\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "subtract \\(9\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose subtract \\(1\\). Dropped the minus sign on \\(−3\\) and took \\(3 − 2 = 1\\) as the gap; the true gap is \\(2 − (−3) = 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose add \\(5\\). Took the size of the gap, \\(7 − 2 = 5\\), and read it as an increase; the terms fall, so the rule is subtract \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each term is \\(5\\) less than the one before: \\(7 − 2 = 5\\), \\(2 − (−3) = 5\\) and \\(−3 − (−8) = 5\\). (bw: earlier in this chapter the same skill was used for naming the term-to-term rule.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose subtract \\(9\\). Added the first two terms, \\(7 + 2 = 9\\), and used the total as the step; the step is the gap \\(7 − 2 = 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Distance \\(y\\) km, time \\(x\\) hours: \\(y = 45x\\). What is \\(x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the hours travelled"
+        },
+        {
+          "label": "B",
+          "text": "the km covered"
+        },
+        {
+          "label": "C",
+          "text": "the km covered in \\(1\\) hour"
+        },
+        {
+          "label": "D",
+          "text": "the number \\(45\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In \\(y = 45x\\) the distance \\(y\\) is \\(45\\) times \\(x\\), so \\(x\\) is the number of hours travelled. (bw: earlier in this chapter the same skill was used for saying what the letter and the number mean.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the km covered. Read \\(x\\) as the output; the km covered is \\(y\\), and \\(x\\) is the hours that go into the rule."
+        },
+        {
+          "label": "C",
+          "text": "Chose the km covered in \\(1\\) hour. Took \\(x\\) for the speed; the \\(45\\) is the km in \\(1\\) hour, since \\(x = 1\\) gives \\(y = 45\\), while \\(x\\) counts the hours."
+        },
+        {
+          "label": "D",
+          "text": "Chose the number \\(45\\). Read \\(x\\) as the numeral written beside it; \\(x\\) is a letter that can hold any number of hours, and \\(45\\) never changes."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A sequence begins \\(5\\), \\(10\\), \\(15\\), \\(20\\), …. Which nth term fits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5n + 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n + 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5n\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5n − 5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5n + 5\\). Added the first term to the first \\(n\\) steps of \\(5\\), as \\(5 + 5n\\); at \\(n = 1\\) this gives \\(5 × 1 + 5 = 10\\), not \\(5\\), so the rule is \\(5n\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n + 5\\). Read the step add \\(5\\) as the nth term; \\(n + 5\\) would give \\(6\\), \\(7\\), \\(8\\), not \\(5\\), \\(10\\), \\(15\\), so the rule is \\(5n\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each term is \\(5\\) more than the one before, and \\(5 × 1 = 5\\), \\(5 × 2 = 10\\), \\(5 × 3 = 15\\), \\(5 × 4 = 20\\) fit the terms. (bw: earlier in this chapter the same skill was used for finding the nth term of a list of multiples.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5n − 5\\). Used \\(n − 1\\) steps of \\(5\\) and left out the first term; at \\(n = 1\\) this gives \\(5 × 1 − 5 = 0\\), not \\(5\\), so the rule is \\(5n\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The rule is \\(y = x + 5\\). Which pair has \\(x = 3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(8\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(3\\), \\(8\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(8\\), \\(8\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(5\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(8\\), \\(3\\)). Swapped the numbers, putting \\(y\\) first; \\(x\\) comes first, so with \\(x = 3\\) the pair is (\\(3\\), \\(8\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. For \\(x = 3\\) the rule gives \\(y = 3 + 5 = 8\\), so the pair is (\\(3\\), \\(8\\)). (bw: earlier in this chapter the same skill was used for the pair a rule \\(y = x + c\\) gives.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(8\\), \\(8\\)). Added \\(3\\) and \\(5\\) to get \\(8\\) and used it for both numbers; \\(x\\) stays \\(3\\), so the pair is (\\(3\\), \\(8\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(5\\)). Wrote the \\(5\\) from the rule as \\(y\\) without adding it to \\(x\\); \\(y = 3 + 5 = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "input → + \\(15\\) maps ☐ to \\(74\\). Find the missing input.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(64\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(89\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(69\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(59\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(64\\). Subtracted just the tens part, \\(74 − 10 = 64\\), and ignored what was left over; the whole step takes \\(15\\), so \\(74 − 15 = 59\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(89\\). Added \\(15\\) to the output, \\(74 + 15 = 89\\), which runs the machine forward; undoing + \\(15\\) means \\(74 − 15 = 59\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(69\\). Subtracted only the ones part of the step, \\(74 − 5 = 69\\); the tens part is needed too, so \\(74 − 15 = 59\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Undo + \\(15\\) by taking \\(15\\) from the output: \\(74 − 15 = 59\\), and check: \\(59 + 15 = 74\\). (bw: earlier in this chapter the same skill was used for undoing + \\(8\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Is every output of \\(y = 5x\\) odd?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(x = 2\\) gives \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because \\(x = 1\\) gives \\(5\\) and \\(x = 3\\) gives \\(15\\)."
+        },
+        {
+          "label": "C",
+          "text": "No, because \\(x = 5\\) gives \\(25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because \\(5\\) times any whole number is odd."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x = 2\\) gives \\(5 × 2 = 10\\), an even output, so one counterexample shows that not every output is odd. (bw: earlier in this chapter the same skill was used for judging a claim by finding a counterexample.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because \\(x = 1\\) gives \\(5\\) and \\(x = 3\\) gives \\(15\\). Tried only odd inputs, where \\(5 × 1 = 5\\) and \\(5 × 3 = 15\\) are odd, and then generalised; \\(x = 2\\) gives \\(5 × 2 = 10\\), which is even."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because \\(x = 5\\) gives \\(25\\). Gave the right verdict with an output that is odd, which cannot disprove the claim; the output that does is \\(5 × 2 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because \\(5\\) times any whole number is odd. Took an odd multiplier to make every product odd; \\(5 × 2 = 10\\) is even, so the claim fails at \\(x = 2\\)."
+        }
+      ]
+    }
+  ]
+}

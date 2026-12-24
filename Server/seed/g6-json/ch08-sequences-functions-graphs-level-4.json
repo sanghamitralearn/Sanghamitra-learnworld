@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Sequences and term-to-term rules"
+    },
+    {
+      "id": "C2",
+      "name": "The nth term"
+    },
+    {
+      "id": "C3",
+      "name": "Functions"
+    },
+    {
+      "id": "C4",
+      "name": "Words and functions in two variables"
+    },
+    {
+      "id": "C5",
+      "name": "Coordinates, straight-line graphs and rates"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 28 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "C",
+      "stem": "Both + \\(3\\) and × \\(2 + 1\\) turn \\(2\\) into \\(5\\). Which fits \\(2\\), \\(5\\), \\(8\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only + \\(3\\), because \\(5 + 3 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Only × \\(2 + 1\\), because \\(2 × 2 + 1 = 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Both, because both turn \\(2\\) into \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Neither, because the rule is + \\(7\\)."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2 + 3 = 5\\) and \\(5 + 3 = 8\\) fit, while \\(5 × 2 + 1 = 11\\) does not give \\(8\\). (bw: the words term-to-term rule have no Stage 6 source; extended here beyond 6Nn15's continuing a sequence to judging which rule fits.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Only × \\(2 + 1\\), because \\(2 × 2 + 1 = 5\\). Checked the rule on the first step only; \\(5 × 2 + 1 = 11\\), not \\(8\\), so it fails on the third term."
+        },
+        {
+          "label": "C",
+          "text": "Chose Both, because both turn \\(2\\) into \\(5\\). Accepted two terms as fixing the rule; the third term separates them, since \\(5 + 3 = 8\\) but \\(5 × 2 + 1 = 11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Neither, because the rule is + \\(7\\). Added the two terms, \\(2 + 5 = 7\\), and called the total the rule; but \\(2 + 7 = 9\\), not \\(5\\), so + \\(7\\) is not the rule."
+        }
+      ],
+      "retry_hint": "Apply each rule to the second term and compare with the third."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "Boxes: \\(x = 1\\), \\(2\\), \\(3\\) gives \\(y = 9\\), \\(18\\), \\(27\\). Find \\(y\\) when \\(x = 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 63\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 54\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 15\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 16\\). Found that \\(y\\) is \\(9\\) times \\(x\\) but then added \\(9\\) to \\(7\\) instead of multiplying; \\(9 × 7 = 63\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In every row \\(y ÷ x = 9\\) (\\(9 ÷ 1\\), \\(18 ÷ 2\\), \\(27 ÷ 3\\)), so \\(y = 9x\\) and \\(x = 7\\) gives \\(y = 9 × 7 = 63\\). (bw: 6Ps4 from earlier years covers reading a table in order, extended here beyond listing to finding the rule behind it.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 54\\). Counted the gaps between \\(x = 1\\) and \\(x = 7\\) as \\(6\\) and multiplied \\(9 × 6 = 54\\); the multiplier applies to \\(x\\) itself, so \\(y = 9 × 7 = 63\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 15\\). Fitted \\(y = x + 8\\) to the first row, since \\(9 − 1 = 8\\), and added \\(8\\) to \\(7\\); that rule fails the second row, where \\(2 + 8 = 10\\) and not \\(18\\)."
+        }
+      ],
+      "retry_hint": "Work out what \\(y\\) is for one \\(x\\), then see what happens to \\(y\\) as \\(x\\) goes up by \\(1\\)."
+    },
+    {
+      "id": "W3",
+      "tier": "C",
+      "stem": "Is \\(46\\) a term of \\(3n + 1\\), and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(46\\) is not in the \\(3\\) times table"
+        },
+        {
+          "label": "B",
+          "text": "No, because the 46th term is not \\(46\\)"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(46 − 1 = 45\\) and \\(45 ÷ 3 = 15\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(3n = 46\\) has no whole number answer"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, because \\(46\\) is not in the \\(3\\) times table. Tested the \\(3\\) times table; the terms are \\(1\\) more than that table, \\(3 × 1 + 1 = 4\\), so the test is \\(46 − 1 = 45\\), which is \\(3 × 15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because the 46th term is not \\(46\\). Read \\(46\\) as a position and looked for the 46th term; the question asks whether \\(46\\) is a term, and \\(3 × 15 + 1 = 46\\) shows it is the 15th term."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3n + 1 = 46\\) gives \\(3n = 45\\), and \\(45 ÷ 3 = 15\\), a whole number, so \\(46\\) is the 15th term. (bw: 6Nn15 from earlier years covers recognising and continuing a sequence, extended here beyond that to testing whether a number belongs to an nth term.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because \\(3n = 46\\) has no whole number answer. Ignored the + \\(1\\) and solved \\(3n = 46\\); \\(46 ÷ 3\\) is not a whole number, but the rule is \\(3n + 1\\), so \\(3n = 45\\) and \\(n = 15\\)."
+        }
+      ],
+      "retry_hint": "Ask what you must do to \\(46\\) to undo the rule, and whether a whole position results."
+    },
+    {
+      "id": "W4",
+      "tier": "C",
+      "stem": "Table: \\(x = 3\\) gives \\(y = 10\\) on \\(y = x\\) + ☐. Which number is missing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\). Added the two numbers, \\(10 + 3 = 13\\), instead of finding the gap; \\(3 + 13 = 16\\), not \\(10\\), but \\(3 + 7 = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\). Multiplied the two numbers, \\(10 × 3 = 30\\), although the rule adds; the gap is \\(10 − 3 = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10\\). Took the \\(y\\)-value as the number to add; \\(3 + 10 = 13\\), not \\(10\\), so the added number is \\(10 − 3 = 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The added number is the gap between \\(x\\) and \\(y\\), \\(10 − 3 = 7\\), and \\(3 + 7 = 10\\) checks it. (bw: 6Ps5 from earlier years covers a letter standing for a number, extended here beyond that to finding the missing number in \\(y = x\\) + ☐.)"
+        }
+      ],
+      "retry_hint": "Ask what must be added to the \\(x\\)-value to reach the \\(y\\)-value."
+    },
+    {
+      "id": "W5",
+      "tier": "C",
+      "stem": "Pairs (\\(2\\), \\(6\\)), (\\(4\\), \\(6\\)), (\\(2\\), \\(9\\)). Which input breaks the function rule?",
+      "options": [
+        {
+          "label": "A",
+          "text": "None of them"
+        },
+        {
+          "label": "B",
+          "text": "Input \\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "Input \\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "Input \\(2\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose None of them. Saw the outputs \\(6\\), \\(6\\) and \\(9\\) and found no problem; input \\(2\\) is listed twice with outputs \\(6\\) and \\(9\\), which breaks the rule."
+        },
+        {
+          "label": "B",
+          "text": "Chose Input \\(4\\). Pointed at the pair whose output \\(6\\) is shared with another pair; two inputs may share an output, while the break is one input giving two outputs."
+        },
+        {
+          "label": "C",
+          "text": "Chose Input \\(6\\). Took the output \\(6\\), which appears twice, for an input; \\(6\\) is an output here, and the input that appears twice is \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Input \\(2\\) gives both \\(6\\) and \\(9\\), and a function gives each input one output. (bw: no Stage 6 source covers a function; this warm-up rehearses the same skill as an earlier diagnostic.)"
+        }
+      ],
+      "retry_hint": "Find an input that appears more than once and compare its outputs."
+    },
+    {
+      "id": "W6",
+      "tier": "C",
+      "stem": "True or false: (\\(3\\), \\(11\\)) lies on \\(y = 8x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "True, because \\(8 + 3 = 11\\)."
+        },
+        {
+          "label": "B",
+          "text": "False, the point with \\(x = 3\\) is (\\(3\\), \\(24\\))."
+        },
+        {
+          "label": "C",
+          "text": "False, the point with \\(x = 3\\) is (\\(24\\), \\(3\\))."
+        },
+        {
+          "label": "D",
+          "text": "False, the point with \\(x = 3\\) is (\\(3\\), \\(9\\))."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose True, because \\(8 + 3 = 11\\). Added \\(8\\) and \\(3\\) instead of multiplying, reading \\(y = 8x\\) as \\(y = x + 8\\); \\(y = 8 × 3 = 24\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(y = 8 × 3 = 24\\) when \\(x = 3\\), so the point on the line is (\\(3\\), \\(24\\)), not (\\(3\\), \\(11\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose False, the point with \\(x = 3\\) is (\\(24\\), \\(3\\)). Worked out the output \\(24\\) but wrote it first in the pair; \\(x\\) comes first, so the point is (\\(3\\), \\(24\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose False, the point with \\(x = 3\\) is (\\(3\\), \\(9\\)). Multiplied \\(3\\) by \\(3\\), using the input where the multiplier \\(8\\) belongs; \\(y = 8 × 3 = 24\\)."
+        }
+      ],
+      "retry_hint": "Work out \\(y\\) at \\(x = 3\\) first, then compare it with the second number of the pair."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "Which line contains the first mistake? Line \\(1\\): In \\(6\\), \\(15\\), ☐, \\(33\\) the gap from \\(15\\) to \\(33\\) is \\(33 − 15 = 18\\). Line \\(2\\): So each step is \\(18\\). Line \\(3\\): The missing term is \\(15 + 18 = 33\\). Line \\(4\\): So the answer is \\(33\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(2\\): each step is \\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(1\\): \\(33 − 15 = 18\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\): the missing term is \\(15 + 18 = 33\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\): the answer is \\(33\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The gap from \\(15\\) to \\(33\\) covers two steps, so one step is \\(18 ÷ 2 = 9\\) and the missing term is \\(15 + 9 = 24\\). (bw: 6Nn15 from earlier years covers continuing a number sequence, extended here beyond continuing to checking a worked line.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(1\\): \\(33 − 15 = 18\\). Doubted a subtraction that is right, since \\(33 − 15 = 18\\); the gap from \\(15\\) to \\(33\\) is \\(18\\), and the slip comes next."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\): the missing term is \\(15 + 18 = 33\\). Doubted a sum that is right, since \\(15 + 18 = 33\\); the fault is earlier, where \\(18\\) was used as one step."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\): the answer is \\(33\\). Blamed the last line, which only copies Line \\(3\\); the fault starts in Line \\(2\\)."
+        }
+      ],
+      "retry_hint": "Read each line in turn and stop at the first one that is not true."
+    },
+    {
+      "id": "W8",
+      "tier": "C",
+      "stem": "input → × \\(3\\) → − \\(6\\) gives output \\(54\\). Which input?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 60\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 16\\). Took \\(6\\) off \\(54\\) instead of adding it back, so \\(48 ÷ 3 = 16\\); the − \\(6\\) is undone by + \\(6\\), \\(54 + 6 = 60\\), and \\(60 ÷ 3 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 24\\). Undid the steps in the wrong order, dividing \\(54\\) by \\(3\\) to get \\(18\\) and then adding \\(6\\); the − \\(6\\) is undone first, \\(54 + 6 = 60\\), and \\(60 ÷ 3 = 20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Undo − \\(6\\) first, \\(54 + 6 = 60\\), then undo × \\(3\\), \\(60 ÷ 3 = 20\\); check \\(20 × 3 − 6 = 54\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x = 60\\). Added \\(6\\) to \\(54\\) and stopped, leaving out the division by \\(3\\); \\(60 ÷ 3 = 20\\)."
+        }
+      ],
+      "retry_hint": "Undo the last step of the machine first, then the step before it."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Find the next term of \\(−24\\), \\(−13\\), \\(−2\\), …",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−13\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\). Dropped the minus sign on \\(−2\\) and added \\(2 + 11 = 13\\); the term is negative, so \\(−2 + 11 = 9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−13\\). Subtracted the step \\(11\\) from \\(−2\\) and got \\(−2 − 11 = −13\\), treating the sequence as falling; the terms rise, so \\(−2 + 11 = 9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(11\\). Gave the step as the next term; the step is \\(−13 − (−24) = 11\\), and the next term is \\(−2 + 11 = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The step is \\(−13 − (−24) = 11\\), so the next term is \\(−2 + 11 = 9\\). (bw: 6Nn1 from earlier years covers counting on in steps through zero.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "Claim: \\(y = 2x\\) means \\(y\\) is \\(2\\) more than \\(x\\). Is it right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because \\(2x\\) means \\(2\\) times \\(x\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because \\(2\\) is added to \\(x\\) to make \\(y\\)"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(x = 2\\) gives \\(y = 4\\) both ways"
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(y\\) is \\(2\\) less than \\(x\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(y = 2x\\) means \\(y\\) is \\(2\\) times \\(x\\), so \\(x = 3\\) gives \\(y = 6\\), but \\(2\\) more than \\(3\\) is \\(3 + 2 = 5\\). (bw: 6Ps5 from earlier years covers a letter standing for a number, extended here beyond one letter to telling a product from a sum in a rule of two letters.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because \\(2\\) is added to \\(x\\) to make \\(y\\). Read \\(2x\\) as an addition; \\(2x\\) means \\(2\\) times \\(x\\), so \\(x = 3\\) gives \\(y = 6\\), while \\(3 + 2 = 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because \\(x = 2\\) gives \\(y = 4\\) both ways. Tested one row only, where \\(2 × 2 = 4\\) and \\(2 + 2 = 4\\) happen to agree; at \\(x = 3\\) the rule gives \\(6\\) and the claim gives \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because \\(y\\) is \\(2\\) less than \\(x\\). Subtracted the \\(2\\) from \\(x\\); the verdict is right but the reason is false, since \\(2x\\) means \\(2\\) times \\(x\\) and \\(x = 3\\) gives \\(y = 6\\), not \\(3 − 2 = 1\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "For \\(3n + 1\\), which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The 61st term is \\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "The 20th term is \\(61\\)."
+        },
+        {
+          "label": "C",
+          "text": "The 20th term is \\(60\\)."
+        },
+        {
+          "label": "D",
+          "text": "The 20th term is \\(23\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The 61st term is \\(20\\). Swapped the position and the term, reading \\(61\\) as the position; the number \\(61\\) is the term at position \\(20\\), because \\(3 × 20 + 1 = 61\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The 20th term has \\(n = 20\\), so \\(3n + 1 = 3 × 20 + 1 = 61\\), with \\(20\\) the position and \\(61\\) the term. (bw: the words position and term have no Stage 6 source; extended here beyond 6Ps5's stating of a rule in letters, and the form an ± b is extended here beyond 7As.\\(02\\)'s \\(n \\pm a\\) and an.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The 20th term is \\(60\\). Multiplied \\(3 × 20 = 60\\) and stopped there, never adding the + \\(1\\); the rule ends with + \\(1\\), so the term is \\(60 + 1 = 61\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose The 20th term is \\(23\\). Added \\(3\\) to the position as though \\(3n\\) meant \\(n + 3\\), \\(20 + 3 = 23\\); \\(3n\\) means \\(3\\) times \\(n\\), so \\(3 × 20 + 1 = 61\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Point: \\(x = 4\\) and \\(y\\) is \\(9\\) less than \\(x\\). Which quadrant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Quadrant \\(1\\), where \\(x &gt; 0\\) and \\(y &gt; 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "Quadrant \\(2\\), where \\(x &lt; 0\\) and \\(y &gt; 0\\)"
+        },
+        {
+          "label": "C",
+          "text": "Quadrant \\(4\\), where \\(x &gt; 0\\) and \\(y &lt; 0\\)"
+        },
+        {
+          "label": "D",
+          "text": "Quadrant \\(3\\), where \\(x &lt; 0\\) and \\(y &lt; 0\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Quadrant \\(1\\), where \\(x &gt; 0\\) and \\(y &gt; 0\\). Subtracted the other way round, \\(9 − 4 = 5\\), so \\(y\\) came out positive; \\(9\\) less than \\(x\\) is \\(4 − 9 = −5\\), giving (\\(4\\), \\(−5\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose Quadrant \\(2\\), where \\(x &lt; 0\\) and \\(y &gt; 0\\). Swapped the two numbers to make the point (\\(−5\\), \\(4\\)); \\(x\\) is \\(4\\) and \\(y\\) is \\(4 − 9 = −5\\), so the point is (\\(4\\), \\(−5\\))."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Here \\(y = 4 − 9 = −5\\), so the point is (\\(4\\), \\(−5\\)); \\(x\\) is positive and \\(y\\) is negative, which is quadrant \\(4\\). (bw: quadrants have no Stage 6 source; extended here beyond 6Ps4's ordered lists to the signs of a pair, and from Chapter 2 negative numbers are used here.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Quadrant \\(3\\), where \\(x &lt; 0\\) and \\(y &lt; 0\\). Read less than as a minus sign on both numbers, making \\(x = −4\\) as well; \\(x\\) stays \\(4\\), and \\(y = 4 − 9 = −5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Which input does input → − \\(9\\) turn into \\(−15\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−15\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−24\\). Took \\(9\\) from the output, \\(−15 − 9 = −24\\), which runs the machine again; undoing − \\(9\\) means adding \\(9\\): \\(−15 + 9 = −6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The machine takes \\(9\\) away, so undo it by adding \\(9\\) to the output: \\(−15 + 9 = −6\\), and check \\(−6 − 9 = −15\\). (bw: no Stage 6 source covers a function machine, so this is new in this chapter; negative numbers are from Chapter 2 of this grade.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). Ignored the signs and took \\(9\\) from \\(15\\), \\(15 − 9 = 6\\); the output is \\(−15\\), and adding \\(9\\) to it gives \\(−15 + 9 = −6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−15\\). Gave the output back as the input; the input is the number before − \\(9\\), so \\(−15 + 9 = −6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "\\(x = 1\\), \\(2\\), \\(3\\) gives \\(y = 7\\), \\(14\\), \\(21\\). Which point is on this line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(12\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(35\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(5\\), \\(25\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(5\\), \\(35\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(5\\), \\(12\\)). Added the first output \\(7\\) to the input \\(5\\) without checking the table, so \\(5 + 7 = 12\\); the table shows \\(7 × 1\\), \\(7 × 2\\) and \\(7 × 3\\), so \\(y = 7x\\) and \\(x = 5\\) gives \\(35\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(35\\), \\(5\\)). Worked out the output \\(7 × 5 = 35\\) but wrote it first; a point is (\\(x\\), \\(y\\)), so it is (\\(5\\), \\(35\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(5\\), \\(25\\)). Multiplied \\(5\\) by \\(5\\), using the input where the multiplier \\(7\\) belongs; \\(y = 7 × 5 = 35\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The outputs are \\(7\\) times the inputs, so the line is \\(y = 7x\\), and \\(x = 5\\) gives \\(y = 7 × 5 = 35\\), the point (\\(5\\), \\(35\\)). (bw: new in this chapter; no Stage 6 source covers a point on the line of a table.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Which statement about \\(4\\), \\(8\\), \\(12\\), … and \\(4\\), \\(8\\), \\(12\\) is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The first goes on forever; the second stops at \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Both go on forever."
+        },
+        {
+          "label": "C",
+          "text": "The second goes on forever; the first stops at \\(12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Both stop at \\(12\\)."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The dots after \\(12\\) show that the first sequence goes on without end, while the second has no dots and stops at \\(12\\), so it has \\(3\\) terms. (bw: 6Nn15 from earlier years covers recognising a number sequence, extended here beyond continuing it to telling an endless list from a finite one.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Both go on forever. Read \\(4\\), \\(8\\), \\(12\\) as continuing because its pattern looks as if it goes on; only the dots after \\(12\\) say a list continues."
+        },
+        {
+          "label": "C",
+          "text": "Chose The second goes on forever; the first stops at \\(12\\). Swapped what the dots mean, reading the list with dots as ending; the dots after \\(12\\) mean the list does not end."
+        },
+        {
+          "label": "D",
+          "text": "Chose Both stop at \\(12\\). Took \\(12\\) as the last term of each list and ignored the dots after it in the first; the dots show that the first list goes on."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "\\(y = 6x\\). By how much does \\(y\\) rise from \\(x = 5\\) to \\(x = 9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(54\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(30\\). Counted the inputs \\(5\\), \\(6\\), \\(7\\), \\(8\\), \\(9\\) as \\(5\\) steps instead of the \\(4\\) gaps between them, giving \\(6 × 5 = 30\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\). Subtracted the inputs, \\(9 − 5 = 4\\), and stopped there; \\(y\\) rises by \\(6\\) for each \\(1\\) that \\(x\\) rises, so the rise is \\(6 × 4 = 24\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. At \\(x = 9\\), \\(y = 6 × 9 = 54\\) and at \\(x = 5\\), \\(y = 6 × 5 = 30\\), so \\(y\\) rises by \\(54 − 30 = 24\\). (bw: 6Ps4 from earlier years covers listing inputs and outputs in order, extended here beyond listing to comparing two outputs of a rule.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(54\\). Worked out \\(y\\) at \\(x = 9\\) only, \\(6 × 9 = 54\\), and did not take away \\(y\\) at \\(x = 5\\); the rise is \\(54 − 30 = 24\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "Which line contains the first mistake? Line \\(1\\): \\(11 − 6 = 5\\), so the rule starts with \\(5n\\). Line \\(2\\): \\(6 − 5 = 1\\), so the nth term is \\(5n + 1\\). Line \\(3\\): The 20th term is \\(20\\) steps from the start, so \\(6 + 20 × 5\\). Line \\(4\\): \\(6 + 100 = 106\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\): \\(11 − 6 = 5\\), so \\(5n\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(3\\): \\(20\\) steps from the start, so \\(6 + 20 × 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(2\\): \\(6 − 5 = 1\\), so \\(5n + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\): \\(6 + 100 = 106\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\): \\(11 − 6 = 5\\), so \\(5n\\). Doubted that a step of \\(5\\) gives \\(5n\\); \\(5n\\) gives \\(5\\), \\(10\\), \\(15\\), which has the step \\(5\\), so Line \\(1\\) is correct."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The 20th term is only \\(19\\) steps after the first term, not \\(20\\), so Line \\(3\\) counted the gaps wrongly; the rule in Line \\(2\\) gives \\(5 × 20 + 1 = 101\\). (bw: 6Ps5 from earlier years covers stating a rule in letters, extended here beyond that to spotting the first wrong step in a far term, and the form an ± b is extended here beyond 7As.\\(02\\)'s \\(n \\pm a\\) and an.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(2\\): \\(6 − 5 = 1\\), so \\(5n + 1\\). Doubted that the offset is the first term minus the step; at \\(n = 1\\), \\(5 × 1 + 1 = 6\\), which is the first term, so Line \\(2\\) is correct."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\): \\(6 + 100 = 106\\). Checked only the final sum; \\(6 + 100 = 106\\) is true, and the mistake is earlier, because \\(20\\) steps from the first term reach the 21st term, not the 20th."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "Which pair is on \\(x = 3\\), and is the line horizontal or vertical?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(3\\), \\(8\\)) and vertical"
+        },
+        {
+          "label": "B",
+          "text": "(\\(8\\), \\(3\\)) and horizontal"
+        },
+        {
+          "label": "C",
+          "text": "(\\(3\\), \\(8\\)) and horizontal"
+        },
+        {
+          "label": "D",
+          "text": "(\\(8\\), \\(3\\)) and vertical"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. On \\(x = 3\\) every point has first number \\(3\\), so (\\(3\\), \\(8\\)) is on it, and points with the same \\(x\\) stack one above another, a vertical line. (bw: lines parallel to an axis have no Stage 6 source; extended here beyond 6Ps5's rule in letters to naming a line by its fixed coordinate.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(8\\), \\(3\\)) and horizontal. Read \\(x = 3\\) as a flat line at height \\(3\\), so picked (\\(8\\), \\(3\\)) and called it horizontal; \\(x = 3\\) fixes the first number, giving (\\(3\\), \\(8\\)) on a vertical line."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(3\\), \\(8\\)) and horizontal. Found a point with first number \\(3\\) but called the line flat; points with the same first number stack one above another, which is vertical."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(8\\), \\(3\\)) and vertical. Called the line vertical but wrote the point with the \\(3\\) second; the first number is the one that equals \\(3\\), so (\\(3\\), \\(8\\)) is on it."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Pairs (\\(1\\), \\(5\\)), (\\(2\\), \\(7\\)), (\\(3\\), \\(7\\)), (\\(4\\), \\(9\\)). A function, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, all the outputs are different"
+        },
+        {
+          "label": "B",
+          "text": "No, the output \\(7\\) appears twice"
+        },
+        {
+          "label": "C",
+          "text": "No, the outputs do not rise by the same amount"
+        },
+        {
+          "label": "D",
+          "text": "Yes, each input has one output"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, all the outputs are different. Read the outputs \\(5\\), \\(7\\), \\(7\\), \\(9\\) as all different, but \\(7\\) appears twice; the verdict is right for another reason, since each input has exactly one output."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, the output \\(7\\) appears twice. Treated a repeated output as the break; two inputs may share an output, and only one input with two outputs breaks a function."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, the outputs do not rise by the same amount. Looked at the gaps \\(7 − 5 = 2\\), \\(7 − 7 = 0\\) and \\(9 − 7 = 2\\) and asked for a regular pattern; a function needs only one output for each input."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Inputs \\(1\\), \\(2\\), \\(3\\), \\(4\\) each appear once, so each has one output; the repeated output \\(7\\) is allowed. (bw: no Stage 6 source covers a function, so this is new in this chapter.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "Which output of \\(y = 6x\\) is also a term of \\(7\\), \\(14\\), \\(21\\), \\(28\\), …?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(49\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\). Added the \\(6\\) and the \\(7\\) instead of finding a number in both lists, so \\(6 + 7 = 13\\); \\(13\\) is not a multiple of \\(6\\) or of \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Used the output \\(6 × 6 = 36\\) of \\(y = 6x\\) without checking the terms; \\(36\\) is not a multiple of \\(7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Outputs of \\(y = 6x\\) are multiples of \\(6\\) and the terms are multiples of \\(7\\), so the number in both is \\(42 = 6 × 7 = 7 × 6\\). (bw: new in this chapter; no Stage 6 source covers a number that is both an output and a term.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(49\\). Used the term \\(7 × 7 = 49\\) without checking the outputs of \\(y = 6x\\); \\(49\\) is not a multiple of \\(6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Which line contains the first mistake? Line \\(1\\): In \\(14\\), \\(9\\), \\(4\\), …, the step is \\(9 − 14 = −5\\). Line \\(2\\): The 7th term is \\(14 + 6 × (−5)\\). Line \\(3\\): This is \\(14 − 30 = 16\\). Line \\(4\\): So the 7th term is \\(16\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\): the step \\(9 − 14 = −5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\): \\(14 + 6 × (−5)\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\): \\(14 − 30 = 16\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\): the 7th term is \\(16\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\): the step \\(9 − 14 = −5\\). Doubted a negative step, but \\(9 − 14 = −5\\) is true, because the terms fall by \\(5\\) each time."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\): \\(14 + 6 × (−5)\\). Counted seven steps to reach the 7th term; it is six steps after the first, so \\(6 × (−5)\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(14 + 6 × (−5) = 14 − 30 = −16\\), so the sign was lost in Line \\(3\\). (bw: 6Nn1 from earlier years covers counting back in steps through zero, extended here beyond counting to checking a worked line.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\): the 7th term is \\(16\\). Blamed the last line, which only copies Line \\(3\\); the sign was lost earlier, in Line \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "\\(x = 2\\), \\(3\\), \\(4\\) gives \\(y = 4\\), \\(5\\), \\(6\\). Find \\(y\\) when \\(x = 10\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 11\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In every row \\(y − x = 2\\) (\\(4 − 2\\), \\(5 − 3\\), \\(6 − 4\\)), so \\(y = x + 2\\) and \\(x = 10\\) gives \\(y = 10 + 2 = 12\\). (bw: 6Ps4 from earlier years covers reading a table in order, extended here beyond listing to finding the rule behind it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 20\\). Fitted \\(y = 2x\\) to the first row, where \\(2 × 2 = 4\\), and doubled \\(10\\); that rule fails the second row, where \\(2 × 3 = 6\\) and not \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 11\\). Took the rise of \\(1\\) in \\(y\\) between rows as the constant, so \\(y = x + 1\\) and \\(10 + 1 = 11\\); that rule fails the first row, where \\(2 + 1 = 3\\) and not \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 10\\). Handed the input back as the output; \\(y\\) is not equal to \\(x\\), because \\(y − x = 2\\) in every row, so \\(y = 10 + 2 = 12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "What is the 20th term when the nth term is \\(5n − 3\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(102\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(85\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(97\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(102\\). Multiplied the \\(20\\) gaps by the step, \\(5 × 20 = 100\\), and added the first term \\(2\\) to get \\(2 + 100 = 102\\); that counts gaps, not terms, and the 20th term is \\(5 × 20 − 3 = 97\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(100\\). Multiplied \\(5 × 20 = 100\\) and never took the \\(3\\) away; the rule has − \\(3\\) as well, so the term is \\(100 − 3 = 97\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(85\\). Subtracted \\(3\\) from the position first, \\(20 − 3 = 17\\), and then multiplied, \\(5 × 17 = 85\\); the \\(3\\) is taken away after the multiplying, so \\(5 × 20 − 3 = 97\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(n = 20\\) gives \\(5 × 20 − 3 = 100 − 3 = 97\\). (bw: from Chapter 7 covers substituting a number into a rule; the far term has no Stage 6 source, extended here, and the form an ± b is extended here beyond 7As.\\(02\\)'s \\(n \\pm a\\) and an.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "Distance \\(60\\), \\(120\\), \\(180\\) km after \\(1\\), \\(2\\), \\(3\\) hours. What is the speed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(180\\) km each hour"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\) km each hour"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) km each hour"
+        },
+        {
+          "label": "D",
+          "text": "\\(120\\) km each hour"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(180\\) km each hour. Took the last distance as the speed, but \\(180\\) km took \\(3\\) hours, so each hour covers \\(180 ÷ 3 = 60\\) km."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The last pair gives \\(180 ÷ 3 = 60\\) km in each hour, and the other pairs agree. (bw: 6Dh1 from earlier years covers reading a table or line graph for information, extended here beyond that to saying how fast a quantity changes.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) km each hour. Read the rate from the time numbers, taking the last time of \\(3\\) as the speed; speed is distance per hour, \\(180 ÷ 3 = 60\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(120\\) km each hour. Averaged the three distances, \\((60 + 120 + 180) ÷ 3 = 120\\), but that is a middle distance and not a rate; each hour adds \\(60\\) km."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "Do input → × \\(3\\) → + \\(2\\) and input → + \\(2\\) → × \\(2\\) always agree, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, input \\(3\\) gives \\(11\\) and \\(10\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes, both give \\(8\\) for input \\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "Yes, both use the same numbers \\(3\\) and \\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, input \\(2\\) gives \\(8\\) and \\(10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Input \\(2\\) gives \\(8\\) from both, but input \\(3\\) gives \\(3 × 3 + 2 = 11\\) from the first and \\((3 + 2) × 2 = 10\\) from the second, so they do not always agree. (bw: no Stage 6 source covers a function machine, so this is new in this chapter.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, both give \\(8\\) for input \\(2\\). Checked one input, \\(2 × 3 + 2 = 8\\) and \\((2 + 2) × 2 = 8\\), and called it always; another input decides, and \\(3 × 3 + 2 = 11\\) while \\((3 + 2) × 2 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, both use the same numbers \\(3\\) and \\(2\\). Counted the same numerals as the same outputs, but they act in a different order and on different steps; input \\(3\\) gives \\(11\\) and \\(10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, input \\(2\\) gives \\(8\\) and \\(10\\). Added a second \\(2\\) to the second machine, \\(8 + 2 = 10\\), which it does not have; \\((2 + 2) × 2 = 8\\), so input \\(2\\) agrees and input \\(3\\) is the one that breaks it."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Finding where \\(129\\) sits in \\(9\\), \\(15\\), \\(21\\), \\(27\\), … Which line contains the first mistake? Line \\(1\\): The terms go up by \\(6\\), so the nth term starts \\(6n\\). Line \\(2\\): At \\(n = 1\\), \\(6n = 6\\) and the first term is \\(9\\), so the nth term is \\(6n + 3\\). Line \\(3\\): Setting \\(6n + 3 = 129\\) gives \\(6n = 129 + 3 = 132\\). Line \\(4\\): So \\(n = 132 ÷ 6 = 22\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\), the step of \\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\), the nth term \\(6n + 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\), the step \\(6n = 132\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\), the position \\(22\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\), the step of \\(6\\). Doubted the step, but \\(15 − 9 = 6\\) and \\(21 − 15 = 6\\), so Line \\(1\\) is right; the first mistake comes in Line \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\), the nth term \\(6n + 3\\). Doubted the offset, but \\(6 × 1 + 3 = 9\\) gives the first term, so \\(6n + 3\\) is right; the first mistake comes in Line \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line \\(3\\) added \\(3\\) when the \\(3\\) must be taken away, so \\(6n = 129 − 3 = 126\\) and \\(n = 126 ÷ 6 = 21\\). (bw: 6Ps5 from earlier years covers a letter standing for a number in a rule such as \\(3n − 1\\), extended here beyond 7As.\\(02\\)'s \\(n \\pm a\\) and an to checking a worked rule \\(6n + 3\\) and the position it gives.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\), the position \\(22\\). Doubted the division, but \\(132 ÷ 6 = 22\\) follows from Line \\(3\\); the first mistake is the sign in Line \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Is \\(145\\) a term of \\(8\\), \\(13\\), \\(18\\), \\(23\\), … and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because \\(145\\) is in the \\(5\\) times table"
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(145\\) is not in the \\(8\\) times table"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(145 + 3 = 148\\) and \\(148\\) is a term"
+        },
+        {
+          "label": "D",
+          "text": "No, because the nth term is \\(5n + 3\\) and \\(145 − 3 = 142\\) is not a multiple of \\(5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because \\(145\\) is in the \\(5\\) times table. Treated the sequence as the \\(5\\) times table because the step is \\(5\\); the terms \\(8\\), \\(13\\), \\(18\\) are not multiples of \\(5\\), the sequence sits \\(3\\) above that table, and \\(145 − 3 = 142\\) is not a multiple of \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(145\\) is not in the \\(8\\) times table. Used the first term \\(8\\) as though it were the step and tested the \\(8\\) times table; \\(13\\) and \\(18\\) are not multiples of \\(8\\), so that table is not the test, and the right test is \\(145 − 3 = 142\\), which is not a multiple of \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because \\(145 + 3 = 148\\) and \\(148\\) is a term. Added the offset \\(3\\) instead of taking it away; \\(148\\) is the 29th term, \\(5 × 29 + 3 = 148\\), but that does not make \\(145\\) a term, because \\(145 − 3 = 142\\) is not a multiple of \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The step is \\(5\\) and \\(5 × 1 = 5\\), so \\(8\\) needs \\(3\\) more: the nth term is \\(5n + 3\\). Then \\(5n + 3 = 145\\) gives \\(5n = 142\\), and \\(142 ÷ 5\\) is not a whole number, so \\(145\\) is not a term. (bw: 6Ps5 from earlier years covers a simple rule in letters such as \\(2n + 5\\), extended here beyond that to finding the rule and testing whether a number belongs, and the form an ± b is extended here beyond 7As.\\(02\\)'s \\(n \\pm a\\) and an.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "Lines \\(x = 2\\) and \\(y = −5\\) meet on \\(y = x\\) + ☐. Which equation is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = x + 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = x − 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = x − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = x − 3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = x + 7\\). Subtracted the other way round, \\(2 − (−5) = 7\\), so the number came out positive; \\(−5 − 2 = −7\\), and \\(2 − 7 = −5\\) fits."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The lines meet at (\\(2\\), \\(−5\\)), and the added number is \\(−5 − 2 = −7\\), so the line is \\(y = x − 7\\). (bw: lines parallel to an axis have no Stage 6 source; extended here beyond 6Ps5's rule in letters to the point where two such lines meet.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = x − 5\\). Used the \\(y\\)-value \\(−5\\) as the number to add; \\(2 − 5 = −3\\), not \\(−5\\), so the number is \\(−5 − 2 = −7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = x − 3\\). Added the two coordinates, \\(2 + (−5) = −3\\), instead of finding the gap; \\(−5 − 2 = −7\\), and \\(2 − 3 = −1\\) does not give \\(−5\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "True or false, and why: input → × \\(4\\) → + \\(1\\) and input → + \\(1\\) → × \\(3\\) always match.",
+      "options": [
+        {
+          "label": "A",
+          "text": "True, both give \\(9\\) for input \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "True, both outputs grow as the input grows"
+        },
+        {
+          "label": "C",
+          "text": "False, input \\(3\\) gives \\(13\\) and \\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "False, input \\(2\\) gives \\(9\\) and \\(3\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose True, both give \\(9\\) for input \\(2\\). Checked one input, \\(2 × 4 + 1 = 9\\) and \\((2 + 1) × 3 = 9\\), and called it always; input \\(3\\) gives \\(3 × 4 + 1 = 13\\) but \\((3 + 1) × 3 = 12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose True, both outputs grow as the input grows. Compared the direction of change instead of the outputs; both grow, but the first rises by \\(4\\) each time and the second by \\(3\\), so \\(13\\) and \\(12\\) differ."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Input \\(2\\) gives \\(9\\) from both, but input \\(3\\) gives \\(3 × 4 + 1 = 13\\) from the first and \\((3 + 1) × 3 = 12\\) from the second, so they do not always match. (bw: earlier in this chapter the same skill was used for testing whether two machines always agree.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose False, input \\(2\\) gives \\(9\\) and \\(3\\). Stopped the second machine after its first step, \\(2 + 1 = 3\\), and compared that with \\(9\\); the full machine gives \\((2 + 1) × 3 = 9\\), so input \\(2\\) matches."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A learner finds which term of \\(10\\), \\(15\\), \\(20\\), \\(25\\), … is \\(105\\). Which line contains the first mistake? Line \\(1\\): The terms go up by \\(5\\), so the nth term starts \\(5n\\). Line \\(2\\): The nth term is \\(5n\\), because the terms are multiples of \\(5\\). Line \\(3\\): Setting \\(5n = 105\\) gives \\(n = 105 ÷ 5\\). Line \\(4\\): So \\(105\\) is the 21st term.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\), the step of \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(4\\), the 21st term"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\), the division \\(105 ÷ 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(2\\), the nth term \\(5n\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\), the step of \\(5\\). Doubted the step, but \\(15 − 10 = 5\\) and \\(20 − 15 = 5\\), so Line \\(1\\) is right; the first mistake comes in Line \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(4\\), the 21st term. Questioned the answer, but \\(21\\) comes from \\(105 ÷ 5\\) in Line \\(3\\) and fits the rule in Line \\(2\\); the first mistake is that rule."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\), the division \\(105 ÷ 5\\). Questioned the division, but \\(105 ÷ 5 = 21\\) follows from the rule in Line \\(2\\); the rule itself is where the working goes wrong."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5n\\) gives \\(5\\) at \\(n = 1\\) but the first term is \\(10\\), so the offset \\(5\\) was dropped and the nth term is \\(5n + 5\\); then \\(5n + 5 = 105\\) gives \\(5n = 100\\) and \\(n = 20\\). (bw: earlier in this chapter the same skill was used for finding the first wrong line in a worked rule and its position.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Does \\(2\\), \\(8\\), \\(14\\), \\(20\\), … contain \\(110\\), and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because the nth term is \\(6n − 4\\) and \\(110 + 4 = 114\\), which is \\(6 × 19\\)"
+        },
+        {
+          "label": "B",
+          "text": "No, because \\(110\\) is further on than the terms listed"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because every term is even and \\(110\\) is even"
+        },
+        {
+          "label": "D",
+          "text": "No, because \\(110\\) is not in the \\(6\\) times table"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The step is \\(6\\) and \\(6 × 1 = 6\\), so \\(2\\) needs \\(4\\) less: the nth term is \\(6n − 4\\). Then \\(6n − 4 = 110\\) gives \\(6n = 114\\), and \\(114 ÷ 6 = 19\\), so \\(110\\) is the 19th term. (bw: earlier in this chapter the same skill was used for testing whether a number is a term.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No, because \\(110\\) is further on than the terms listed. Took the four terms shown as the whole sequence; the dots mean it goes on, and \\(6 × 19 − 4 = 110\\) shows \\(110\\) is the 19th term."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because every term is even and \\(110\\) is even. Matched a feature of the terms instead of testing the number; \\(112\\) is even too, but \\(6n − 4 = 112\\) gives \\(6n = 116\\), which is not a multiple of \\(6\\), so being even is not enough."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because \\(110\\) is not in the \\(6\\) times table. Matched the step \\(6\\) to a times table; the terms \\(2\\), \\(8\\), \\(14\\) are not multiples of \\(6\\), so the sequence is \\(4\\) less than the \\(6\\) times table, and \\(110 + 4 = 114\\) is \\(6 × 19\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "The nth term is \\(5n − 2\\). Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Position \\(58\\) holds the term \\(12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Position \\(12\\) holds the term \\(58\\)."
+        },
+        {
+          "label": "C",
+          "text": "Position \\(12\\) holds the term \\(70\\)."
+        },
+        {
+          "label": "D",
+          "text": "Position \\(12\\) holds the term \\(62\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Position \\(58\\) holds the term \\(12\\). Swapped the position and the term; \\(58\\) is the term at position \\(12\\), because \\(5 × 12 − 2 = 58\\), so the \\(12\\) is the position."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Position \\(12\\) means \\(n = 12\\), so \\(5n − 2 = 5 × 12 − 2 = 60 − 2 = 58\\), with \\(12\\) the position and \\(58\\) the term. (bw: earlier in this chapter the same skill was used for keeping the position and the term apart.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Position \\(12\\) holds the term \\(70\\). Combined \\(12 + 2 = 14\\) before multiplying, \\(5 × 14 = 70\\); the \\(2\\) is taken away after the multiplying, so \\(5 × 12 − 2 = 58\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Position \\(12\\) holds the term \\(62\\). Added the \\(2\\) instead of subtracting it, \\(5 × 12 + 2 = 62\\); the rule subtracts, so \\(5 × 12 − 2 = 58\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Which quadrant holds the point (\\(−8\\), \\(y\\)) when \\(y = x + 5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Quadrant \\(1\\), where \\(x &gt; 0\\) and \\(y &gt; 0\\)"
+        },
+        {
+          "label": "B",
+          "text": "Quadrant \\(2\\), where \\(x &lt; 0\\) and \\(y &gt; 0\\)"
+        },
+        {
+          "label": "C",
+          "text": "Quadrant \\(4\\), where \\(x &gt; 0\\) and \\(y &lt; 0\\)"
+        },
+        {
+          "label": "D",
+          "text": "Quadrant \\(3\\), where \\(x &lt; 0\\) and \\(y &lt; 0\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Quadrant \\(1\\), where \\(x &gt; 0\\) and \\(y &gt; 0\\). Dropped the minus sign on \\(x\\) and worked \\(8 + 5 = 13\\), giving (\\(8\\), \\(13\\)); \\(x\\) is \\(−8\\) and \\(y\\) is \\(−8 + 5 = −3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Quadrant \\(2\\), where \\(x &lt; 0\\) and \\(y &gt; 0\\). Found \\(8 − 5 = 3\\) and kept it positive, giving (\\(−8\\), \\(3\\)); the sum \\(−8 + 5\\) is \\(−3\\), which is negative."
+        },
+        {
+          "label": "C",
+          "text": "Chose Quadrant \\(4\\), where \\(x &gt; 0\\) and \\(y &lt; 0\\). Took \\(x\\) as \\(8\\) and kept \\(y = −3\\), giving (\\(8\\), \\(−3\\)); \\(x\\) is given as \\(−8\\), so it stays negative."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Here \\(y = −8 + 5 = −3\\), so the point is (\\(−8\\), \\(−3\\)); \\(x\\) and \\(y\\) are both negative, which is quadrant \\(3\\). (bw: earlier in this chapter the same skill was used for placing a point whose coordinate is given by comparison.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "\\(x\\) pens cost \\(y\\) rupees at ₹\\(9\\) each. Which point lies on the line?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(4\\), \\(9\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(4\\), \\(36\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(36\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(94\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(4\\), \\(9\\)). Gave the price of one pen as the cost of \\(4\\) pens; \\(4\\) pens cost \\(9 × 4 = 36\\) rupees, so the point is (\\(4\\), \\(36\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each pen costs ₹\\(9\\), so \\(y = 9x\\), and \\(4\\) pens cost \\(9 × 4 = 36\\) rupees, the point (\\(4\\), \\(36\\)). (bw: earlier in this chapter the same skill was used for finding a point on the line of a rule.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(36\\), \\(4\\)). Worked out the cost \\(9 × 4 = 36\\) but wrote it first; the pair is (pens, rupees), so the point is (\\(4\\), \\(36\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(94\\)). Wrote the \\(9\\) and the \\(4\\) side by side as \\(94\\); the cost is \\(9 × 4 = 36\\), so the point is (\\(4\\), \\(36\\))."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Which line contains the first mistake? Line \\(1\\): \\(13 − 9 = 4\\), so the rule starts with \\(4n\\). Line \\(2\\): \\(9 − 4 = 5\\), so the nth term is \\(4n − 5\\). Line \\(3\\): The 15th term is \\(4 × 15 − 5\\). Line \\(4\\): \\(60 − 5 = 55\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(2\\): \\(9 − 4 = 5\\), so \\(4n − 5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(1\\): \\(13 − 9 = 4\\), so \\(4n\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\): the 15th term is \\(4 × 15 − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\): \\(60 − 5 = 55\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The offset \\(9 − 4 = 5\\) is added, not subtracted, so the rule is \\(4n + 5\\); Line \\(2\\) wrote \\(4n − 5\\), which gives \\(4 × 1 − 5 = −1\\) at \\(n = 1\\), not \\(9\\). (bw: earlier in this chapter the same skill was used for spotting the first wrong step in a far term.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(1\\): \\(13 − 9 = 4\\), so \\(4n\\). Thought the step should be the first term \\(9\\) and doubted the \\(4\\); the step is \\(13 − 9 = 4\\), and \\(4n\\) gives \\(4\\), \\(8\\), \\(12\\), so Line \\(1\\) is correct."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\): the 15th term is \\(4 × 15 − 5\\). Thought the 15th term needed \\(14\\) steps and doubted the \\(15\\); the 15th term has \\(n = 15\\), so putting \\(15\\) in place of \\(n\\) is right, and Line \\(3\\) is correct."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\): \\(60 − 5 = 55\\). Checked only the final sum; \\(60 − 5 = 55\\) is true, and the mistake is earlier, because the rule \\(4n − 5\\) gives \\(−1\\) at \\(n = 1\\), not the first term \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Which description fits the line \\(y = −2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Vertical, through (\\(−2\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "Horizontal, through (\\(5\\), \\(2\\))"
+        },
+        {
+          "label": "C",
+          "text": "Horizontal, through (\\(5\\), \\(−2\\))"
+        },
+        {
+          "label": "D",
+          "text": "Horizontal, through (\\(−5\\), \\(2\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Vertical, through (\\(−2\\), \\(5\\)). Read \\(y = −2\\) as a line standing at \\(−2\\) and took (\\(−2\\), \\(5\\)) on it; \\(y = −2\\) fixes the second number, giving (\\(5\\), \\(−2\\)) on a horizontal line."
+        },
+        {
+          "label": "B",
+          "text": "Chose Horizontal, through (\\(5\\), \\(2\\)). Dropped the minus sign from \\(−2\\) when choosing the point; \\(y\\) is \\(−2\\), so (\\(5\\), \\(−2\\)) is on the line, and (\\(5\\), \\(2\\)) is not."
+        },
+        {
+          "label": "C",
+          "text": "Correct. On \\(y = −2\\) every point has second number \\(−2\\), so (\\(5\\), \\(−2\\)) is on it, and points at the same height make a horizontal line. (bw: earlier in this chapter the same skill was used for naming and describing a line parallel to an axis.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Horizontal, through (\\(−5\\), \\(2\\)). Moved the minus sign from the second number onto the first, making (\\(−5\\), \\(2\\)); the second number must be \\(−2\\), as in (\\(5\\), \\(−2\\))."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Which line contains the first mistake? Line \\(1\\): In \\(3\\), \\(−2\\), \\(−7\\), …, the step is \\(−2 − 3 = −5\\). Line \\(2\\): The 6th term is \\(3 + 6 × (−5)\\). Line \\(3\\): This is \\(3 − 30 = −27\\). Line \\(4\\): So the 6th term is \\(−27\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\): the step \\(−2 − 3 = −5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\): \\(3 + 6 × (−5)\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\): \\(3 − 30 = −27\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\): the 6th term is \\(−27\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\): the step \\(−2 − 3 = −5\\). Subtracted the other way round, \\(3 − (−2) = 5\\), and decided the step should be +\\(5\\); the terms fall, so \\(−2 − 3 = −5\\) is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The 6th term is five steps after the first, so Line \\(2\\) should read \\(3 + 5 × (−5) = 3 − 25 = −22\\). (bw: earlier in this chapter the same skill was used for finding the first wrong line in a worked sequence.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\): \\(3 − 30 = −27\\). Doubted a negative answer, but \\(3 − 30 = −27\\) is true, because \\(30\\) is more than \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\): the 6th term is \\(−27\\). Picked the line holding the final answer; that line only repeats Line \\(3\\), and the first slip was in Line \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Ages: \\(x = 3\\), \\(4\\), \\(5\\) and \\(y = 6\\), \\(7\\), \\(8\\). Find \\(y\\) when \\(x = 12\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 15\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 24\\). Doubled the input \\(12\\) because the first pair, \\(3\\) and \\(6\\), looks like \\(y = 2x\\); the next pair breaks that rule, since \\(2 × 4 = 8\\) and not \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 18\\). Took the first \\(y\\) value, \\(6\\), as the constant and added it to \\(12\\); the constant is \\(y − x = 3\\) in every row, so \\(y = 12 + 3 = 15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In every row \\(y − x = 3\\) (\\(6 − 3\\), \\(7 − 4\\), \\(8 − 5\\)), so \\(y = x + 3\\) and \\(x = 12\\) gives \\(y = 12 + 3 = 15\\). (bw: earlier in this chapter the same skill was used for finding a rule from a table and using it for a new input.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 36\\). Took the constant \\(3\\) as a multiplier and worked out \\(3 × 12 = 36\\); the \\(3\\) is added to \\(x\\), so \\(y = 12 + 3 = 15\\)."
+        }
+      ]
+    }
+  ]
+}

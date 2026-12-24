@@ -1,0 +1,1641 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Term-to-term rules and sequences"
+    },
+    {
+      "id": "C2",
+      "name": "The nth term"
+    },
+    {
+      "id": "C3",
+      "name": "Functions"
+    },
+    {
+      "id": "C4",
+      "name": "Tables of values and coordinates"
+    },
+    {
+      "id": "C5",
+      "name": "Straight-line graphs"
+    },
+    {
+      "id": "C6",
+      "name": "Interpreting graphs"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 25 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {
+    "D2_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 6 at py 34, y = -6 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 404\" width=\"404\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −6 to 6; point A at (−3, 2).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −6 to 6; point A at (−3, 2).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"370\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"382\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,202 379,197 379,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"380\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"197\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-A\" cx=\"118\" cy=\"146\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"125\" y=\"138\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">A</text>\n</svg>",
+    "D4_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 8 at py 34, y = -8 at py 482 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 516\" width=\"404\" height=\"516\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −8 to 8; a straight line labelled line L passes through (−2, 8) and (2, −4).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −8 to 8; a straight line labelled line L passes through (−2, 8) and (2, −4).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"482\" x2=\"370\" y2=\"482\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"454\" x2=\"370\" y2=\"454\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"426\" x2=\"370\" y2=\"426\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"398\" x2=\"370\" y2=\"398\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"370\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"382\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,258 379,253 379,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"492\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"486\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−8</text>\n<text class=\"yt\" x=\"197\" y=\"458\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−7</text>\n<text class=\"yt\" x=\"197\" y=\"430\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"402\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"197\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"146\" y1=\"34\" x2=\"295.33\" y2=\"482\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n<text class=\"line-label\" x=\"301.33\" y=\"476\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">line L</text>\n</svg>",
+    "D6_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 8 at px 258; y = 8 at py 34, y = 0 at py 258 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 292\" width=\"292\" height=\"292\" role=\"img\" aria-label=\"A coordinate grid with x from 0 to 8 and y from 0 to 400; one square across is 1 and one square up is 50; the ride graph is drawn in straight sections through (0, 0), (2, 250), (4, 250), (8, 400).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from 0 to 8 and y from 0 to 400; one square across is 1 and one square up is 50; the ride graph is drawn in straight sections through (0, 0), (2, 250), (4, 250), (8, 400).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"258\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"258\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"258\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"258\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"258\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"258\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"258\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"258\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"270\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"276,258 267,253 267,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"268\" x2=\"34\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,16 29,25 39,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"274\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"44\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">50</text>\n<text class=\"yt\" x=\"29\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">100</text>\n<text class=\"yt\" x=\"29\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">150</text>\n<text class=\"yt\" x=\"29\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">200</text>\n<text class=\"yt\" x=\"29\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">250</text>\n<text class=\"yt\" x=\"29\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">300</text>\n<text class=\"yt\" x=\"29\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">350</text>\n<text class=\"yt\" x=\"29\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">400</text>\n<text class=\"origin\" x=\"29\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<polyline class=\"graph\" points=\"34,258 90,118 146,118 258,34\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle class=\"gvert\" cx=\"34\" cy=\"258\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"90\" cy=\"118\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"146\" cy=\"118\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"258\" cy=\"34\" r=\"3\" fill=\"#1d4ed8\"/>\n<text class=\"graph-label\" x=\"60.8\" y=\"236\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">ride</text>\n</svg>",
+    "D18_coordinateGrid": "<!-- grid: 28 px per unit; x = -2 at px 34, x = 8 at px 314; y = 8 at py 34, y = -4 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 404\" width=\"348\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −2 to 8 and y from −4 to 8; a straight line labelled line L passes through (0, −2) and (2, 2); a straight line labelled line M passes through (0, 7) and (2, 5).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −2 to 8 and y from −4 to 8; a straight line labelled line L passes through (0, −2) and (2, 2); a straight line labelled line M passes through (0, 7) and (2, 5).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"314\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"314\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"314\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"314\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"314\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"258\" x2=\"326\" y2=\"258\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,258 323,253 323,263\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"90\" y1=\"380\" x2=\"90\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"90,16 85,25 95,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"278\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"100\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"62\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"118\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"146\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"174\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"202\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"230\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"258\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"286\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"314\" y=\"273\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"85\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"85\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"85\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"85\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"85\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"85\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"85\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"85\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"85\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"85\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"85\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"yt\" x=\"85\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"origin\" x=\"85\" y=\"273\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"62\" y1=\"370\" x2=\"230\" y2=\"34\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n<text class=\"line-label\" x=\"236\" y=\"48\" text-anchor=\"start\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">line L</text>\n<line class=\"line\" x1=\"62\" y1=\"34\" x2=\"314\" y2=\"286\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n<text class=\"line-label\" x=\"308\" y=\"300\" text-anchor=\"end\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">line M</text>\n</svg>",
+    "R8_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 6 at py 34, y = -6 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 404\" width=\"404\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −6 to 6; a straight line labelled line L passes through (−5, −4) and (3, −4).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −6 to 6; a straight line labelled line L passes through (−5, −4) and (3, −4).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"370\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"382\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,202 379,197 379,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"380\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"197\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<line class=\"line\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n<text class=\"line-label\" x=\"364\" y=\"308\" text-anchor=\"end\" font-size=\"14\" font-weight=\"bold\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">line L</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "Which rule fits \\(192\\), \\(48\\), \\(12\\), and what comes next?",
+      "options": [
+        {
+          "label": "A",
+          "text": "divide by \\(4\\); \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "subtract \\(144\\); \\(−132\\)"
+        },
+        {
+          "label": "C",
+          "text": "subtract \\(36\\); \\(−24\\)"
+        },
+        {
+          "label": "D",
+          "text": "divide by \\(16\\); \\(\\frac{3}{4}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The gaps \\(144\\) and \\(36\\) differ, so test dividing: \\(192 ÷ 48 = 4\\) and \\(48 ÷ 12 = 4\\). The rule is divide by \\(4\\), and the next term is \\(12 ÷ 4 = 3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose subtract \\(144\\); \\(−132\\). Took the first gap \\((192 − 48 = 144)\\) as the rule and applied it to \\(12\\) \\((12 − 144 = −132)\\); but \\(48 − 144 = −96\\), not \\(12\\), so the rule is not subtract \\(144\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose subtract \\(36\\); \\(−24\\). Took the last gap \\((48 − 12 = 36)\\) as the rule and applied it \\((12 − 36 = −24)\\); but \\(192 − 36 = 156\\), not \\(48\\), so the rule is not subtract \\(36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose divide by \\(16\\); \\(\\frac{3}{4}\\). Divided terms two places apart \\((192 ÷ 12 = 16)\\) as if they were neighbours and divided \\((12 ÷ 16 = \\frac{3}{4})\\); neighbours give \\(192 ÷ 48 = 4\\)."
+        }
+      ],
+      "retry_hint": "Check whether the gaps are equal; if they are not, compare each term with the one before by dividing."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "Pairs (\\(0\\), \\(6\\)), (\\(1\\), \\(11\\)) and (\\(2\\), \\(16\\)) follow one rule. Find \\(y\\) when \\(x = 50\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(250\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(256\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(280\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(244\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(250\\). Found the gradient \\(5\\) and used \\(y = 5x\\), leaving out the intercept \\(6\\); \\(5 × 50 = 250\\) and the pairs show \\(y = 6\\) at \\(x = 0\\), so \\(y = 250 + 6 = 256\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(y\\) rises \\(5\\) for each \\(1\\) of \\(x\\) and is \\(6\\) at \\(x = 0\\), so the rule is \\(y = 5x + 6\\); at \\(x = 50\\), \\(5 × 50 + 6 = 250 + 6 = 256\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(280\\). Added \\(6\\) to \\(x\\) before multiplying by \\(5\\) (\\(50 + 6 = 56\\), \\(5 × 56 = 280\\)); only \\(x\\) is multiplied, so \\(5 × 50 = 250\\) and then \\(250 + 6 = 256\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(244\\). Took the \\(6\\) away from \\(5 × 50 = 250\\) instead of adding it \\((250 − 6 = 244)\\); the pairs show \\(y = 6\\) at \\(x = 0\\), so the rule adds \\(6\\)."
+        }
+      ],
+      "retry_hint": "Find how much \\(y\\) rises for each \\(1\\) of \\(x\\), find \\(y\\) when \\(x = 0\\), then put \\(50\\) into the rule."
+    },
+    {
+      "id": "W3",
+      "tier": "C",
+      "stem": "In \\(6n − 3\\), which term equals \\(105\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the 17th term"
+        },
+        {
+          "label": "B",
+          "text": "the 108th term"
+        },
+        {
+          "label": "C",
+          "text": "the 18th term"
+        },
+        {
+          "label": "D",
+          "text": "the 105th term"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the 17th term. Took \\(3\\) away from \\(105\\) instead of adding it: \\(105 − 3 = 102\\) and \\(102 ÷ 6 = 17\\). Undoing a take away of \\(3\\) means adding \\(3\\): \\(105 + 3 = 108\\) and \\(108 ÷ 6 = 18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose the 108th term. Added the \\(3\\) to reach \\(108\\) and gave \\(108\\) as the position, skipping the divide by \\(6\\). Dividing gives \\(108 ÷ 6 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Solve \\(6n − 3 = 105\\): \\(105 + 3 = 108\\), and \\(108 ÷ 6 = 18\\), so it is the 18th term. (bw: no Stage 7 source covers finding which term has a given value from the nth term; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the 105th term. Gave the number \\(105\\) as the position, but \\(105\\) is the term. Check: \\(6 × 105 − 3 = 627\\), so the 105th term is not \\(105\\)."
+        }
+      ],
+      "retry_hint": "Undo the subtract \\(3\\) first, then undo the multiplying by \\(6\\)."
+    },
+    {
+      "id": "W4",
+      "tier": "H",
+      "stem": "A line has intercept \\(4\\) and passes through (\\(2\\), \\(8\\)). Which equation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 4x + 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 4x + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 2x + 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 2x + 4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 4x + 2\\). Swapped the gradient and the intercept, writing \\(4x + 2\\); the intercept is given as \\(4\\), and the gradient is the rise \\(8 − 4 = 4\\) over the run \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 4x + 4\\). Divided the point's \\(y\\) coordinate by its \\(x\\), \\(8 ÷ 2 = 4\\), without taking away the intercept; the rise from the \\(y\\) axis is \\(8 − 4 = 4\\), so the gradient is \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 2x + 8\\). Used the point's \\(y\\) coordinate, \\(8\\), as the intercept; \\(8\\) is the height at \\(x = 2\\), and the intercept is given as \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The line rises from \\(4\\) at \\(x = 0\\) to \\(8\\) at \\(x = 2\\), a rise of \\(8 − 4 = 4\\) over a run of \\(2\\), so the gradient is \\(2\\) and \\(y = 2x + 4\\)."
+        }
+      ],
+      "retry_hint": "Find how far the line rises between \\(x = 0\\) and \\(x = 2\\), then divide by the run."
+    },
+    {
+      "id": "W5",
+      "tier": "C",
+      "stem": "Which machine matches \\(y = 5x + 4\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "add \\(4\\), then multiply by \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "multiply by \\(4\\), then add \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "add \\(5\\), then multiply by \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "multiply by \\(5\\), then add \\(4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose add \\(4\\), then multiply by \\(5\\). Added \\(4\\) before multiplying: at \\(x = 2\\) this gives \\((2 + 4) × 5 = 30\\), but \\(y = 5x + 4\\) gives \\(14\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose multiply by \\(4\\), then add \\(5\\). Swapped the \\(5\\) and the \\(4\\): at \\(x = 2\\) this gives \\(2 × 4 + 5 = 13\\), but \\(y = 5x + 4\\) gives \\(14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose add \\(5\\), then multiply by \\(4\\). Swapped the numbers and the order: at \\(x = 2\\) this gives \\((2 + 5) × 4 = 28\\), but \\(y = 5x + 4\\) gives \\(14\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In \\(5x + 4\\) the \\(x\\) is multiplied by \\(5\\) first and then \\(4\\) is added; check at \\(x = 2\\): \\(2 × 5 + 4 = 14\\). (bw: no Stage 7 source covers reading an equation as a machine in words; new at Stage 8.)"
+        }
+      ],
+      "retry_hint": "Test each machine on \\(x = 2\\) and compare with the equation."
+    },
+    {
+      "id": "W6",
+      "tier": "C",
+      "stem": "Rule \\(y = 15x + 50\\) and the table: which statement is true? Table: (\\(0\\), \\(20\\)), (\\(1\\), \\(45\\)), (\\(2\\), \\(70\\)), (\\(3\\), \\(95\\)), (\\(4\\), \\(120\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "Up to \\(x = 3\\) the table is higher; after that the rule is higher"
+        },
+        {
+          "label": "B",
+          "text": "Up to \\(x = 3\\) the rule is higher; after that the table is higher"
+        },
+        {
+          "label": "C",
+          "text": "They are equal at \\(x = 95\\) and \\(y = 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "The table is higher for every \\(x\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Up to \\(x = 3\\) the table is higher; after that the rule is higher. Read the order backwards; at \\(x = 0\\) the rule gives \\(15 × 0 + 50 = 50\\) and the table gives \\(20\\), so the rule is higher first."
+        },
+        {
+          "label": "B",
+          "text": "Correct. At \\(x = 0\\) the rule gives \\(50\\) against \\(20\\) in the table, so the rule is higher; they are equal at \\(x = 3\\), where \\(15 × 3 + 50 = 95\\); at \\(x = 4\\) the rule gives \\(15 × 4 + 50 = 110\\) against \\(120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose They are equal at \\(x = 95\\) and \\(y = 3\\). Swapped the coordinates of the matching pair (\\(3\\), \\(95\\)), writing \\(95\\) for \\(x\\) and \\(3\\) for \\(y\\); the first number of a pair is \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose The table is higher for every \\(x\\). Judged by the last row, \\(120\\) against \\(110\\), and ignored the earlier rows; at \\(x = 0\\) the table gives \\(20\\) and the rule gives \\(50\\), so the table is lower there."
+        }
+      ],
+      "retry_hint": "Work out the rule at \\(x = 0\\), \\(1\\), \\(2\\), \\(3\\), \\(4\\) and compare each value with the table."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "Which step is first wrong in continuing \\(3\\), \\(12\\), \\(48\\)? Step 1: \\(12 ÷ 3 = 4\\) and \\(48 ÷ 12 = 4\\). Step 2: So the rule is multiply by \\(4\\). Step 3: The next term is \\(48 × 4 = 192\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong in continuing \\(3\\), \\(12\\), \\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 1: \\(12 ÷ 3 = 4\\) and \\(48 ÷ 12 = 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: So the rule is multiply by \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: The next term is \\(48 × 4 = 192\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Every line checks: \\(12 ÷ 3 = 4\\) and \\(48 ÷ 12 = 4\\), so the rule is multiply by \\(4\\), and \\(48 × 4 = 192\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1: \\(12 ÷ 3 = 4\\) and \\(48 ÷ 12 = 4\\). Doubted the division because finding a rule usually starts with subtracting; but the gaps \\(9\\) and \\(36\\) differ while the ratios \\(4\\) and \\(4\\) agree, so Step 1 is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 2: So the rule is multiply by \\(4\\). Read the equal ratios as an adding rule, expecting add \\(4\\); adding \\(4\\) to \\(3\\) gives \\(7\\), not \\(12\\), so multiply by \\(4\\) is the right rule."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: The next term is \\(48 × 4 = 192\\). Doubted \\(192\\) because the jump from \\(48\\) is large; but \\(48 × 4 = 40 × 4 + 8 × 4 = 160 + 32 = 192\\), so Step 3 is right."
+        }
+      ],
+      "retry_hint": "Check each line against the line before it, using the numbers."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "Litres in a tank against minutes. When does it hold \\(280\\) litres? Table: (\\(0\\), \\(40\\)), (\\(3\\), \\(220\\)), (\\(7\\), \\(340\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "After \\(4\\) minutes"
+        },
+        {
+          "label": "B",
+          "text": "After \\(2\\) minutes"
+        },
+        {
+          "label": "C",
+          "text": "After \\(5\\) minutes"
+        },
+        {
+          "label": "D",
+          "text": "After \\(3\\) minutes"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose After \\(4\\) minutes. Used the first rate, \\(60\\) a minute, all the way: \\(280 − 40 = 240\\) and \\(240 ÷ 60 = 4\\); the rate drops to \\(30\\) a minute after \\(3\\) minutes."
+        },
+        {
+          "label": "B",
+          "text": "Chose After \\(2\\) minutes. Found the time in the second section only, \\(280 − 220 = 60\\) and \\(60 ÷ 30 = 2\\), and forgot the first \\(3\\) minutes; add them: \\(3 + 2 = 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The tank is at \\(220\\) after \\(3\\) minutes and then gains \\(120 ÷ 4 = 30\\) a minute; \\(280 − 220 = 60\\) more litres takes \\(60 ÷ 30 = 2\\) minutes, so \\(3 + 2 = 5\\) minutes."
+        },
+        {
+          "label": "D",
+          "text": "Chose After \\(3\\) minutes. Read the minutes of the row just below \\(280\\) litres, which is \\(220\\) litres at \\(3\\) minutes, without going on to \\(280\\); \\(60\\) more litres still need \\(2\\) more minutes."
+        }
+      ],
+      "retry_hint": "Find the rate between the two rows either side of \\(280\\), then count the minutes from the lower row."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Figures \\(1\\), \\(2\\), \\(3\\) use \\(8\\), \\(13\\), \\(18\\) sticks. How many sticks does figure \\(7\\) use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(33\\) sticks"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\) sticks"
+        },
+        {
+          "label": "C",
+          "text": "\\(43\\) sticks"
+        },
+        {
+          "label": "D",
+          "text": "\\(38\\) sticks"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(33\\) sticks. Stopped at figure \\(6\\) \\((18 + 3 × 5 = 33)\\), one figure short; figure \\(7\\) needs \\(4\\) more steps from figure \\(3\\), \\(18 + 20 = 38\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(35\\) sticks. Multiplied the figure number by the step \\((7 × 5 = 35)\\) and ignored the \\(3\\) sticks the first figure has beyond one lot of \\(5\\) \\((8 − 5 = 3)\\); the count is \\(18 + 4 × 5 = 38\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(43\\) sticks. Went on to figure \\(8\\) \\((18 + 5 × 5 = 43)\\), one figure too far; figure \\(7\\) needs \\(18 + 4 × 5 = 38\\) sticks."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each figure adds \\(5\\) sticks \\((13 − 8 = 5)\\). From figure \\(3\\) to figure \\(7\\) is \\(4\\) more steps, so \\(18 + 4 × 5 = 18 + 20 = 38\\) sticks. (bw: no Stage 7 source covers extending a spatial pattern; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "diagram": "D2_coordinateGrid",
+      "stem": "Point A moves \\(4\\) right and \\(5\\) down. Where does it land?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(1\\), \\(−3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(1\\), \\(7\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−7\\), \\(−3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−7\\), \\(7\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Point A is at (\\(−3\\), \\(2\\)); \\(4\\) right gives \\(x = −3 + 4 = 1\\) and \\(5\\) down gives \\(y = 2 − 5 = −3\\). (bw: no Stage 7 source covers moving a point on a coordinate grid; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(1\\), \\(7\\)). Moved \\(5\\) up instead of \\(5\\) down \\((2 + 5 = 7)\\); down takes \\(5\\) away from \\(y\\), so \\(2 − 5 = −3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−7\\), \\(−3\\)). Moved \\(4\\) left instead of \\(4\\) right \\((−3 − 4 = −7)\\); right adds \\(4\\) to \\(x\\), so \\(−3 + 4 = 1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−7\\), \\(7\\)). Moved left and up instead of right and down (\\(−3 − 4 = −7\\) and \\(2 + 5 = 7\\)); right adds \\(4\\) and down takes away \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Which step is first wrong? Finding the nth term of \\(9\\), \\(5\\), \\(1\\), \\(−3\\). Step 1: The terms fall by \\(4\\) each time, so start with \\(−4n\\). Step 2: Take away the \\(−4\\) from the first term \\(9\\): \\(9 − 4 = 5\\), so add \\(5\\). Step 3: So the nth term is \\(−4n + 5\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: The terms fall by \\(4\\) each time, so start with \\(−4n\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: Take away the \\(−4\\) from the first term \\(9\\): \\(9 − 4 = 5\\), so add \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong in finding the nth term of \\(9\\), \\(5\\), \\(1\\), \\(−3\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: So the nth term is \\(−4n + 5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: The terms fall by \\(4\\) each time, so start with \\(−4n\\). Believed a falling sequence needs a positive \\(4n\\) and doubted the sign. But \\(−4n\\) falls: \\(−4 × 1 = −4\\); then \\(−4 × 2 = −8\\), as the terms do."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 1 is right. Taking away \\(−4\\) adds \\(4\\), so Step 2 should read \\(9 − (−4) = 13\\), not \\(9 − 4 = 5\\); the rule is \\(−4n + 13\\), and Step 2 is the first wrong step. (bw: no Stage 7 source covers the first wrong step in finding an nth term with a negative coefficient; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No step is wrong in finding the nth term of \\(9\\), \\(5\\), \\(1\\), \\(−3\\). Accepted \\(9 − 4 = 5\\) as the constant. Check the rule \\(−4n + 5\\) at \\(n = 1\\): \\(−4 × 1 + 5 = 1\\), not the first term \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: So the nth term is \\(−4n + 5\\). Thought the constant should be taken away, giving \\(−4n − 5\\), and doubted the last line. Step 3 copies the \\(5\\) from Step 2 correctly; the slip is earlier, since \\(−4 × 1 + 5 = 1\\), not \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "diagram": "D4_coordinateGrid",
+      "stem": "Which equation is line L?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 3x + 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 2x − 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = −3x + 2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = −3x + 8\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 3x + 2\\). Dropped the minus sign on the gradient, writing \\(3x\\); line L falls from (\\(−2\\), \\(8\\)) to (\\(2\\), \\(−4\\)), so the gradient is \\(−3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 2x − 3\\). Swapped the gradient and the intercept, writing \\(2x − 3\\); the gradient is \\(−3\\) and the intercept is \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The rise is \\(−4 − 8 = −12\\) and the run is \\(2 − (−2) = 4\\), so the gradient is \\(−3\\); at \\(x = 2\\), \\(−3 × 2 = −6\\) and \\(−4 + 6 = 2\\), so the intercept is \\(2\\). (bw: no Stage 7 source covers writing the equation of a line from a picture; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = −3x + 8\\). Took the first point's \\(y\\) coordinate, \\(8\\), as the intercept; \\(8\\) is the height at \\(x = −2\\), and the line crosses the \\(y\\) axis at (\\(0\\), \\(2\\))."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "In \\(y = 5x − 4\\), the input goes up by \\(3\\). The output ☐",
+      "options": [
+        {
+          "label": "A",
+          "text": "goes up by \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "goes up by \\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "goes up by \\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "goes up by \\(11\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose goes up by \\(5\\). Took the \\(5\\) in \\(5x\\) as the whole change; \\(5\\) is the rise for each \\(1\\) of input, and the input rises by \\(3\\), so \\(3 × 5 = 15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each \\(1\\) of input adds \\(5\\) to the output, so \\(3\\) adds \\(3 × 5 = 15\\); check \\(x = 1\\) gives \\(1\\), \\(x = 4\\) gives \\(16\\), and \\(16 − 1 = 15\\). (bw: no Stage 7 source covers how an output changes when the input changes; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose goes up by \\(3\\). Matched the output's rise to the input's rise of \\(3\\); the rule multiplies by \\(5\\), so the output rises by \\(3 × 5 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose goes up by \\(11\\). Put the change \\(3\\) through the whole rule: \\(5 × 3 − 4 = 11\\); the \\(−4\\) is in both outputs and cancels, so the rise is \\(15\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "diagram": "D6_coordinateGrid",
+      "stem": "Metres cycled against minutes. How far at \\(6\\) minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(300\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(250\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(750\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(325\\) metres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(300\\) metres. Divided the total \\(400\\) by \\(8\\) minutes for one steady rate, \\(400 ÷ 8 = 50\\), and multiplied by \\(6\\), \\(50 × 6 = 300\\); the rate changes, and the graph rises only \\(150\\) between \\(4\\) and \\(8\\) minutes, so at \\(6\\) minutes it is \\(250 + 75 = 325\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(250\\) metres. Read the flat height of \\(250\\) as the value at \\(6\\) minutes; the flat section ends at \\(4\\) minutes and then rises \\(150\\) by \\(8\\) minutes, so at \\(6\\) minutes it is \\(250 + 75 = 325\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(750\\) metres. Kept the first rate, \\(250 ÷ 2 = 125\\) metres a minute, for \\(6\\) minutes, \\(125 × 6 = 750\\); the graph is flat after \\(2\\) minutes and reaches only \\(400\\) at \\(8\\) minutes, so use the last section: \\(250 + 75 = 325\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The last section rises \\(400 − 250 = 150\\) in \\(4\\) minutes, so from \\(4\\) to \\(6\\) minutes it rises half of that, \\(75\\), and \\(250 + 75 = 325\\). (bw: no Stage 7 source covers reading a journey with a flat section and a changed rate; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Find the 6th term of \\(21.4\\), \\(22\\), \\(22.6\\), \\(23.2\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24.4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(23.8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(35.2\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The step is \\(22 − 21.4 = 0.6\\). The 5th term is \\(23.2 + 0.6 = 23.8\\), and the 6th is \\(23.8 + 0.6 = 24.4\\). (bw: no Stage 7 source covers extending a decimal sequence to a later term; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(23.8\\). Stopped at the 5th term \\((23.2 + 0.6 = 23.8)\\); the 6th term is one step further, \\(23.8 + 0.6 = 24.4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\). Went on to the 7th term \\((24.4 + 0.6 = 25)\\), one step too far; the 6th term is \\(24.4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(35.2\\). Read the step \\(0.6\\) as \\(6\\), adding two lots of \\(6\\) to \\(23.2\\) \\((23.2 + 12 = 35.2)\\); the step is \\(22 − 21.4 = 0.6\\), so two steps add \\(1.2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "Fill the boxes in order: (\\(4\\), ☐) and (☐, \\(17\\)) on \\(y = 3x − 1\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(11\\) and \\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(13\\) and \\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\) and \\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) and \\(18\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(11\\) and \\(16\\). Took \\(1\\) away from \\(17\\) \\((17 − 1 = 16)\\) instead of adding it back, and did not divide; undoing \\(3x − 1\\) gives \\((17 + 1) ÷ 3 = 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13\\) and \\(6\\). Added \\(1\\) to \\(3 × 4\\) instead of subtracting it \\((12 + 1 = 13)\\); the rule subtracts \\(1\\), so \\(12 − 1 = 11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. At \\(x = 4\\), \\(3 × 4 − 1 = 11\\). For \\(y = 17\\), \\(17 + 1 = 18\\) and \\(18 ÷ 3 = 6\\). (bw: no Stage 7 source covers finding missing coordinates on a line; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) and \\(18\\). Added \\(1\\) to \\(17\\) to undo the subtraction \\((17 + 1 = 18)\\) but did not then divide by \\(3\\); \\(18 ÷ 3 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "Tiles in patterns \\(1\\), \\(2\\), \\(3\\): \\(5\\), \\(8\\), \\(11\\). How many tiles in pattern \\(46\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(138\\) tiles"
+        },
+        {
+          "label": "B",
+          "text": "\\(140\\) tiles"
+        },
+        {
+          "label": "C",
+          "text": "\\(143\\) tiles"
+        },
+        {
+          "label": "D",
+          "text": "\\(136\\) tiles"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(138\\) tiles. Used the difference \\(3\\) as the whole rule: \\(3 × 46 = 138\\), with no constant. At \\(n = 1\\), \\(3n\\) gives \\(3\\), but the first pattern has \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The difference is \\(3\\) and \\(5 − 3 = 2\\), so the rule is \\(3n + 2\\). Then \\(3 × 46 = 138\\) and \\(138 + 2 = 140\\). (bw: no Stage 7 source covers the nth term of a pattern and a far term of it; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(143\\) tiles. Used the first term as the constant: \\(5 + 3 × 46 = 5 + 138 = 143\\). But \\(3n + 5\\) gives \\(8\\) at \\(n = 1\\), not \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(136\\) tiles. Took the gap of \\(2\\) away instead of adding it: \\(3 × 46 − 2 = 136\\). But \\(3 × 1 − 2 = 1\\), not the first term \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "Which statement about the line \\(x = −3\\) is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "it crosses the \\(x\\) axis at (\\(−3\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "it crosses the \\(y\\) axis at (\\(0\\), \\(−3\\))"
+        },
+        {
+          "label": "C",
+          "text": "it is parallel to the \\(x\\) axis"
+        },
+        {
+          "label": "D",
+          "text": "it passes through the origin"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Every point on \\(x = −3\\) has \\(x = −3\\), so the line is vertical and meets the \\(x\\) axis where \\(y = 0\\), at (\\(−3\\), \\(0\\)). (bw: no Stage 7 source covers the line \\(x = a\\) and where it crosses the axes; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose it crosses the \\(y\\) axis at (\\(0\\), \\(−3\\)). Read \\(x = −3\\) as a line through (\\(0\\), \\(−3\\)), the point on the \\(y\\) axis; but (\\(0\\), \\(−3\\)) has \\(x = 0\\), and the line \\(x = −3\\) never meets the \\(y\\) axis."
+        },
+        {
+          "label": "C",
+          "text": "Chose it is parallel to the \\(x\\) axis. Took the line to be flat, parallel to the \\(x\\) axis; a flat line is \\(y = b\\), and \\(x = −3\\) is vertical, parallel to the \\(y\\) axis."
+        },
+        {
+          "label": "D",
+          "text": "Chose it passes through the origin. Took the line to pass through (\\(0\\), \\(0\\)) because the equation has no \\(y\\) term; at the origin \\(x = 0\\), but every point on the line has \\(x = −3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Taxi fares: ₹ \\(90\\) for \\(10\\) km, ₹ \\(150\\) for \\(20\\) km. Fare for \\(25\\) km?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(225\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(195\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(175\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(180\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(225\\). Multiplied \\(25\\) km by ₹ \\(9\\), the fare for \\(10\\) km shared out per km: \\(25 × 9 = 225\\). That ignores the starting charge; the extra rate is ₹ \\(6\\) per km."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(195\\). Added \\(5 × 9 = 45\\) to ₹ \\(150\\), using \\(90 ÷ 10 = 9\\) as the rate per km. The rate comes from the difference: \\((150 − 90) ÷ 10 = 6\\), so \\(150 + 30 = 180\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(175\\). Added \\(25\\) km to ₹ \\(150\\), mixing the distance with the money: \\(150 + 25 = 175\\). The extra \\(5\\) km cost \\(5 × 6 = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The extra \\(10\\) km cost \\(150 − 90 = 60\\), so ₹ \\(6\\) per km; \\(5\\) more km add \\(5 × 6 = 30\\): \\(150 + 30 = 180\\), so the fare is ₹ \\(180\\). (bw: no Stage 7 source covers finding a rule from two fares and extending it; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "A tank holds \\(360\\) litres and loses \\(15\\) litres each minute. Which rule gives the litres \\(y\\) after \\(x\\) minutes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 360x − 15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 15x − 360\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 360 − 15x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 360 + 15x\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 360x − 15\\). Used the start as the rate; at \\(2\\) minutes this gives \\(360 × 2 − 15 = 705\\) litres, but the tank has lost water and holds \\(360 − 15 × 2 = 330\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 15x − 360\\). Put the start and the loss the wrong way round; at the start, \\(x = 0\\), this gives \\(15 × 0 − 360 = −360\\) litres, but the tank holds \\(360\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The tank starts at \\(360\\) and loses \\(15\\) each minute, so \\(y = 360 − 15x\\); at \\(2\\) minutes \\(360 − 15 × 2 = 330\\). (bw: no Stage 7 source covers matching a story to its rule; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(y = 360 + 15x\\). Dropped the minus sign, so the tank gains water; at \\(2\\) minutes this gives \\(360 + 15 × 2 = 390\\) litres, but it loses \\(30\\) and holds \\(360 − 30 = 330\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Fences of \\(1\\), \\(2\\), \\(3\\) panels need \\(8\\), \\(11\\), \\(14\\) posts. How many panels need \\(71\\) posts?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\) panels"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) panels"
+        },
+        {
+          "label": "C",
+          "text": "\\(22\\) panels"
+        },
+        {
+          "label": "D",
+          "text": "\\(63\\) panels"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(21\\) panels. Subtracted the \\(8\\) posts of the first fence and divided by \\(3\\) \\(((71 − 8) ÷ 3 = 21)\\) but left out the first panel, which is also counted; \\(21 + 1 = 22\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) panels. Divided the posts by the step (\\(71 ÷ 3\\) is a little under \\(24\\)) and rounded up to \\(24\\), ignoring that the first fence already uses \\(8\\) posts."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each extra panel adds \\(3\\) posts \\((11 − 8 = 3)\\). From \\(8\\) posts to \\(71\\) posts is \\(63\\) more, and \\(63 ÷ 3 = 21\\) extra panels, so \\(1 + 21 = 22\\) panels. (bw: no Stage 7 source covers working back from a total in a spatial pattern; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(63\\) panels. Subtracted the posts of the first fence \\((71 − 8 = 63)\\) and stopped, giving the extra posts rather than a number of panels; each extra panel adds \\(3\\) posts, and \\(63 ÷ 3 = 21\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "Which step is first wrong? Rule \\(y = 4x − 5\\), \\(x = −3\\). Step 1: \\(4 × (−3) = −12\\). Step 2: \\(−12 − 5 = −7\\). Step 3: The pair is (\\(−3\\), \\(−7\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 1 is right: \\(4 × (−3) = −12\\). Step 2 is wrong: taking \\(5\\) away from \\(−12\\) gives \\(−17\\), not \\(−7\\). (bw: no Stage 7 source covers finding the first wrong step with a table value; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1. Doubted that \\(4 × (−3)\\) is negative; a positive times a negative is negative, so \\(4 × (−3) = −12\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Saw the wrong \\(y\\) value in the pair, but it was copied from Step 2; the first wrong step is Step 2, where \\(−12 − 5\\) should be \\(−17\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Read \\(−12 − 5\\) as \\(−12 + 5 = −7\\) and accepted it; taking \\(5\\) away from \\(−12\\) gives \\(−17\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Find the 144th term of \\(\\frac{3n}{4} + 25\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(61\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(108\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(217\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(133\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(61\\). Took a quarter of \\(144\\) and forgot the \\(3\\): \\(144 ÷ 4 = 36\\), and \\(36 + 25 = 61\\). Three quarters is \\(3 × 36 = 108\\), and \\(108 + 25 = 133\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(108\\). Found three quarters of \\(144\\), \\(108\\), and left out the \\(25\\). Adding it gives \\(108 + 25 = 133\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(217\\). Turned the fraction upside down, \\(\\frac{4n}{3}\\): \\(4 × 144 = 576\\) and \\(576 ÷ 3 = 192\\), then \\(192 + 25 = 217\\). Three quarters of \\(144\\) is \\(108\\), so the term is \\(133\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Put \\(n = 144\\): \\(3 × 144 = 432\\), and \\(432 ÷ 4 = 108\\), then \\(108 + 25 = 133\\). (bw: no Stage 7 source covers a term from an nth term with a fraction coefficient; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "Find the gradient and the intercept of \\(y = −5x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "gradient \\(5\\) and intercept \\(0\\)"
+        },
+        {
+          "label": "B",
+          "text": "gradient \\(−5\\) and intercept \\(0\\)"
+        },
+        {
+          "label": "C",
+          "text": "gradient \\(−5\\) and intercept \\(−5\\)"
+        },
+        {
+          "label": "D",
+          "text": "gradient \\(0\\) and intercept \\(−5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose gradient \\(5\\) and intercept \\(0\\). Dropped the minus sign, reading the gradient as \\(5\\); the \\(−5\\) beside \\(x\\) means the line falls, gradient \\(−5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(−5\\) multiplies \\(x\\), so the gradient is \\(−5\\); there is no constant, and at \\(x = 0\\), \\(−5 × 0 = 0\\), so the intercept is \\(0\\). (bw: no Stage 7 source covers reading a gradient and an intercept from an equation; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose gradient \\(−5\\) and intercept \\(−5\\). Read the \\(−5\\) as both the gradient and the intercept; there is no constant, so the intercept is \\(0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose gradient \\(0\\) and intercept \\(−5\\). Took the lone number \\(−5\\) as the constant, so the gradient became \\(0\\); but \\(−5\\) multiplies \\(x\\), so it is the gradient."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "Machine: subtract \\(4\\), then multiply by \\(3\\). Output \\(150\\). Which step is first wrong? Step 1: \\(150 ÷ 3 = 50\\). Step 2: \\(50 − 4 = 46\\). Step 3: The input is \\(46\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: the subtraction"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: the division"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: the conclusion"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undoing subtract \\(4\\) means adding \\(4\\): \\(50 + 4 = 54\\), not \\(50 − 4 = 46\\); check \\((54 − 4) × 3 = 150\\). (bw: no Stage 7 source covers finding the first wrong step when a two-step machine is undone; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong. Checked \\(150 ÷ 3 = 50\\) and \\(50 − 4 = 46\\) as sums but not whether subtracting undoes subtract \\(4\\); test: \\((46 − 4) × 3 = 126\\), not \\(150\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: the division. Doubted dividing by \\(3\\) first; multiply by \\(3\\) is the last operation of the machine, so it is undone first and \\(150 ÷ 3 = 50\\) is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: the conclusion. Doubted the final statement; it only repeats the result of Step 2, so the slip is earlier: \\(50 − 4 = 46\\) should be \\(50 + 4 = 54\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "diagram": "D18_coordinateGrid",
+      "stem": "Which step is first wrong in reading where line L and line M meet? Step 1: Line L crosses the \\(y\\) axis at (\\(0\\), \\(−2\\)) and line M at (\\(0\\), \\(7\\)). Step 2: Line L rises and line M falls, so they meet. Step 3: They meet where line M crosses the \\(y\\) axis, at (\\(0\\), \\(7\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: Line L rises and line M falls, so they meet"
+        },
+        {
+          "label": "B",
+          "text": "Step 1: Line L crosses the \\(y\\) axis at (\\(0\\), \\(−2\\)) and line M at (\\(0\\), \\(7\\))"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: They meet where line M crosses the \\(y\\) axis, at (\\(0\\), \\(7\\))"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in this working"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 2: Line L rises and line M falls, so they meet. Thought a rising line and a falling line cannot meet; as \\(x\\) grows line L climbs from \\(−2\\) and line M drops from \\(7\\), so they must cross, at (\\(3\\), \\(4\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1: Line L crosses the \\(y\\) axis at (\\(0\\), \\(−2\\)) and line M at (\\(0\\), \\(7\\)). Thought both lines cross the \\(y\\) axis at the same point; line L goes through (\\(0\\), \\(−2\\)) and line M through (\\(0\\), \\(7\\)), two different points."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line M crosses the \\(y\\) axis at (\\(0\\), \\(7\\)), but line L is at \\(−2\\) there, so (\\(0\\), \\(7\\)) is not on line L; the lines meet at (\\(3\\), \\(4\\)), where line L is \\(2 × 3 − 2 = 4\\) and line M is \\(7 − 3 = 4\\). (bw: no Stage 7 source covers finding the first wrong step in reading where two lines meet; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in this working. Accepted that the meeting point is where a line starts; a meeting point lies on both lines, and (\\(0\\), \\(7\\)) is not on line L, which is at \\(−2\\) when \\(x = 0\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Sequences \\(4\\), \\(9\\), \\(14\\), \\(19\\) and \\(45\\), \\(42\\), \\(39\\), \\(36\\): from which term is the first sequence larger?",
+      "options": [
+        {
+          "label": "A",
+          "text": "from the 6th term onwards"
+        },
+        {
+          "label": "B",
+          "text": "from the 25th term onwards"
+        },
+        {
+          "label": "C",
+          "text": "from the 11th term onwards"
+        },
+        {
+          "label": "D",
+          "text": "from the 7th term onwards"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose from the 6th term onwards. Solved \\(5n − 1 = 48 − 3n\\) to get \\(8n = 49\\) and \\(n = 6.125\\), then rounded down to \\(6\\). At the 6th term the first gives \\(29\\) and the second \\(30\\), still behind; the 7th gives \\(34\\) against \\(27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose from the 25th term onwards. Wrote the falling sequence with a positive coefficient, \\(3n + 48\\), so \\(5n − 1 &gt; 3n + 48\\) gives \\(2n &gt; 49\\) and \\(n &gt; 24.5\\). But the second sequence falls: its first term is \\(48 − 3 = 45\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose from the 11th term onwards. Wrote the first sequence as \\(n + 5\\), adding its difference to \\(n\\), so \\(n + 5 &gt; 48 − 3n\\) gives \\(4n &gt; 43\\) and \\(n &gt; 10.75\\). But \\(n + 5\\) gives \\(6\\) at \\(n = 1\\), and the first term is \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The rules are \\(5n − 1\\) and \\(48 − 3n\\). At \\(n = 6\\) they give \\(29\\) and \\(30\\); at \\(n = 7\\) they give \\(34\\) and \\(27\\), and the first stays ahead after that. (bw: no Stage 7 source covers comparing two sequences through their nth terms; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "Which step is first wrong for the line through (\\(−1\\), \\(5\\)) and (\\(3\\), \\(−3\\))? Step 1: rise \\(−3 − 5 = −8\\). Step 2: run \\(3 − 1 = 2\\). Step 3: gradient \\(−8 ÷ 2 = −4\\). Step 4: at (\\(−1\\), \\(5\\)), \\(−4 × (−1) = 4\\), so the intercept is \\(5 − 4 = 1\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: rise \\(−3 − 5 = −8\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: run \\(3 − 1 = 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: gradient \\(−8 ÷ 2 = −4\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 4: at (\\(−1\\), \\(5\\)), \\(−4 × (−1) = 4\\), so the intercept is \\(5 − 4 = 1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: rise \\(−3 − 5 = −8\\). Took \\(−3 − 5\\) as \\(−2\\), subtracting \\(3\\) from \\(5\\) and ignoring the minus sign; but \\(−3 − 5 = −8\\), so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 2 takes \\(3 − 1 = 2\\), losing the sign of the \\(−1\\); \\(x\\) goes from \\(−1\\) to \\(3\\), so the run is \\(3 − (−1) = 4\\), and the gradient is \\(−8 ÷ 4 = −2\\). (bw: no Stage 7 source covers finding the first wrong step in a gradient working; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: gradient \\(−8 ÷ 2 = −4\\). Expected a positive answer because both numbers looked large, writing \\(4\\); but \\(−8 ÷ 2 = −4\\) follows from Step 2, so Step 3 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 4: at (\\(−1\\), \\(5\\)), \\(−4 × (−1) = 4\\), so the intercept is \\(5 − 4 = 1\\). Treated \\(−4 × (−1)\\) as \\(−4\\), expecting the intercept \\(5 − (−4) = 9\\); but \\(−4 × (−1) = 4\\), so Step 4 follows from Step 3."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Machine: multiply by \\(4\\), then subtract \\(6\\). Output \\(154\\). Which step is first wrong? Step 1: \\(154 − 6 = 148\\). Step 2: \\(148 ÷ 4 = 37\\). Step 3: The input is \\(37\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "Step 3"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No step is wrong. Trusted the working because \\(148 ÷ 4\\) divides exactly, giving \\(37\\) with no remainder; an exact division does not show that the first line undid subtract \\(6\\) the right way."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2. Thought the division should wait until after the input was found, so \\(148 ÷ 4\\) looked out of place; the last operation, multiply by \\(4\\), is undone second, so the order of the lines is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Undoing subtract \\(6\\) means adding \\(6\\): \\(154 + 6 = 160\\), not \\(154 − 6 = 148\\); then \\(160 ÷ 4 = 40\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step when a two-step machine is undone.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3. Took \"The input is \\(37\\)\" as unsupported because it shows no check by putting \\(37\\) back in; it is only the answer carried from the line before, so the slip is earlier."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Which step is first wrong in finding where \\(y = 3x + 2\\); \\(y = 14 − x\\) meet? Step 1: At \\(x = 0\\) the rules give \\(2\\) and \\(14\\). Step 2: So the lines meet on the \\(y\\) axis, at (\\(0\\), \\(2\\)). Step 3: So (\\(0\\), \\(2\\)) is on both lines.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: At \\(x = 0\\) the rules give \\(2\\) and \\(14\\)"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong in this working"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: So (\\(0\\), \\(2\\)) is on both lines"
+        },
+        {
+          "label": "D",
+          "text": "Step 2: So the lines meet on the \\(y\\) axis, at (\\(0\\), \\(2\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: At \\(x = 0\\) the rules give \\(2\\) and \\(14\\). Added the \\(3\\) and the \\(2\\), \\(3 + 2 = 5\\), and doubted the value at \\(x = 0\\); the \\(3\\) multiplies \\(x\\), so \\(3 × 0 + 2 = 2\\), and \\(14 − 0 = 14\\), so the step is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong in this working. Accepted that lines which both cross the \\(y\\) axis must meet there; they cross it at \\(2\\) and at \\(14\\), and they meet at (\\(3\\), \\(11\\)), off the axis."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: So (\\(0\\), \\(2\\)) is on both lines. Blamed the last line because it states the result; it only repeats the point from Step 2, which is where the slip is, since the second line is at \\(14\\) when \\(x = 0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The rules give \\(2\\) and \\(14\\) at \\(x = 0\\), which are different points on the \\(y\\) axis, so the lines do not meet there; they meet at (\\(3\\), \\(11\\)), where \\(3 × 3 + 2 = 11\\) and \\(14 − 3 = 11\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step in reading where two lines meet.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Sequence \\(8\\), \\(12\\), \\(16\\), \\(20\\) and the table: from which term is the first sequence larger? Table: (\\(1\\), \\(64\\)), (\\(2\\), \\(61\\)), (\\(3\\), \\(58\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "from the 10th term onwards"
+        },
+        {
+          "label": "B",
+          "text": "from the 9th term onwards"
+        },
+        {
+          "label": "C",
+          "text": "from the 11th term onwards"
+        },
+        {
+          "label": "D",
+          "text": "from the 64th term onwards"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The rules are \\(4n + 4\\) and \\(67 − 3n\\). At \\(n = 9\\) both give \\(40\\); at \\(n = 10\\) they give \\(44\\) and \\(37\\), and the first stays ahead after that. (bw: earlier in this chapter the same skill was used for comparing two sequences through their nth terms, from a list and a table.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose from the 9th term onwards. Stopped at the 9th term, where the two are level: \\(4 × 9 + 4 = 40\\) and \\(67 − 3 × 9 = 40\\). The first is larger only from the 10th term: \\(44\\) against \\(37\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose from the 11th term onwards. Wrote the first sequence as \\(4n − 4\\), with the sign of its constant wrong, since \\(4 × 1 − 4 = 0\\) but the first term is \\(8\\). Then \\(7n &gt; 71\\) gives the 11th term, one too late."
+        },
+        {
+          "label": "D",
+          "text": "Chose from the 64th term onwards. Wrote the falling sequence with a positive coefficient, \\(3n + 67\\), so \\(4n + 4 &gt; 3n + 67\\) gives \\(n &gt; 63\\). But the table falls: its first value is \\(64\\), and \\(67 − 3 = 64\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Which step is first wrong? Finding the nth term of \\(14\\), \\(11\\), \\(8\\), \\(5\\). Step 1: The terms fall by \\(3\\) each time, so start with \\(−3n\\). Step 2: At \\(n = 1\\); \\(−3n\\) gives \\(−3 × 1 = −3\\). Step 3: Take away \\(−3\\) from the first term \\(14\\): \\(14 − 3 = 11\\), so the nth term is \\(−3n + 11\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: The terms fall by \\(3\\) each time, so start with \\(−3n\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: Take away \\(−3\\) from the first term \\(14\\): \\(14 − 3 = 11\\), so the nth term is \\(−3n + 11\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: At \\(n = 1\\); \\(−3n\\) gives \\(−3 × 1 = −3\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in finding the nth term of \\(14\\), \\(11\\), \\(8\\), \\(5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: The terms fall by \\(3\\) each time, so start with \\(−3n\\). Read \\(−3n\\) as \\(n − 3\\) and doubted the form of the rule. The rule \\(−3n\\) means \\(−3\\) times \\(n\\): at \\(n = 2\\) it gives \\(−3 × 2 = −6\\), while \\(n − 3\\) gives \\(2 − 3 = −1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Steps \\(1\\) and \\(2\\) are right. Taking away \\(−3\\) adds \\(3\\), so Step 3 should read \\(14 − (−3) = 17\\), not \\(14 − 3 = 11\\); the rule is \\(−3n + 17\\), and Step 3 is the first wrong step. (bw: earlier in this chapter the same skill was used for the first wrong step in finding an nth term with a negative coefficient.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 2: At \\(n = 1\\); \\(−3n\\) gives \\(−3 × 1 = −3\\). Thought \\(−3 × 1\\) should be positive \\(3\\), losing the minus sign. A positive times a negative is negative: \\(−3 × 1 = −3\\), so Step 2 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in finding the nth term of \\(14\\), \\(11\\), \\(8\\), \\(5\\). Accepted \\(14 − 3 = 11\\) as the constant. Check the rule \\(−3n + 11\\) at \\(n = 1\\): \\(−3 × 1 + 11 = 8\\), not the first term \\(14\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A line passes through (\\(1\\), \\(−2\\)) and (\\(3\\), \\(4\\)). Which equation is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = −5x + 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 3x + 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 3x + 1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(y = 3x − 5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = −5x + 3\\). Swapped the two numbers, writing \\(−5x + 3\\); the gradient is \\(3\\) and the intercept is \\(−5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(y = 3x + 5\\). Dropped the minus sign on the intercept, making it \\(5\\); the working gives \\(−2 − 3 = −5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 3x + 1\\). Added the \\(3\\) instead of subtracting it, getting \\(−2 + 3 = 1\\) for the intercept; at \\(x = 1\\) the \\(3x\\) part is \\(3\\), so the intercept is \\(−2 − 3 = −5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The gradient is \\((4 − (−2)) ÷ (3 − 1) = 6 ÷ 2 = 3\\); at \\(x = 1\\), \\(3 × 1 = 3\\) and \\(−2 − 3 = −5\\), so the intercept is \\(−5\\). (bw: earlier in this chapter the same skill was used for writing the equation of a line from two points.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Litres in a pool, from the table. How many litres at \\(6\\) minutes? Table: (\\(0\\), \\(40\\)), (\\(2\\), \\(240\\)), (\\(4\\), \\(240\\)), (\\(8\\), \\(460\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(330\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(350\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(295\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(440\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(330\\) litres. Multiplied the last rate by \\(6\\) minutes, \\(55 × 6 = 330\\), and left out the \\(240\\) litres already there at \\(4\\) minutes; add them in: \\(240 + 110 = 350\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. From \\(4\\) to \\(8\\) minutes the pool gains \\(460 − 240 = 220\\), which is \\(55\\) a minute; from \\(4\\) to \\(6\\) minutes that is \\(2 × 55 = 110\\), and \\(240 + 110 = 350\\). (bw: earlier in this chapter the same skill was used for reading a journey with a flat section and a changed rate.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(295\\) litres. Added the rate once, \\(240 + 55 = 295\\), which is only one more minute; from \\(4\\) to \\(6\\) minutes is \\(2\\) minutes, so \\(240 + 2 × 55 = 350\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(440\\) litres. Used the first rate, \\((240 − 40) ÷ 2 = 100\\) a minute, for the \\(2\\) minutes after \\(4\\): \\(2 × 100 = 200\\) and \\(240 + 200 = 440\\); the rate after \\(4\\) minutes is \\(55\\), so \\(240 + 110 = 350\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Sticks in fences are in the table. How many sticks in fence \\(30\\)? Table: (\\(1\\), \\(7\\)), (\\(2\\), \\(11\\)), (\\(3\\), \\(15\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(123\\) sticks"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) sticks"
+        },
+        {
+          "label": "C",
+          "text": "\\(94\\) sticks"
+        },
+        {
+          "label": "D",
+          "text": "\\(120\\) sticks"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The difference is \\(4\\) and \\(7 − 4 = 3\\), so the rule is \\(4n + 3\\). Then \\(4 × 30 = 120\\) and \\(120 + 3 = 123\\). (bw: earlier in this chapter the same skill was used for the nth term of a pattern from a table and a far term of it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(34\\) sticks. Added the difference to the fence number, \\(30 + 4 = 34\\), instead of multiplying. The rule \\(4n + 3\\) gives \\(4 × 30 + 3 = 123\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(94\\) sticks. Swapped the coefficient and the constant, \\(3n + 4\\): \\(3 × 30 + 4 = 94\\). But \\(3n + 4\\) gives \\(7\\) at \\(n = 1\\) and \\(10\\) at \\(n = 2\\), not \\(11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(120\\) sticks. Used the difference \\(4\\) as the whole rule: \\(4 × 30 = 120\\), with no constant. At \\(n = 1\\), \\(4n\\) gives \\(4\\), but the first fence has \\(7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "diagram": "R8_coordinateGrid",
+      "stem": "Which statement about line L is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "it crosses the \\(y\\) axis at (\\(−4\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "it crosses the \\(y\\) axis at (\\(0\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "it crosses the \\(y\\) axis at (\\(0\\), \\(−4\\))"
+        },
+        {
+          "label": "D",
+          "text": "it crosses the \\(x\\) axis at (\\(−4\\), \\(0\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose it crosses the \\(y\\) axis at (\\(−4\\), \\(0\\)). Swapped the coordinates inside the pair, writing (\\(−4\\), \\(0\\)); that point is on the \\(x\\) axis, but the line meets the \\(y\\) axis where \\(x = 0\\), at (\\(0\\), \\(−4\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose it crosses the \\(y\\) axis at (\\(0\\), \\(4\\)). Dropped the minus sign of the height, reading \\(y = 4\\); the line is below the \\(x\\) axis, at \\(y = −4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line L is horizontal at height \\(−4\\), so every point has \\(y = −4\\) and it meets the \\(y\\) axis, where \\(x = 0\\), at (\\(0\\), \\(−4\\)). (bw: earlier in this chapter the same skill was used for horizontal lines and where they cross the axes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose it crosses the \\(x\\) axis at (\\(−4\\), \\(0\\)). Read the height \\(−4\\) as a crossing of the \\(x\\) axis; a horizontal line is parallel to the \\(x\\) axis and never meets it, and (\\(−4\\), \\(0\\)) has \\(y = 0\\), not \\(−4\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Bracelets of \\(1\\), \\(2\\), \\(3\\) charms use \\(10\\), \\(14\\), \\(18\\) beads. How many charms use \\(90\\) beads?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) charms"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\) charms"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\) charms"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) charms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) charms. Counted only the extra charms beyond the first bracelet \\((80 ÷ 4 = 20)\\) and gave that as the total; the first charm also counts, \\(20 + 1 = 21\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each extra charm adds \\(4\\) beads \\((14 − 10 = 4)\\). From \\(10\\) beads to \\(90\\) beads is \\(80\\) more, and \\(80 ÷ 4 = 20\\) extra charms, so \\(1 + 20 = 21\\) charms. (bw: earlier in this chapter the same skill was used for working back from a total in a spatial pattern.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\) charms. Added the \\(10\\) beads of the first bracelet to \\(90\\) instead of taking them away \\(((90 + 10) ÷ 4 = 25)\\); taking them away gives \\((90 − 10) ÷ 4 = 20\\) extra charms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) charms. Divided \\(90\\) by the \\(10\\) beads of the first bracelet \\((90 ÷ 10 = 9)\\) instead of using the step of \\(4\\) beads per extra charm."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which step is first wrong? Rule \\(y = 3x − 7\\), \\(x = −4\\). Step 1: Put in \\(x\\): \\(y = 3 × (−4) − 7\\). Step 2: \\(3 × (−4) = −12\\). Step 3: \\(−12 − 7 = −5\\), so the pair is (\\(−4\\), \\(−5\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. Thought the minus sign of \\(x\\) and the minus sign before \\(7\\) clash and must change to a plus; they do not, since the first belongs to \\(x\\) and the second is a subtraction, so \\(y = 3 × (−4) − 7\\) is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2. Read \\(3 × (−4)\\) as \\(3 − 4 = −1\\); the brackets mean multiply, so \\(3 × (−4) = −12\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Steps \\(1\\) and \\(2\\) are right. Step 3 is wrong: taking \\(7\\) away from \\(−12\\) gives \\(−19\\), not \\(−5\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step with a table value.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Read \\(−12 − 7\\) as \\(−12 + 7 = −5\\) and accepted the pair; taking \\(7\\) away from \\(−12\\) gives \\(−19\\)."
+        }
+      ]
+    }
+  ]
+}

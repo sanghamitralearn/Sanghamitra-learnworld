@@ -173,8 +173,25 @@ function tagWrongOption(item, label, optionText, feedback, catalog = MISCONCEPTI
   };
 }
 
+// The app draws a white halo behind every diagram label (MathBootcamp.css). On light text written
+// over a dark bar that halo swells the strokes until the digits run together, so turn it off there.
+function isLightFill(hex) {
+  let h = hex.replace('#', '');
+  if (h.length === 3) h = h.split('').map((c) => c + c).join('');
+  if (!/^[0-9a-f]{6}$/i.test(h)) return false;
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.85;
+}
+function noHaloOnLightText(svg) {
+  return svg.replace(/<text\b([^>]*)>/g, (tag, attrs) => {
+    const m = attrs.match(/\bfill="(#[0-9a-f]{3,6}|white)"/i);
+    if (!m || /\bstyle=/.test(attrs) || !(m[1].toLowerCase() === 'white' || isLightFill(m[1]))) return tag;
+    return `<text${attrs} style="stroke:none">`;
+  });
+}
+
 function diagramHtml(svg) {
-  const clean = svg.replace(/<!--[\s\S]*?-->\s*/g, '').replace('<svg ', '<svg style="max-width:100%;height:auto" ');
+  const clean = noHaloOnLightText(svg.replace(/<!--[\s\S]*?-->\s*/g, '')).replace('<svg ', '<svg style="max-width:100%;height:auto" ');
   return `<div class="mb-diagram" style="margin:14px 0;">${clean}</div>`;
 }
 
@@ -217,12 +234,19 @@ function convertItems(list, phase, clusterDigits, clusterNames, diagrams, label,
   });
 }
 
+// File name -> chapter key and level. A grade config can name its files differently (parseName).
+function defaultParseName(base) {
+  const m = base.match(/^(ch\d\d-.+)-level-(\d)$/);
+  return m ? { chapterKey: m[1], level: Number(m[2]) } : null;
+}
+
 function buildSeed(jsonPath, cfg = GRADE9) {
   const base = path.basename(jsonPath, '.json');
-  const m = base.match(/^(ch\d\d-.+)-level-(\d)$/);
-  if (!m) throw new Error(`Unexpected file name: ${base}`);
+  const parsed = (cfg.parseName || defaultParseName)(base);
+  if (!parsed) throw new Error(`Unexpected file name: ${base}`);
+  const m = [base, parsed.chapterKey, String(parsed.level)];
   const ch = cfg.chapters[m[1]];
-  const level = Number(m[2]);
+  const level = parsed.level;
   const clusters = cfg.clusters[base];
   if (!ch) throw new Error(`No CHAPTERS entry for ${m[1]}`);
   if (!clusters) throw new Error(`No cluster map for ${base}`);
@@ -325,7 +349,8 @@ module.exports = { chapterDocs, allQuestions };
 // Convert every chNN-...-level-N.json file in `dir` with the given grade config.
 function convertFolder(dir, cfg = GRADE9) {
   tagStats.clear();
-  for (const f of fs.readdirSync(dir).filter(f => /^ch\d\d-.+-level-\d\.json$/.test(f)).sort()) {
+  const parse = cfg.parseName || defaultParseName;
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && parse(f.slice(0, -5))).sort()) {
     buildSeed(path.join(dir, f), cfg);
   }
   const total = [...tagStats.values()].reduce((s, n) => s + n, 0);

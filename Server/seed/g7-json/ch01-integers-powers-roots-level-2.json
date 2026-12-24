@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Integer operations, estimation and context"
+    },
+    {
+      "id": "C2",
+      "name": "Factors, multiples, primes and HCF/LCM"
+    },
+    {
+      "id": "C3",
+      "name": "Squares, cubes and roots"
+    },
+    {
+      "id": "C4",
+      "name": "Indices and index laws"
+    },
+    {
+      "id": "C5",
+      "name": "Order of operations and number types"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with larger numbers and questions that take two steps. It is untimed. Write your working on paper before you choose. In this chapter a power is written like 2⁴, a square root like √49 and a cube root like ∛27. Multiplication is written × and division ÷. Every number here is an integer; a minus sign shows a negative one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Find \\(−686 ÷ 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−97\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(98\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−98\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−679\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−97\\). Counted \\(97\\) groups of \\(7\\), which is \\(7 × 97 = 679\\), and did not count the last group of \\(7\\) left in \\(686 − 679 = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(98\\). Divided \\(686 ÷ 7 = 98\\) and left the quotient positive, although a minus number divided by a plus number gives a minus."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(686 ÷ 7 = 98\\), and one minus number divided by a plus number gives a minus, so \\(−686 ÷ 7 = −98\\). (bw: multiplying and dividing integers where one is negative, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−679\\). Added the numbers, \\(−686 + 7 = −679\\), instead of dividing the first by the second."
+        }
+      ],
+      "retry_hint": "Divide the sizes first, then decide whether the answer is more or less than \\(0\\)."
+    },
+    {
+      "id": "W2",
+      "stem": "Which power equals \\(125\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3^{5}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(5 × 5 = 25\\), then \\(25 × 5 = 125\\), which used three 5s, so \\(125 = 5^{3}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5^{2}\\). Multiplied \\(5 × 5 = 25\\) and stopped one factor short; \\(5 × 5 × 5 = 125\\) needs three 5s."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5^{4}\\). Went on to a fourth \\(5\\), \\(125 × 5 = 625\\), past the \\(125\\) asked for; \\(125\\) uses three 5s."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3^{5}\\). Swapped the base and the index, so \\(5 × 5 × 5\\) became \\(3 × 3 × 3 × 3 × 3\\); \\(3^{5} = 243\\), not \\(125\\)."
+        }
+      ],
+      "retry_hint": "Try a small number, multiply it by itself again and again, and count the copies you use until you reach \\(125\\)."
+    },
+    {
+      "id": "W3",
+      "stem": "What is the largest number that divides both \\(20\\) and \\(50\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100\\). Found the lowest common multiple instead: \\(20 × 5 = 100\\) and \\(50 × 2 = 100\\), but the number asked for divides \\(20\\) and \\(50\\) and cannot be bigger than either."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\). Handed back the smaller number: \\(20\\) divides itself, but \\(50 = 20 × 2 + 10\\), so \\(20\\) does not divide \\(50\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\). Took the largest common prime, \\(5\\), but \\(10\\) also divides both numbers (\\(20 = 10 × 2\\) and \\(50 = 10 × 5\\)) and is larger."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The common factors of \\(20\\) and \\(50\\) are \\(1\\), \\(2\\), \\(5\\) and \\(10\\), and the largest is \\(10\\) (\\(20 = 10 × 2\\) and \\(50 = 10 × 5\\))."
+        }
+      ],
+      "retry_hint": "List the factors of \\(20\\) and of \\(50\\), then look for the largest number that appears in both lists."
+    },
+    {
+      "id": "W4",
+      "stem": "Which operation is done last in \\(7 + 3 × (9 − 4)^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the power of \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "the addition of \\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "the subtraction \\(9 − 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "the multiplication by \\(3\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the power of \\(2\\). Took the power as last because it is written last. The bracket \\(9 − 4 = 5\\) is worked first, and then \\(5^{2} = 25\\) is done before the multiplication and the addition."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(9 − 4 = 5\\), then \\(5^{2} = 25\\), then \\(3 × 25 = 75\\), and last \\(7 + 75 = 82\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose the subtraction \\(9 − 4\\). Named the operation done first instead of last. The bracket \\(9 − 4 = 5\\) is done first, and the final step is the addition."
+        },
+        {
+          "label": "D",
+          "text": "Chose the multiplication by \\(3\\). Added \\(7 + 3 = 10\\) first, which would leave the multiplication for last: \\(10 × 25 = 250\\). The multiplication \\(3 × 25 = 75\\) is done before the \\(7\\) is added."
+        }
+      ],
+      "retry_hint": "Work the expression out one operation at a time, and write down which operation you did on each line."
+    },
+    {
+      "id": "W5",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((−12)^{2} = −144\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((−12)^{2} = 24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((−12)^{2} = −12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((−12)^{2} = 144\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((−12)^{2} = −144\\). Multiplied \\(12 × 12 = 144\\) and kept the minus sign from the base. Two minus signs multiply to a plus, so \\((−12) × (−12) = 144\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((−12)^{2} = 24\\). Added \\(12 + 12 = 24\\), doubling the base instead of multiplying it by itself. The square is \\((−12) × (−12) = 144\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((−12)^{2} = −12\\). Handed back the base, \\(−12\\), without squaring it. The square is \\((−12) × (−12) = 144\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((−12) × (−12) = 144\\), because two minus signs multiply to a plus."
+        }
+      ],
+      "retry_hint": "Multiply \\(−12\\) by itself and decide the sign of the answer, then compare each statement."
+    },
+    {
+      "id": "W6",
+      "stem": "A pupil writes \\(5^{2} − 3^{2} = 4\\). Which reply is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Correct as written"
+        },
+        {
+          "label": "B",
+          "text": "Wrong; it equals \\(34\\)"
+        },
+        {
+          "label": "C",
+          "text": "Wrong; it equals \\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "Wrong; it equals \\(19\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Correct as written. Subtracted the bases first, \\(5 − 3 = 2\\), then squared to get \\(4\\), but \\(5^{2} − 3^{2} = 25 − 9 = 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Wrong; it equals \\(34\\). Added the squares, \\(25 + 9 = 34\\), but the sign between them is a minus, so \\(25 − 9 = 16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(5^{2} = 25\\) and \\(3^{2} = 9\\), so \\(5^{2} − 3^{2} = 25 − 9 = 16\\), and \\(4\\) is wrong."
+        },
+        {
+          "label": "D",
+          "text": "Chose Wrong; it equals \\(19\\). Squared only the \\(5\\) and doubled the \\(3\\), \\(25 − 6 = 19\\), but \\(3^{2} = 3 × 3 = 9\\), so \\(25 − 9 = 16\\)."
+        }
+      ],
+      "retry_hint": "Work out \\(5^{2}\\) and \\(3^{2}\\) each on its own before you combine them."
+    },
+    {
+      "id": "W7",
+      "stem": "How many of \\(1\\); \\(9\\); \\(11\\); \\(15\\); \\(17\\); \\(19\\) are prime?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The primes are \\(11\\), \\(17\\) and \\(19\\). \\(1\\) has one factor, \\(9 = 3 × 3\\) and \\(15 = 3 × 5\\), so the count is \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\). Counted \\(1\\) as a prime as well: \\(3 + 1 = 4\\), but a prime has exactly two factors and \\(1\\) has only one."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\). Counted \\(9\\) and \\(15\\) as primes because they are odd: \\(3 + 2 = 5\\), but \\(9 = 3 × 3\\) and \\(15 = 3 × 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Counted every number in the list because all six are odd, but \\(1\\), \\(9\\) and \\(15\\) are not prime."
+        }
+      ],
+      "retry_hint": "Check each number in turn for a factor other than \\(1\\) and itself, and count the ones with none."
+    },
+    {
+      "id": "W8",
+      "stem": "Which of these equals \\(7 + 9 × 10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((7 + 9) × 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9 × 10 + 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7 × 9 + 10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7 × 9 × 10\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((7 + 9) × 10\\). Added inside the bracket first, \\(7 + 9 = 16\\), and then \\(16 × 10 = 160\\). The expression \\(7 + 9 × 10\\) is \\(9 × 10 = 90\\) and \\(7 + 90 = 97\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(7 + 9 × 10 = 7 + 90 = 97\\) and \\(9 × 10 + 7 = 90 + 7 = 97\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7 × 9 + 10\\). Multiplied the first two numbers, \\(7 × 9 = 63\\), and added \\(10\\) to get \\(73\\). The expression \\(7 + 9 × 10\\) is \\(9 × 10 = 90\\) and \\(7 + 90 = 97\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7 × 9 × 10\\). Multiplied all three numbers, \\(7 × 9 = 63\\) and \\(63 × 10 = 630\\). The expression \\(7 + 9 × 10\\) is \\(9 × 10 = 90\\) and \\(7 + 90 = 97\\)."
+        }
+      ],
+      "retry_hint": "Work out the expression in the question, then work out each option and compare with it."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Find the missing number: \\(−27\\) + ☐ = \\(−47\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−74\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−21\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−74\\). Added \\(−47 + (−27) = −74\\) instead of undoing the addition, so the blank came out as the two numbers joined."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20\\). Subtracted the other way round, \\(−27 − (−47) = 20\\), which gives the blank the wrong sign: \\(−27 + 20 = −7\\), not \\(−47\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The blank is \\(−47 − (−27) = −20\\), and check: \\(−27 + (−20) = −47\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers finding a missing integer in a sum.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−21\\). Counted the steps from \\(−27\\) to \\(−47\\) as \\(21\\) by including \\(−27\\) itself, so wrote \\(−21\\); the gap is \\(−47 − (−27) = −20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Write \\(5^{3} × 5^{2}\\) as a single power.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5^{6}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5^{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25^{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5^{1}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5^{6}\\). Multiplied the indices, \\(3 × 2 = 6\\), instead of adding them, \\(3 + 2 = 5\\), for powers with the same base."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Same base \\(5\\), so add the indices: \\(3 + 2 = 5\\), giving \\(5^{5}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25^{5}\\). Multiplied the bases, \\(5 × 5 = 25\\), and added the indices; the base must stay \\(5\\) because the bases match."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5^{1}\\). Subtracted the indices, \\(3 − 2 = 1\\), as for a division; a product needs the indices added."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Which of \\(3\\); \\(4\\); \\(8\\); \\(9\\) divide \\(756\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\), \\(4\\), \\(8\\) and \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) and \\(9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) and \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\), \\(4\\) and \\(9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\), \\(4\\), \\(8\\) and \\(9\\). Took \\(756\\) as divisible by \\(8\\) because \\(56\\) is divisible by \\(4\\), but \\(8\\) needs the last three digits, and \\(8 × 94 = 752\\) leaves a remainder of \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) and \\(9\\). Looked at the last digit only for \\(4\\) and saw that \\(6\\) is not a multiple of \\(4\\), but \\(4\\) needs the last two digits, and \\(56 = 4 × 14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) and \\(4\\). Added the digits to \\(7 + 5 + 6 = 18\\) and stopped, treating \\(18\\) as a multiple of \\(3\\) only, but \\(18 = 9 × 2\\), so \\(9\\) divides \\(756\\) as well."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The digits add to \\(7 + 5 + 6 = 18\\), so \\(3\\) and \\(9\\) pass; the last two digits \\(56 = 4 × 14\\), so \\(4\\) passes; \\(8 × 94 = 752\\) leaves \\(4\\), so \\(8\\) fails."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Which placement of brackets makes \\(2 × 6 − 3 + 4\\) equal to \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2 × 6 − (3 + 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2 × (6 − 3) + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((2 × 6) − 3 + 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2 × (6 − 3 + 4)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Bracketing \\(3 + 4\\) gives \\(2 × 6 − (3 + 4) = 12 − 7 = 5\\). (bw: declared extension: no Stage 7 source covers brackets or the order of operations.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2 × (6 − 3) + 4\\). Bracketed the middle pair, so \\(6 − 3 = 3\\) is multiplied by \\(2\\): \\(2 × 3 = 6\\) and \\(6 + 4 = 10\\), not \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((2 × 6) − 3 + 4\\). Put the bracket round \\(2 × 6\\), which is done first anyway, so nothing changes: \\(12 − 3 = 9\\) and \\(9 + 4 = 13\\), not \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2 × (6 − 3 + 4)\\). Bracketed everything after the \\(2\\), so \\(6 − 3 + 4 = 7\\) and \\(2 × 7 = 14\\), not \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Work out \\((−6)^{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−216\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(216\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−18\\). Multiplied \\(−6 × 3 = −18\\), using the index as a multiplier. The cube means three factors of \\(−6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Multiplied \\((−6) × (−6) = 36\\) and stopped after two factors. The third factor gives \\(36 × (−6) = −216\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((−6) × (−6) = 36\\), then \\(36 × (−6) = −216\\), because a plus times a minus is a minus."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(216\\). Multiplied \\(6 × 6 × 6 = 216\\) and wrote it with a plus sign. But two of the minus signs pair up to a plus and the third remains, so the answer has a minus sign."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Find the HCF of \\(2^{4} × 3 × 5\\) and \\(2^{3} × 5^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2^{4} × 5^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2^{3} × 3 × 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2^{3} × 5^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2^{3} × 5\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2^{4} × 5^{2}\\). Took the higher index of each shared prime, \\(2^{4}\\) and \\(5^{2}\\), but the HCF takes the lower indices, \\(2^{3}\\) and \\(5\\), giving \\(2^{3} × 5 = 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2^{3} × 3 × 5\\). Kept the \\(3\\) from the first number, \\(2^{3} × 3 × 5 = 120\\), but the second number has no factor \\(3\\), so only \\(2^{3} × 5 = 40\\) is common."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2^{3} × 5^{2}\\). Gave the second number back, \\(2^{3} × 5^{2} = 200\\), but \\(200\\) does not divide \\(240\\); the HCF is \\(2^{3} × 5 = 40\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The shared primes are \\(2\\) and \\(5\\); take the lower index of each, \\(2^{3}\\) and \\(5^{1}\\), so the HCF is \\(2^{3} × 5 = 40\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Estimate \\(31 × 28\\) by rounding each to the nearest ten.",
+      "options": [
+        {
+          "label": "A",
+          "text": "about \\(900\\)"
+        },
+        {
+          "label": "B",
+          "text": "about \\(600\\)"
+        },
+        {
+          "label": "C",
+          "text": "about \\(840\\)"
+        },
+        {
+          "label": "D",
+          "text": "about \\(90\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(31\\) rounds to \\(30\\) and \\(28\\) rounds to \\(30\\), and \\(30 × 30 = 900\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers estimating a product by rounding.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose about \\(600\\). Cut both numbers down to the tens below, \\(30\\) and \\(20\\), instead of rounding \\(28\\) up to \\(30\\), so \\(30 × 20 = 600\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose about \\(840\\). Rounded only \\(31\\) to \\(30\\) and kept \\(28\\) as it is, so multiplied \\(30 × 28 = 840\\) instead of rounding both numbers."
+        },
+        {
+          "label": "D",
+          "text": "Chose about \\(90\\). Rounded to \\(30\\) and \\(30\\) correctly, then worked \\(3 × 3 = 9\\) and added only one of the two zeros, giving \\(90\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Find the missing exponent: \\(2^{\\square} = 32\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "the exponent is \\(16\\)"
+        },
+        {
+          "label": "B",
+          "text": "the exponent is \\(5\\)"
+        },
+        {
+          "label": "C",
+          "text": "the exponent is \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "the exponent is \\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the exponent is \\(16\\). Divided \\(32\\) by the base, \\(32 ÷ 2 = 16\\), and took that as the exponent; one division removes a single \\(2\\), it does not count them."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply 2s until the product reaches \\(32\\): \\(2\\), \\(4\\), \\(8\\), \\(16\\), \\(32\\) uses five 2s, so \\(2^{5} = 32\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose the exponent is \\(4\\). Multiplied four 2s and stopped, \\(2 × 2 × 2 × 2 = 16\\), one factor short of \\(32\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose the exponent is \\(6\\). Counted six 2s by starting the doubling from \\(1\\) as well, \\(1\\), \\(2\\), \\(4\\), \\(8\\), \\(16\\), \\(32\\); the \\(1\\) is not a factor of \\(32\\) here."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Find the lowest common multiple (LCM) of \\(16\\) and \\(24\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "LCM = \\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "LCM = \\(384\\)"
+        },
+        {
+          "label": "C",
+          "text": "LCM = \\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "LCM = \\(40\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(16 = 2^{4}\\) and \\(24 = 2^{3} × 3\\), so take the highest power of each prime: \\(2^{4} × 3 = 48\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose LCM = \\(384\\). Multiplied the two numbers: \\(16 × 24 = 384\\), but that is not the lowest common multiple, because \\(16\\) and \\(24\\) share the factor \\(8\\) and \\(384 = 48 × 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose LCM = \\(8\\). Found the highest common factor instead: \\(16 = 8 × 2\\) and \\(24 = 8 × 3\\), but a common multiple cannot be smaller than \\(24\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose LCM = \\(40\\). Added the two numbers: \\(16 + 24 = 40\\), but \\(40\\) is not a multiple of \\(16\\) (\\(16 × 2 = 32\\), \\(16 × 3 = 48\\))."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Which is larger, \\(3 + 4 × 5\\) or \\((3 + 4) × 5\\), and by how much?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3 + 4 × 5\\), by \\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((3 + 4) × 5\\), by \\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((3 + 4) × 5\\), by \\(58\\)"
+        },
+        {
+          "label": "D",
+          "text": "They are equal"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3 + 4 × 5\\), by \\(11\\). Worked \\((3 + 4) × 5\\) as \\(7 + 5 = 12\\), adding after the bracket instead of multiplying. Then \\(23 − 12 = 11\\) made the first look larger, but \\(7 × 5 = 35\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3 + 4 × 5 = 3 + 20 = 23\\) and \\((3 + 4) × 5 = 7 × 5 = 35\\), so the second is larger by \\(35 − 23 = 12\\). (bw: declared extension: no Stage 7 source covers brackets or the order of operations.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((3 + 4) × 5\\), by \\(58\\). Added the two values, \\(35 + 23 = 58\\), instead of finding their difference. The difference is \\(35 − 23 = 12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose They are equal. Ignored the bracket in the second expression, so both became \\(3 + 4 × 5 = 23\\). With the bracket, \\(7 × 5 = 35\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Work out \\(\\sqrt[3]{−343}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−7\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\). Found \\(7 × 7 × 7 = 343\\) and dropped the minus sign. The cube root keeps the sign, since \\((−7) × (−7) × (−7) = −343\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−6\\). Cubed \\(6\\) as \\(6 × 6 × 6 = 216\\), found it close to \\(343\\), and settled for \\(−6\\). The exact match is \\(7 × 7 × 7 = 343\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−49\\). Divided \\(343 ÷ 7 = 49\\) to test the number \\(7\\), then reported that quotient with the minus sign. The cube root is the number tested, \\(−7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7 × 7 × 7 = 343\\), so with the minus sign \\((−7) × (−7) × (−7) = −343\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Which list has every number below \\(50\\) with exactly three factors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\), \\(9\\), \\(25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\), \\(9\\), \\(16\\), \\(25\\), \\(36\\), \\(49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\), \\(9\\), \\(25\\), \\(49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\), \\(8\\), \\(9\\), \\(25\\), \\(27\\), \\(49\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\), \\(9\\), \\(25\\). Stopped at \\(25\\) and missed \\(49 = 7 × 7\\), which has the three factors \\(1\\), \\(7\\) and \\(49\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\), \\(9\\), \\(16\\), \\(25\\), \\(36\\), \\(49\\). Took every square as having three factors, but \\(16\\) has \\(1\\), \\(2\\), \\(4\\), \\(8\\) and \\(16\\), which is five."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Only the squares of primes have exactly three factors: \\(2^{2} = 4\\), \\(3^{2} = 9\\), \\(5^{2} = 25\\) and \\(7^{2} = 49\\) (\\(11^{2} = 121\\) is above \\(50\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\), \\(8\\), \\(9\\), \\(25\\), \\(27\\), \\(49\\). Added \\(8 = 2^{3}\\) and \\(27 = 3^{3}\\) as prime powers, but \\(8\\) has the four factors \\(1\\), \\(2\\), \\(4\\) and \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "A lift at floor \\(−3\\) goes up \\(9\\) floors, then down \\(14\\). Which floor now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "floor \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "floor \\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "floor \\(−5\\)"
+        },
+        {
+          "label": "D",
+          "text": "floor \\(−8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose floor \\(2\\). Reversed both moves, going down \\(9\\) and up \\(14\\): \\(−3 − 9 + 14 = 2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose floor \\(8\\). Worked \\(−3 + 9 − 14\\) and kept the size \\(8\\) but dropped its minus sign, placing the lift above ground; \\(6 − 14\\) lands \\(8\\) floors below \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose floor \\(−5\\). Started the lift at floor \\(0\\) instead of floor \\(−3\\), so only \\(9 − 14 = −5\\) was worked."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(−3 + 9 = 6\\), then \\(6 − 14 = −8\\), which is floor \\(−8\\). (bw: extended here beyond Stage 7, as no Stage 7 source covers integers in a lift context.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Write \\((3^{2})^{3}\\) as a single power.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3^{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3^{6}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3^{8}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3^{5}\\). Added the indices, \\(2 + 3 = 5\\), as for a product; here \\(3^{2}\\) is itself cubed, so the indices multiply."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9^{2}\\). Multiplied the base by the outer index, \\(3 × 3 = 9\\), and kept the inner index \\(2\\); the base stays \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((3^{2})^{3} = 3^{2} × 3^{2} × 3^{2}\\), whose index is \\(2 + 2 + 2 = 6\\), so the result is \\(3^{6}\\). (bw: power of a power, extended here beyond Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3^{8}\\). Raised the inner index to the outer one, \\(2^{3} = 8\\), instead of multiplying the indices, \\(2 × 3 = 6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Write \\(504\\) as a product of prime powers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2^{3} × 3^{2} × 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2^{2} × 3^{3} × 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2^{3} × 9 × 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2^{3} × 3 × 7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(504 = 2 × 252 = 2 × 2 × 126 = 2 × 2 × 2 × 63 = 2 × 2 × 2 × 3 × 21 = 2 × 2 × 2 × 3 × 3 × 7\\), so \\(2^{3} × 3^{2} × 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2^{2} × 3^{3} × 7\\). Swapped the indices of \\(2\\) and \\(3\\), but \\(2^{2} × 3^{3} × 7 = 756\\) and not \\(504\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2^{3} × 9 × 7\\). Left \\(9\\) unsplit, but \\(9 = 3 × 3\\) is not prime, so it must be written as \\(3^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2^{3} × 3 × 7\\). Counted only one \\(3\\) when dividing, but \\(2^{3} × 3 × 7 = 168\\), and \\(504 = 168 × 3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "True or false, and why: the difference of two natural numbers is always natural.",
+      "options": [
+        {
+          "label": "A",
+          "text": "True, because \\(9 − 4 = 5\\) is natural"
+        },
+        {
+          "label": "B",
+          "text": "False, because \\(4 − 9 = −5\\) is not natural"
+        },
+        {
+          "label": "C",
+          "text": "True, because natural numbers are never negative"
+        },
+        {
+          "label": "D",
+          "text": "False, because subtraction is not commutative"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose True, because \\(9 − 4 = 5\\) is natural. Tested one example only, with the larger number first. One example cannot show \"always\", and \\(4 − 9 = −5\\) is not natural."
+        },
+        {
+          "label": "B",
+          "text": "Correct. One counterexample settles it: \\(4 − 9 = −5\\) is not natural, so the claim is false. Corrected: the difference of two natural numbers is always an integer. (bw: declared extension: no Stage 7 source covers natural numbers as a set.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose True, because natural numbers are never negative. Used the fact that each number is positive, but a difference of two positive numbers can be negative: \\(4 − 9 = −5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose False, because subtraction is not commutative. Gave the right verdict with the wrong reason. Order matters, since \\(9 − 4 = 5\\) but \\(4 − 9 = −5\\), yet the reason is that \\(−5\\) is not natural."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Work out \\(\\sqrt{25 + 144}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(169\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(149\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(169\\). Added \\(25 + 144 = 169\\) and stopped without taking the root. The root of that sum is \\(13\\), since \\(13 × 13 = 169\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17\\). Took \\(\\sqrt{25} = 5\\) and \\(\\sqrt{144} = 12\\) separately and added them, \\(5 + 12 = 17\\). The root covers the whole sum, \\(25 + 144 = 169\\), and \\(13 × 13 = 169\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(149\\). Took \\(\\sqrt{25} = 5\\) and then added \\(144\\), applying the root to the first number only. The bracket puts both numbers inside the root: \\(25 + 144 = 169\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(25 + 144 = 169\\) and \\(13 × 13 = 169\\), so \\(\\sqrt{169} = 13\\). (bw: no Stage 7 source covers roots and powers, extended here beyond Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "The HCF of \\(18\\) and another number is \\(6\\). Which could it be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(126\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(114\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(112\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(105\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(126\\). Picked a multiple of \\(18\\), \\(18 × 7 = 126\\), but then \\(18\\) divides both numbers, so their HCF is \\(18\\), not \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(114 = 6 × 19\\) and \\(18 = 6 × 3\\), and \\(19\\) and \\(3\\) share no factor, so the HCF of \\(18\\) and \\(114\\) is \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(112\\). Checked only that \\(2\\) divides it, but \\(3\\) does not divide \\(112\\), so the HCF of \\(18\\) and \\(112\\) is \\(2\\), not \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(105\\). Checked only that \\(3\\) divides it, but \\(105\\) is odd, so the HCF of \\(18\\) and \\(105\\) is \\(3\\), not \\(6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Work out \\(−45 − (−17) − 30\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−58\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−92\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−57\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Taking away \\(−17\\) adds \\(17\\): \\(−45 + 17 = −28\\), then \\(−28 − 30 = −58\\). (bw: adding and subtracting integers, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−92\\). Subtracted \\(17\\) as \\(−45 − 17 − 30 = −92\\), reading − \\((−17)\\) as a plain − \\(17\\), so the bracketed minus did not turn it into a plus."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\). Added the \\(30\\) instead of taking it away, \\(−45 + 17 + 30 = 2\\), ignoring the minus sign in front of the \\(30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−57\\). Counted \\(−28\\) itself as the first of the \\(30\\) steps left, so moved only \\(29\\) steps: \\(−45 + 17 − 29 = −57\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Which power has the greatest value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3^{5}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6^{3}\\). Multiplied each base by its index and took the largest, \\(6 × 3 = 18\\); but \\(6^{3} = 216\\) is less than \\(4^{4} = 256\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7^{2}\\). Compared the bases and took the largest, \\(7\\); but \\(7^{2} = 49\\) is the smallest of the four."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3^{5} = 243\\), \\(4^{4} = 256\\), \\(6^{3} = 216\\) and \\(7^{2} = 49\\), so \\(4^{4}\\) is the greatest. (bw: positive indices, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3^{5}\\). Compared the indices and took the largest, \\(5\\); but \\(3^{5} = 243\\) is less than \\(4^{4} = 256\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Find the highest common factor (HCF) of \\(60\\) and \\(72\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "HCF = \\(360\\)"
+        },
+        {
+          "label": "B",
+          "text": "HCF = \\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "HCF = \\(24\\)"
+        },
+        {
+          "label": "D",
+          "text": "HCF = \\(12\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose HCF = \\(360\\). Found the lowest common multiple instead: \\(60 × 6 = 360\\) and \\(72 × 5 = 360\\), but a common factor cannot be bigger than \\(60\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose HCF = \\(6\\). Used each shared prime once, \\(2 × 3 = 6\\), and ignored the indices, but both numbers contain \\(2^{2}\\), so the HCF is \\(2^{2} × 3 = 12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose HCF = \\(24\\). Took the higher power of \\(2\\), so \\(2^{3} × 3 = 24\\), but the HCF takes the lower power, and \\(60 = 2^{2} × 3 × 5\\) has only \\(2^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(60 = 2^{2} × 3 × 5\\) and \\(72 = 2^{3} × 3^{2}\\). The lowest power of each shared prime gives \\(2^{2} × 3 = 12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Work out \\((9 − 4)^{2} × 5 + 7\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(125\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(300\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(132\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−64\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(125\\). Worked out \\((9 − 4)^{2} × 5 = 25 × 5 = 125\\) and stopped, leaving out the + \\(7\\). Adding it gives \\(125 + 7 = 132\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(300\\). Added \\(5 + 7 = 12\\) before multiplying, giving \\(25 × 12 = 300\\). The multiplication comes before the addition: \\(25 × 5 = 125\\), then \\(125 + 7 = 132\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(9 − 4 = 5\\), then \\(5^{2} = 25\\), then \\(25 × 5 = 125\\), and last \\(125 + 7 = 132\\). (bw: declared extension: no Stage 7 source covers brackets, powers or the order of operations.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−64\\). Ignored the bracket, so the power acted on the \\(4\\) alone: \\(9 − 16 × 5 + 7 = 9 − 80 + 7 = −64\\). The bracket \\(9 − 4 = 5\\) comes first, then \\(5^{2} = 25\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Which has the greatest value?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt{400}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\sqrt[3]{729}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2^{4}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−5^{2}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\sqrt{400} = 20\\) because \\(20 × 20 = 400\\), and the others are \\(\\sqrt[3]{729} = 9\\), \\(2^{4} = 16\\) and \\(−5^{2} = −25\\). (bw: no Stage 7 source covers roots and powers, extended here beyond Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\sqrt[3]{729}\\). Divided \\(729 ÷ 3 = 243\\), thirding the number instead of taking its cube root, so it looked far the largest. The cube root is \\(9\\), since \\(9 × 9 × 9 = 729\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2^{4}\\). Wrote \\(2\\) and \\(4\\) together as \\(24\\), so it looked larger than \\(20\\). But \\(2^{4} = 2 × 2 × 2 × 2 = 16\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−5^{2}\\). Dropped the minus sign and squared \\(5\\) to get \\(25\\), so it looked the largest. But \\(−5^{2}\\) is minus \\(5 × 5\\), which is \\(−25\\), the smallest of the four."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "The LCM of two numbers is always their product: which pair disproves it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) and \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) and \\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) and \\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) and \\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) and \\(9\\). Judged that they share a factor because \\(4 = 2^{2}\\) and \\(9 = 3^{2}\\) are both squares, but they share only \\(1\\), so the LCM is \\(36 = 4 × 9\\) and the pair agrees."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The LCM of \\(6\\) and \\(10\\) is \\(30\\), but \\(6 × 10 = 60\\), so the product is not always the LCM."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) and \\(7\\). Took the larger number \\(7\\) as the LCM, which differs from \\(5 × 7 = 35\\), but the LCM of \\(5\\) and \\(7\\) is \\(35\\), so the pair agrees."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\) and \\(8\\). Listed the multiples of \\(3\\) and of \\(8\\) and found the first shared one, \\(24\\), which equals \\(3 × 8\\), so the pair agrees with the claim."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "\\(−26 + 38 − (−49)\\) = ☐",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−61\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(61\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−61\\). Added \\(12 + 49 = 61\\) correctly, then gave the total the minus sign of the first number, \\(−26\\), though \\(38\\) and \\(49\\) outweigh it."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(−26 + 38 = 12\\), and taking away \\(−49\\) adds \\(49\\), so \\(12 + 49 = 61\\). (bw: earlier in this chapter the same skill was used for adding and subtracting three integers with a double minus.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\). Worked \\(−26 + 38 = 12\\) and stopped there, leaving the last part, − \\((−49)\\), unused."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\). Counted \\(12\\) itself as the first of the \\(49\\) steps right, so moved only \\(48\\) steps: \\(12 + 48 = 60\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Which is greatest: \\(9^{2}\\); \\(3^{5}\\); \\(5^{4}\\); \\(7^{3}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the first power"
+        },
+        {
+          "label": "B",
+          "text": "the second power"
+        },
+        {
+          "label": "C",
+          "text": "the fourth power"
+        },
+        {
+          "label": "D",
+          "text": "the third power"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the first power. Added each base to its index, \\(9 + 2 = 11\\) being the largest sum, and picked \\(9^{2}\\); but \\(9^{2} = 81\\) is the smallest of the four."
+        },
+        {
+          "label": "B",
+          "text": "Chose the second power. Compared the indices and took the largest, \\(5\\), so picked \\(3^{5}\\); but \\(3^{5} = 243\\) is less than \\(5^{4} = 625\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose the fourth power. Swapped the base and the index in each power, so \\(7^{3}\\) became \\(3^{7}\\), the largest of the four swapped numbers; but \\(7^{3} = 343\\) is less than \\(5^{4} = 625\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(9^{2} = 81\\), \\(3^{5} = 243\\), \\(5^{4} = 625\\) and \\(7^{3} = 343\\), so \\(5^{4}\\), the third power, is the greatest. (bw: earlier in this chapter the same skill was used for comparing powers by value.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "What is the largest number that divides both \\(54\\) and \\(90\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "HCF = \\(270\\)"
+        },
+        {
+          "label": "B",
+          "text": "HCF = \\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "HCF = \\(18\\)"
+        },
+        {
+          "label": "D",
+          "text": "HCF = \\(36\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose HCF = \\(270\\). Gave the lowest common multiple, \\(2 × 3^{3} × 5 = 270\\), which is a multiple of both numbers \\((270 = 54 × 5 = 90 × 3)\\), but the HCF is a factor of both and is at most \\(54\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose HCF = \\(12\\). Read \\(3^{2}\\) as \\(3 × 2 = 6\\) and multiplied by the shared \\(2\\), so \\(2 × 6 = 12\\), but \\(3^{2} = 3 × 3 = 9\\) and the HCF is \\(2 × 9 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(54 = 2 × 3^{3}\\) and \\(90 = 2 × 3^{2} × 5\\). The lowest power of each shared prime gives \\(2 × 3^{2} = 18\\). (bw: earlier in this chapter the same skill was used for finding an HCF from prime factors.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose HCF = \\(36\\). Subtracted the two numbers: \\(90 − 54 = 36\\), but \\(36\\) does not divide \\(54\\) (\\(36 × 1 = 36\\), \\(36 × 2 = 72\\))."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Find the value of \\((15 − 6) × 4^{2} + 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(147\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(75\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(57\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(171\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(15 − 6 = 9\\), then \\(4^{2} = 16\\), then \\(9 × 16 = 144\\), and last \\(144 + 3 = 147\\). (bw: earlier in this chapter the same skill was used for evaluating an expression with a bracket, a power, a product and a sum.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(75\\). Read \\(4^{2}\\) as \\(4 × 2 = 8\\) instead of \\(4 × 4 = 16\\), so \\(9 × 8 + 3 = 75\\). With \\(4^{2} = 16\\), the value is \\(9 × 16 + 3 = 147\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(57\\). Read \\(4^{2}\\) as \\(4 + 2 = 6\\) instead of \\(4 × 4 = 16\\), so \\(9 × 6 + 3 = 57\\). With \\(4^{2} = 16\\), the value is \\(9 × 16 + 3 = 147\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(171\\). Added \\(16 + 3 = 19\\) before multiplying, giving \\(9 × 19 = 171\\). The multiplication comes first: \\(9 × 16 = 144\\), then \\(144 + 3 = 147\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Which of these is the largest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\sqrt[3]{512}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\sqrt{361}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\sqrt{144 + 81}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\sqrt{144}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\sqrt[3]{512}\\). Took half of \\(512\\), which is \\(256\\), in place of the cube root, so it looked the largest. The cube root is \\(8\\), since \\(8 × 8 × 8 = 512\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(19 × 19 = 361\\), so \\(\\sqrt{361} = 19\\); the others are \\(\\sqrt[3]{512} = 8\\), \\(\\sqrt{144 + 81} = \\sqrt{225} = 15\\) and \\(\\sqrt{144} = 12\\). (bw: earlier in this chapter the same skill was used for comparing roots and powers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\sqrt{144 + 81}\\). Rooted each term and added, \\(12 + 9 = 21\\), so it looked the largest. The sum comes first: \\(144 + 81 = 225\\), and \\(\\sqrt{225} = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\sqrt{144}\\). Gave the \\(144\\) under the root as the value, so it looked the largest. The root is \\(12\\), since \\(12 × 12 = 144\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Someone says every HCF is below both numbers. Which pair proves them wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) and \\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\) and \\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) and \\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) and \\(10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The HCF of \\(6\\) and \\(12\\) is \\(6\\), which is not below \\(6\\), so the claim fails for this pair. (bw: earlier in this chapter the same skill was used for finding a pair that breaks a claim about LCMs.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\) and \\(21\\). Gave the LCM \\(42\\) as the HCF, which is above both, but the HCF of \\(14\\) and \\(21\\) is \\(7\\), below both."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) and \\(12\\). Gave the smaller number \\(8\\) back as the HCF, but the HCF of \\(8\\) and \\(12\\) is \\(4\\), below both."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) and \\(10\\). Gave the product \\(90\\) as the HCF, which is above both, but the HCF of \\(9\\) and \\(10\\) is \\(1\\), below both."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Rounding each factor to the nearest ten, estimate \\((−38) × 21\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "about \\(800\\)"
+        },
+        {
+          "label": "B",
+          "text": "about \\(−20\\)"
+        },
+        {
+          "label": "C",
+          "text": "about \\(−840\\)"
+        },
+        {
+          "label": "D",
+          "text": "about \\(−800\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose about \\(800\\). Multiplied \\(40 × 20 = 800\\) after rounding both numbers, but left off the minus sign, although one of the factors is a minus number."
+        },
+        {
+          "label": "B",
+          "text": "Chose about \\(−20\\). Added the rounded numbers, \\(−40 + 20 = −20\\), instead of multiplying them."
+        },
+        {
+          "label": "C",
+          "text": "Chose about \\(−840\\). Rounded only \\(−38\\) to \\(−40\\) and multiplied by the unrounded \\(21\\): \\((−40) × 21 = −840\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(−38\\) rounds to \\(−40\\) and \\(21\\) rounds to \\(20\\), and \\((−40) × 20 = −800\\). (bw: earlier in this chapter the same skill was used for estimating a product by rounding each factor.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "How many 3s multiplied together make \\(729\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) threes"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) threes"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) threes"
+        },
+        {
+          "label": "D",
+          "text": "\\(243\\) threes"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) threes. Stopped at \\(3 × 3 × 3 × 3 × 3 = 243\\) and did not multiply by the sixth \\(3\\), which gives \\(729\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\) threes. Found that \\(9 × 9 × 9 = 729\\) and gave the number \\(9\\) as the count, but \\(9\\) is a factor in that product, not the number of 3s."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Multiply by \\(3\\) until the product reaches \\(729\\): \\(3\\), \\(9\\), \\(27\\), \\(81\\), \\(243\\), \\(729\\) uses six 3s, so \\(3^{6} = 729\\). (bw: earlier in this chapter the same skill was used for finding a missing exponent.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(243\\) threes. Divided \\(729\\) by \\(3\\) once, \\(729 ÷ 3 = 243\\), and read the quotient as the count; one division removes a single \\(3\\) and does not count them."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "What is the smallest number that both \\(12\\) and \\(18\\) divide into exactly?",
+      "options": [
+        {
+          "label": "A",
+          "text": "LCM = \\(30\\)"
+        },
+        {
+          "label": "B",
+          "text": "LCM = \\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "LCM = \\(108\\)"
+        },
+        {
+          "label": "D",
+          "text": "LCM = \\(36\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose LCM = \\(30\\). Added the two numbers: \\(12 + 18 = 30\\), but \\(30\\) is not a multiple of \\(12\\) (\\(12 × 2 = 24\\), \\(12 × 3 = 36\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose LCM = \\(18\\). Handed back the larger number, but \\(18\\) is not a multiple of \\(12\\) (\\(12 × 1 = 12\\), \\(12 × 2 = 24\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose LCM = \\(108\\). Divided the product by the shared prime \\(2\\): \\(12 × 18 = 216\\) and \\(216 ÷ 2 = 108\\), but \\(12\\) and \\(18\\) share \\(6\\), so the product must be divided by \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(12 = 2^{2} × 3\\) and \\(18 = 2 × 3^{2}\\), so the highest powers give \\(2^{2} × 3^{2} = 36\\) (\\(12 × 3 = 36\\) and \\(18 × 2 = 36\\)). (bw: earlier in this chapter the same skill was used for finding the lowest common multiple of two numbers.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which is larger, \\(5 − 2^{2}\\) or \\((5 − 2)^{2}\\), and by how much?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((5 − 2)^{2}\\), by \\(20\\)"
+        },
+        {
+          "label": "B",
+          "text": "They are equal"
+        },
+        {
+          "label": "C",
+          "text": "\\((5 − 2)^{2}\\), by \\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5 − 2^{2}\\), by \\(8\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((5 − 2)^{2}\\), by \\(20\\). Squared each number in the bracket separately, \\(5^{2} − 2^{2} = 25 − 4 = 21\\), instead of working out \\(5 − 2 = 3\\) first. Then \\(21 − 1 = 20\\), but the real value is \\(3^{2} = 9\\) and the margin is \\(9 − 1 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose They are equal. Read \\(5 − 2^{2}\\) as \\((5 − 2)^{2}\\), so both expressions became \\(3^{2} = 9\\). In fact \\(5 − 2^{2} = 5 − 4 = 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(5 − 2^{2} = 5 − 4 = 1\\) and \\((5 − 2)^{2} = 3^{2} = 9\\), so the second is larger by \\(9 − 1 = 8\\). (bw: earlier in this chapter the same skill was used for comparing two expressions that differ by a bracket.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5 − 2^{2}\\), by \\(8\\). Subtracted the values in the wrong order, \\(1 − 9 = −8\\), and read it as the first expression being larger. The larger value is \\(9\\), from \\((5 − 2)^{2}\\), and \\(9 − 1 = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Find the missing number: ☐³ = \\(−216\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−72\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−108\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−72\\). Divided \\(−216 ÷ 3 = −72\\), thirding the number as if ☐³ meant ☐ × \\(3\\). The cube means ☐ used three times, and \\((−6) × (−6) × (−6) = −216\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(6 × 6 × 6 = 216\\), so with the minus sign \\((−6) × (−6) × (−6) = −216\\). (bw: earlier in this chapter the same skill was used for finding a cube root of a number with a minus sign.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−108\\). Divided \\(−216 ÷ 2 = −108\\), halving the number instead of finding the number used three times. The cube root is \\(−6\\), since \\((−6) × (−6) × (−6) = −216\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Found \\(6 × 6 × 6 = 216\\) and dropped the minus sign. Three factors of \\(6\\) give \\(216\\), but \\((−6) × (−6) × (−6) = −216\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "How many numbers from \\(30\\) to \\(200\\) have exactly three factors?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) numbers"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Only the squares of primes have three factors: \\(7^{2} = 49\\), \\(11^{2} = 121\\) and \\(13^{2} = 169\\), which is \\(3\\) numbers. (bw: earlier in this chapter the same skill was used for listing every number with exactly three factors.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\) numbers. Counted every square from \\(36\\) to \\(196\\) as having three factors, but \\(36\\) has nine factors."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) numbers. Counted \\(81 = 9^{2}\\) as the square of a prime because \\(9\\) is odd, but \\(9 = 3 × 3\\) is not prime, so \\(81\\) has five factors."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) numbers. Ignored the lower limit and also counted \\(4\\), \\(9\\) and \\(25\\), which are below \\(30\\)."
+        }
+      ]
+    }
+  ]
+}

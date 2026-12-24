@@ -1,0 +1,1637 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Quadrilaterals: types and properties"
+    },
+    {
+      "id": "C2",
+      "name": "Angles in quadrilaterals"
+    },
+    {
+      "id": "C3",
+      "name": "Line and rotational symmetry"
+    },
+    {
+      "id": "C4",
+      "name": "Regular polygons"
+    },
+    {
+      "id": "C5",
+      "name": "Circles: circumference and pi"
+    },
+    {
+      "id": "C6",
+      "name": "3D shapes"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 30 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {
+    "D2_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285.134 284.734\" width=\"285.134\" height=\"284.734\" role=\"img\" aria-label=\"A polygon ABCDEFGH with eight sides; a dot at the centre marked O, with a dashed line from O to A and another to B and an arc between them marked x. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A polygon ABCDEFGH with eight sides; a dot at the centre marked O, with a dashed line from O to A and another to B and an arc between them marked x. The figure is not drawn to scale.</title>\n<polygon class=\"shape\" data-names=\"ABCDEFGH\" points=\"115.702,207.223 169.431,207.223 207.423,169.231 207.423,115.502 169.431,77.51 115.702,77.51 77.71,115.502 77.71,169.231\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"rot-ray\" x1=\"142.567\" y1=\"142.367\" x2=\"115.702\" y2=\"207.223\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"rot-ray\" x1=\"142.567\" y1=\"142.367\" x2=\"169.431\" y2=\"207.223\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"rot-arc\" d=\"M 136.597 156.779 A 15.6 15.6 0 0 0 148.537 156.779\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<circle class=\"rot-centre\" cx=\"142.567\" cy=\"142.367\" r=\"3.5\" fill=\"#1f2937\"/>\n<text class=\"rot-label\" x=\"142.567\" y=\"170.467\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text>\n<text class=\"vertex\" x=\"142.567\" y=\"129.367\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text>\n<text class=\"vertex\" x=\"110.728\" y=\"219.234\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"174.406\" y=\"219.234\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"219.434\" y=\"174.206\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"219.434\" y=\"110.528\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n<text class=\"vertex\" x=\"174.406\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text>\n<text class=\"vertex\" x=\"110.728\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">F</text>\n<text class=\"vertex\" x=\"65.7\" y=\"110.528\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">G</text>\n<text class=\"vertex\" x=\"65.7\" y=\"174.206\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">H</text>\n</svg>",
+    "D7_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275.464 382.499\" width=\"275.464\" height=\"382.499\" role=\"img\" aria-label=\"A quadrilateral ABCD; sides labelled: AB is 10 cm; BC is 16 cm; CD is x cm; AB and DA each marked with one tick; BC and CD each marked with two ticks. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; sides labelled: AB is 10 cm; BC is 16 cm; CD is x cm; AB and DA each marked with one tick; BC and CD each marked with two ticks. The figure is not drawn to scale.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"140.937,78.5 85.014,158.367 140.937,303.999 196.861,158.367\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"tick\" x1=\"116.383\" y1=\"120.82\" x2=\"109.568\" y2=\"116.048\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"165.492\" y1=\"120.82\" x2=\"172.307\" y2=\"116.048\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"115.927\" y1=\"227.265\" x2=\"108.16\" y2=\"230.247\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"117.791\" y1=\"232.119\" x2=\"110.024\" y2=\"235.102\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"164.084\" y1=\"232.119\" x2=\"171.851\" y2=\"235.102\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"165.948\" y1=\"227.265\" x2=\"173.715\" y2=\"230.247\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<text class=\"side-label\" x=\"85.13\" y=\"98.936\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text>\n<text class=\"side-label\" x=\"80.19\" y=\"243.773\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">16 cm</text>\n<text class=\"side-label\" x=\"198.025\" y=\"242.367\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x cm</text>\n<text class=\"vertex\" x=\"140.937\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"72.11\" y=\"156.784\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"140.937\" y=\"316.999\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"209.764\" y=\"156.784\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D11_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 367.691 310.57\" width=\"367.691\" height=\"310.57\" role=\"img\" aria-label=\"A rhombus ABCD with four sides; a dashed line through A and C; a second dashed line through the midpoint of AB and the midpoint of CD; a third dashed line through B and D.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A rhombus ABCD with four sides; a dashed line through A and C; a second dashed line through the midpoint of AB and the midpoint of CD; a third dashed line through B and D.</title>\n<polygon class=\"shape\" data-names=\"ABCD\" points=\"79.168,228.581 235.168,228.581 288.523,81.989 132.523,81.989\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"mirror\" x1=\"60\" y1=\"242.003\" x2=\"307.691\" y2=\"68.567\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"mirror\" x1=\"149.165\" y1=\"250.57\" x2=\"218.527\" y2=\"60\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"mirror\" x1=\"248.59\" y1=\"247.749\" x2=\"119.102\" y2=\"62.821\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"77.2\" y=\"243.6\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"250.2\" y=\"226.6\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"290.5\" y=\"67\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"117.5\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "C",
+      "stem": "Which shapes must have four right angles? Find every one.",
+      "options": [
+        {
+          "label": "A",
+          "text": "rectangle and square"
+        },
+        {
+          "label": "B",
+          "text": "square only"
+        },
+        {
+          "label": "C",
+          "text": "rectangle, square and rhombus"
+        },
+        {
+          "label": "D",
+          "text": "parallelogram, rectangle and square"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A rectangle has four right angles, and a square is a special rectangle, so it has them too; a rhombus or a parallelogram can lean. (bw: no Stage 7 source covers the shapes that share a property in the hierarchy of quadrilaterals; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose square only. Took the square as the only shape with right angles and left out the rectangle; a rectangle has four right angles too."
+        },
+        {
+          "label": "C",
+          "text": "Chose rectangle, square and rhombus. Counted the rhombus because it is related to the square; a rhombus can lean, so it need not have a right angle."
+        },
+        {
+          "label": "D",
+          "text": "Chose parallelogram, rectangle and square. Counted the parallelogram because the rectangle is one; a parallelogram can lean without any right angle, so it need not have four."
+        }
+      ],
+      "retry_hint": "List the six shapes and put a tick against each one that must have four right angles."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "A regular tile turns every \\(40^{\\circ}\\). How many more mirror lines than a rectangle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) more mirror lines"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) more mirror lines"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) more mirror lines"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) more mirror lines"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) more mirror lines. Gave the tile's mirror lines \\((360 ÷ 40 = 9)\\) without taking away the rectangle's \\(2\\); the difference is \\(9 − 2 = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The tile has \\(360 ÷ 40 = 9\\) sides, so \\(9\\) mirror lines; a rectangle has \\(2\\), and \\(9 − 2 = 7\\) more mirror lines."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) more mirror lines. Counted the rectangle's \\(2\\) diagonals as mirror lines too \\((2 + 2 = 4)\\) and took \\(9 − 4 = 5\\); a rectangle has only \\(2\\), so the difference is \\(9 − 2 = 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) more mirror lines. Added the rectangle's \\(2\\) to the tile's \\(9\\) \\((9 + 2 = 11)\\) instead of finding how many more; the difference is \\(9 − 2 = 7\\)."
+        }
+      ],
+      "retry_hint": "Find the tile's sides from the turn, count a rectangle's mirror lines, then take one from the other."
+    },
+    {
+      "id": "W3",
+      "tier": "C",
+      "stem": "Diagonal PR splits quadrilateral PQRS. \\(\\angle PQR = 88^{\\circ}\\), \\(\\angle QRP = 47^{\\circ}\\), \\(\\angle RPS = 35^{\\circ}\\). Find ∠QPS.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(45^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(80^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(90^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(45^{\\circ}\\). Found \\(\\angle QPR = 180 − 88 − 47 = 45^{\\circ}\\) in triangle PQR and stopped. ∠QPS is both parts, ∠QPR and ∠RPS, so \\(\\angle QPS = 45 + 35 = 80^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10^{\\circ}\\). Subtracted ∠RPS from the triangle total too, \\(180 − 88 − 47 − 35 = 10^{\\circ}\\). ∠RPS is not inside triangle PQR; it is added to \\(\\angle QPR = 45^{\\circ}\\), so \\(\\angle QPS = 80^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In triangle PQR, \\(\\angle QPR = 180 − 88 − 47 = 45^{\\circ}\\), and \\(\\angle QPS = \\angle QPR + \\angle RPS = 45 + 35 = 80^{\\circ}\\). (bw: no Stage 7 source covers a chase through a diagonal that joins a triangle angle sum to angle addition; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(90^{\\circ}\\). Worked \\(180 − 88 = 92\\) and borrowed for the ones in \\(92 − 47\\) without reducing the tens, giving \\(55\\), then \\(55 + 35 = 90^{\\circ}\\). Regrouping properly, \\(92 − 47 = 45\\) and \\(45 + 35 = 80^{\\circ}\\)."
+        }
+      ],
+      "retry_hint": "Find the angle that sits in the triangle first, then ask how it joins the other angle at the same vertex."
+    },
+    {
+      "id": "W4",
+      "tier": "C",
+      "stem": "\\({\\pi} = \\frac{22}{7}\\). A model pond's edge is \\(264\\) cm long. Find its radius.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(r = 84\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(r = 132\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(r = 44\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(r = 42\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(r = 84\\) cm. Found the diameter, \\(264 ÷ 22 × 7 = 84\\), and stopped; the radius is half of that: \\(84 ÷ 2 = 42\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(r = 132\\) cm. Halved the edge length, \\(264 ÷ 2 = 132\\), and left out \\({\\pi}\\); the diameter is \\(264 ÷ 22 × 7 = 84\\) cm and the radius is \\(42\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(r = 44\\) cm. Took \\({\\pi}\\) as \\(3\\) and ignored the stated value, \\(264 ÷ 3 = 88\\) for the diameter and \\(88 ÷ 2 = 44\\); with \\({\\pi} = \\frac{22}{7}\\) the diameter is \\(84\\) cm and \\(r = 42\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(d = 264 ÷ 22 × 7 = 84\\) cm, so \\(r = 84 ÷ 2 = 42\\) cm. (bw: no Stage 7 source covers the radius from the circumference with \\({\\pi}\\); new at Stage 8.)"
+        }
+      ],
+      "retry_hint": "Undo the circumference first, then halve the diameter you find."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "A wheel has \\(10\\) equal spokes. After turning \\(100^{\\circ}\\), what extra turn first fits it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a turn of \\(36^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "a turn of \\(28^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "a turn of \\(260^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "a turn of \\(8^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a turn of \\(36^{\\circ}\\). Gave the angle between neighbouring spokes \\((360 ÷ 10 = 36)\\) as the extra turn; the wheel fits at \\(108^{\\circ}\\), so the extra turn is \\(108 − 100 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose a turn of \\(28^{\\circ}\\). Measured how far \\(100^{\\circ}\\) is past the last fit \\((100 − 72 = 28)\\) instead of how far it is to the next fit; the next fit is \\(108^{\\circ}\\), so the extra turn is \\(108 − 100 = 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose a turn of \\(260^{\\circ}\\). Took the turn made away from a full turn \\((360 − 100 = 260)\\); the wheel fits again at \\(108^{\\circ}\\), so the extra turn is \\(108 − 100 = 8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The spokes are \\(360 ÷ 10 = 36^{\\circ}\\) apart, so it fits at \\(36^{\\circ}\\), \\(72^{\\circ}\\), \\(108^{\\circ}\\); the next fit after \\(100^{\\circ}\\) is \\(108^{\\circ}\\), an extra turn of \\(8^{\\circ}\\)."
+        }
+      ],
+      "retry_hint": "Find the angle between spokes, list the turns that fit, and see which is the first beyond \\(100^{\\circ}\\)."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "A pyramid has \\(6\\) faces. Using \\(V − E + F = 2\\), how many edges has it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) edges"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) edges"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) edges"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) edges"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) edges. Added the vertices and the faces, \\(6 + 6 = 12\\), with no \\(2\\) taken away; the relation makes the edges \\(2\\) less than that, \\(6 + 6 − 2 = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. One face is the base, so the base has \\(6 − 1 = 5\\) sides and the pyramid has \\(5 + 1 = 6\\) vertices; then \\(6 − (\\square) + 6 = 2\\) gives \\((\\square) = 6 + 6 − 2 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) edges. Forgot the top point and used \\(5\\) vertices, then worked \\(5 + 6 − 2 = 9\\); a pyramid has the \\(5\\) corners of its base plus the point, \\(6\\) vertices."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) edges. Took the \\(6\\) faces as \\(6\\) sides of the base, which gives \\(7\\) vertices, and worked \\(7 + 6 − 2 = 11\\); one face is the base, so the base has \\(5\\) sides."
+        }
+      ],
+      "retry_hint": "Find the base from the number of faces first, then count the vertices before using the relation."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "Claim: every rectangle has perpendicular diagonals. First wrong step? Step 1: Every square is a rectangle. Step 2: The diagonals of every square are perpendicular. Step 3: So the diagonals of every rectangle are perpendicular.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3: So the diagonals of every rectangle are perpendicular"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: The diagonals of every square are perpendicular"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: Every square is a rectangle"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong: each step follows from the one before"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Steps \\(1\\) and \\(2\\) are true, but Step 3 goes from the square, one special rectangle, to every rectangle; a rectangle with unequal sides has diagonals that are not perpendicular. (bw: no Stage 7 source covers spotting the first wrong step in an argument about quadrilaterals; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: The diagonals of every square are perpendicular. Took the diagonals of a square to be equal only; a square is also a rhombus, so its diagonals cross at right angles and Step 2 is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: Every square is a rectangle. Doubted it because a square has four equal sides, which a rectangle does not need; a square has four right angles, which is all a rectangle needs, so Step 1 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong: each step follows from the one before. Passed Step 3 because Steps \\(1\\) and \\(2\\) are true; a property of the square does not hold for every rectangle, and a rectangle with unequal sides shows it."
+        }
+      ],
+      "retry_hint": "Ask of each step whether it is true of every shape it names, not just of one shape."
+    },
+    {
+      "id": "W8",
+      "tier": "C",
+      "stem": "A drum's label is \\(88\\) cm wide and wraps once round it. \\({\\pi} = \\frac{22}{7}\\). Find the diameter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "diameter \\(14\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "diameter \\(44\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "diameter \\(28\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "diameter \\(88\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose diameter \\(14\\) cm. Found the radius, \\(88 ÷ 22 × 7 ÷ 2 = 14\\), instead of the diameter; the diameter is twice the radius."
+        },
+        {
+          "label": "B",
+          "text": "Chose diameter \\(44\\) cm. Halved the width, \\(88 ÷ 2 = 44\\), and never used \\({\\pi}\\); the width is the circumference, which is \\({\\pi}\\) times the diameter."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The label wraps once round the drum, so its width is the circumference: \\(C = {\\pi} d\\) gives \\(d = 88 ÷ 22 × 7 = 28\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose diameter \\(88\\) cm. Took the width \\(88\\) cm as the diameter; the width is the distance round the drum, the circumference, so the diameter is smaller."
+        }
+      ],
+      "retry_hint": "Think of the label going once round the drum: its width is the distance round the circle."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Which statement is true of every kite?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both its diagonals are bisected"
+        },
+        {
+          "label": "B",
+          "text": "Its diagonals are equal"
+        },
+        {
+          "label": "C",
+          "text": "It has two pairs of parallel sides"
+        },
+        {
+          "label": "D",
+          "text": "Its diagonals cross at right angles"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Both its diagonals are bisected. Gave the kite the diagonals of a parallelogram, which bisect each other; in a kite only one diagonal is cut in half by the other."
+        },
+        {
+          "label": "B",
+          "text": "Chose Its diagonals are equal. Gave the kite the diagonals of a rectangle; a kite has one long and one short diagonal, so they are not equal."
+        },
+        {
+          "label": "C",
+          "text": "Chose It has two pairs of parallel sides. Took the kite to be a parallelogram, which has two pairs of parallel sides; but the equal sides of a kite are neighbours, and no pair of its sides need be parallel."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two diagonals of every kite cross at right angles. (bw: no Stage 7 source covers the diagonals of a kite; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "diagram": "D2_shapeFigure",
+      "stem": "What is the order of rotation of this regular polygon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "rotational symmetry of order \\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "rotational symmetry of order \\(16\\)"
+        },
+        {
+          "label": "C",
+          "text": "rotational symmetry of order \\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "rotational symmetry of order \\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The polygon has \\(8\\) sides and fits onto itself in \\(8\\) positions, so its order is \\(8\\). (bw: no Stage 7 source covers the link between the sides and the order of rotation of a regular polygon; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose rotational symmetry of order \\(16\\). Counted the \\(8\\) corners and the \\(8\\) sides together \\((8 + 8 = 16)\\); each position is counted once, so the order is \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose rotational symmetry of order \\(1\\). Counted only the one marked turn; the polygon fits onto itself after each of \\(8\\) equal turns, so the order is \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose rotational symmetry of order \\(4\\). Halved the number of sides \\((8 ÷ 2 = 4)\\) as if the shape matched itself only every other corner; it matches itself at every corner, so the order is \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Kite ABCD has \\(AB = AD\\), \\(\\angle DAB = 112^{\\circ}\\) and \\(\\angle ABC = 78^{\\circ}\\). Which step is first wrong in finding ∠BCD? Step 1: \\(\\angle ADC = \\angle ABC = 78^{\\circ}\\). Step 2: \\(\\angle BCD = 360 − 112 − 78 = 170^{\\circ}\\). Step 3: So \\(\\angle BCD = 170^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(\\angle ADC = \\angle ABC = 78^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: \\(\\angle BCD = 360 − 112 − 78 = 170^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: So \\(\\angle BCD = 170^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in finding \\(\\angle BCD = 170^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(\\angle ADC = \\angle ABC = 78^{\\circ}\\). Took the equal angles of a kite to be the angles at A and C, so rejected the match of ∠ADC with ∠ABC. \\(AB = AD\\) makes the angles at B and D equal, so Step 1 holds."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 2 takes away only three angles. \\(\\angle ADC = 78^{\\circ}\\) must come off too, so \\(\\angle BCD = 360 − 112 − 78 − 78 = 92^{\\circ}\\). (bw: no Stage 7 source covers checking written working on a kite's angles; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: So \\(\\angle BCD = 170^{\\circ}\\). Blamed the last line because it holds the final answer, and did not trace \\(170^{\\circ}\\) back to its working. Step 3 only repeats Step 2's value, so the first fault is in Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in finding \\(\\angle BCD = 170^{\\circ}\\). Checked only that \\(360 − 112 − 78 = 170\\) is true arithmetic and did not count the angles used. All four must come off \\(360\\): \\(360 − 112 − 78 − 78 = 92^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Which step is first wrong in this circumference working for \\(r = 5\\) cm and \\({\\pi} = 3.14\\)? Step 1: \\(C = {\\pi} d\\). Step 2: \\(d = 5\\) cm. Step 3: \\(C = 3.14 × 5 = 15.7\\) cm. Step 4: So \\(C = 15.7\\) cm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(C = {\\pi} d\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: \\(C = 3.14 × 5 = 15.7\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: \\(d = 5\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(C = {\\pi} d\\). Doubted the formula and wanted \\(2\\) \\({\\pi}\\) \\(r\\) instead, but \\(C = {\\pi} d\\) is correct because \\(d = 2\\) \\(r\\); the first wrong claim comes at Step 2."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 3: \\(C = 3.14 × 5 = 15.7\\) cm. Blamed the multiplication, but \\(3.14 × 5 = 15.7\\) is correct arithmetic; the fault is the \\(5\\) put in for \\(d\\) at Step 2."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The radius is \\(5\\) cm, so the diameter is \\(2 × 5 = 10\\) cm, not \\(5\\) cm; Step 2 is the first wrong claim, and \\(C = 3.14 × 10 = 31.4\\) cm. (bw: no Stage 7 source covers finding the first wrong step in a circumference working; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Accepted every line because the sums are tidy, but \\(d = 5\\) cm used the radius as the diameter; the diameter is \\(2 × 5 = 10\\) cm, so \\(C = 3.14 × 10 = 31.4\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "How many of a rectangle, parallelogram, kite and rhombus have order \\(2\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) shapes"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) shapes"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) shapes"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) shape"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) shapes. Counted the kite because it has a line of symmetry; the kite fits onto itself in \\(1\\) position only, so it has order \\(1\\), not \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The rectangle, the parallelogram and the rhombus each fit onto themselves after a half turn, so they have order \\(2\\); the kite has order \\(1\\). That is \\(3\\) shapes. (bw: no Stage 7 source covers comparing the order of rotation of several quadrilaterals; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) shapes. Counted the shapes with \\(2\\) lines of symmetry (the rectangle and the rhombus) and left out the parallelogram, which has no line but fits after a half turn."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) shape. Counted only the rectangle and took the slanted shapes to have no half turn; a parallelogram and a rhombus both fit after a half turn, so \\(3\\) shapes have order \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "A pyramid has \\(5\\) vertices and \\(8\\) edges. Using \\(V − E + F = 2\\), which step is first wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(5 − 8 + (\\square) = 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\((\\square) = −1\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 2: \\(5 − 8 = 3\\), so \\((\\square) = 2 − 3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(5 − 8 + (\\square) = 2\\). Read the relation as \\(5 + 8 − (\\square) = 2\\), adding the edges to the vertices; the relation takes the edges away from the vertices, so \\(5 − 8 + (\\square) = 2\\) is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong. Checked that each line follows from the one before and did not re-do \\(5 − 8\\); it is \\(−3\\), so Step 2 is wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: \\((\\square) = −1\\). Blamed the last line because \\(−1\\) faces is impossible; Step 3 only carries on \\(2 − 3 = −1\\) from Step 2, where \\(5 − 8\\) was written as \\(3\\) instead of \\(−3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5 − 8\\) is \\(−3\\), not \\(3\\), so \\(−3 + (\\square) = 2\\) and \\((\\square) = 2 + 3 = 5\\) faces. (bw: no Stage 7 source covers spotting the first wrong step in a use of \\(V\\) − E + F = \\(2\\); new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "diagram": "D7_shapeFigure",
+      "stem": "ABCD is a kite. Find the length of CD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. CD and CB meet at C and are marked as equal, so \\(CD = CB = 16\\) cm. (bw: no Stage 7 source covers the equal neighbouring sides of a kite; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\) cm. Added the two marked sides \\((10 + 16 = 26)\\), as if CD had to make up their total; CD is not a sum, it equals its neighbour CB, so \\(CD = 16\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) cm. Subtracted the shorter marked side from the longer \\((16 − 10 = 6)\\), as if CD were the difference; CD equals its neighbour CB, so \\(CD = 16\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) cm. Took CD to equal AB, the side opposite it, as in a parallelogram; in a kite the equal sides are neighbours, so CD equals CB, which is \\(16\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "A tile is a regular polygon that turns onto itself every \\(90^{\\circ}\\). A larger tile has \\(3\\) more sides. How many sides has it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(93\\) sides"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) sides"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) sides"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) sides"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(93\\) sides. Added the \\(3\\) to the angle \\((90 + 3 = 93)\\) as if the angle were a number of sides; the first tile has \\(360 ÷ 90 = 4\\) sides, so the larger has \\(4 + 3 = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) sides. Found the first tile's sides \\((360 ÷ 90 = 4)\\) and stopped; the larger tile has \\(3\\) more, so \\(4 + 3 = 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The tile has \\(360 ÷ 90 = 4\\) sides, and the larger tile has \\(4 + 3 = 7\\) sides. (bw: no Stage 7 source covers the polygon from its angle of rotation; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) sides. Divided a half turn by the angle \\((180 ÷ 90 = 2)\\) and added \\(3\\) \\((2 + 3 = 5)\\); the full turn gives \\(360 ÷ 90 = 4\\) sides, so \\(4 + 3 = 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "In parallelogram ABCD, ∠DAB is \\((4x − 18)\\)° and ∠BCD is \\((2x + 14)\\)°. Find ∠ABC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(46^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(134^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(136^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(46^{\\circ}\\). Found \\(x = 16\\) and \\(\\angle DAB = 4 × 16 − 18 = 46^{\\circ}\\), and gave it. ∠ABC is adjacent to ∠DAB, so \\(\\angle ABC = 180 − 46 = 134^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Opposite angles are equal: \\(4x − 18 = 2x + 14\\), so \\(2x = 32\\) and \\(x = 16\\); \\(\\angle DAB = 4 × 16 − 18 = 46^{\\circ}\\), and \\(\\angle ABC = 180 − 46 = 134^{\\circ}\\). (bw: no Stage 7 source covers a parallelogram angle found through an equation in \\(x\\); new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16^{\\circ}\\). Found \\(x = 16\\) and gave it as the angle. \\(x\\) is only the letter; \\(\\angle DAB = 46^{\\circ}\\) and \\(\\angle ABC = 180 − 46 = 134^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(136^{\\circ}\\). Added a right angle to ∠DAB, \\(46 + 90 = 136^{\\circ}\\), mixing up \\(90^{\\circ}\\) and \\(180^{\\circ}\\). Adjacent angles of a parallelogram add to \\(180^{\\circ}\\), so \\(\\angle ABC = 180 − 46 = 134^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "\\({\\pi} = \\frac{22}{7}\\). A semicircle has \\(r = 14\\) cm. Find its perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "perimeter \\(72\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "perimeter \\(44\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "perimeter \\(116\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "perimeter \\(58\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The diameter is \\(2 × 14 = 28\\) cm, the curved half is \\(22 ÷ 7 × 28 ÷ 2 = 44\\) cm, and the straight side is \\(28\\) cm, so the perimeter is \\(44 + 28 = 72\\) cm. (bw: no Stage 7 source covers the perimeter of a semicircle; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose perimeter \\(44\\) cm. Found the curved half only, \\(22 ÷ 7 × 28 ÷ 2 = 44\\), and left out the straight diameter side; the perimeter is \\(44 + 28 = 72\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose perimeter \\(116\\) cm. Used the whole circle, \\(22 ÷ 7 × 28 = 88\\), and added the diameter, \\(88 + 28 = 116\\); a semicircle has only half the circle, \\(44\\) cm, so the perimeter is \\(72\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose perimeter \\(58\\) cm. Added the radius for the straight side, \\(44 + 14 = 58\\), but the straight side of a semicircle is the whole diameter, \\(28\\) cm: \\(44 + 28 = 72\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "diagram": "D11_shapeFigure",
+      "stem": "How many of the three dashed lines are lines of symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) of the \\(3\\) dashed lines"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) of the \\(3\\) dashed lines"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\) of the \\(3\\) dashed lines"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) of the \\(3\\) dashed lines"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) of the \\(3\\) dashed lines. Took the line through the midpoints of AB and CD as a mirror line like the diagonals; folding along it does not match the halves, so only \\(2\\) lines count."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) of the \\(3\\) dashed lines. Accepted only the line through A and C and rejected the line through B and D because it is shorter; both diagonals fold the halves together, so \\(2\\) lines count."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0\\) of the \\(3\\) dashed lines. Took the slanted shape to have no fold at all; the two diagonals each fold the halves together, so \\(2\\) lines count."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Folding along the line through A and C matches the halves, and so does the line through B and D, but the line through the midpoints of AB and CD does not: \\(2\\) of the \\(3\\). (bw: reflective symmetry and the order of rotational symmetry of 2D shapes, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "Using \\(V − E + F = 2\\), which solid has its counts right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a square pyramid with \\(5\\) vertices, \\(8\\) edges and \\(4\\) faces"
+        },
+        {
+          "label": "B",
+          "text": "a triangular prism with \\(6\\) vertices, \\(9\\) edges and \\(3\\) faces"
+        },
+        {
+          "label": "C",
+          "text": "a cube with \\(8\\) vertices, \\(12\\) edges and \\(6\\) faces"
+        },
+        {
+          "label": "D",
+          "text": "a cuboid with \\(8\\) vertices, \\(12\\) edges and \\(8\\) faces"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a square pyramid with \\(5\\) vertices, \\(8\\) edges and \\(4\\) faces. Counted the \\(4\\) triangles and forgot the square base; \\(5 − 8 + 4 = 1\\), not \\(2\\), because a square pyramid has \\(5\\) faces."
+        },
+        {
+          "label": "B",
+          "text": "Chose a triangular prism with \\(6\\) vertices, \\(9\\) edges and \\(3\\) faces. Counted only the \\(3\\) rectangles and forgot the two triangular ends; \\(6 − 9 + 3 = 0\\), not \\(2\\), because a triangular prism has \\(5\\) faces."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(8 − 12 + 6 = 2\\), so these counts fit the relation. (bw: no Stage 7 source covers testing the counts of a solid with \\(V − E + F = 2\\); new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose a cuboid with \\(8\\) vertices, \\(12\\) edges and \\(8\\) faces. Copied the \\(8\\) vertices as the number of faces; \\(8 − 12 + 8 = 4\\), not \\(2\\), because a cuboid has \\(6\\) faces."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Exactly how many of trapezium, kite, parallelogram, rhombus, rectangle, square must have equal diagonals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly one: the rectangle"
+        },
+        {
+          "label": "B",
+          "text": "Exactly three: the rectangle, the square and the rhombus"
+        },
+        {
+          "label": "C",
+          "text": "Exactly two: the rectangle and the square"
+        },
+        {
+          "label": "D",
+          "text": "Exactly four: the parallelogram, the rhombus, the rectangle and the square"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Exactly one: the rectangle. Counted the rectangle alone and left out the square; every square is a rectangle, so it keeps the equal diagonals and makes \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Exactly three: the rectangle, the square and the rhombus. Added the rhombus because its four sides are equal, treating equal sides as equal diagonals; a rhombus that leans has one long and one short diagonal."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Test each shape: the rectangle has equal diagonals, and the square, a special rectangle, keeps them; the trapezium, kite, parallelogram and rhombus need not have equal diagonals, so exactly \\(2\\) shapes. (bw: no Stage 7 source covers counting the shapes that have a diagonal property; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Exactly four: the parallelogram, the rhombus, the rectangle and the square. Counted every shape whose diagonals bisect each other, taking 'bisect' to mean 'equal'; a leaning parallelogram or rhombus has unequal diagonals."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "A regular polygon has \\(8\\) mirror lines. Which step is first wrong? Step 1: Mirror lines equal sides, so it has \\(8\\) sides. Step 2: The order equals the sides, so the order is \\(8\\). Step 3: The angle of rotation is \\(360 ÷ 8 = 45^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong: \\(360 ÷ 8 = 45^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: the order equals the sides, so the order is \\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: the angle of rotation is \\(360 ÷ 8 = 45^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 1: mirror lines equal sides, so it has \\(8\\) sides"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Mirror lines, sides and order are equal, so each is \\(8\\), and the angle of rotation is \\(360 ÷ 8 = 45^{\\circ}\\); every step is right. (bw: no Stage 7 source covers the first wrong step in an argument about a regular polygon; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: the order equals the sides, so the order is \\(8\\). Gave the order as \\(360 ÷ 8 = 45\\), mixing it with the angle; the order counts positions and equals the sides, so \\(8\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: the angle of rotation is \\(360 ÷ 8 = 45^{\\circ}\\). Used a half turn instead \\((180 ÷ 8 = 22.5)\\); the angle of rotation shares the full \\(360^{\\circ}\\), so \\(360 ÷ 8 = 45\\) is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 1: mirror lines equal sides, so it has \\(8\\) sides. Took the mirror lines as half the sides, giving \\(16\\) sides; a regular polygon has one mirror line for each side, so \\(8\\) sides is right."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "In quadrilateral ABCD, \\(\\angle DAB = 58^{\\circ}\\), \\(\\angle ABC = \\angle DAB + 18^{\\circ}\\) and \\(\\angle BCD = 2 × \\angle DAB\\). Find ∠CDA.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(128^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(250^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(166^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(110^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(128^{\\circ}\\). Left out the \\(18\\) for ∠ABC, \\(360 − 58 − 58 − 116 = 128^{\\circ}\\). \\(\\angle ABC = 58 + 18 = 76^{\\circ}\\), so \\(\\angle CDA = 360 − 58 − 76 − 116 = 110^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(250^{\\circ}\\). Added the three known angles, \\(58 + 76 + 116 = 250^{\\circ}\\), and stopped. ∠CDA is what is left of \\(360^{\\circ}\\): \\(360 − 250 = 110^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(166^{\\circ}\\). Read twice as plus \\(2\\), so \\(\\angle BCD = 58 + 2 = 60^{\\circ}\\) and \\(360 − 58 − 76 − 60 = 166^{\\circ}\\). Twice means times \\(2\\): \\(\\angle BCD = 116^{\\circ}\\), so \\(\\angle CDA = 360 − 58 − 76 − 116 = 110^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\angle ABC = 58 + 18 = 76^{\\circ}\\) and \\(\\angle BCD = 2 × 58 = 116^{\\circ}\\), so \\(\\angle CDA = 360 − 58 − 76 − 116 = 110^{\\circ}\\). (bw: no Stage 7 source covers a fourth angle when three angles are given by comparison; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "\\({\\pi} = \\frac{22}{7}\\). A circle has \\(r = 21\\) cm. Find its circumference.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(66\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(132\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(264\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(126\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(66\\) cm. Wrote \\(2\\) \\({\\pi}\\) \\(r\\) as \\({\\pi}\\) \\(r\\), \\(22 ÷ 7 × 21 = 66\\), but the circumference is twice that: \\(2 × 22 ÷ 7 × 21 = 132\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(C = 2 {\\pi} r = 2 × 22 ÷ 7 × 21 = 132\\) cm. (bw: no Stage 7 source covers the circumference from the radius with \\({\\pi}\\); new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(264\\) cm. Doubled the radius to \\(42\\) cm and then still used \\(2\\) \\({\\pi}\\), \\(2 × 22 ÷ 7 × 42 = 264\\), but with the diameter \\(42\\) cm it is \\(C = {\\pi} d = 22 ÷ 7 × 42 = 132\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(126\\) cm. Took \\({\\pi}\\) as \\(3\\) and ignored the stated value, \\(2 × 3 × 21 = 126\\), but \\({\\pi} = \\frac{22}{7}\\) here: \\(2 × 22 ÷ 7 × 21 = 132\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A pattern fits after a turn of \\(36^{\\circ}\\) and no smaller turn. First wrong step? Step 1: The order is the full turn divided by the angle. Step 2: \\(180 ÷ 36 = 5\\), so the order is \\(5\\). Step 3: So the pattern fits in \\(5\\) positions.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: \\(180 ÷ 36 = 5\\), so the order is \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 1: the order is the full turn divided by the angle"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: the pattern fits in \\(5\\) positions"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The full turn is \\(360^{\\circ}\\), not \\(180^{\\circ}\\), so the order is \\(360 ÷ 36 = 10\\), not \\(180 ÷ 36 = 5\\). (bw: no Stage 7 source covers finding the first wrong step in an order found from an angle of rotation; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1: the order is the full turn divided by the angle. Doubted the rule, thinking the order should be the angle divided by the full turn; the rule is right, and the slip comes later."
+        },
+        {
+          "label": "C",
+          "text": "Chose No step is wrong. Trusted Step 2 because \\(180 ÷ 36 = 5\\) is a true division; but the full turn is \\(360^{\\circ}\\), so the order is \\(360 ÷ 36 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: the pattern fits in \\(5\\) positions. Blamed the last line because it ends on a small number; it only repeats Step 2, so the slip is earlier: \\(360 ÷ 36 = 10\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "A prism has \\(8\\) more edges than faces. Using \\(V − E + F = 2\\), how many edges has it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) edges"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) edges"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) edges"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) edges"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) edges. Took the vertices as \\(8 − 2 = 6\\) instead of \\(8 + 2\\), so each end has \\(3\\) corners and \\(3 + 3 + 3 = 9\\) edges; the relation says the vertices are \\(2\\) plus the edges minus the faces, \\(2 + 8 = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) edges. Took the \\(8\\) as the number of vertices, so each end has \\(4\\) corners and \\(4 + 4 + 4 = 12\\) edges; the \\(8\\) is the difference between edges and faces, not the vertices."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(V − E + F = 2\\) says the vertices are \\(2\\) plus the edges minus the faces, \\(2 + 8 = 10\\); each end has \\(10 ÷ 2 = 5\\) corners, so the edges are \\(5 + 5 + 5 = 15\\). (bw: no Stage 7 source covers using \\(V − E + F = 2\\) with a comparison of edges and faces; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\) edges. Took the \\(10\\) vertices as the \\(10\\) sides of one end, so \\(10 + 10 + 10 = 30\\) edges; the \\(10\\) vertices are split between two ends, \\(5\\) on each."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Kite ABCD has \\(AB = AD\\). ∠DAB is \\((x + 8)\\)°, ∠ABC is \\((3x + 12)\\)°, ∠BCD is \\((2x − 14)\\)°. Find ∠BCD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(66^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(104^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(126^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(62^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(66^{\\circ}\\). Dropped the constants and solved \\(9x = 360\\), so \\(x = 40\\) and \\(2 × 40 − 14 = 66^{\\circ}\\). Keeping them, \\(9x + 18 = 360\\), so \\(x = 38\\) and \\(\\angle BCD = 2 × 38 − 14 = 62^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(104^{\\circ}\\). Counted ∠ABC only once: \\(6x + 6 = 360\\), so \\(x = 59\\) and \\(2 × 59 − 14 = 104^{\\circ}\\). ∠ADC equals ∠ABC and counts too, so \\(9x + 18 = 360\\) and \\(x = 38\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(126^{\\circ}\\). Found \\(x = 38\\) and \\(\\angle ABC = 3 × 38 + 12 = 126^{\\circ}\\), and gave it. The question asks for \\(\\angle BCD = 2 × 38 − 14 = 62^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(AB = AD\\) makes \\(\\angle ADC = \\angle ABC\\), so \\((x + 8) + 2(3x + 12) + (2x − 14) = 9x + 18 = 360\\); \\(9x = 342\\), \\(x = 38\\) and \\(\\angle BCD = 2 × 38 − 14 = 62^{\\circ}\\). (bw: no Stage 7 source covers a kite angle through an equation with the equal pair counted twice; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "\\({\\pi} = \\frac{22}{7}\\). Circle P has \\(d = 28\\) cm. Circle Q's circumference is \\(44\\) cm more. Find Q's diameter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(d = 72\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(d = 42\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(d = 44\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(d = 66\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(d = 72\\) cm. Added the \\(44\\) cm to P's diameter, \\(28 + 44 = 72\\), but \\(44\\) cm is extra circumference, not extra diameter; Q's circumference is \\(88 + 44 = 132\\) cm, so \\(d = 42\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. P's circumference is \\(22 ÷ 7 × 28 = 88\\) cm, so Q's is \\(88 + 44 = 132\\) cm and its diameter is \\(132 ÷ 22 × 7 = 42\\) cm. (bw: no Stage 7 source covers a diameter from a circumference defined from another circle; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(d = 44\\) cm. Found Q's circumference, \\(22 ÷ 7 × 28 = 88\\) and \\(88 + 44 = 132\\), then divided by \\(3\\) instead of \\(\\frac{22}{7}\\), \\(132 ÷ 3 = 44\\); the diameter is \\(132 ÷ 22 × 7 = 42\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(d = 66\\) cm. Found Q's circumference, \\(88 + 44 = 132\\), and halved it, \\(132 ÷ 2 = 66\\), which treats \\({\\pi}\\) as \\(2\\); the diameter is \\(132 ÷ 22 × 7 = 42\\) cm."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A fan pattern first looks the same after a turn of \\(40^{\\circ}\\). First wrong step? Step 1: The order is the full turn divided by the angle. Step 2: \\(360 ÷ 40 = 8\\), so the order is \\(8\\). Step 3: So the pattern fits in \\(8\\) positions.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3: the pattern fits in \\(8\\) positions"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: \\(360 ÷ 40 = 8\\), so the order is \\(8\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 1: the order is the full turn divided by the angle"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 3: the pattern fits in \\(8\\) positions. Accepted Step 2 and then added the starting position to the \\(8\\) turns \\((8 + 1 = 9)\\), so Step 3 looked short; positions equal the order, so Step 3 only repeats Step 2, whose division is wrong: \\(360 ÷ 40 = 9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong. Counted turns of \\(40^{\\circ}\\) as \\(40\\), \\(80\\), \\(120\\), \\(160\\), \\(200\\), \\(240\\), \\(280\\), \\(320\\) and stopped at the eighth; one more turn reaches \\(360^{\\circ}\\), so \\(40 × 9 = 360\\) and the order is \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The full turn is right but the division is not: \\(40 × 9 = 360\\), so the order is \\(360 ÷ 40 = 9\\), not \\(8\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step in an order found from an angle of rotation.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 1: the order is the full turn divided by the angle. Read the full turn as the \\(180^{\\circ}\\) of a straight line, so the rule looked wrong; the full turn is \\(360^{\\circ}\\) and the rule is right, so the slip is in Step 2."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A prism has \\(7\\) more edges than vertices. Using \\(V − E + F = 2\\), find its edges.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) edges"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\) edges"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) edges"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\) edges"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) edges. Took the \\(2\\) away instead of adding it, \\(7 − 2 = 5\\) faces, so \\(3\\) are rectangles and each end has \\(3\\) sides, \\(3 + 3 + 3 = 9\\) edges; the faces are \\(2\\) plus the difference, \\(2 + 7 = 9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\) edges. Used all \\(9\\) faces as the rectangles round the sides and forgot the two ends, so each end has \\(9\\) sides and \\(9 + 9 + 9 = 27\\) edges; two of the \\(9\\) faces are the ends, leaving \\(7\\) rectangles."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) edges. Counted only the edges round the two ends, \\(7 + 7 = 14\\), and left out the \\(7\\) edges that join the ends; \\(7 + 7 + 7 = 21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(V − E + F = 2\\) makes the faces \\(2\\) plus the edges minus the vertices, \\(2 + 7 = 9\\); two of the \\(9\\) faces are the ends, so \\(9 − 2 = 7\\) are rectangles and each end has \\(7\\) sides, giving \\(7 + 7 + 7 = 21\\) edges. (bw: earlier in this chapter the same skill was used for using \\(V − E + F = 2\\) with a comparison of edges and faces.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Kite PQRS has \\(PQ = PS\\). ∠SPQ is \\((2x − 10)\\)°, ∠PQR is \\((3x + 8)\\)°, ∠QRS is \\((2x + 4)\\)°. Find ∠PSR.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(113^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(59^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(116^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(35^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(PQ = PS\\) makes \\(\\angle PSR = \\angle PQR\\), so \\((2x − 10) + 2(3x + 8) + (2x + 4) = 10x + 10 = 360\\); \\(10x = 350\\), \\(x = 35\\) and \\(\\angle PSR = 3 × 35 + 8 = 113^{\\circ}\\). (bw: earlier in this chapter the same skill was used for a kite angle through an equation with the equal pair counted twice.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(59^{\\circ}\\). Took the four angles to add to \\(180^{\\circ}\\), so \\(10x + 10 = 180\\), \\(x = 17\\) and \\(3 × 17 + 8 = 59^{\\circ}\\). The four angles of a quadrilateral add to \\(360^{\\circ}\\), so \\(x = 35\\) and \\(\\angle PSR = 113^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(116^{\\circ}\\). Dropped the constants and solved \\(10x = 360\\), so \\(x = 36\\) and \\(\\angle PSR = 3 × 36 + 8 = 116^{\\circ}\\). Keeping them, \\(10x + 10 = 360\\), so \\(x = 35\\) and \\(\\angle PSR = 3 × 35 + 8 = 113^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(35^{\\circ}\\). Found \\(x = 35\\) and gave it as the angle. \\(x\\) is only the letter; \\(\\angle PSR = \\angle PQR = 3 × 35 + 8 = 113^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Kite PQRS has \\(PQ = PS\\), \\(\\angle QRS = 124^{\\circ}\\) and \\(\\angle PQR = 76^{\\circ}\\). Which step is first wrong in finding ∠SPQ? Step 1: \\(\\angle PSR = \\angle PQR = 76^{\\circ}\\). Step 2: \\(\\angle SPQ = 360 − 124 − 124 − 76 = 36^{\\circ}\\). Step 3: So \\(\\angle SPQ = 36^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(\\angle PSR = \\angle PQR = 76^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: \\(\\angle SPQ = 360 − 124 − 124 − 76 = 36^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: So \\(\\angle SPQ = 36^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in finding \\(\\angle SPQ = 36^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(\\angle PSR = \\angle PQR = 76^{\\circ}\\). Expected equal angles of a kite to sit next to each other and doubted a match across the shape. \\(PQ = PS\\) makes the angles at Q and S equal, so Step 1 holds."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 2 takes \\(\\angle QRS = 124^{\\circ}\\) away twice. The second angle to come off is \\(\\angle PSR = 76^{\\circ}\\), so \\(\\angle SPQ = 360 − 124 − 76 − 76 = 84^{\\circ}\\). (bw: earlier in this chapter the same skill was used for checking written working on a kite's angles.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: So \\(\\angle SPQ = 36^{\\circ}\\). Saw that \\(36^{\\circ}\\) looks too small beside \\(124^{\\circ}\\) and \\(76^{\\circ}\\), so blamed the line that states it. Step 3 only repeats Step 2's value, so the first fault is in Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in finding \\(\\angle SPQ = 36^{\\circ}\\). Counted four angles in the subtraction and did not check which four. \\(360 − 124 − 124 − 76 = 36\\) is true arithmetic, but the angles used must be \\(124\\), \\(76\\) and \\(76\\), giving \\(84^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Which step is first wrong in this working for \\(d = 4\\) cm and \\({\\pi} = 3.14\\)? Step 1: \\(C = 2 {\\pi} r\\). Step 2: \\(r = 4\\) cm. Step 3: \\(C = 2 × 3.14 × 4 = 25.12\\) cm. Step 4: So \\(C = 25.12\\) cm.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3: \\(C = 2 × 3.14 × 4 = 25.12\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "Step 4: So \\(C = 25.12\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "D",
+          "text": "Step 2: \\(r = 4\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 3: \\(C = 2 × 3.14 × 4 = 25.12\\) cm. Pointed at the line where the large answer first appears, but \\(2 × 3.14 × 4 = 25.12\\) is correct arithmetic for \\(r = 4\\) cm; the fault is the \\(4\\) put in for \\(r\\) at Step 2."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 4: So \\(C = 25.12\\) cm. Blamed the conclusion because \\(25.12\\) cm looks too long for a \\(4\\) cm diameter, but it only repeats Step 3; the first wrong claim is \\(r = 4\\) cm at Step 2."
+        },
+        {
+          "label": "C",
+          "text": "Chose No step is wrong. Accepted every line because \\(C = 2 {\\pi} r\\) is a true formula and each product is right, without checking that \\(4\\) cm is the diameter; the radius is \\(4 ÷ 2 = 2\\) cm, so \\(C = 2 × 3.14 × 2 = 12.56\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The diameter is \\(4\\) cm, so the radius is \\(4 ÷ 2 = 2\\) cm, not \\(4\\) cm; Step 2 is the first wrong claim, and \\(C = 2 × 3.14 × 2 = 12.56\\) cm. (bw: earlier in this chapter the same skill was used for finding the first wrong step in a circumference working.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A solid has \\(7\\) vertices and \\(12\\) edges. Using \\(V − E + F = 2\\), which step is first wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(7 − 12 + (\\square) = 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: moving \\(7\\) and \\(12\\) across, \\((\\square) = 12 − 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\((\\square) = 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(7 − 12 + (\\square) = 2\\). Reordered it as \\(12 − 7 + (\\square) = 2\\) to put the larger number first; the vertices come first and the edges are taken away, so \\(7 − 12\\) comes first and Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Moving \\(7\\) and \\(12\\) across must keep the \\(2\\): \\((\\square) = 2 − 7 + 12 = 7\\) faces, not \\(12 − 7 = 5\\). (bw: earlier in this chapter the same skill was used for spotting the first wrong step in a use of \\(V\\) − E + F = \\(2\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: \\((\\square) = 5\\). Doubted the subtraction and re-did it; \\(12 − 7 = 5\\) is true, so Step 3 matches Step 2 and the fault is earlier."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Accepted \\(5\\) faces because it is a small believable number and did not check where the \\(2\\) went; the blank is \\(2 + 12 − 7 = 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "In rhombus PQRS, ∠QPS is \\((3x + 8)\\)° and ∠PQR is \\((x + 16)\\)°. Find ∠QRS.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(125^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(55^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(143^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Adjacent angles add to \\(180^{\\circ}\\): \\((3x + 8) + (x + 16) = 4x + 24 = 180\\), so \\(4x = 156\\) and \\(x = 39\\); \\(\\angle QPS = 3 × 39 + 8 = 125^{\\circ}\\), and ∠QRS is opposite ∠QPS, so it is \\(125^{\\circ}\\). (bw: earlier in this chapter the same skill was used for a parallelogram angle found through an equation in \\(x\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(55^{\\circ}\\). Found \\(x = 39\\) and evaluated the other expression, \\(39 + 16 = 55^{\\circ}\\), which is ∠PQR. ∠QRS is opposite ∠QPS, so \\(\\angle QRS = 3 × 39 + 8 = 125^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(143^{\\circ}\\). Dropped the constants and solved \\(4x = 180\\), so \\(x = 45\\) and \\(\\angle QPS = 3 × 45 + 8 = 143^{\\circ}\\). Keeping them, \\(4x + 24 = 180\\), so \\(x = 39\\) and \\(\\angle QRS = 125^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20^{\\circ}\\). Set the two expressions equal, \\(3x + 8 = x + 16\\), so \\(2x = 8\\), \\(x = 4\\) and \\(3 × 4 + 8 = 20^{\\circ}\\). ∠QPS and ∠PQR are adjacent and add to \\(180^{\\circ}\\), so \\(x = 39\\) and \\(\\angle QRS = 125^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "\\({\\pi} = \\frac{22}{7}\\). A semicircular rangoli has \\(r = 21\\) cm. Find its perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "perimeter \\(105\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "perimeter \\(87\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "perimeter \\(108\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "perimeter \\(54\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose perimeter \\(105\\) cm. Took \\({\\pi}\\) as \\(3\\) and ignored the stated value; with the diameter \\(2 × 21 = 42\\), \\(3 × 42 ÷ 2 = 63\\) and \\(63 + 42 = 105\\), but \\({\\pi} = \\frac{22}{7}\\) here: \\(22 ÷ 7 × 42 ÷ 2 = 66\\) and \\(66 + 42 = 108\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose perimeter \\(87\\) cm. Added the flat base to the whole circle and then halved; with the diameter \\(2 × 21 = 42\\), \\(22 ÷ 7 × 42 = 132\\), \\(132 + 42 = 174\\) and \\(174 ÷ 2 = 87\\), which halves the flat base too; the perimeter is \\(66 + 42 = 108\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The diameter is \\(2 × 21 = 42\\) cm; the curved half is \\(22 ÷ 7 × 42 ÷ 2 = 66\\) cm and the flat base is \\(42\\) cm, so the perimeter is \\(66 + 42 = 108\\) cm. (bw: earlier in this chapter the same skill was used for the perimeter of a semicircle.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose perimeter \\(54\\) cm. Used the radius as the diameter, \\(22 ÷ 7 × 21 ÷ 2 = 33\\) and \\(33 + 21 = 54\\); the diameter is \\(2 × 21 = 42\\), so the curve is \\(22 ÷ 7 × 42 ÷ 2 = 66\\) and the perimeter is \\(66 + 42 = 108\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Exactly how many of trapezium, kite, parallelogram, rhombus, rectangle, square must have perpendicular diagonals?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly one: the rhombus"
+        },
+        {
+          "label": "B",
+          "text": "Exactly three: the kite, the rhombus and the square"
+        },
+        {
+          "label": "C",
+          "text": "Exactly two: the rhombus and the square"
+        },
+        {
+          "label": "D",
+          "text": "Exactly four: the kite, the rhombus, the square and the rectangle"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Exactly one: the rhombus. Counted the rhombus alone, leaving out the square and the kite; the square is a rhombus, so it keeps the perpendicular diagonals, and a kite has them too."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Test each shape: the diagonals cross at right angles in every kite and every rhombus, and the square keeps this as a special rhombus; the trapezium, parallelogram and rectangle need not have them, so exactly \\(3\\) shapes. (bw: earlier in this chapter the same skill was used for counting the shapes that have a diagonal property.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Exactly two: the rhombus and the square. Looked only at parallelograms, where perpendicular diagonals single out the rhombus, and left out the kite; the diagonals of every kite cross at right angles."
+        },
+        {
+          "label": "D",
+          "text": "Chose Exactly four: the kite, the rhombus, the square and the rectangle. Added the rectangle, taking its equal diagonals to cross at right angles; they do so only in a square."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A regular rangoli has \\(9\\) mirror lines. Which step is first wrong? Step 1: A regular shape has one mirror line for each side, so \\(9\\) sides. Step 2: It fits onto itself in as many positions as it has sides, so \\(9\\) positions. Step 3: Each turn is \\(360 ÷ 9 = 40^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: a regular shape has one mirror line for each side, so \\(9\\) sides"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: it fits onto itself in as many positions as it has sides, so \\(9\\) positions"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong: \\(360 ÷ 9 = 40^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: each turn is \\(360 ÷ 9 = 40^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: a regular shape has one mirror line for each side, so \\(9\\) sides. Counted the centre of the shape as an extra corner (\\(9 + 1 = 10\\) sides); the sides equal the mirror lines, so \\(9\\) sides is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: it fits onto itself in as many positions as it has sides, so \\(9\\) positions. Counted the starting position twice (\\(9 + 1 = 10\\) positions); the start counts once, so \\(9\\) positions is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Mirror lines, sides and positions are equal, so each is \\(9\\), and each turn is \\(360 ÷ 9 = 40^{\\circ}\\); every step is right. (bw: earlier in this chapter the same skill was used for the first wrong step in an argument about a regular polygon.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: each turn is \\(360 ÷ 9 = 40^{\\circ}\\). Took the \\(9\\) positions as the size of each turn, \\(9^{\\circ}\\); the turn is the full \\(360^{\\circ}\\) shared among the positions, so \\(360 ÷ 9 = 40\\) is right."
+        }
+      ]
+    }
+  ]
+}

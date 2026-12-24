@@ -1,6 +1,6 @@
 // Factors, Multiples and Patterns — Grade 4, Level 4 (Speed & Strategy).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch04-factors-multiples-patterns-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch04-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch4FactorsMultiplesPatternsL4.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -1583,30 +1583,30 @@ const recheckItems = [
     "order": 1,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Meena has only ₹ \\(50\\) notes. What is the largest amount smaller than ₹ \\(720\\) that she can pay exactly?",
+    "question": "Ravi counts in twenty-fives: \\(25\\); \\(50\\); \\(75\\); and so on. What is the largest number he says that is smaller than \\(865\\)?",
     "options": [
       {
-        "text": "₹ \\(700\\)",
+        "text": "\\(850\\)",
         "correct": true,
-        "feedback": "Correct. Count in fifties: \\(650\\); \\(700\\); \\(750\\). The last amount smaller than \\(720\\) is \\(700\\)."
+        "feedback": "Correct. Count in twenty-fives: \\(825\\); \\(850\\); \\(875\\). The last one smaller than \\(865\\) is \\(850\\)."
       },
       {
-        "text": "₹ \\(750\\)",
+        "text": "\\(875\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(750\\). Went up to the first amount past ₹ \\(720\\), but the amount must be smaller than ₹ \\(720\\).",
+        "feedback": "Chose \\(875\\). Went up to the first number past \\(865\\), but the answer must be smaller than \\(865\\).",
         "misconceptionId": "G4-COMPARE:r1-B"
       },
       {
-        "text": "₹ \\(720\\)",
+        "text": "\\(860\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(720\\). Took the limit ₹ \\(720\\) itself, but ₹ \\(50\\) notes cannot make \\(720\\); their count goes \\(700\\); \\(750\\).",
+        "feedback": "Chose \\(860\\). Counted down in tens from \\(865\\), but the twenty-fives count goes \\(850\\); \\(875\\) and never says \\(860\\).",
         "misconceptionId": "G4-STEPCOUNT:r1-C"
       },
       {
-        "text": "₹ \\(710\\)",
+        "text": "\\(840\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(710\\). Counted down in tens from \\(720\\), but ₹ \\(50\\) notes only make amounts in the fifties count: \\(700\\); \\(750\\).",
-        "misconceptionId": "G4-MULTIPLES:r1-D"
+        "feedback": "Chose \\(840\\). Took away \\(25\\) from the limit, \\(865 − 25 = 840\\), but \\(840\\) is not in the twenty-fives count either; counting goes \\(825\\); \\(850\\); \\(875\\).",
+        "misconceptionId": "G4-COUNT:r1-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the largest multiple of \\(25\\) below a number.",
@@ -1614,21 +1614,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-COMPARE:r1-B",
-        "description": "Chose ₹ \\(750\\)",
-        "rootCause": "Values Not Actually Compared — Went up to the first amount past ₹ \\(720\\), but the amount must be smaller than ₹ \\(720\\).",
+        "description": "Chose \\(875\\)",
+        "rootCause": "Values Not Actually Compared — Went up to the first number past \\(865\\), but the answer must be smaller than \\(865\\).",
         "remediation": "Work out each value before comparing; do not judge by how a number looks."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r1-C",
-        "description": "Chose ₹ \\(720\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Took the limit ₹ \\(720\\) itself, but ₹ \\(50\\) notes cannot make \\(720\\); their count goes \\(700\\); \\(750\\).",
+        "description": "Chose \\(860\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Counted down in tens from \\(865\\), but the twenty-fives count goes \\(850\\); \\(875\\) and never says \\(860\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
-        "misconceptionId": "G4-MULTIPLES:r1-D",
-        "description": "Chose ₹ \\(710\\)",
-        "rootCause": "Multiple Missed When Counting in a Table — Counted down in tens from \\(720\\), but ₹ \\(50\\) notes only make amounts in the fifties count: \\(700\\); \\(750\\).",
-        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
+        "misconceptionId": "G4-COUNT:r1-D",
+        "description": "Chose \\(840\\)",
+        "rootCause": "Counting Off-By-One — Took away \\(25\\) from the limit, \\(865 − 25 = 840\\), but \\(840\\) is not in the twenty-fives count either; counting goes \\(825\\); \\(850\\); \\(875\\).",
+        "remediation": "Count with a small case first and decide whether the end points are included."
       }
     ]
   },
@@ -1637,52 +1637,52 @@ const recheckItems = [
     "order": 2,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "The temperature falls \\(8\\) °C every hour. At \\(3\\) o'clock it was \\(10\\) °C. What will it be at \\(6\\) o'clock, in degrees Celsius?",
+    "question": "A sequence follows the rule subtract \\(5\\). Its 2nd term is \\(8\\). What is its 6th term?",
     "options": [
       {
-        "text": "\\(14\\)",
+        "text": "\\(−17\\)",
         "correct": false,
-        "feedback": "Chose \\(14\\). Subtracted \\(10\\) from \\(24\\) instead of \\(24\\) from \\(10\\), dropping the minus sign; \\(10 − 24 = −14\\).",
-        "misconceptionId": "G4-SIGN:r2-A"
+        "feedback": "Chose \\(−17\\). Counted five steps, taking both the 2nd and the 6th term as ends: \\(8 − 25 = −17\\); from the 2nd term to the 6th is four steps, so \\(8 − 20 = −12\\).",
+        "misconceptionId": "G4-STEPCOUNT:r2-A"
       },
       {
-        "text": "\\(−6\\)",
+        "text": "\\(4\\)",
         "correct": false,
-        "feedback": "Chose \\(−6\\). Counted only two hours of falling: \\(10 − 16 = −6\\); from \\(3\\) to \\(6\\) o'clock is three hours, so \\(10 − 24 = −14\\).",
-        "misconceptionId": "G4-TIME:r2-B"
+        "feedback": "Chose \\(4\\). Took away only \\(4\\), the number of steps, instead of four steps of \\(5\\); four steps take away \\(20\\), so \\(8 − 20 = −12\\).",
+        "misconceptionId": "G4-STEPCOUNT:r2-B"
       },
       {
-        "text": "\\(−22\\)",
+        "text": "\\(12\\)",
         "correct": false,
-        "feedback": "Chose \\(−22\\). Counted four hours of falling: \\(10 − 32 = −22\\); only three hours pass, so \\(10 − 24 = −14\\).",
-        "misconceptionId": "G4-TIME:r2-C"
+        "feedback": "Chose \\(12\\). Subtracted \\(8\\) from \\(20\\) instead of \\(20\\) from \\(8\\), dropping the minus sign; \\(8 − 20 = −12\\).",
+        "misconceptionId": "G4-SIGN:r2-C"
       },
       {
-        "text": "\\(−14\\)",
+        "text": "\\(−12\\)",
         "correct": true,
-        "feedback": "Correct. From \\(3\\) to \\(6\\) o'clock is three hours, each one \\(8\\) °C lower: \\(10 − 8 − 8 − 8 = −14\\)."
+        "feedback": "Correct. From the 2nd term to the 6th is four steps down: \\(8 − 5 − 5 − 5 − 5 = −12\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for stepping a subtraction rule across zero.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-SIGN:r2-A",
-        "description": "Chose \\(14\\)",
-        "rootCause": "Sign Error (Negative Numbers) — Subtracted \\(10\\) from \\(24\\) instead of \\(24\\) from \\(10\\), dropping the minus sign; \\(10 − 24 = −14\\).",
+        "misconceptionId": "G4-STEPCOUNT:r2-A",
+        "description": "Chose \\(−17\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Counted five steps, taking both the 2nd and the 6th term as ends: \\(8 − 25 = −17\\); from the 2nd term to the 6th is four steps, so \\(8 − 20 = −12\\).",
+        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+      },
+      {
+        "misconceptionId": "G4-STEPCOUNT:r2-B",
+        "description": "Chose \\(4\\)",
+        "rootCause": "Counting Pattern Step Misapplied — Took away only \\(4\\), the number of steps, instead of four steps of \\(5\\); four steps take away \\(20\\), so \\(8 − 20 = −12\\).",
+        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+      },
+      {
+        "misconceptionId": "G4-SIGN:r2-C",
+        "description": "Chose \\(12\\)",
+        "rootCause": "Sign Error (Negative Numbers) — Subtracted \\(8\\) from \\(20\\) instead of \\(20\\) from \\(8\\), dropping the minus sign; \\(8 − 20 = −12\\).",
         "remediation": "Keep each term with its sign, put negatives in brackets when substituting, and check the signs at the end."
-      },
-      {
-        "misconceptionId": "G4-TIME:r2-B",
-        "description": "Chose \\(−6\\)",
-        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — Counted only two hours of falling: \\(10 − 16 = −6\\); from \\(3\\) to \\(6\\) o'clock is three hours, so \\(10 − 24 = −14\\).",
-        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
-      },
-      {
-        "misconceptionId": "G4-TIME:r2-C",
-        "description": "Chose \\(−22\\)",
-        "rootCause": "Time Conversion Error (Hours/Minutes, Time Zones) — Counted four hours of falling: \\(10 − 32 = −22\\); only three hours pass, so \\(10 − 24 = −14\\).",
-        "remediation": "An hour has 60 minutes, not 100; for time zones add or subtract the difference and say which clock the answer uses."
       }
     ]
   },
@@ -1745,51 +1745,51 @@ const recheckItems = [
     "order": 4,
     "cluster": "C6",
     "clusterName": "Patterns and testing statements",
-    "question": "A shawl border repeats leaf; vine; flower; moon; dot, starting from the first place. Which shape sits at the 45th place?",
+    "question": "A string of beads repeats the colours red; blue; green; yellow; white; pink; orange, starting from the first bead. What colour is the 56th bead?",
     "options": [
       {
-        "text": "leaf",
+        "text": "red",
         "correct": false,
-        "feedback": "Chose leaf. Treated remainder \\(0\\) as the start of a new group, but \\(45 ÷ 5 = 9\\) remainder \\(0\\) means the 45th shape ends a group: dot.",
+        "feedback": "Chose red. Treated remainder \\(0\\) as pointing to the start of a group; \\(56 ÷ 7 = 8\\) remainder \\(0\\) means the 56th bead finishes a group, so it is the last colour of the group.",
         "misconceptionId": "G4-REPEAT:r4-A"
       },
       {
-        "text": "flower",
+        "text": "blue",
         "correct": false,
-        "feedback": "Chose flower. Divided \\(45\\) by \\(6\\), counting the group as six shapes; the group leaf; vine; flower; moon; dot has \\(5\\) shapes, and \\(45 ÷ 5 = 9\\) remainder \\(0\\).",
+        "feedback": "Chose blue. Divided \\(56\\) by \\(6\\), counting the group as six colours and leaving one out; the group has \\(7\\) colours, and \\(56 ÷ 7 = 8\\) remainder \\(0\\).",
         "misconceptionId": "G4-REPEAT:r4-B"
       },
       {
-        "text": "dot",
+        "text": "orange",
         "correct": true,
-        "feedback": "Correct. \\(45 ÷ 5 = 9\\) remainder \\(0\\), so the 45th shape ends the ninth full group; the last shape of the group is dot."
+        "feedback": "Correct. \\(56 ÷ 7 = 8\\) remainder \\(0\\), so \\(56\\) beads make exactly \\(8\\) full groups; the 56th bead ends a group, so it is orange."
       },
       {
-        "text": "moon",
+        "text": "pink",
         "correct": false,
-        "feedback": "Chose moon. Stopped at the 44th shape; \\(44\\) is \\(4\\) shapes into the ninth group, one short of \\(45\\).",
+        "feedback": "Chose pink. Used the ones digit \\(6\\) of the position \\(56\\) as the place in the group; the place comes from dividing \\(56\\) by \\(7\\), not from a digit of \\(56\\).",
         "misconceptionId": "G4-REPEAT:r4-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the 40th light when the remainder is \\(0\\).",
+    "backward": "Division with remainders, from Chapter 3.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-REPEAT:r4-A",
-        "description": "Chose leaf",
-        "rootCause": "Repeating Pattern Position Miscounted — Treated remainder \\(0\\) as the start of a new group, but \\(45 ÷ 5 = 9\\) remainder \\(0\\) means the 45th shape ends a group: dot.",
+        "description": "Chose red",
+        "rootCause": "Repeating Pattern Position Miscounted — Treated remainder \\(0\\) as pointing to the start of a group; \\(56 ÷ 7 = 8\\) remainder \\(0\\) means the 56th bead finishes a group, so it is the last colour of the group.",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       },
       {
         "misconceptionId": "G4-REPEAT:r4-B",
-        "description": "Chose flower",
-        "rootCause": "Repeating Pattern Position Miscounted — Divided \\(45\\) by \\(6\\), counting the group as six shapes; the group leaf; vine; flower; moon; dot has \\(5\\) shapes, and \\(45 ÷ 5 = 9\\) remainder \\(0\\).",
+        "description": "Chose blue",
+        "rootCause": "Repeating Pattern Position Miscounted — Divided \\(56\\) by \\(6\\), counting the group as six colours and leaving one out; the group has \\(7\\) colours, and \\(56 ÷ 7 = 8\\) remainder \\(0\\).",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       },
       {
         "misconceptionId": "G4-REPEAT:r4-D",
-        "description": "Chose moon",
-        "rootCause": "Repeating Pattern Position Miscounted — Stopped at the 44th shape; \\(44\\) is \\(4\\) shapes into the ninth group, one short of \\(45\\).",
+        "description": "Chose pink",
+        "rootCause": "Repeating Pattern Position Miscounted — Used the ones digit \\(6\\) of the position \\(56\\) as the place in the group; the place comes from dividing \\(56\\) by \\(7\\), not from a digit of \\(56\\).",
         "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
       }
     ]
@@ -1799,52 +1799,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "Kiran's marbles make \\(3\\) equal rows with \\(8\\) marbles in each row. He rearranges them all into rows of \\(6\\). How many rows now?",
+    "question": "Mohan lays tiles in \\(6\\) rows with \\(8\\) tiles in each row. He relays them all into rows of \\(4\\). How many rows does he make now?",
     "options": [
       {
-        "text": "\\(11\\)",
+        "text": "\\(2\\)",
         "correct": false,
-        "feedback": "Chose \\(11\\). Added \\(3 + 8\\) instead of multiplying to find the total number of marbles. The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\) rows.",
-        "misconceptionId": "G4-OPSWAP:r5-A"
+        "feedback": "Chose \\(2\\). Divided \\(8\\) by \\(4\\), the old row size by the new row size, and ignored the number of rows. The total is \\(6 × 8 = 48\\) tiles, and \\(48 ÷ 4 = 12\\) rows.",
+        "misconceptionId": "G4-INCOMPLETE:r5-A"
       },
       {
-        "text": "\\(8\\)",
+        "text": "\\(24\\)",
         "correct": false,
-        "feedback": "Chose \\(8\\). Divided \\(24\\) by \\(3\\), the old row count, instead of by the new row size \\(6\\). \\(24 ÷ 6 = 4\\) rows.",
-        "misconceptionId": "G4-WRONGOP:r5-B"
+        "feedback": "Chose \\(24\\). Halved the total \\(48\\) because the rows changed from \\(8\\) tiles to \\(4\\); the total must be divided by the new row size \\(4\\), so \\(48 ÷ 4 = 12\\) rows.",
+        "misconceptionId": "G4-OTHER:r5-B"
       },
       {
-        "text": "\\(48\\)",
+        "text": "\\(14\\)",
         "correct": false,
-        "feedback": "Chose \\(48\\). Multiplied \\(8 × 6\\), mixing the marbles per row with the new row size. The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\).",
-        "misconceptionId": "G4-TABLES:r5-C"
+        "feedback": "Chose \\(14\\). Added \\(6 + 8\\) instead of multiplying to find the total number of tiles. The total is \\(6 × 8 = 48\\), and \\(48 ÷ 4 = 12\\) rows.",
+        "misconceptionId": "G4-OPSWAP:r5-C"
       },
       {
-        "text": "\\(4\\)",
+        "text": "\\(12\\)",
         "correct": true,
-        "feedback": "Correct. First the total: \\(3 × 8 = 24\\) marbles. Then divide: \\(24 ÷ 6 = 4\\) rows."
+        "feedback": "Correct. First the total: \\(6 × 8 = 48\\) tiles. Then divide: \\(48 ÷ 4 = 12\\) rows."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for replanting Asha's garden rows.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-OPSWAP:r5-A",
-        "description": "Chose \\(11\\)",
-        "rootCause": "Wrong Operation Substituted — Added \\(3 + 8\\) instead of multiplying to find the total number of marbles.",
-        "remediation": "The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\) rows."
+        "misconceptionId": "G4-INCOMPLETE:r5-A",
+        "description": "Chose \\(2\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Divided \\(8\\) by \\(4\\), the old row size by the new row size, and ignored the number of rows.",
+        "remediation": "The total is \\(6 × 8 = 48\\) tiles, and \\(48 ÷ 4 = 12\\) rows."
       },
       {
-        "misconceptionId": "G4-WRONGOP:r5-B",
-        "description": "Chose \\(8\\)",
-        "rootCause": "Wrong Operation Substituted — Divided \\(24\\) by \\(3\\), the old row count, instead of by the new row size \\(6\\).",
-        "remediation": "\\(24 ÷ 6 = 4\\) rows."
+        "misconceptionId": "G4-OTHER:r5-B",
+        "description": "Chose \\(24\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — Halved the total \\(48\\) because the rows changed from \\(8\\) tiles to \\(4\\); the total must be divided by the new row size \\(4\\), so \\(48 ÷ 4 = 12\\) rows.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
       },
       {
-        "misconceptionId": "G4-TABLES:r5-C",
-        "description": "Chose \\(48\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Multiplied \\(8 × 6\\), mixing the marbles per row with the new row size.",
-        "remediation": "The total is \\(3 × 8 = 24\\), and \\(24 ÷ 6 = 4\\)."
+        "misconceptionId": "G4-OPSWAP:r5-C",
+        "description": "Chose \\(14\\)",
+        "rootCause": "Wrong Operation Substituted — Added \\(6 + 8\\) instead of multiplying to find the total number of tiles.",
+        "remediation": "The total is \\(6 × 8 = 48\\), and \\(48 ÷ 4 = 12\\) rows."
       }
     ]
   },
@@ -1853,52 +1853,52 @@ const recheckItems = [
     "order": 6,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Asha lists amounts from ₹ \\(100\\) to ₹ \\(600\\) that ₹ \\(50\\) notes can pay but ₹ \\(100\\) notes cannot. How many amounts are on her list?",
+    "question": "How many multiples of \\(50\\) bigger than \\(100\\) and smaller than \\(700\\) are not multiples of \\(100\\)?",
     "options": [
       {
-        "text": "\\(5\\)",
+        "text": "\\(6\\)",
         "correct": true,
-        "feedback": "Correct. The amounts end in \\(50\\): \\(150\\); \\(250\\); \\(350\\); \\(450\\); \\(550\\) — five amounts that ₹ \\(100\\) notes cannot make."
+        "feedback": "Correct. The ones left end in \\(50\\): \\(150\\); \\(250\\); \\(350\\); \\(450\\); \\(550\\); \\(650\\) — six numbers."
       },
       {
         "text": "\\(11\\)",
         "correct": false,
-        "feedback": "Chose \\(11\\). Counted every amount ₹ \\(50\\) notes can pay from \\(100\\) to \\(600\\), forgetting to drop \\(100\\); \\(200\\); … which ₹ \\(100\\) notes also pay.",
-        "misconceptionId": "G4-COUNT:r6-B"
+        "feedback": "Chose \\(11\\). Counted every multiple of \\(50\\) between \\(100\\) and \\(700\\) — \\(150\\); \\(200\\); …; \\(650\\) — forgetting to drop \\(200\\); \\(300\\); … the multiples of \\(100\\).",
+        "misconceptionId": "G4-MULTIPLES:r6-B"
       },
       {
-        "text": "\\(6\\)",
+        "text": "\\(5\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). Counted the amounts ₹ \\(100\\) notes can pay — \\(100\\); \\(200\\); …; \\(600\\) — instead of the ones they cannot.",
-        "misconceptionId": "G4-COUNT:r6-C"
+        "feedback": "Chose \\(5\\). Started the list at \\(250\\) and missed \\(150\\), which is a multiple of \\(50\\), bigger than \\(100\\), and not a multiple of \\(100\\).",
+        "misconceptionId": "G4-MULTIPLES:r6-C"
       },
       {
         "text": "\\(4\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). Started the list at ₹ \\(250\\) and missed ₹ \\(150\\), which ₹ \\(50\\) notes pay and ₹ \\(100\\) notes cannot.",
-        "misconceptionId": "G4-OTHER:r6-D"
+        "feedback": "Chose \\(4\\). Took away seven multiples of \\(100\\) — \\(100\\); \\(200\\); …; \\(700\\) — from the \\(11\\), but \\(100\\) and \\(700\\) lie outside the range, so only \\(5\\) are taken away: \\(11 − 5 = 6\\).",
+        "misconceptionId": "G4-MULTIPLES:r6-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting multiples of \\(50\\) that are not multiples of \\(100\\).",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-COUNT:r6-B",
+        "misconceptionId": "G4-MULTIPLES:r6-B",
         "description": "Chose \\(11\\)",
-        "rootCause": "Counting Off-By-One — Counted every amount ₹ \\(50\\) notes can pay from \\(100\\) to \\(600\\), forgetting to drop \\(100\\); \\(200\\); … which ₹ \\(100\\) notes also pay.",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "rootCause": "Multiple Missed When Counting in a Table — Counted every multiple of \\(50\\) between \\(100\\) and \\(700\\) — \\(150\\); \\(200\\); …; \\(650\\) — forgetting to drop \\(200\\); \\(300\\); … the multiples of \\(100\\).",
+        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       },
       {
-        "misconceptionId": "G4-COUNT:r6-C",
-        "description": "Chose \\(6\\)",
-        "rootCause": "Counting Off-By-One — Counted the amounts ₹ \\(100\\) notes can pay — \\(100\\); \\(200\\); …; \\(600\\) — instead of the ones they cannot.",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "misconceptionId": "G4-MULTIPLES:r6-C",
+        "description": "Chose \\(5\\)",
+        "rootCause": "Multiple Missed When Counting in a Table — Started the list at \\(250\\) and missed \\(150\\), which is a multiple of \\(50\\), bigger than \\(100\\), and not a multiple of \\(100\\).",
+        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       },
       {
-        "misconceptionId": "G4-OTHER:r6-D",
+        "misconceptionId": "G4-MULTIPLES:r6-D",
         "description": "Chose \\(4\\)",
-        "rootCause": "Not Yet Grouped (Grade 4) — Started the list at ₹ \\(250\\) and missed ₹ \\(150\\), which ₹ \\(50\\) notes pay and ₹ \\(100\\) notes cannot.",
-        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+        "rootCause": "Multiple Missed When Counting in a Table — Took away seven multiples of \\(100\\) — \\(100\\); \\(200\\); …; \\(700\\) — from the \\(11\\), but \\(100\\) and \\(700\\) lie outside the range, so only \\(5\\) are taken away: \\(11 − 5 = 6\\).",
+        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
       }
     ]
   },
@@ -1907,29 +1907,29 @@ const recheckItems = [
     "order": 7,
     "cluster": "C5",
     "clusterName": "Number sequences",
-    "question": "Kiran writes his savings total each week: ₹ \\(6\\); ₹ \\(12\\); ₹ \\(24\\); ₹ \\(48\\). The totals follow one rule. What is the next total?",
+    "question": "A sequence begins \\(2\\); \\(6\\); \\(18\\); \\(54\\). What is its 5th term?",
     "options": [
       {
-        "text": "₹ \\(54\\)",
+        "text": "\\(108\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(54\\). Added ₹ \\(6\\), copying the first jump; the gaps ₹ \\(6\\); ₹ \\(12\\); ₹ \\(24\\) are not equal — each total doubles, so ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "feedback": "Chose \\(108\\). Doubled \\(54\\), taking the rule to be doubling; but \\(2 × 3 = 6\\), \\(6 × 3 = 18\\) and \\(18 × 3 = 54\\), so each term is three times the one before and the next is \\(54 × 3 = 162\\).",
         "misconceptionId": "G4-RULE:r7-A"
       },
       {
-        "text": "₹ \\(96\\)",
+        "text": "\\(162\\)",
         "correct": true,
-        "feedback": "Correct. Each total is double the one before: ₹ \\(6 × 2\\) = ₹ \\(12\\), ₹ \\(12 × 2\\) = ₹ \\(24\\), ₹ \\(24 × 2\\) = ₹ \\(48\\), so the next is ₹ \\(48 × 2\\) = ₹ \\(96\\)."
+        "feedback": "Correct. Each term is three times the one before: \\(2 × 3 = 6\\), \\(6 × 3 = 18\\), \\(18 × 3 = 54\\), so the 5th term is \\(54 × 3 = 162\\)."
       },
       {
-        "text": "₹ \\(72\\)",
+        "text": "\\(486\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(72\\). Added ₹ \\(24\\), the last gap, to ₹ \\(48\\); the totals double, so ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "feedback": "Chose \\(486\\). Tripled twice, applying the rule for two terms: \\(54 × 3 × 3 = 486\\); one more term needs only one step, \\(54 × 3 = 162\\).",
         "misconceptionId": "G4-RULE:r7-C"
       },
       {
-        "text": "₹ \\(192\\)",
+        "text": "\\(90\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(192\\). Doubled twice, applying the rule for two weeks: ₹ \\(48 × 2 × 2\\) = ₹ \\(192\\); one week gives ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "feedback": "Chose \\(90\\). Added \\(36\\), the last gap, to \\(54\\); the rule is multiply by \\(3\\), so \\(54 × 3 = 162\\).",
         "misconceptionId": "G4-RULE:r7-D"
       }
     ],
@@ -1938,20 +1938,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-RULE:r7-A",
-        "description": "Chose ₹ \\(54\\)",
-        "rootCause": "Sequence Rule Misread — Added ₹ \\(6\\), copying the first jump; the gaps ₹ \\(6\\); ₹ \\(12\\); ₹ \\(24\\) are not equal — each total doubles, so ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "description": "Chose \\(108\\)",
+        "rootCause": "Sequence Rule Misread — Doubled \\(54\\), taking the rule to be doubling; but \\(2 × 3 = 6\\), \\(6 × 3 = 18\\) and \\(18 × 3 = 54\\), so each term is three times the one before and the next is \\(54 × 3 = 162\\).",
         "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       },
       {
         "misconceptionId": "G4-RULE:r7-C",
-        "description": "Chose ₹ \\(72\\)",
-        "rootCause": "Sequence Rule Misread — Added ₹ \\(24\\), the last gap, to ₹ \\(48\\); the totals double, so ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "description": "Chose \\(486\\)",
+        "rootCause": "Sequence Rule Misread — Tripled twice, applying the rule for two terms: \\(54 × 3 × 3 = 486\\); one more term needs only one step, \\(54 × 3 = 162\\).",
         "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       },
       {
         "misconceptionId": "G4-RULE:r7-D",
-        "description": "Chose ₹ \\(192\\)",
-        "rootCause": "Sequence Rule Misread — Doubled twice, applying the rule for two weeks: ₹ \\(48 × 2 × 2\\) = ₹ \\(192\\); one week gives ₹ \\(48 × 2\\) = ₹ \\(96\\).",
+        "description": "Chose \\(90\\)",
+        "rootCause": "Sequence Rule Misread — Added \\(36\\), the last gap, to \\(54\\); the rule is multiply by \\(3\\), so \\(54 × 3 = 162\\).",
         "remediation": "Check the gaps between terms: equal gaps mean add or subtract the same number; growing or shrinking gaps may mean multiply or divide."
       }
     ]
@@ -1961,29 +1961,29 @@ const recheckItems = [
     "order": 8,
     "cluster": "C1",
     "clusterName": "Odd and even numbers",
-    "question": "Three house numbers follow one after another, such as \\(32\\); \\(33\\); \\(34\\). The first is even. Is their sum odd or even, and why?",
+    "question": "Rohan adds three numbers in a row, such as \\(20\\); \\(21\\); \\(22\\). His first number is even. Is his total odd or even, and why?",
     "options": [
       {
         "text": "Even, because the first and last numbers are even, and even + even is even.",
         "correct": false,
-        "feedback": "Chose \"even + even, first and last\". Added only \\(32\\) and \\(34\\) to get \\(66\\) and left out the middle \\(33\\); \\(66 + 33 = 99\\), so the sum is odd.",
+        "feedback": "Chose \"even + even, first and last\". Added only \\(20\\) and \\(22\\) to get \\(42\\) and left out the middle \\(21\\); \\(42 + 21 = 63\\), so the total is odd.",
         "misconceptionId": "G4-PARITY:r8-A"
       },
       {
-        "text": "Even, because two of the three numbers are even, and the even ones win.",
+        "text": "Odd, because he adds three numbers, and three is an odd count.",
         "correct": false,
-        "feedback": "Chose \"the even ones win\". Counted two evens against one odd and let the majority decide; the odd middle number keeps the sum odd — \\(32 + 33 + 34 = 99\\).",
+        "feedback": "Chose \"three is an odd count\". Took the parity from how many numbers are added; the count does not decide — \\(7 + 8 + 9 = 24\\) is also three numbers and is even. The parity comes from the numbers: \\(20 + 21 + 22 = 63\\).",
         "misconceptionId": "G4-PARITY:r8-B"
       },
       {
         "text": "Odd, because the numbers go even, odd, even, and even + odd + even is odd.",
         "correct": true,
-        "feedback": "Correct. The numbers are even, odd, even; even + odd is odd, then odd + even is odd — for example \\(32 + 33 + 34 = 99\\)."
+        "feedback": "Correct. The numbers are even, odd, even; even + odd is odd, then odd + even is odd — for example \\(20 + 21 + 22 = 63\\)."
       },
       {
-        "text": "Even, because the first number decides, and it is even.",
+        "text": "Even, because adding three numbers in a row always gives an even total.",
         "correct": false,
-        "feedback": "Chose \"the first number decides\". Took the parity from \\(32\\) alone; follow all three steps — \\(32 + 33 = 65\\) is odd, and \\(65 + 34 = 99\\) stays odd.",
+        "feedback": "Chose \"always even\". Assumed every such total is even; start at odd \\(7\\) and \\(7 + 8 + 9 = 24\\) is even, but start at even \\(20\\) and \\(20 + 21 + 22 = 63\\) is odd.",
         "misconceptionId": "G4-PARITY:r8-D"
       }
     ],
@@ -1994,18 +1994,18 @@ const recheckItems = [
         "misconceptionId": "G4-PARITY:r8-A",
         "description": "Chose Even, because the first and last numbers are even, and even + even is even.",
         "rootCause": "Odd or Even Judged by the Wrong Digit — First and last\".",
-        "remediation": "Added only \\(32\\) and \\(34\\) to get \\(66\\) and left out the middle \\(33\\); \\(66 + 33 = 99\\), so the sum is odd."
+        "remediation": "Added only \\(20\\) and \\(22\\) to get \\(42\\) and left out the middle \\(21\\); \\(42 + 21 = 63\\), so the total is odd."
       },
       {
         "misconceptionId": "G4-PARITY:r8-B",
-        "description": "Chose Even, because two of the three numbers are even, and the even ones win.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Counted two evens against one odd and let the majority decide; the odd middle number keeps the sum odd — \\(32 + 33 + 34 = 99\\).",
-        "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
+        "description": "Chose Odd, because he adds three numbers, and three is an odd count.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Took the parity from how many numbers are added; the count does not decide — \\(7 + 8 + 9 = 24\\) is also three numbers and is even.",
+        "remediation": "The parity comes from the numbers: \\(20 + 21 + 22 = 63\\)."
       },
       {
         "misconceptionId": "G4-PARITY:r8-D",
-        "description": "Chose Even, because the first number decides, and it is even.",
-        "rootCause": "Odd or Even Judged by the Wrong Digit — Took the parity from \\(32\\) alone; follow all three steps — \\(32 + 33 = 65\\) is odd, and \\(65 + 34 = 99\\) stays odd.",
+        "description": "Chose Even, because adding three numbers in a row always gives an even total.",
+        "rootCause": "Odd or Even Judged by the Wrong Digit — Assumed every such total is even; start at odd \\(7\\) and \\(7 + 8 + 9 = 24\\) is even, but start at even \\(20\\) and \\(20 + 21 + 22 = 63\\) is odd.",
         "remediation": "Only the ones digit decides: 0, 2, 4, 6 or 8 means even. Odd + odd and even + even are even; odd + even is odd."
       }
     ]
@@ -2015,30 +2015,30 @@ const recheckItems = [
     "order": 9,
     "cluster": "C4",
     "clusterName": "Factors and square numbers",
-    "question": "Sita lists every factor of \\(27\\), with none missing. How many numbers are on her list?",
+    "question": "Kavya lists every factor of \\(30\\), with none missing. How many numbers are on her list?",
     "options": [
-      {
-        "text": "\\(2\\)",
-        "correct": false,
-        "feedback": "Chose \\(2\\). Counted only \\(3\\) and \\(9\\) and left out \\(1\\) and \\(27\\), but \\(1 × 27 = 27\\), so both are factors. The list is \\(1\\); \\(3\\); \\(9\\); \\(27\\) — four numbers.",
-        "misconceptionId": "G4-FACTORS:r9-A"
-      },
-      {
-        "text": "\\(5\\)",
-        "correct": false,
-        "feedback": "Chose \\(5\\). Added \\(6\\) to the list after dividing \\(27\\) by \\(6\\) and ignoring the remainder, but \\(27 ÷ 6\\) is \\(4\\) remainder \\(3\\). Four factors only.",
-        "misconceptionId": "G4-REMAINDER:r9-B"
-      },
       {
         "text": "\\(3\\)",
         "correct": false,
-        "feedback": "Chose \\(3\\). Counted \\(1\\); \\(3\\); \\(9\\) but left out \\(27\\) itself, and every number is a factor of itself. Four altogether.",
+        "feedback": "Chose \\(3\\). Listed only the prime factors \\(2\\); \\(3\\); \\(5\\), but \\(1\\); \\(6\\); \\(10\\); \\(15\\) and \\(30\\) divide \\(30\\) exactly too. The list is \\(1\\); \\(2\\); \\(3\\); \\(5\\); \\(6\\); \\(10\\); \\(15\\); \\(30\\) — eight numbers.",
+        "misconceptionId": "G4-FACTORS:r9-A"
+      },
+      {
+        "text": "\\(9\\)",
+        "correct": false,
+        "feedback": "Chose \\(9\\). Added \\(4\\) to the list after dividing \\(30\\) by \\(4\\) and ignoring the remainder, but \\(30 ÷ 4\\) is \\(7\\) remainder \\(2\\). Eight factors only.",
+        "misconceptionId": "G4-REMAINDER:r9-B"
+      },
+      {
+        "text": "\\(7\\)",
+        "correct": false,
+        "feedback": "Chose \\(7\\). Counted \\(1\\); \\(2\\); \\(3\\); \\(5\\); \\(6\\); \\(10\\); \\(15\\) but left out \\(30\\) itself, and every number is a factor of itself. Eight altogether.",
         "misconceptionId": "G4-FACTORS:r9-C"
       },
       {
-        "text": "\\(4\\)",
+        "text": "\\(8\\)",
         "correct": true,
-        "feedback": "Correct. Pair them: \\(1 × 27\\) and \\(3 × 9\\). The list is \\(1\\); \\(3\\); \\(9\\); \\(27\\) — four factors."
+        "feedback": "Correct. Pair them: \\(1 × 30\\); \\(2 × 15\\); \\(3 × 10\\); \\(5 × 6\\). The list is \\(1\\); \\(2\\); \\(3\\); \\(5\\); \\(6\\); \\(10\\); \\(15\\); \\(30\\) — eight factors."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting all the factors of \\(20\\).",
@@ -2046,21 +2046,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-FACTORS:r9-A",
-        "description": "Chose \\(2\\)",
-        "rootCause": "Factor Left Off the List (or a Non-factor Added) — Counted only \\(3\\) and \\(9\\) and left out \\(1\\) and \\(27\\), but \\(1 × 27 = 27\\), so both are factors.",
-        "remediation": "The list is \\(1\\); \\(3\\); \\(9\\); \\(27\\) — four numbers."
+        "description": "Chose \\(3\\)",
+        "rootCause": "Factor Left Off the List (or a Non-factor Added) — Listed only the prime factors \\(2\\); \\(3\\); \\(5\\), but \\(1\\); \\(6\\); \\(10\\); \\(15\\) and \\(30\\) divide \\(30\\) exactly too.",
+        "remediation": "The list is \\(1\\); \\(2\\); \\(3\\); \\(5\\); \\(6\\); \\(10\\); \\(15\\); \\(30\\) — eight numbers."
       },
       {
         "misconceptionId": "G4-REMAINDER:r9-B",
-        "description": "Chose \\(5\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — Added \\(6\\) to the list after dividing \\(27\\) by \\(6\\) and ignoring the remainder, but \\(27 ÷ 6\\) is \\(4\\) remainder \\(3\\).",
-        "remediation": "Four factors only."
+        "description": "Chose \\(9\\)",
+        "rootCause": "Remainder Dropped or Misplaced (Division) — Added \\(4\\) to the list after dividing \\(30\\) by \\(4\\) and ignoring the remainder, but \\(30 ÷ 4\\) is \\(7\\) remainder \\(2\\).",
+        "remediation": "Eight factors only."
       },
       {
         "misconceptionId": "G4-FACTORS:r9-C",
-        "description": "Chose \\(3\\)",
-        "rootCause": "Factor Left Off the List (or a Non-factor Added) — Counted \\(1\\); \\(3\\); \\(9\\) but left out \\(27\\) itself, and every number is a factor of itself.",
-        "remediation": "Four altogether."
+        "description": "Chose \\(7\\)",
+        "rootCause": "Factor Left Off the List (or a Non-factor Added) — Counted \\(1\\); \\(2\\); \\(3\\); \\(5\\); \\(6\\); \\(10\\); \\(15\\) but left out \\(30\\) itself, and every number is a factor of itself.",
+        "remediation": "Eight altogether."
       }
     ]
   },
@@ -2069,52 +2069,52 @@ const recheckItems = [
     "order": 10,
     "cluster": "C2",
     "clusterName": "Multiples",
-    "question": "Sheets hold \\(50\\) stamps each. Vijay has \\(283\\) stamps. His count lies between which two full-sheet totals, one after the other?",
+    "question": "The number \\(862\\) lies between two multiples of \\(25\\) that follow one another in the twenty-fives count. Which pair?",
     "options": [
       {
-        "text": "\\(250\\); \\(300\\)",
+        "text": "\\(850\\); \\(875\\)",
         "correct": true,
-        "feedback": "Correct. Full sheets give \\(250\\); \\(300\\), and \\(283\\) comes after \\(250\\) and before \\(300\\)."
+        "feedback": "Correct. Count in twenty-fives: \\(850\\); \\(875\\). The number \\(862\\) comes after \\(850\\) and before \\(875\\)."
       },
       {
-        "text": "\\(300\\); \\(350\\)",
+        "text": "\\(850\\); \\(900\\)",
         "correct": false,
-        "feedback": "Chose \\(300\\); \\(350\\). Jumped to the pair above; \\(283\\) is smaller than \\(300\\), so it has not reached \\(300\\) yet.",
-        "misconceptionId": "G4-PAIRS:r10-B"
+        "feedback": "Chose \\(850\\); \\(900\\). Counted in fifties and skipped \\(875\\); in the twenty-fives count \\(875\\) follows \\(850\\), so \\(862\\) lies between \\(850\\) and \\(875\\).",
+        "misconceptionId": "G4-ORDER:r10-B"
       },
       {
-        "text": "\\(200\\); \\(250\\)",
+        "text": "\\(800\\); \\(900\\)",
         "correct": false,
-        "feedback": "Chose \\(200\\); \\(250\\). Stopped at the pair below; \\(283\\) is bigger than \\(250\\), so it is past this pair.",
-        "misconceptionId": "G4-PAIRS:r10-C"
+        "feedback": "Chose \\(800\\); \\(900\\). Rounded \\(862\\) to the hundreds on either side; those two are not next to each other in the twenty-fives count, which goes \\(800\\); \\(825\\); \\(850\\); \\(875\\); \\(900\\).",
+        "misconceptionId": "G4-ROUND:r10-C"
       },
       {
-        "text": "\\(275\\); \\(300\\)",
+        "text": "\\(875\\); \\(900\\)",
         "correct": false,
-        "feedback": "Chose \\(275\\); \\(300\\). Counted in twenty-fives for the lower total, but full sheets of \\(50\\) give \\(250\\); \\(300\\), never \\(275\\).",
-        "misconceptionId": "G4-COUNT:r10-D"
+        "feedback": "Chose \\(875\\); \\(900\\). Jumped to the pair above; \\(862\\) is smaller than \\(875\\), so it has not reached this pair.",
+        "misconceptionId": "G4-PAIRS:r10-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the pair of multiples of \\(25\\) around a number.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r10-B",
-        "description": "Chose \\(300\\); \\(350\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Jumped to the pair above; \\(283\\) is smaller than \\(300\\), so it has not reached \\(300\\) yet.",
-        "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
+        "misconceptionId": "G4-ORDER:r10-B",
+        "description": "Chose \\(850\\); \\(900\\)",
+        "rootCause": "Numbers Compared or Ordered Incorrectly — Counted in fifties and skipped \\(875\\); in the twenty-fives count \\(875\\) follows \\(850\\), so \\(862\\) lies between \\(850\\) and \\(875\\).",
+        "remediation": "Compare the number of digits first, then the digits place by place from the left."
       },
       {
-        "misconceptionId": "G4-PAIRS:r10-C",
-        "description": "Chose \\(200\\); \\(250\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Stopped at the pair below; \\(283\\) is bigger than \\(250\\), so it is past this pair.",
-        "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
+        "misconceptionId": "G4-ROUND:r10-C",
+        "description": "Chose \\(800\\); \\(900\\)",
+        "rootCause": "Rounding or Significant Figures Error — Rounded \\(862\\) to the hundreds on either side; those two are not next to each other in the twenty-fives count, which goes \\(800\\); \\(825\\); \\(850\\); \\(875\\); \\(900\\).",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
-        "misconceptionId": "G4-COUNT:r10-D",
-        "description": "Chose \\(275\\); \\(300\\)",
-        "rootCause": "Counting Off-By-One — Counted in twenty-fives for the lower total, but full sheets of \\(50\\) give \\(250\\); \\(300\\), never \\(275\\).",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "misconceptionId": "G4-PAIRS:r10-D",
+        "description": "Chose \\(875\\); \\(900\\)",
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Jumped to the pair above; \\(862\\) is smaller than \\(875\\), so it has not reached this pair.",
+        "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
       }
     ]
   }

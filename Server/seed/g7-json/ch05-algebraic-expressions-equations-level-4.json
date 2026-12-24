@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Letters, terms and substitution"
+    },
+    {
+      "id": "C2",
+      "name": "Words and expressions"
+    },
+    {
+      "id": "C3",
+      "name": "Collecting and simplifying"
+    },
+    {
+      "id": "C4",
+      "name": "Expanding and factorising"
+    },
+    {
+      "id": "C5",
+      "name": "Formulae"
+    },
+    {
+      "id": "C6",
+      "name": "Equations and inequalities"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 25 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>Each question carries a tier letter, which records how we built the question rather than telling you anything you need in order to answer it.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "For \\(n = −3\\), order \\((2n)^{2}\\); \\(2n\\); \\(2n^{2}\\) from smallest to largest.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2n\\); \\(2n^{2}\\); \\((2n)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((2n)^{2}\\); \\(2n^{2}\\); \\(2n\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2n^{2}\\); \\(2n\\); \\((2n)^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2n\\); \\((2n)^{2}\\); \\(2n^{2}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2n = 2 × (−3) = −6\\), \\(2n^{2} = 2 × 9 = 18\\) and \\((2n)^{2} = (−6)^{2} = 36\\); smallest first is \\(−6\\), \\(18\\), \\(36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((2n)^{2}\\); \\(2n^{2}\\); \\(2n\\). Listed the values from largest to smallest, \\(36\\), \\(18\\) and \\(−6\\); the question asks for smallest first, which gives \\(−6\\), \\(18\\) and \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2n^{2}\\); \\(2n\\); \\((2n)^{2}\\). Squared \\(−3\\) as \\(−9\\) and so made \\(2n^{2}\\) equal to \\(2 × (−9) = −18\\), below \\(2n = −6\\); but \\((−3) × (−3) = 9\\), so \\(2n^{2} = 2 × 9 = 18\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2n\\); \\((2n)^{2}\\); \\(2n^{2}\\). Swapped the two squares, taking \\((2n)^{2}\\) as \\(2 × 9 = 18\\) and \\(2n^{2}\\) as \\((−6)^{2} = 36\\); the bracket squares \\(2n\\) as a whole, so \\((2n)^{2} = (−6)^{2} = 36\\) and \\(2n^{2} = 2 × 9 = 18\\)."
+        }
+      ],
+      "retry_hint": "Work out the three values for \\(n = −3\\) first, then put them in order."
+    },
+    {
+      "id": "W2",
+      "tier": "C",
+      "stem": "Which values make \\(y × y = 3y\\) true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(y = 3\\) only"
+        },
+        {
+          "label": "B",
+          "text": "\\(y = 0\\) or \\(y = 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(y = 0\\) only"
+        },
+        {
+          "label": "D",
+          "text": "every value"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(y = 3\\) only. Divided both sides by the letter (\\(y × y ÷ y = y\\) and \\(3y ÷ y = 3\\)), which loses \\(y = 0\\): \\(0 × 0 = 0\\) and \\(3 × 0 = 0\\) also match."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Test \\(y = 0\\) (\\(0\\) and \\(0\\)), \\(y = 1\\) (\\(1\\) and \\(3\\)), \\(y = 2\\) (\\(4\\) and \\(6\\)) and \\(y = 3\\) (\\(9\\) and \\(9\\)), so the sides match only at \\(y = 0\\) and \\(y = 3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(y = 0\\) only. Read \\(y × y\\) as \\(y + y\\), so the sides were \\(2y\\) and \\(3y\\), which agree only at \\(y = 0\\); but \\(y × y\\) is \\(y^{2}\\), and at \\(y = 3\\) both sides are \\(9\\): \\(3 × 3 = 9\\) and \\(3 × 3 = 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose every value. Tested \\(y = 0\\) and \\(y = 3\\), both of which worked, and generalised; but at \\(y = 2\\) the sides are \\(2 × 2 = 4\\) and \\(3 × 2 = 6\\)."
+        }
+      ],
+      "retry_hint": "Put \\(y = 0\\), \\(1\\), \\(2\\) and \\(3\\) into both sides and compare the two results."
+    },
+    {
+      "id": "W3",
+      "tier": "C",
+      "stem": "A square has side \\(3k + 2\\). Which expression gives its perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3k + 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6k + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12k + 8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12k + 2\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3k + 8\\). Multiplied only the \\(2\\) by \\(4\\) and left \\(3k\\), so three copies of \\(3k\\) are missing. With \\(k = 1\\) that is \\(3 + 8 = 11\\), but the four sides total \\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6k + 4\\). Doubled the side, \\(2(3k + 2)\\), counting two sides instead of four. With \\(k = 1\\) that is \\(2 × 5 = 10\\), half of the perimeter \\(20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A square has \\(4\\) equal sides, so the perimeter is \\(4(3k + 2) = 12k + 8\\). With \\(k = 1\\) each side is \\(5\\) and \\(4 × 5 = 20 = 12 + 8\\). (bw: no Stage 7 source covers a perimeter written as an expression; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12k + 2\\). Multiplied only \\(3k\\) by \\(4\\) and left the \\(2\\) unchanged, so three copies of the \\(2\\) are missing. With \\(k = 1\\) each side is \\(5\\) and \\(4 × 5 = 20\\), but \\(12 + 2 = 14\\)."
+        }
+      ],
+      "retry_hint": "Write one side of the square, then think how many equal sides the perimeter adds up."
+    },
+    {
+      "id": "W4",
+      "tier": "H",
+      "stem": "A hire cost is \\(d = 5(n + 4)\\). Which rearrangement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = \\frac{d}{5} + 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = \\frac{(d − 4)}{5}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = 5d − 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = \\frac{d}{5} − 4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = \\frac{d}{5} + 4\\). Divided by \\(5\\) correctly but added \\(4\\) instead of subtracting it; with \\(n = 6\\), \\(d = 5 × 10 = 50\\), and \\(50 ÷ 5 + 4 = 14\\), not \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = \\frac{(d − 4)}{5}\\). Subtracted \\(4\\) from \\(d\\) before dividing, as if the \\(4\\) sat outside the bracket; with \\(n = 6\\), \\(d = 5 × 10 = 50\\), and \\(50 − 4 = 46\\), which \\(5\\) does not divide evenly."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(n = 5d − 4\\). Multiplied \\(d\\) by \\(5\\) instead of dividing; with \\(n = 6\\), \\(d = 5 × 10 = 50\\), and \\(5 × 50 − 4 = 246\\), not \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Divide both sides by \\(5\\): \\(\\frac{d}{5} = n + 4\\), then subtract \\(4\\): \\(n = \\frac{d}{5} − 4\\). Check: \\(d = 50\\) gives \\(50 ÷ 5 − 4 = 6\\)."
+        }
+      ],
+      "retry_hint": "Undo the multiplication by \\(5\\) first, then undo the plus \\(4\\)."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "Subtract \\(3q − 4\\) from \\(8q + 6\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5q + 2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11q + 2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−5q − 10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5q + 10\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5q + 2\\). Changed the sign of \\(3q\\) only, writing \\(8q + 6 − 3q − 4\\), and left the \\(−4\\) as it was. Subtracting changes both signs: \\(−(3q − 4) = −3q + 4\\), so \\(5q + 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11q + 2\\). Dropped the minus sign, so the second expression was added (\\(8q + 3q = 11q\\) and \\(6 − 4 = 2\\)). Taking it away changes every sign: \\(8q + 6 − 3q + 4 = 5q + 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−5q − 10\\). Subtracted the first expression from the second, getting \\(−5q − 10\\). The expression after the word from comes first, so the working is \\((8q + 6) − (3q − 4) = 5q + 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The word from puts \\(8q + 6\\) first: \\((8q + 6) − (3q − 4) = 8q + 6 − 3q + 4 = 5q + 10\\). (bw: no Stage 7 source covers subtracting a bracket; new at Stage 8.)"
+        }
+      ],
+      "retry_hint": "Write the expression after the word from first, then a minus, then the other expression in brackets."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "Solve \\(5k − 10 = 3(k − 6)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−1\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−14\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\). Multiplied only the first term inside the bracket, \\(3(k − 6) = 3k − 6\\), so \\(2k = −6 + 10 = 4\\) and \\(k = 2\\); the \\(3\\) multiplies \\(−6\\) too, \\(3 × (−6) = −18\\), and \\(2k = −8\\), so \\(k = −4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Expand: \\(5k − 10 = 3k − 18\\); take \\(3k\\): \\(2k − 10 = −18\\); add \\(10\\): \\(2k = −8\\); divide by \\(2\\): \\(k = −4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−1\\). Expanded to \\(5k − 10 = 3k − 18\\), then added the two letter terms, \\(5k + 3k = 8k\\), instead of taking them apart, with \\(−18 + 10 = −8\\), giving \\(−8 ÷ 8 = −1\\); the \\(3k\\) crosses as \\(−3k\\), \\(5k − 3k = 2k\\), so \\(−8 ÷ 2 = −4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−14\\). Expanded to \\(5k − 10 = 3k − 18\\) but moved \\(−10\\) across without changing its sign, \\(−18 − 10 = −28\\), so \\(2k = −28\\) and \\(k = −14\\); \\(−10\\) crosses as a positive \\(10\\); \\(−18 + 10 = −8\\), and \\(−8 ÷ 2 = −4\\)."
+        }
+      ],
+      "retry_hint": "Expand the bracket first, then check your value in both sides."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "Which step is first wrong for \\(5n^{2} + 2\\) when \\(n = −3\\)? Step 1: \\(n^{2} = (−3) × (−3) = 9\\). Step 2: \\(5n^{2} = 5 × 9 = 45\\). Step 3: \\(45 + 2 = 47\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong in this substitution"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "Step 1"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each step checks: \\((−3) × (−3) = 9\\), \\(5 × 9 = 45\\) and \\(45 + 2 = 47\\), so no step is wrong."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2. Squared the \\(5\\) as well, which would give \\(25 × 9 = 225\\); the square belongs to \\(n\\) alone, so \\(5 × 9 = 45\\) and Step 2 is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Subtracted the \\(2\\) instead of adding it \\((45 − 2 = 43)\\); the expression adds \\(2\\), so \\(45 + 2 = 47\\) and Step 3 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 1. Expected a negative number squared to stay negative, \\(−9\\); but \\((−3) × (−3) = 9\\), because two negatives multiply to a positive."
+        }
+      ],
+      "retry_hint": "Check each line against the line before it, one at a time."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "Four times a number, plus \\(6\\), is \\(−26\\). What is the number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−32\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−8\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−5\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−32\\). Subtracted \\(6\\) from \\(−26\\); \\(−26 − 6 = −32\\), and stopped with \\(4n = −32\\); \\(4n\\) is a product, so divide by \\(4\\); \\(−32 ÷ 4 = −8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\). Subtracted \\(6\\) from \\(−26\\) and divided by \\(4\\); \\(−32 ÷ 4 = −8\\), then dropped the minus sign; the number is negative, since \\(4 × (−8) + 6 = −26\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Four times the number plus \\(6\\) is \\(4n + 6 = −26\\), so \\(4n = −32\\) and \\(n = −8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−5\\). Added \\(6\\) to \\(−26\\); \\(−26 + 6 = −20\\), instead of taking it away, then divided, \\(−20 ÷ 4 = −5\\); the added \\(6\\) comes off, \\(−26 − 6 = −32\\), and \\(−32 ÷ 4 = −8\\)."
+        }
+      ],
+      "retry_hint": "Write the sentence as an equation, then undo the plus before the multiplication."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "How many terms are in \\(6n − 9 + 4n^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) terms: \\(6n\\) and \\(4n^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) terms: \\(6\\), \\(n\\), \\(9\\), \\(4\\) and \\(n^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\) term: \\(6n − 9 + 4n^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) terms: \\(6n\\), \\(−9\\) and \\(4n^{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) terms: \\(6n\\) and \\(4n^{2}\\). Counted only the terms that contain a letter; the number \\(−9\\) is a term too, so there are three."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) terms: \\(6\\), \\(n\\), \\(9\\), \\(4\\) and \\(n^{2}\\). Counted every number and every letter separately; a term such as \\(6n\\) is a number and a letter multiplied, so it is one term."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\) term: \\(6n − 9 + 4n^{2}\\). Read the whole expression as a single term; the plus and minus signs separate it into \\(6n\\), \\(−9\\) and \\(4n^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The plus and minus signs separate the terms: \\(6n\\), \\(−9\\) and \\(4n^{2}\\). (bw: no Stage 7 source covers counting the terms of an expression; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "S",
+      "stem": "Is \\(4(d + 5) = 4d + 5\\) always true? Choose the verdict and reason.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Never true, because \\(4(d + 5)\\) is \\(4d + 20\\), which is never \\(4d + 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Always true, because both sides give \\(9\\) when \\(d = 1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Never true, because \\(4(d + 5)\\) is \\(4d + 9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Always true, because the brackets can simply be removed."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(4(d + 5)\\) expands to \\(4 × d = 4d\\) and \\(4 × 5 = 20\\), so \\(4d + 20\\), which never equals \\(4d + 5\\) because \\(20\\) and \\(5\\) differ; at \\(d = 1\\) the sides are \\(24\\) and \\(9\\). (bw: no Stage 7 source covers testing whether an algebraic statement is always true; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Always true, because both sides give \\(9\\) when \\(d = 1\\). Worked out the left side at \\(d = 1\\) as \\(4 + 5 = 9\\), ignoring that \\(4\\) multiplies the bracket; \\(4(1 + 5) = 4 × 6 = 24\\), not \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Never true, because \\(4(d + 5)\\) is \\(4d + 9\\). Added \\(4\\) to the \\(5\\) \\((4 + 5 = 9)\\) instead of multiplying, which reaches the right verdict from a wrong expansion; \\(4 × 5 = 20\\), so \\(4(d + 5)\\) is \\(4d + 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Always true, because the brackets can simply be removed. Dropped the brackets and left the \\(5\\) unmultiplied; but \\(4(d + 5)\\) multiplies the \\(5\\) as well: \\(4 × 5 = 20\\), so at \\(d = 1\\) the left side is \\(24\\) and the right side is \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Which step is first wrong? Writing four less than \\(n\\), then doubling it. Step 1: Four less than \\(n\\) starts from \\(n\\) and takes \\(4\\) away. Step 2: So four less than \\(n\\) is \\(4 − n\\). Step 3: Doubling the whole gives \\(2(4 − n)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "No step is wrong in writing four less than \\(n\\) doubled"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: So four less than \\(n\\) is \\(4 − n\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: Four less than \\(n\\) starts from \\(n\\) and takes \\(4\\) away"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: Doubling the whole gives \\(2(4 − n)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No step is wrong in writing four less than \\(n\\) doubled. Accepted \\(4 − n\\) because it lists the numbers in the order they are spoken. With \\(n = 10\\), four less than \\(10\\) is \\(6\\), but \\(4 − 10 = −6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 1 is right: with \\(n = 10\\), four less is \\(10 − 4 = 6\\). Step 2 writes \\(4 − n\\), which is \\(4 − 10 = −6\\), not \\(6\\), so Step 2 is the first wrong step; it should be \\(n − 4\\). (bw: writing an expression from words, integer coefficients, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: Four less than \\(n\\) starts from \\(n\\) and takes \\(4\\) away. Read 'less than' as putting the \\(4\\) first, so thought the opening line was backwards. It is not: 'less than' does start from \\(n\\), and with \\(n = 10\\) four less is \\(10 − 4 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3: Doubling the whole gives \\(2(4 − n)\\). Believed doubling a difference needs no bracket, \\(2 × 4 − n\\), and blamed the bracket. The bracket is right because both parts double; the slip came earlier, in \\(4 − n\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Which value does \\(v = \\frac{3k}{4} + 40\\) give when \\(k = 280\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(880\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(220\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(250\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(210\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(880\\). Multiplied \\(3\\) by \\(280\\) and added \\(40\\) (\\(3 × 280 = 840\\) and \\(840 + 40 = 880\\)) but never divided by \\(4\\); the \\(4\\) divides the \\(3k\\) part."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(220\\). Added \\(40\\) to \\(3k\\) first \\((840 + 40 = 880)\\) and divided the whole by \\(4\\) \\((880 ÷ 4 = 220)\\), but the \\(4\\) divides only the \\(3k\\) part."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3k = 3 × 280 = 840\\), then \\(840 ÷ 4 = 210\\), then add \\(40\\): \\(210 + 40 = 250\\). (bw: no Stage 7 source covers substituting into a formula with a fraction; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(210\\). Worked out \\(\\frac{3k}{4}\\) \\((840 ÷ 4 = 210)\\) and stopped, leaving out the \\(40\\) that is added."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Simplify \\((3p)^{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9p^{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(27p^{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(27p\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3p^{3}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9p^{3}\\). Multiplied \\(3\\) by itself only twice \\((3 × 3 = 9)\\), as if cubing meant a square, and cubed the letter. Cubing the \\(3\\) needs three factors: \\(3 × 3 × 3 = 27\\), so \\(27p^{3}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((3p)^{3} = 3p × 3p × 3p = 27p^{3}\\), since \\(3 × 3 × 3 = 27\\) and \\(p × p × p = p^{3}\\). (bw: no Stage 7 source covers cubing a term; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(27p\\). Cubed only the number \\((3 × 3 × 3 = 27)\\) and left the letter uncubed. The letter is inside the bracket too: \\(3p × 3p × 3p = 27p^{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3p^{3}\\). Cubed only the letter, writing \\(3p^{3}\\). The \\(3\\) is inside the bracket, so it is cubed too: \\(3 × 3 × 3 = 27\\), giving \\(27p^{3}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "T",
+      "stem": "Solving \\(10 − 2y = 4\\). Which step is first wrong? Step 1: \\(−2y = 4 − 10\\). Step 2: \\(−2y = −6\\). Step 3: \\(y = −3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: \\(−2y = −6\\)"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong: \\(y = −3\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: \\(−2y = 4 − 10\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 3: \\(y = −3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 2: \\(−2y = −6\\). Worked \\(4 − 10\\) as \\(10 − 4 = 6\\) and expected a positive \\(6\\); \\(4 − 10 = −6\\), so the line is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong: \\(y = −3\\). Read the last line as following from the one above and skipped the check; \\(10 − 2 × (−3) = 16\\), not \\(4\\), while \\(10 − 2 × 3 = 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: \\(−2y = 4 − 10\\). Added \\(10\\) on the right instead, \\(4 + 10 = 14\\), expecting \\(−2y = 14\\); taking \\(10\\) from both sides leaves \\(4 − 10\\) on the right, so the line is right."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Step 3 is first wrong: \\(−6 ÷ (−2) = 3\\), since a negative divided by a negative is positive, so \\(y = 3\\); check \\(10 − 2 × 3 = 4\\). (bw: no Stage 7 source covers a negative coefficient of the unknown; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Write \\(9 − 4x + 2x^{2}\\) in standard form.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2x^{2} − 4x + 9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x^{2} + 4x − 9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2x^{2} + 4x + 9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2x^{2} − 4x − 9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Put the highest power first and keep each sign with its term: \\(2x^{2}\\), then \\(−4x\\), then \\(9\\). (bw: extended here beyond Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x^{2} + 4x − 9\\). Reversed the order of the terms but left each sign in its old place instead of with its term; \\(−4x\\) keeps its minus and the \\(9\\) keeps its plus."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2x^{2} + 4x + 9\\). Rewrote the terms in the new order and dropped the minus sign of \\(−4x\\); the term is \\(−4x\\), so it keeps its minus."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2x^{2} − 4x − 9\\). Carried the minus sign of \\(−4x\\) on to the \\(9\\) as well; the \\(9\\) is added in the original expression, so it keeps its plus."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "Factorise fully \\(−12y − 30\\) with a negative factor outside the bracket.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−6(2y − 5)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−3(4y + 10)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−6(2y + 5)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−6(2y + 30)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−6(2y − 5)\\). Divided \\(−30\\) by \\(−6\\) and wrote \\(−5\\), keeping the minus; a negative divided by a negative is positive: \\(−30 ÷ (−6) = 5\\), so the sign must be positive."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(−3(4y + 10)\\). Took out \\(−3\\), a common factor but not the highest (\\(−12 ÷ (−3) = 4\\) and \\(−30 ÷ (−3) = 10\\)), so \\(4y + 10\\) still has the factor \\(2\\); the highest is \\(−6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The highest common factor is \\(6\\), taken out as \\(−6\\): \\(−12y ÷ (−6) = 2y\\) and \\(−30 ÷ (−6) = 5\\), so \\(−6(2y + 5)\\). (bw: no Stage 7 source covers factorising with a negative common factor; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−6(2y + 30)\\). Divided only the first term by \\(−6\\) \\((−12 ÷ (−6) = 2)\\) and copied the \\(30\\) unchanged; the second term needs dividing too: \\(−30 ÷ (−6) = 5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "H",
+      "stem": "A rectangle has width \\(\\frac{k}{2}\\) and length \\(k + 7\\). Which expression gives its perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{3k}{2} + 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3k + 14\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3k + 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{5k}{2} + 14\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{3k}{2} + 7\\). Added one width and one length, \\(\\frac{k}{2} + (k + 7)\\), which is half the way round. With \\(k = 2\\) that is \\(1 + 9 = 10\\), not \\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Two widths give \\(2 × \\frac{k}{2} = k\\), and two lengths give \\(2(k + 7) = 2k + 14\\), so the total is \\(k + 2k + 14 = 3k + 14\\). With \\(k = 2\\) the sides are \\(1\\), \\(9\\), \\(1\\), \\(9\\), and \\(1 + 9 + 1 + 9 = 20 = 6 + 14\\). (bw: no Stage 7 source covers a perimeter with a fractional side; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3k + 7\\). Doubled \\(\\frac{k}{2}\\) to \\(k\\) and the \\(k\\) to \\(2k\\) but wrote the \\(7\\) once, so one \\(7\\) is missing. With \\(k = 2\\) that gives \\(6 + 7 = 13\\), not \\(20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{5k}{2} + 14\\). Doubled the length but counted the width once, \\(\\frac{k}{2} + 2(k + 7)\\), leaving a side out. With \\(k = 2\\) that is \\(1 + 9 + 9 = 19\\), not \\(20\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "\\(v = 50 − 3k\\). Which rearrangement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(k = \\frac{(50 − v)}{3}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(k = \\frac{(v − 50)}{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(k = 50 − \\frac{v}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(k = \\frac{(v + 50)}{3}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Add \\(3k\\) to both sides: \\(v + 3k = 50\\), subtract \\(v\\): \\(3k = 50 − v\\), then divide by \\(3\\): \\(k = \\frac{(50 − v)}{3}\\). Check: \\(v = 32\\) gives \\(50 − 32 = 18\\) and \\(18 ÷ 3 = 6\\). (bw: no Stage 7 source covers changing the subject of a two-step formula; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(k = \\frac{(v − 50)}{3}\\). Subtracted \\(50\\) from both sides to get \\(v − 50 = −3k\\), then divided by \\(3\\) and dropped the minus sign; with \\(k = 6\\), \\(v = 50 − 3 × 6 = 32\\), and \\(32 − 50 = −18\\), so \\(−18 ÷ 3 = −6\\), not \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(k = 50 − \\frac{v}{3}\\). Divided only \\(v\\) by \\(3\\) and left the \\(50\\) undivided; with \\(k = 6\\), \\(v = 50 − 3 × 6 = 32\\), and \\(50 − \\frac{32}{3} = \\frac{118}{3}\\), not \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(k = \\frac{(v + 50)}{3}\\). Added \\(50\\) to \\(v\\) instead of subtracting it; with \\(k = 6\\), \\(v = 50 − 3 × 6 = 32\\), and \\(32 + 50 = 82\\), but \\(3 × 6 = 18\\), not \\(82\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Triangle sides, in cm: \\(6q + 1\\); \\(4q − 3\\); \\(2q + 8\\). Simplify the perimeter.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12q + 12\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(12q + 4\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(18q\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(12q + 6\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12q + 12\\) cm. Added \\(3\\) instead of taking it away, reading \\(−3\\) as a positive \\(3\\) \\((1 + 3 + 8 = 12)\\). The number \\(−3\\) reduces the total: \\(1 − 3 + 8 = 6\\), so \\(12q + 6\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12q + 4\\) cm. Subtracted \\(1\\) along with \\(3\\) \\((8 − 3 − 1 = 4)\\), treating the \\(1\\) as negative. All three numbers keep their signs: \\(1 − 3 + 8 = 6\\), so \\(12q + 6\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18q\\) cm. Merged the plain number into the letter terms \\((12 + 6 = 18)\\) instead of keeping it separate. A number is not a letter term, so the perimeter stays \\(12q + 6\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Add the three sides: letter terms \\(6q + 4q + 2q = 12q\\), and numbers \\(1 − 3 + 8 = 6\\). So the perimeter is \\(12q + 6\\) cm. (bw: collecting like terms, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "S",
+      "stem": "What is the smallest whole number that makes \\(3n − 5 &gt; 40\\) true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(45\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(45\\). Added \\(5\\) to \\(40\\), \\(40 + 5 = 45\\), and stopped with \\(3n &gt; 45\\), giving the value of \\(3n\\) as \\(n\\); dividing by \\(3\\) gives \\(n &gt; 15\\), so the smallest whole number is \\(16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\). Solved to \\(n &gt; 15\\) and gave the boundary itself, but \\(3 × 15 − 5 = 40\\), which is not more than \\(40\\); the next whole number, \\(16\\), works."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Add \\(5\\): \\(3n &gt; 45\\), so \\(n &gt; 15\\); the smallest whole number above \\(15\\) is \\(16\\), and \\(3 × 16 − 5 = 43\\), which is more than \\(40\\). (bw: no Stage 7 source covers solving an inequality; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\). Subtracted \\(5\\) from \\(40\\), \\(40 − 5 = 35\\), instead of adding it, and took the first whole number with \\(3n\\) above \\(35\\), which is \\(12\\) since \\(3 × 12 = 36\\); the correct \\(3n &gt; 45\\) starts at \\(16\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Which step is first wrong for \\(40 − 3x^{2}\\) when \\(x = −4\\)? Step 1: \\(x^{2} = (−4) × (−4) = −16\\). Step 2: \\(3x^{2} = 3 × (−16) = −48\\). Step 3: \\(40 − (−48) = 88\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 3"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 1"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 3. Read \\(40 − (−48)\\) as \\(40 − 48 = −8\\); subtracting \\(−48\\) adds \\(48\\), so \\(40 + 48 = 88\\) follows correctly from Step 2."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2. Doubted that \\(3\\) times a negative number is negative; \\(3 × 16 = 48\\), so \\(3 × (−16) = −48\\) follows correctly from the number in Step 1."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((−4) × (−4) = 16\\), not \\(−16\\), because two negatives multiply to a positive; Steps \\(2\\) and \\(3\\) follow from the wrong \\(−16\\). The right value is \\(40 − 3 × 16 = 40 − 48 = −8\\). (bw: no Stage 7 source covers finding the first wrong step when a negative is squared; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Checked that each later line follows from the line before, \\(3 × (−16) = −48\\) and \\(40 + 48 = 88\\), but never tested Step 1 itself; \\((−4) × (−4) = 16\\), not \\(−16\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "Which step is first wrong in simplifying \\(5(2f − 3) − 2(f + 4)\\)? Step 1: \\(5(2f − 3) = 10f − 3\\). Step 2: \\(2(f + 4) = 2f + 8\\). Step 3: \\(10f − 3 − (2f + 8) = 8f − 11\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(5(2f − 3) = 10f − 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: \\(2(f + 4) = 2f + 8\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\(10f − 3 − (2f + 8) = 8f − 11\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 1 multiplies only the first term: \\(5 × 2f = 10f\\), but \\(5 × (−3) = −15\\), not \\(−3\\). The right working is \\(10f − 15 − (2f + 8) = 10f − 15 − 2f − 8 = 8f − 23\\). (bw: no Stage 7 source covers finding the first wrong step in expanding; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: \\(2(f + 4) = 2f + 8\\). Doubted the \\(8\\), expecting the plus to turn into a minus because the bracket is being subtracted; but that flip happens in Step 3, and here \\(2 × f = 2f\\) and \\(2 × 4 = 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: \\(10f − 3 − (2f + 8) = 8f − 11\\). Doubted the \\(−11\\), expecting \\(−3 − 8\\) to give \\(−5\\); but \\(−3 − 8 = −11\\), so Step 3 follows correctly from the line before."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Checked that the signs flip correctly in Step 3 \\((−(2f + 8) = −2f − 8)\\) and stopped, without testing Step 1; \\(5 × (−3) = −15\\), so the \\(−3\\) is wrong."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "Asha has ₹ \\(d\\). Binu has ₹ \\(35\\) more. Chitra has Asha's and Binu's total. Chitra has?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(d + 35\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2d + 70\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3d + 35\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2d + 35\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(d + 35\\). Wrote Binu's amount, \\(d + 35\\), and stopped before adding Asha's. With \\(d = 10\\) that is \\(10 + 35 = 45\\), but Chitra has \\(10 + 45 = 55\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2d + 70\\). Doubled Binu's amount, \\(2(d + 35)\\), as if Chitra had twice what Binu has. With \\(d = 10\\) that is \\(2 × 45 = 90\\), but Asha's and Binu's together are \\(10 + 45 = 55\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3d + 35\\). Added Asha's \\(d\\) a second time after already adding it, \\(d + (d + 35) + d\\). With \\(d = 10\\) that is \\(10 + 45 + 10 = 65\\), but Chitra has only \\(55\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Binu has \\(d + 35\\), and Chitra has Asha's and Binu's together: \\(d + (d + 35) = 2d + 35\\). With \\(d = 10\\) that is \\(10 + 45 = 55 = 2 × 10 + 35\\). (bw: no Stage 7 source covers relating three amounts of money with one letter; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "S",
+      "stem": "\\(q\\) is the cost of \\(n\\) items. Which rule fits \\(q = 80n − 25\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(25\\) per item, less ₹ \\(80\\) off"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(80\\) per item, less ₹ \\(25\\) off"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(55\\) per item"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(80\\) per item, plus ₹ \\(25\\) delivery"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(25\\) per item, less ₹ \\(80\\) off. Swapped the two numbers, making the rate \\(25\\); but the \\(80\\) sits beside \\(n\\), so it is the price of each item."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(80n\\) is ₹ \\(80\\) for each item, and the \\(25\\) taken away is a fixed ₹ \\(25\\) off the total, once. (bw: no Stage 7 source covers giving the rule in words for a formula; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(55\\) per item. Subtracted the two numbers \\((80 − 25 = 55)\\) and charged that for every item, but the \\(25\\) has no \\(n\\) beside it, so it comes off once."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(80\\) per item, plus ₹ \\(25\\) delivery. Read the minus sign as a plus, adding ₹ \\(25\\) once; a minus sign takes ₹ \\(25\\) off the total."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "Which step is first wrong? Simplify \\((8d + 3) − (5d − 6) − 2d\\). Step 1: \\(8d + 3 − 5d + 6 − 2d\\). Step 2: \\(8d − 5d − 2d + 3 − 6\\). Step 3: \\(d − 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: \\(8d − 5d − 2d + 3 − 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 1: \\(8d + 3 − 5d + 6 − 2d\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\(d − 3\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Step 1 is right: \\(−(5d − 6) = −5d + 6\\). Step 1 adds \\(6\\) but Step 2 subtracts \\(6\\), so the number changed sign when regrouped. It should be \\(8d − 5d − 2d + 3 + 6\\), so Step 2 is the first wrong step. (bw: no Stage 7 source covers subtracting a bracket; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1: \\(8d + 3 − 5d + 6 − 2d\\). Read the minus before the bracket as changing only the first term, so expected the \\(6\\) to stay negative and rejected a positive \\(6\\). The minus changes every term: \\(−(5d − 6) = −5d + 6\\), so Step 1 is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: \\(d − 3\\). Added \\(8\\), \\(5\\) and \\(2\\) \\((8 + 5 + 2 = 15)\\) and expected \\(15d\\), calling \\(d\\) wrong. But \\(8 − 5 − 2 = 1\\) and \\(3 − 6 = −3\\), so \\(d − 3\\) follows from Step 2 and the slip is earlier."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Accepted the working because the final answer looks neat, without comparing each step with the one before. Step 1 adds \\(6\\) but Step 2 subtracts \\(6\\), so one step is wrong."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Anil has some money. Bina has ₹ \\(20\\) more. Chitra has twice Anil’s amount. Together they have ₹ \\(96\\). How much does Anil have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(38\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(29\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(19\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(24\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(38\\). Took \\(20\\) from \\(96\\), \\(96 − 20 = 76\\), but split it between \\(2\\) people, \\(76 ÷ 2 = 38\\), leaving Chitra out; Anil’s amount is \\(1\\) part of \\(4\\), so \\(76 ÷ 4 = 19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(29\\). Added the extra ₹ \\(20\\) to the total, \\(96 + 20 = 116\\), instead of taking it away, then divided by \\(4\\), \\(116 ÷ 4 = 29\\); \\(96 − 20 = 76\\), and \\(76 ÷ 4 = 19\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The three amounts total \\(96\\): \\(n + (n + 20) + 2n = 96\\), so \\(4n + 20 = 96\\), \\(4n = 76\\) and \\(n = 19\\). (bw: solving an equation with whole-number coefficients and the unknown on one side, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(24\\). Shared ₹ \\(96\\) among \\(4\\) equal parts, \\(96 ÷ 4 = 24\\), ignoring Bina’s extra ₹ \\(20\\); take the \\(20\\) off first, \\(96 − 20 = 76\\), and \\(76 ÷ 4 = 19\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "A pen costs ₹ \\(p\\). Which situation gives \\(3(p + 4) − 10\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) sets, each a pen and a ₹ \\(4\\) eraser, then a ₹ \\(10\\) bag added"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) sets, each a pen and a ₹ \\(4\\) eraser, with ₹ \\(10\\) off each set"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) pens and one ₹ \\(4\\) eraser, then ₹ \\(10\\) off the bill"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) sets, each a pen and a ₹ \\(4\\) eraser, then ₹ \\(10\\) off the bill"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) sets, each a pen and a ₹ \\(4\\) eraser, then a ₹ \\(10\\) bag added. Changed the minus after the bracket into a plus, \\(3(p + 4) + 10\\). With \\(p = 20\\) that is \\(3 × 24 + 10 = 82\\), not \\(62\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) sets, each a pen and a ₹ \\(4\\) eraser, with ₹ \\(10\\) off each set. Put the \\(10\\) inside the bracket, \\(3(p + 4 − 10)\\), so the discount came off every set. With \\(p = 20\\) that is \\(3 × (20 + 4 − 10) = 42\\), not \\(62\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) pens and one ₹ \\(4\\) eraser, then ₹ \\(10\\) off the bill. Multiplied only \\(p\\) by \\(3\\) and left the \\(4\\) alone, \\(3p + 4 − 10\\). With \\(p = 20\\) that is \\(60 + 4 − 10 = 54\\), but \\(3(p + 4) − 10\\) is \\(3 × 24 − 10 = 62\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The bracket \\(p + 4\\) is one set, a pen and a ₹ \\(4\\) eraser; \\(3(p + 4)\\) is \\(3\\) sets, and the \\(10\\) is ₹ \\(10\\) taken off the bill. With \\(p = 20\\) that is \\(3 × 24 − 10 = 62\\). (bw: no Stage 7 source covers a situation for a bracketed expression; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "Which step is first wrong? Rearrange \\(v = \\frac{(3k − 4)}{2}\\). Step 1: \\(2v = 3k − 4\\). Step 2: \\(2v + 4 = 3k\\). Step 3: \\(k = \\frac{(2v + 4)}{3}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(2v = 3k − 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong in this working"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\(k = \\frac{(2v + 4)}{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 2: \\(2v + 4 = 3k\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(2v = 3k − 4\\). Thought the \\(4\\) also needed doubling, but multiplying by \\(2\\) only cancels the division by \\(2\\); with \\(k = 6\\), \\(v = 7\\), and \\(2 × 7 = 14\\) and \\(3 × 6 − 4 = 14\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Test each line with \\(k = 6\\), \\(v = 7\\): \\(2 × 7 = 14\\) and \\(3 × 6 − 4 = 14\\); \\(14 + 4 = 18\\) and \\(3 × 6 = 18\\); \\(18 ÷ 3 = 6\\). Every line holds, so no step is wrong. (bw: no Stage 7 source covers changing the subject of a formula with a fraction; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: \\(k = \\frac{(2v + 4)}{3}\\). Thought the \\(3\\) should be multiplied, but dividing \\(3k\\) by \\(3\\) leaves \\(k\\): \\(14 + 4 = 18\\) and \\(18 ÷ 3 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2: \\(2v + 4 = 3k\\). Thought the \\(4\\) should be subtracted because the formula shows − \\(4\\), but adding \\(4\\) cancels it: \\(14 + 4 = 18\\) and \\(3 × 6 = 18\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Which step is first wrong? Simplify \\((7q + 5) − (3q − 4) + 2q\\). Step 1: \\(7q + 5 − 3q + 4 + 2q\\). Step 2: \\(7q − 3q + 2q + 5 − 4\\). Step 3: \\(6q + 1\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(7q + 5 − 3q + 4 + 2q\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: \\(6q + 1\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: \\(7q − 3q + 2q + 5 − 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in this simplifying"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(7q + 5 − 3q + 4 + 2q\\). Changed the sign of the \\(5\\) as well as the signs inside the bracket, expecting every number to flip. Only the bracket after the minus changes: \\(−(3q − 4) = −3q + 4\\), and the \\(5\\) keeps its plus sign, so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 3: \\(6q + 1\\). Combined \\(5\\) and \\(4\\) as \\(5 + 4 = 9\\) and expected \\(6q + 9\\), so doubted the \\(1\\). But Step 2 has \\(5 − 4 = 1\\), so Step 3 follows from Step 2 and the slip is earlier."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 1 is right: \\(−(3q − 4) = −3q + 4\\). Step 1 adds \\(4\\) but Step 2 subtracts \\(4\\), so the number changed sign when regrouped. It should be \\(7q − 3q + 2q + 5 + 4\\), so Step 2 is the first wrong step. (bw: earlier in this chapter the same skill was used for finding the first wrong step in subtracting a bracket.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in this simplifying. Accepted the working because the final answer looks neat, without comparing each step with the one before. Step 1 adds \\(4\\) but Step 2 subtracts \\(4\\), so one step is wrong."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Sides of a triangle in cm: \\(x\\); \\(x + 3\\); \\(2x\\). Perimeter \\(71\\) cm. Shortest side?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(34\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(22\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(34\\) cm. Solved \\(4x = 68\\) to get \\(x = 17\\), then doubled it, \\(2 × 17 = 34\\), which is the longest side; the shortest side is \\(x = 17\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(22\\) cm. Read \\(2x\\) as \\(x + 2\\), so the sides add to \\(x + (x + 3) + (x + 2) = 3x + 5 = 71\\), \\(3x = 66\\) and \\(x = 22\\); twice the first side is \\(2x\\), so \\(4x + 3 = 71\\) and \\(x = 17\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) cm. Solved \\(4x + 3 = 71\\) correctly, \\(71 − 3 = 68\\) and \\(68 ÷ 4 = 17\\), but gave the second side, \\(17 + 3 = 20\\); the question asks for the shortest side, \\(x = 17\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The sides add to \\(71\\): \\(x + (x + 3) + 2x = 71\\), so \\(4x = 68\\) and \\(x = 17\\), the shortest side. (bw: earlier in this chapter the same skill was used for building an equation from a story with three amounts.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A ticket costs ₹ \\(q\\). Which situation gives \\(5(q − 2) + 6\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) tickets, each ₹ \\(2\\) cheaper, then a ₹ \\(6\\) snack"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) tickets, each ₹ \\(2\\) cheaper, then a ₹ \\(5\\) snack"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) tickets, each ₹ \\(2\\) cheaper, then ₹ \\(6\\) off the bill"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) tickets, then \\(2\\) tickets returned and a ₹ \\(6\\) snack"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The bracket \\(q − 2\\) is one ticket at ₹ \\(2\\) less; \\(5(q − 2)\\) is \\(5\\) of them, and the \\(6\\) is a ₹ \\(6\\) snack added. With \\(q = 10\\) that is \\(5 × 8 + 6 = 46\\). (bw: earlier in this chapter the same skill was used for a situation for a bracketed expression.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) tickets, each ₹ \\(2\\) cheaper, then a ₹ \\(5\\) snack. Swapped the \\(5\\) and the \\(6\\), giving \\(6(q − 2) + 5\\). With \\(q = 10\\) that is \\(6 × 8 + 5 = 53\\), not \\(46\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) tickets, each ₹ \\(2\\) cheaper, then ₹ \\(6\\) off the bill. Read the plus \\(6\\) as a discount, \\(5(q − 2) − 6\\). With \\(q = 10\\) that is \\(5 × 8 − 6 = 34\\), but \\(5(q − 2) + 6\\) is \\(5 × 8 + 6 = 46\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) tickets, then \\(2\\) tickets returned and a ₹ \\(6\\) snack. Treated the \\(2\\) as a number of tickets, so \\(5q − 2q + 6\\). With \\(q = 10\\) that is \\(50 − 20 + 6 = 36\\), not \\(46\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Which step is first wrong? Writing six less than three times \\(q\\). Step 1: Three times \\(q\\) is \\(3q\\). Step 2: Six less than \\(3q\\) is \\(6 − 3q\\). Step 3: So the expression is \\(6 − 3q\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: Three times \\(q\\) is \\(3q\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: Six less than \\(3q\\) is \\(6 − 3q\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: So the expression is \\(6 − 3q\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong in this expression"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: Three times \\(q\\) is \\(3q\\). Read three times \\(q\\) as \\(q^{3}\\), putting the \\(3\\) as a power instead of a multiplier. With \\(q = 5\\), three times \\(q\\) is \\(3 × 5 = 15\\), but \\(q^{3}\\) is \\(5 × 5 × 5 = 125\\), so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 1 is right: with \\(q = 5\\), three times \\(q\\) is \\(15\\). Six less than \\(15\\) is \\(15 − 6 = 9\\), but Step 2 writes \\(6 − 3q\\), which is \\(6 − 15 = −9\\), so Step 2 is the first wrong step; it should be \\(3q − 6\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step in an expression written from words.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: So the expression is \\(6 − 3q\\). Doubted the last line because it gives a negative answer; but a line is judged against the line before it, and Step 3 repeats Step 2, so the slip came earlier, in Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong in this expression. Accepted \\(6 − 3q\\) because it lists the numbers in the order they are spoken. With \\(q = 5\\), six less than \\(15\\) is \\(9\\), but \\(6 − 15 = −9\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "The fare in ₹ is \\(q = \\frac{5n}{8} + 80\\). What is the fare when \\(n = 400\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(260\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(130\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(135\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(330\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(260\\). Added \\(80\\) to \\(5n\\) first \\((2000 + 80 = 2080)\\) and divided everything by \\(8\\) \\((2080 ÷ 8 = 260)\\), but the \\(8\\) divides only the \\(5n\\) part."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(130\\). Dropped the \\(5\\) and worked out \\(400 ÷ 8 = 50\\), then added \\(80\\) \\((50 + 80 = 130)\\), but \\(\\frac{5n}{8}\\) means \\(5 × 400 ÷ 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(135\\). Added \\(5\\) in place of multiplying by it \\((5 + 400 ÷ 8 + 80 = 5 + 50 + 80 = 135)\\), but \\(5n\\) means \\(5\\) times \\(400\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(5n = 5 × 400 = 2000\\), then \\(2000 ÷ 8 = 250\\), then add \\(80\\): \\(250 + 80 = 330\\). (bw: earlier in this chapter the same skill was used for substituting into a formula with a fraction.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Solving \\(15 − 3k = 6\\). Which step is first wrong? Step 1: \\(−3k = 6 − 15\\). Step 2: \\(−3k = −9\\). Step 3: \\(k = −3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(−3k = 6 − 15\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: \\(k = −3\\)"
+        },
+        {
+          "label": "C",
+          "text": "No step is wrong: \\(k = −3\\)"
+        },
+        {
+          "label": "D",
+          "text": "Step 2: \\(−3k = −9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(−3k = 6 − 15\\). Changed the left side to \\(3k\\) after taking away \\(15\\), dropping its minus sign; \\(15 − 3k − 15 = −3k\\), so the line is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 3 is first wrong: \\(−9 ÷ (−3) = 3\\), since a negative divided by a negative is positive, so \\(k = 3\\); check \\(15 − 3 × 3 = 6\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step with a negative coefficient.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No step is wrong: \\(k = −3\\). Read the last line as following from the one above and skipped the check; \\(15 − 3 × (−3) = 24\\), not \\(6\\), while \\(15 − 3 × 3 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2: \\(−3k = −9\\). Doubted the minus on \\(−9\\) and recomputed \\(6 − 15\\) as \\(9\\); but \\(6\\) is less than \\(15\\), so \\(6 − 15 = −9\\) and the line is right."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "An isosceles triangle has equal sides \\(\\frac{v}{2} + 5\\) and base \\(v\\). Which expression gives its perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2v + 10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2v + 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3v + 10\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{3v}{2} + 10\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Two equal sides give \\(2(\\frac{v}{2} + 5) = v + 10\\), and the base adds \\(v\\): \\(v + 10 + v = 2v + 10\\). With \\(v = 2\\) the sides are \\(6\\), \\(6\\) and \\(2\\), and \\(6 + 6 + 2 = 14 = 4 + 10\\). (bw: earlier in this chapter the same skill was used for a perimeter with a fractional side.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2v + 5\\). Wrote the \\(5\\) once instead of once for each equal side, \\(v + 5 + v\\). With \\(v = 2\\) that gives \\(4 + 5 = 9\\), not \\(14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3v + 10\\). Counted the base twice along with both equal sides, \\(2(\\frac{v}{2} + 5) + 2v\\). With \\(v = 2\\) that is \\(6 + 6 + 2 + 2 = 16\\), not \\(14\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{3v}{2} + 10\\). Doubled the \\(5\\) to \\(10\\) but left \\(\\frac{v}{2}\\) undoubled, \\(\\frac{v}{2} + 10 + v\\). With \\(v = 2\\) that is \\(1 + 10 + 2 = 13\\), not \\(14\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "\\(f = 600 − 8n\\) litres remain in a tank. Which rearrangement is correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(n = \\frac{(f − 600)}{8}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(n = 8(600 − f)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(n = \\frac{(600 − f)}{8}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(n = \\frac{600}{8} − f\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(n = \\frac{(f − 600)}{8}\\). Subtracted \\(600\\) from both sides, divided by \\(8\\) and dropped the minus sign; with \\(n = 20\\), \\(f = 600 − 8 × 20 = 440\\), and \\(440 − 600 = −160\\), so \\(−160 ÷ 8 = −20\\), not \\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(n = 8(600 − f)\\). Multiplied by \\(8\\) instead of dividing; with \\(n = 20\\), \\(f = 600 − 8 × 20 = 440\\), and \\(600 − 440 = 160\\), so \\(8 × 160 = 1280\\), not \\(20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Add \\(8n\\) to both sides: \\(f + 8n = 600\\), subtract \\(f\\): \\(8n = 600 − f\\), then divide by \\(8\\): \\(n = \\frac{(600 − f)}{8}\\). Check: \\(f = 440\\) gives \\(600 − 440 = 160\\) and \\(160 ÷ 8 = 20\\). (bw: earlier in this chapter the same skill was used for changing the subject of a formula with a subtracted term.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(n = \\frac{600}{8} − f\\). Divided only the \\(600\\) by \\(8\\) and left the other term alone; with \\(n = 20\\), \\(f = 600 − 8 × 20 = 440\\), and \\(600 ÷ 8 − 440 = 75 − 440 = −365\\), not \\(20\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Which step is first wrong for \\(60 − 4n^{2}\\) when \\(n = −3\\)? Step 1: \\(n^{2} = (−3) × (−3) = 9\\). Step 2: \\(4n^{2} = (4 × (−3))^{2} = 144\\). Step 3: \\(60 − 144 = −84\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. Expected the square of a negative number to be negative, \\(−9\\); but \\((−3) × (−3) = 9\\), so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Step 2 squares \\(4 × (−3)\\) as a whole \\(((−12)^{2} = 144)\\), but only \\(n\\) is squared in \\(4n^{2}\\): \\(4 × 9 = 36\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step when a negative is substituted into a square.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Subtracted the wrong way round, expecting \\(144 − 60 = 84\\); the expression starts with \\(60\\), so \\(60 − 144 = −84\\) follows correctly from Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Checked the arithmetic, \\((−12)^{2} = 144\\) and \\(60 − 144 = −84\\), and trusted the lines; but \\(4n^{2}\\) means \\(4 × n^{2}\\), and \\(4 × 9 = 36\\), not \\(144\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Which step is first wrong in simplifying \\(4(3q − 2) − 2(q − 5)\\)? Step 1: \\(4(3q − 2) = 12q − 8\\). Step 2: \\(2(q − 5) = 2q − 5\\). Step 3: \\(12q − 8 − (2q − 5) = 10q − 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: \\(4(3q − 2) = 12q − 8\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: \\(12q − 8 − (2q − 5) = 10q − 3\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: \\(2(q − 5) = 2q − 5\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: \\(4(3q − 2) = 12q − 8\\). Took \\(4 × (−2)\\) as positive \\(8\\), expecting \\(12q + 8\\), as if a negative inside changed sign when multiplied; but \\(4 × (−2) = −8\\), so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 3: \\(12q − 8 − (2q − 5) = 10q − 3\\). Expected \\(−(2q − 5)\\) to give \\(−2q − 5\\), so \\(10q − 3\\) looked wrong; but \\(−(2q − 5) = −2q + 5\\), so Step 3 follows correctly from Step 2."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Step 2 multiplies only the first term: \\(2 × q = 2q\\), but \\(2 × (−5) = −10\\), not \\(−5\\). The right working is \\(12q − 8 − (2q − 10) = 12q − 8 − 2q + 10 = 10q + 2\\). (bw: earlier in this chapter the same skill was used for finding the first wrong step in expanding.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Checked the arithmetic of Step 3 (\\(12q − 2q = 10q\\) and \\(−8 + 5 = −3\\)), which follows from Step 2, and never tested \\(2 × (−5)\\); it is \\(−10\\), not \\(−5\\)."
+        }
+      ]
+    }
+  ]
+}

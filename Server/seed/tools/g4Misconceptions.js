@@ -225,12 +225,155 @@ const CH6 = Object.assign([
   byId['G4-BORROW'], ...G4_CH6.slice(6), reused('G9-WRONGQ'), reused('G9-OPSWAP'), ...GENERAL()
 ], { FALLBACK });
 
+// Ch7-12 (measures, time, shapes, angles and position, data, problem solving). Each chapter gets
+// its own entries, then only general entries: the whole-number entries above misfire on their
+// wording ("square corner", "degrees", "squares on a bar chart", "all the way round").
+const G4_CH7 = [
+  { id: 'G4-UNITCHOICE', label: 'Unsuitable Unit Chosen for the Size Measured', family: 'units-measures',
+    fix: 'Picture the thing next to one of each unit (a millimetre, a centimetre, a metre, a kilometre) and pick the unit that gives a sensible small number.',
+    match: [/(picked|chose|used|gave) the (smallest|largest|biggest|unit)|unit (for|used for)|smallest unit|largest unit|estimated with|thousands of times too|too (big|small) a unit|unit (word|name)/i] },
+  { id: 'G4-UNITCONV', label: 'Unit Conversion Error (Multiplied by 10, 100 or 1000 Wrongly)', family: 'units-measures',
+    fix: '1 km = 1000 m, 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1000 g, 1 litre = 1000 ml: change every amount to the smaller unit before working.',
+    match: [/\b1000\b|by 100\b|\b100 (centimetres|metres|millilitres|grams)|hundred times|\bby 10\b|metres in a kilometre|changed only the unit|nothing was converted|without changing to one unit|one unit|small unit|unit grams/i,
+      /read \d+(\.\d+)? (metres?|kilograms?|litres?) as \d+ (metres?|kilograms?|litres?) \d+|as \d+ (centimetres|grams|millilitres)\b|\d+ metres as \d+ centimetres/i] }
+];
+// Scale readings are matched before conversions: their feedback also quotes "× 100" step values.
+G4_CH7.splice(1, 0, { id: 'G4-INSTRUMENT', label: 'Ruler, Jug or Dial Misread (Step Value in Units)', family: 'units-measures',
+  fix: 'Find what one step between marks is worth, then count the steps from a printed number up to the end, the needle or the surface.',
+  match: [/\bmarks?\b|needle|printed number|step size|step counts|top step|\bdial\b|surface|\bsteps? (above|below|up|down|short|from|past|to)\b|counted \d+ steps|did not count up/i] });
+const G4_CH8 = [
+  { id: 'G4-CLOCKREAD', label: 'Clock Face Misread (Past and To, Hour Hand)', family: 'units-measures',
+    fix: 'Read the minute hand first ("past" on the right half, "to" on the left half), then the hour the hour hand has passed.',
+    match: [/quarter (to|past)|minutes? (to|past) \d|hour hand|minute hand|half past|o'clock|pictured the hour/i] },
+  { id: 'G4-24HOUR', label: '24-Hour Clock and a.m./p.m. Confused', family: 'units-measures',
+    fix: 'For p.m. times after 12 noon add 12 to the hour; 12 midnight is 00:00. Write a.m. or p.m. with every 12-hour time.',
+    match: [/a\.m\.|p\.m\.|24-hour|12-hour|midnight|noon|\badd(ed|ing)? (10|12) to the hour|hour away from 12|\b0\d\{?:\}?\d\d/i] },
+  { id: 'G4-CALENDAR', label: 'Calendar Days Miscounted (Days, Weeks and Dates)', family: 'units-measures',
+    fix: 'A week has 7 days; check how many days each month has (February 28, or 29 in a leap year) and decide whether the first and last days count.',
+    match: [/\bdays?\b|\bweeks?\b|\bmonths?\b|leap|February|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|January|June|\bdate\b/i] },
+  { id: 'G4-YEARS', label: 'Year Count Error (Ages and Calendar Years)', family: 'units-measures',
+    fix: 'Take the earlier year from the later one; for ages, work out each person in turn from the clue that names them.',
+    match: [/\byears?\b|older|younger|\bage\b|born/i] }
+];
+const G4_CH9 = [
+  { id: 'G4-PERIMAREA', label: 'Perimeter and Area Confused', family: 'shape-geometry',
+    fix: 'Perimeter is the distance all the way round (add every side); area is the surface covered (length × width, in square units).',
+    match: [/length by the width|by width|side lengths|flat surface|surface covered|squares the mat covers|the area and not|area of the whole|instead of multiplying length|area\b.*\bnot\b|not\b.*\barea\b|corner squares twice/i] },
+  { id: 'G4-PERIMSIDES', label: 'Perimeter With Sides Missing (Not All the Way Round)', family: 'missing-step',
+    fix: 'Go all the way round the shape and add every side: a rectangle has two lengths and two widths.',
+    match: [/(left|leaves|leaving) out (a|the|one|two|both|the other)?\s?(short|long|other|third)?\s?sides?\b|two sides only|three sides|other two sides|one long side and one short|only the length and the width|fence along two|one side was left/i] },
+  { id: 'G4-VIEWNET', label: 'View or Net of a Solid Misread', family: 'shape-geometry',
+    fix: 'Imagine standing where the viewer stands and draw only the faces that point at you; for a net, count one flat piece for every face.',
+    match: [/\bviews?\b|from (the )?(top|front|above|side|back)|\bnets?\b|lid and the base as|could be seen/i] },
+  { id: 'G4-PARPERP', label: 'Parallel and Perpendicular Lines Confused', family: 'shape-geometry',
+    fix: 'Parallel lines stay the same distance apart and never meet; perpendicular lines meet at a square corner.',
+    match: [/parallel|perpendicular|square corner|stay apart|never meet|meet at/i] },
+  { id: 'G4-SOLIDCOUNT', label: 'Faces, Edges, Sides or Corners Miscounted', family: 'shape-geometry',
+    fix: 'Count one kind at a time (sides, corners; for a solid, faces, edges and corners), ticking each as you go so none is missed or counted twice.',
+    match: [/\bfaces?\b|\bedges?\b|\bcorners?\b|vertices/i] },
+  { id: 'G4-SHAPENAME', label: 'Shape Named From Its Look, Not Its Properties', family: 'shape-geometry',
+    fix: 'Name a shape from its properties: the number of sides, which sides are equal and whether the corners are square.',
+    match: [/square|rectangle|triangle|circle|hexagon|pentagon|scalene|isosceles|equilateral|cube|cuboid|cylinder|cone|sphere|prism|equal sides|leaning|slanted|round shape|curved/i] }
+];
+const G4_CH10 = [
+  { id: 'G4-GRIDCOUNT', label: 'Grid Lines Counted Instead of Steps', family: 'counting-off-by-one',
+    fix: 'Count the gaps (steps) between grid lines, not the lines themselves; the line you start on is step 0.',
+    match: [/grid lines?|lines? (standing|along each)|as the first step|gaps between|one step of the|one line before/i] },
+  { id: 'G4-ANGLELINE', label: 'Angles on a Straight Line Not Totalled to 180 Degrees', family: 'shape-geometry',
+    fix: 'Angles together on a straight line add up to 180 degrees: take the angles you know away from 180.',
+    match: [/\b180\b|straight line|on a line|off the (bar|ground|road)/i] },
+  { id: 'G4-PROTRACTOR', label: 'Angle Read on the Wrong Protractor Ring', family: 'shape-geometry',
+    fix: 'Start from the ring that reads 0 on the arm lying along the base line, then count on to the other arm.',
+    match: [/outer|inner|protractor|mark (above|below)|reading between|one mark too far|wrong scale|\bscales?\b/i] },
+  { id: 'G4-REFLECT', label: 'Reflection or Translation Moved Wrongly', family: 'shape-geometry',
+    fix: 'A reflection lands as far on the other side of the mirror line as the point started; a slide moves every point the same steps across and up.',
+    match: [/mirror|reflect|slid|slide|moved the \d+ steps|carried (it )?across|halfway number|work(ing)? backwards/i] },
+  { id: 'G4-COORD', label: 'Coordinates Read in the Wrong Order (Across and Up)', family: 'coordinates-graphs',
+    fix: 'The first number is how far across, the second how far up: "along the corridor, then up the stairs".',
+    match: [/across number|up number|first number|second number|across measurement|up measurement|numbers? of the (pair|swing)|\bpair\b|other way round/i] },
+  { id: 'G4-ROTSYM', label: 'Order of Rotational Symmetry Miscounted', family: 'shape-geometry',
+    fix: 'Turn the shape and count the positions where it fits its outline in one full turn, counting the starting position once.',
+    match: [/\bturns?\b|positions?|fits onto|starting position|\b360\b/i] },
+  { id: 'G4-SYMLINE', label: 'Lines of Symmetry Miscounted', family: 'shape-geometry',
+    fix: 'Test every possible fold (down, across and corner to corner): a line of symmetry folds the shape onto itself exactly.',
+    match: [/\bfolds?\b|folded|symmetry|layers?|\bcuts?\b/i] },
+  { id: 'G4-ANGLESIZE', label: 'Angle Size Misjudged (Acute, Right or Obtuse)', family: 'shape-geometry',
+    fix: 'Compare the angle with a right angle (90 degrees): smaller is acute, between 90 and 180 is obtuse.',
+    match: [/right angle|acute|obtuse|reflex|degrees|halfway|half of 90|opening|bigger one|smaller opening/i] }
+];
+const G4_CH11 = [
+  { id: 'G4-TALLY', label: 'Tally Marks Miscounted (Groups of Five)', family: 'counting-off-by-one',
+    fix: 'Each gate (four marks crossed by a fifth) is 5; count the gates in fives, then add the loose marks.',
+    match: [/tally|groups? of five|five marks|loose marks|single marks?/i] },
+  { id: 'G4-CHANCE', label: 'Chance Judged Without Checking Every Outcome', family: 'guess-no-check',
+    fix: 'Compare how many of each kind there are: more of a kind means more likely; none means impossible; all of one kind means certain.',
+    match: [/likely|certain|impossible|chance|spinner|\bpicks?\b|without looking|outnumber/i] },
+  { id: 'G4-MODE', label: 'Mode Confused With the Largest Value or a Majority', family: 'coordinates-graphs',
+    fix: 'The mode is the value that appears most often; it need not be more than half, and it is not the biggest value.',
+    match: [/\bmode\b|more than half|biggest size/i] },
+  { id: 'G4-KEY', label: 'Pictogram Key Not Used', family: 'coordinates-graphs',
+    fix: 'Multiply the number of symbols by what one symbol stands for in the key; a half symbol is half of that.',
+    match: [/\bkey\b|symbols?|circles?|half (square|circle|symbol)|stands for/i] },
+  { id: 'G4-LINEGRAPH', label: 'Line Graph Read Wrongly (Level Parts and Corners)', family: 'coordinates-graphs',
+    fix: 'Read each corner across to the side axis; a level part means no change, a rising part an increase.',
+    match: [/\blevel\b|\bcorners?\b|the line|line ends|half way between the|between the two readings/i] },
+  { id: 'G4-BARHEIGHT', label: 'Bar Height Read Without the Value of One Grid Line', family: 'coordinates-graphs',
+    fix: 'Work out what one square on the side axis stands for, then read the top of the bar across to the axis.',
+    match: [/squares?|grid line|\bbars?\b|\baxis\b|\bchart\b/i] },
+  { id: 'G4-SURVEY', label: 'Survey Steps Put in the Wrong Order (Data Collection Method)', family: 'rule-misapplied',
+    fix: 'Decide the question, ask everyone, record with a tally, then count and show the results.',
+    match: [/asked about|asking|\bsurvey\b|yes or no|before the asking/i] }
+];
+const G4_CH12 = [
+  { id: 'G4-BRACKETS', label: 'Brackets Not Worked First (Order of Working)', family: 'order-brackets',
+    fix: 'Work out brackets first, then multiply and divide, then add and subtract from left to right.',
+    match: [/bracket|from the left|multiplied first|added first|left to right/i] },
+  { id: 'G4-CHECKMETHOD', label: 'Check That Proves Nothing (Same Working Repeated)', family: 'guess-no-check',
+    fix: 'Check with a different calculation, usually the inverse: check a subtraction by adding, a division by multiplying.',
+    match: [/repeated the same|nothing is proved|is not the error|so the first step is right|any error would/i] },
+  { id: 'G4-STORY', label: 'Word Problem Matched to a Number Sentence That Does Not Fit', family: 'misreads-question',
+    fix: 'Say what each number in the story stands for and what is being found, then write the sentence that does exactly that.',
+    match: [/\bstory\b|every number in the/i] },
+  { id: 'G4-ESTIMATE', label: 'Estimate and Exact Answer Mixed Up', family: 'rounding-estimation',
+    fix: 'An estimate rounds every number first and gives the size; an exact answer uses the numbers as given.',
+    match: [/exact numbers|asks for an estimate|took the estimate as the answer|estimate only shows/i] }
+];
+// Story-problem slips common to Ch7-12 (Ch1-6 keep their catalogs unchanged).
+const G4_STORY = [
+  { id: 'G4-STOPPED', label: 'Last Step Missing (Stopped Too Soon)', family: 'missing-step',
+    fix: 'Before answering, reread what the question asks for and check that your last number is that, not a halfway result.',
+    match: [/\bstopped\b|did not (share|halve|add|take|multiply|divide)|never (took|used|added|shared|halved|doubled|multiplied|taken|carried)|before (taking|adding|halving|sharing|multiplying|doubling)|forgot to (take|add|share)/i] },
+  { id: 'G4-JOINTAKE', label: 'Added Where the Story Takes Away (or the Reverse)', family: 'reversed-operation',
+    fix: 'Ask whether the amount gets bigger or smaller in the story: "left", "used" and "cut off" take away; "more" and "altogether" add.',
+    match: [/must be less than|should be taken away|where (it|they) should be|(added|put) the [\w ]+ (to|on top of) the|added the \d+ [\w ]+ to|joined the whole and the part|reverse of what was asked/i] },
+  { id: 'G4-EQUALGROUPS', label: 'Addition Instead of Multiplication for Equal Groups', family: 'reversed-operation',
+    fix: 'Equal groups (trays, tickets, rows of the same size) are multiplied: number of groups × size of one group.',
+    match: [/(added|put) the (number of [\w ]+|seats|trays|pens|tickets|price)[\w ,]* (to|and) the|price by itself|equal groups|found by multiplying|are multiplied|has to be paid for separately/i] }
+];
+const GENERAL_TAIL = () => [
+  reused('G9-WRONGQ'), ...G4_STORY, reused('G9-INCOMPLETE'), reused('G9-WRONGOP'), reused('G9-COMPARE'), reused('G9-COUNT'),
+  byId['G4-DOUBLE'], byId['G4-CARRY'], byId['G4-BORROW'], reused('G9-ARITH'), byId['G4-INVERSE']
+];
+const CH7 = Object.assign([reused('G9-STEP'), ...G4_CH7, reused('G9-ROUND'), reused('G9-OPSWAP'), ...GENERAL_TAIL()], { FALLBACK });
+const CH8 = Object.assign([reused('G9-STEP'), G4_CH8[0], G4_CH8[1], reused('G9-OPSWAP'), G4_CH8[2], G4_CH8[3], reused('G9-TIME'), ...GENERAL_TAIL()], { FALLBACK });
+const CH9 = Object.assign([reused('G9-STEP'), ...G4_CH9, reused('G9-OPSWAP'), ...GENERAL_TAIL()], { FALLBACK });
+const CH10 = Object.assign([reused('G9-STEP'), ...G4_CH10, reused('G9-OPSWAP'), ...GENERAL_TAIL()], { FALLBACK });
+const CH11 = Object.assign([reused('G9-STEP'), ...G4_CH11, reused('G9-OPSWAP'), ...GENERAL_TAIL()], { FALLBACK });
+const CH12CAT = Object.assign([reused('G9-STEP'), ...G4_CH12, reused('G9-ROUND'), reused('G9-OPSWAP'), byId['G4-MISSINGPART'],
+  ...GENERAL_TAIL(), reused('G9-TIME'), reused('G9-UNITS')], { FALLBACK });
+
 // The full catalog: every entry once.
-module.exports = [...CH34, ...G4_CH5, ...G4_CH6];
+module.exports = [...CH34, ...G4_CH5, ...G4_CH6, ...G4_CH7, ...G4_CH8, ...G4_CH9, ...G4_CH10, ...G4_CH11, ...G4_CH12, ...G4_STORY];
 module.exports.FALLBACK = FALLBACK;
 module.exports.forChapter = (chapterKey) => {
   if (/^ch0[12]-/.test(chapterKey)) return CH12;
   if (/^ch05-/.test(chapterKey)) return CH5;
   if (/^ch06-/.test(chapterKey)) return CH6;
+  if (/^ch07-/.test(chapterKey)) return CH7;
+  if (/^ch08-/.test(chapterKey)) return CH8;
+  if (/^ch09-/.test(chapterKey)) return CH9;
+  if (/^ch10-/.test(chapterKey)) return CH10;
+  if (/^ch11-/.test(chapterKey)) return CH11;
+  if (/^ch12-/.test(chapterKey)) return CH12CAT;
   return CH34;
 };

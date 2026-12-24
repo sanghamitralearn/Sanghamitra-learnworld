@@ -19,7 +19,7 @@ const g4 = fs.readdirSync(seedDir).filter((f) => /^mathSeedG4.*\.js$/.test(f))
 
 describe('Grade 4 misconception catalog', () => {
     test('a few dozen named misconceptions, each in its intended family', () => {
-        assert.ok(CATALOG.length >= 20 && CATALOG.length <= 70, `${CATALOG.length} entries`);
+        assert.ok(CATALOG.length >= 20 && CATALOG.length <= 110, `${CATALOG.length} entries`);
         assert.equal(new Set(CATALOG.map((e) => e.id)).size, CATALOG.length, 'ids must be unique');
         [...CATALOG, CATALOG.FALLBACK].forEach((e) => {
             assert.match(e.id, /^G4-/);
@@ -32,7 +32,7 @@ describe('Grade 4 misconception catalog', () => {
 
 describe('Grade 4 seeds', () => {
     test('the bank is all there', () => {
-        assert.equal(g4.length, 1020); // 6 chapters × (44 + 44 + 44 + 38)
+        assert.equal(g4.length, 2040); // 12 chapters × (44 + 44 + 44 + 38)
         g4.forEach((q) => {
             assert.equal(q.grade, 'grade-4');
             assert.equal(q.options.filter((o) => o.correct).length, 1, `${q.chapterSlug} L${q.level} ${q.itemId}`);
@@ -49,7 +49,7 @@ describe('Grade 4 seeds', () => {
             assert.match(m.rootCause, /^[^—]+ — /);
             assert.ok(m.description && m.remediation);
         }));
-        assert.equal(wrong, 3060); // 6 chapters × 510 wrong options
+        assert.equal(wrong, 6120); // 12 chapters × 510 wrong options
     });
 
     test('at least 90% of wrong options get a named misconception (not "not yet grouped")', () => {

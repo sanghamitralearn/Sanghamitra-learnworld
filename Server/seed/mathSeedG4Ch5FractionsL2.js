@@ -1,6 +1,6 @@
 // Fractions — Grade 4, Level 2 (Advanced Core).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch05-fractions-level-2.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch05-level-2.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch5FractionsL2.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -29,53 +29,53 @@ const warmupItems = [
     "order": 1,
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
-    "question": "A rangoli is divided into \\(10\\) equal sections. Meera fills the first \\(4\\) sections with colour and leaves the rest of the rangoli plain. What fraction of the rangoli is NOT coloured?",
+    "question": "The circle shown is a rangoli. Meera fills some of its sections with powder, and those sections are shaded. The rest of the rangoli is unshaded. What fraction of the rangoli is NOT shaded?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" role=\"img\" aria-label=\"A circle; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A circle; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"200\" height=\"200\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-pie\" data-fig=\"-\">\n<path class=\"part t1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 147.02 35.28 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 147.02 35.28 A 80 80 0 0 1 176.08 75.28 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 176.08 75.28 A 80 80 0 0 1 176.08 124.72 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 176.08 124.72 A 80 80 0 0 1 147.02 164.72 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 147.02 164.72 A 80 80 0 0 1 100.00 180.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 100.00 180.00 A 80 80 0 0 1 52.98 164.72 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 52.98 164.72 A 80 80 0 0 1 23.92 124.72 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 23.92 124.72 A 80 80 0 0 1 23.92 75.28 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 23.92 75.28 A 80 80 0 0 1 52.98 35.28 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 52.98 35.28 A 80 80 0 0 1 100.00 20.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 147.02 35.28 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 147.02 35.28 A 80 80 0 0 1 176.08 75.28 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 176.08 75.28 A 80 80 0 0 1 176.08 124.72 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 176.08 124.72 A 80 80 0 0 1 147.02 164.72 Z\" fill=\"url(#h1)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{4}{6}\\) of the rangoli",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{6}\\) of the rangoli. Wrote the \\(4\\) coloured sections over the \\(6\\) plain sections, using the plain sections as the total. The plain sections belong on top and the whole rangoli underneath: \\(\\frac{6}{10}\\) of the rangoli.",
+        "feedback": "Chose \\(\\frac{4}{6}\\) of the rangoli. Wrote the \\(4\\) shaded sections over the \\(6\\) unshaded sections, using the unshaded sections as the total. The unshaded sections belong on top and the whole rangoli underneath: \\(\\frac{6}{10}\\) of the rangoli.",
         "misconceptionId": "G4-FRACWHOLE:w1-A"
       },
       {
         "text": "\\(\\frac{4}{10}\\) of the rangoli",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{10}\\) of the rangoli. Counted the \\(4\\) coloured sections, naming the coloured fraction when the question asks for the fraction with no colour. \\(10\\) - \\(4 = 6\\) sections are plain, so it is \\(\\frac{6}{10}\\) of the rangoli.",
+        "feedback": "Chose \\(\\frac{4}{10}\\) of the rangoli. Counted the \\(4\\) shaded sections, naming the shaded fraction when the question asks for the fraction that is not shaded. \\(10\\) - \\(4 = 6\\) sections are unshaded, so it is \\(\\frac{6}{10}\\) of the rangoli.",
         "misconceptionId": "G4-WRONGQ:w1-B"
       },
       {
         "text": "\\(\\frac{6}{10}\\) of the rangoli",
         "correct": true,
-        "feedback": "Correct. \\(10\\) - \\(4 = 6\\) sections have no colour, and the rangoli has \\(10\\) equal sections, so \\(\\frac{6}{10}\\) of the rangoli is not coloured."
+        "feedback": "Correct. The rangoli has \\(10\\) equal sections and \\(4\\) are shaded, so \\(10\\) - \\(4 = 6\\) sections are not shaded, and \\(\\frac{6}{10}\\) of the rangoli is not shaded."
       },
       {
         "text": "\\(\\frac{7}{10}\\) of the rangoli",
         "correct": false,
-        "feedback": "Chose \\(\\frac{7}{10}\\) of the rangoli. Counted on from the 4th section to the 10th and reached \\(7\\), taking the 4th section, which is coloured, as a plain one. Start at the 5th section: \\(6\\) are plain, or \\(\\frac{6}{10}\\) of the rangoli.",
+        "feedback": "Chose \\(\\frac{7}{10}\\) of the rangoli. Counted on from the 4th section round to the 10th and reached \\(7\\), taking the 4th section, which is shaded, as an unshaded one. Start at the 5th section: \\(6\\) are unshaded, or \\(\\frac{6}{10}\\) of the rangoli.",
         "misconceptionId": "G4-COUNT:w1-D"
       }
     ],
-    "retryHint": "Work out how many sections have no colour in them, then write that count over the number of equal sections in the whole rangoli.",
+    "retryHint": "Work out how many sections are not shaded, then write that count over the number of equal sections in the whole rangoli.",
     "backward": "Naming a fraction, from Stage 4.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-FRACWHOLE:w1-A",
         "description": "Chose \\(\\frac{4}{6}\\) of the rangoli",
-        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(4\\) coloured sections over the \\(6\\) plain sections, using the plain sections as the total.",
-        "remediation": "The plain sections belong on top and the whole rangoli underneath: \\(\\frac{6}{10}\\) of the rangoli."
+        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(4\\) shaded sections over the \\(6\\) unshaded sections, using the unshaded sections as the total.",
+        "remediation": "The unshaded sections belong on top and the whole rangoli underneath: \\(\\frac{6}{10}\\) of the rangoli."
       },
       {
         "misconceptionId": "G4-WRONGQ:w1-B",
         "description": "Chose \\(\\frac{4}{10}\\) of the rangoli",
-        "rootCause": "Wrong Value Reported — Counted the \\(4\\) coloured sections, naming the coloured fraction when the question asks for the fraction with no colour.",
-        "remediation": "\\(10\\) - \\(4 = 6\\) sections are plain, so it is \\(\\frac{6}{10}\\) of the rangoli."
+        "rootCause": "Wrong Value Reported — Counted the \\(4\\) shaded sections, naming the shaded fraction when the question asks for the fraction that is not shaded.",
+        "remediation": "\\(10\\) - \\(4 = 6\\) sections are unshaded, so it is \\(\\frac{6}{10}\\) of the rangoli."
       },
       {
         "misconceptionId": "G4-COUNT:w1-D",
         "description": "Chose \\(\\frac{7}{10}\\) of the rangoli",
-        "rootCause": "Counting Off-By-One — Counted on from the 4th section to the 10th and reached \\(7\\), taking the 4th section, which is coloured, as a plain one.",
-        "remediation": "Start at the 5th section: \\(6\\) are plain, or \\(\\frac{6}{10}\\) of the rangoli."
+        "rootCause": "Counting Off-By-One — Counted on from the 4th section round to the 10th and reached \\(7\\), taking the 4th section, which is shaded, as an unshaded one.",
+        "remediation": "Start at the 5th section: \\(6\\) are unshaded, or \\(\\frac{6}{10}\\) of the rangoli."
       }
     ]
   },
@@ -139,7 +139,7 @@ const warmupItems = [
     "order": 3,
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
-    "question": "A ribbon has \\(0\\) marked at one end and \\(1\\) marked at the other. Four marks are drawn between the two ends, splitting the ribbon into equal steps. A bead sits on the third of those four marks, counting from the \\(0\\) end. What fraction of the ribbon is the bead at?",
+    "question": "The number line shown is a ribbon with \\(0\\) marked at one end and \\(1\\) marked at the other, and equal marks are drawn between the ends. A bead sits on the mark labelled B. What fraction of the ribbon is the bead at?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 1 with equally spaced marks; point B is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 1 with equally spaced marks; point B is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<circle class=\"point\" cx=\"328.00\" cy=\"62\" r=\"7\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"328.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{3}{6}\\) of the ribbon",
@@ -304,12 +304,12 @@ const warmupItems = [
     "order": 6,
     "cluster": "C6",
     "clusterName": "Mixed numbers and proportion",
-    "question": "Each water bottle is marked in \\(8\\) equal parts. Ravi has \\(1\\frac{3}{8}\\) bottles of water. Write \\(1\\frac{3}{8}\\) as an improper fraction.",
+    "question": "The number line shown measures water in bottles, from \\(0\\) to \\(2\\) bottles, and each bottle is marked in \\(8\\) equal steps. The water in the tank stands at the mark labelled T. Written as an improper fraction, how many bottles of water is that?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 2 with each whole number split into 8 equal steps; point T is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 2 with each whole number split into 8 equal steps; point T is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"70.00\" y1=\"57\" x2=\"70.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"100.00\" y1=\"57\" x2=\"100.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"130.00\" y1=\"57\" x2=\"130.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"160.00\" y1=\"57\" x2=\"160.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"190.00\" y1=\"57\" x2=\"190.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"220.00\" y1=\"57\" x2=\"220.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"250.00\" y1=\"57\" x2=\"250.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"280.00\" y1=\"53\" x2=\"280.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"310.00\" y1=\"57\" x2=\"310.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"340.00\" y1=\"57\" x2=\"340.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"370.00\" y1=\"57\" x2=\"370.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"400.00\" y1=\"57\" x2=\"400.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"430.00\" y1=\"57\" x2=\"430.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"460.00\" y1=\"57\" x2=\"460.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"490.00\" y1=\"57\" x2=\"490.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"280.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">2</text>\n<circle class=\"point\" cx=\"370.00\" cy=\"62\" r=\"7\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"370.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">T</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{4}{8}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{8}\\). Added the whole number \\(1\\) to the numerator \\(3\\) instead of multiplying, so the \\(8\\) parts inside the full bottle were never counted. One full bottle is \\(8\\) eighths, and \\(8 + 3 = 11\\), giving \\(\\frac{11}{8}\\).",
+        "feedback": "Chose \\(\\frac{4}{8}\\). Read T as \\(1\\) whole bottle and \\(3\\) eighths, then added the whole number \\(1\\) to the numerator \\(3\\) instead of multiplying, so the \\(8\\) parts inside the full bottle were never counted. One full bottle is \\(8\\) eighths, and \\(8 + 3 = 11\\), giving \\(\\frac{11}{8}\\).",
         "misconceptionId": "G4-MIXED:w6-A"
       },
       {
@@ -321,7 +321,7 @@ const warmupItems = [
       {
         "text": "\\(\\frac{11}{8}\\)",
         "correct": true,
-        "feedback": "Correct. \\(1\\) full bottle is \\(8\\) eighths, and \\(8 + 3 = 11\\) eighths, so \\(1\\frac{3}{8} = \\frac{11}{8}\\)."
+        "feedback": "Correct. T is \\(1\\) whole bottle and \\(3\\) more steps, and \\(1\\) full bottle is \\(8\\) eighths, so \\(8 + 3 = 11\\) eighths: \\(1\\frac{3}{8} = \\frac{11}{8}\\)."
       },
       {
         "text": "\\(\\frac{12}{8}\\)",
@@ -337,7 +337,7 @@ const warmupItems = [
       {
         "misconceptionId": "G4-MIXED:w6-A",
         "description": "Chose \\(\\frac{4}{8}\\)",
-        "rootCause": "Mixed Number Converted Wrongly (Wholes and Parts) — Added the whole number \\(1\\) to the numerator \\(3\\) instead of multiplying, so the \\(8\\) parts inside the full bottle were never counted.",
+        "rootCause": "Mixed Number Converted Wrongly (Wholes and Parts) — Read T as \\(1\\) whole bottle and \\(3\\) eighths, then added the whole number \\(1\\) to the numerator \\(3\\) instead of multiplying, so the \\(8\\) parts inside the full bottle were never counted.",
         "remediation": "One full bottle is \\(8\\) eighths, and \\(8 + 3 = 11\\), giving \\(\\frac{11}{8}\\)."
       },
       {
@@ -580,7 +580,7 @@ const diagnosticItems = [
     "order": 3,
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
-    "question": "A measuring jug has \\(0\\) at the bottom and \\(1\\) at the top. Equal marks divide it into \\(10\\) equal steps, and the halfway mark is one of them. Water is poured in to the mark \\(3\\) steps above the halfway mark. What fraction of the jug is filled?",
+    "question": "The number line shown is a measuring jug scale with \\(0\\) at the bottom and \\(1\\) at the top. The mark labelled H is the halfway mark. Water is poured in to the mark \\(3\\) steps above H. What fraction of the jug is filled?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 1 with equally spaced marks; point H is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 1 with equally spaced marks; point H is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"88.00\" y1=\"57\" x2=\"88.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"184.00\" y1=\"57\" x2=\"184.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"280.00\" y1=\"57\" x2=\"280.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"376.00\" y1=\"57\" x2=\"376.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"472.00\" y1=\"57\" x2=\"472.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<circle class=\"point\" cx=\"280.00\" cy=\"62\" r=\"7\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"280.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">H</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{2}{10}\\) of the jug",
@@ -742,7 +742,7 @@ const diagnosticItems = [
     "order": 6,
     "cluster": "C6",
     "clusterName": "Mixed numbers and proportion",
-    "question": "A string holds \\(8\\) beads when it is full. Nila has \\(1\\) full string of beads and \\(5\\) loose beads. Written as an improper fraction, how many strings of beads is this?",
+    "question": "The strips shown are two strings of the same length, each part of a strip is one bead, and a string is full when every part is shaded. Each shaded part is one bead Nila has. Written as an improper fraction, how many strings of beads does she have?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 168\" width=\"550\" height=\"168\" role=\"img\" aria-label=\"Two strips of the same length, one above the other and lined up at the left, labelled A and B; strip A is divided into 8 equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into 8 equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two strips of the same length, one above the other and lined up at the left, labelled A and B; strip A is divided into 8 equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into 8 equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"168\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"A\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"51\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">A</text>\n</g>\n<g class=\"fig fig-bar\" data-fig=\"B\">\n<rect class=\"part t1\" x=\"50\" y=\"96\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"110\" y=\"96\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"96\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"230\" y=\"96\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"290\" y=\"96\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"350\" y=\"96\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"96\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"470\" y=\"96\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"96\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"110\" y=\"96\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"96\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"230\" y=\"96\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"290\" y=\"96\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"131\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{6}{8}\\)",
@@ -796,7 +796,7 @@ const diagnosticItems = [
     "order": 7,
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
-    "question": "A long paper strip is folded into \\(12\\) equal parts. Meera paints \\(2\\) parts red and \\(3\\) parts green, and leaves the rest of the strip plain. What fraction of the strip is plain?",
+    "question": "The strip shown is a long paper strip. Meera paints some parts in the first step, and the strip shows these with one shading. She paints more parts in the second step, shown with the other shading, and leaves the rest of the strip plain. What fraction of the strip is plain?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip; it is divided into equal parts, with some of the parts shaded teal and some shaded pale yellow, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip; it is divided into equal parts, with some of the parts shaded teal and some shaded pale yellow, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"-\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"40\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"90\" y=\"16\" width=\"40\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"130\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"170\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"210\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"250\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"290\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"330\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"370\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"450\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"490\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"90\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h2\" x=\"130\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"170\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"210\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{7}{12}\\)",
@@ -806,19 +806,19 @@ const diagnosticItems = [
       {
         "text": "\\(\\frac{5}{12}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{5}{12}\\). Added the \\(2\\) red parts and the \\(3\\) green parts and named the painted fraction instead of the plain one. Take those \\(5\\) painted parts off the \\(12\\) and \\(7\\) parts are plain, or \\(\\frac{7}{12}\\).",
+        "feedback": "Chose \\(\\frac{5}{12}\\). Added the \\(2\\) parts of the first shading and the \\(3\\) parts of the second shading and named the painted fraction instead of the plain one. Take those \\(5\\) painted parts off the \\(12\\) and \\(7\\) parts are plain, or \\(\\frac{7}{12}\\).",
         "misconceptionId": "G4-WRONGOP:d7-B"
       },
       {
         "text": "\\(\\frac{3}{12}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{3}{12}\\). Counted the \\(3\\) green parts and gave them as the plain parts, taking the last count in the question as the answer. The plain parts are the ones with no paint: \\(12\\) - \\(2\\) - \\(3 = 7\\), so \\(\\frac{7}{12}\\).",
-        "misconceptionId": "G4-COUNT:d7-C"
+        "feedback": "Chose \\(\\frac{3}{12}\\). Counted the \\(3\\) parts of the second shading and gave them as the plain parts, taking the last step in the question as the answer. The plain parts are the unshaded ones: \\(12\\) - \\(2\\) - \\(3 = 7\\), so \\(\\frac{7}{12}\\).",
+        "misconceptionId": "G4-FRACLINE:d7-C"
       },
       {
         "text": "\\(\\frac{9}{12}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{9}{12}\\). Took only the \\(3\\) green parts off the \\(12\\) parts and counted the \\(2\\) red parts as plain ones. Both colours come off the total: \\(12\\) - \\(5 = 7\\) plain parts, or \\(\\frac{7}{12}\\).",
+        "feedback": "Chose \\(\\frac{9}{12}\\). Took only the \\(3\\) parts of the second shading off the \\(12\\) parts and counted the \\(2\\) parts of the first shading as plain ones. Both shadings come off the total: \\(12\\) - \\(5 = 7\\) plain parts, or \\(\\frac{7}{12}\\).",
         "misconceptionId": "G4-INCOMPLETE:d7-D"
       }
     ],
@@ -828,20 +828,20 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-WRONGOP:d7-B",
         "description": "Chose \\(\\frac{5}{12}\\)",
-        "rootCause": "Wrong Operation Substituted — Added the \\(2\\) red parts and the \\(3\\) green parts and named the painted fraction instead of the plain one.",
+        "rootCause": "Wrong Operation Substituted — Added the \\(2\\) parts of the first shading and the \\(3\\) parts of the second shading and named the painted fraction instead of the plain one.",
         "remediation": "Take those \\(5\\) painted parts off the \\(12\\) and \\(7\\) parts are plain, or \\(\\frac{7}{12}\\)."
       },
       {
-        "misconceptionId": "G4-COUNT:d7-C",
+        "misconceptionId": "G4-FRACLINE:d7-C",
         "description": "Chose \\(\\frac{3}{12}\\)",
-        "rootCause": "Counting Off-By-One — Counted the \\(3\\) green parts and gave them as the plain parts, taking the last count in the question as the answer.",
-        "remediation": "The plain parts are the ones with no paint: \\(12\\) - \\(2\\) - \\(3 = 7\\), so \\(\\frac{7}{12}\\)."
+        "rootCause": "Number Line Steps Miscounted — Counted the \\(3\\) parts of the second shading and gave them as the plain parts, taking the last step in the question as the answer.",
+        "remediation": "The plain parts are the unshaded ones: \\(12\\) - \\(2\\) - \\(3 = 7\\), so \\(\\frac{7}{12}\\)."
       },
       {
         "misconceptionId": "G4-INCOMPLETE:d7-D",
         "description": "Chose \\(\\frac{9}{12}\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Took only the \\(3\\) green parts off the \\(12\\) parts and counted the \\(2\\) red parts as plain ones.",
-        "remediation": "Both colours come off the total: \\(12\\) - \\(5 = 7\\) plain parts, or \\(\\frac{7}{12}\\)."
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Took only the \\(3\\) parts of the second shading off the \\(12\\) parts and counted the \\(2\\) parts of the first shading as plain ones.",
+        "remediation": "Both shadings come off the total: \\(12\\) - \\(5 = 7\\) plain parts, or \\(\\frac{7}{12}\\)."
       }
     ]
   },
@@ -1120,7 +1120,7 @@ const diagnosticItems = [
     "order": 13,
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
-    "question": "A roti is cut into \\(8\\) equal pieces. Arjun eats \\(3\\) pieces and leaves the rest on the plate. What fraction of the roti is left on the plate?",
+    "question": "The circle shown is a roti cut into equal pieces. Arjun eats the shaded pieces and leaves the rest on the plate. What fraction of the roti is left on the plate?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" role=\"img\" aria-label=\"A circle; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A circle; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"200\" height=\"200\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-pie\" data-fig=\"-\">\n<path class=\"part t1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 156.57 43.43 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 156.57 43.43 A 80 80 0 0 1 180.00 100.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 180.00 100.00 A 80 80 0 0 1 156.57 156.57 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 156.57 156.57 A 80 80 0 0 1 100.00 180.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 100.00 180.00 A 80 80 0 0 1 43.43 156.57 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 43.43 156.57 A 80 80 0 0 1 20.00 100.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 20.00 100.00 A 80 80 0 0 1 43.43 43.43 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 43.43 43.43 A 80 80 0 0 1 100.00 20.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 156.57 43.43 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 156.57 43.43 A 80 80 0 0 1 180.00 100.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 180.00 100.00 A 80 80 0 0 1 156.57 156.57 Z\" fill=\"url(#h1)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{3}{5}\\) of the roti",
@@ -1131,13 +1131,13 @@ const diagnosticItems = [
       {
         "text": "\\(\\frac{3}{8}\\) of the roti",
         "correct": false,
-        "feedback": "Chose \\(\\frac{3}{8}\\) of the roti. Counted the \\(3\\) pieces Arjun ate, naming the part he ate rather than the part on the plate. \\(8\\) - \\(3 = 5\\) pieces are left, so \\(\\frac{5}{8}\\) of the roti is left.",
+        "feedback": "Chose \\(\\frac{3}{8}\\) of the roti. Counted the \\(3\\) shaded pieces Arjun ate, naming the part he ate rather than the part on the plate. \\(8\\) - \\(3 = 5\\) pieces are left, so \\(\\frac{5}{8}\\) of the roti is left.",
         "misconceptionId": "G4-WRONGQ:d13-B"
       },
       {
         "text": "\\(\\frac{4}{8}\\) of the roti",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{8}\\) of the roti. Split the \\(8\\) pieces evenly between \"eaten\" and \"left\", as if the two groups had to match, giving \\(4\\) pieces each. Count them: \\(3\\) were eaten and \\(5\\) are left, so \\(\\frac{5}{8}\\) of the roti.",
+        "feedback": "Chose \\(\\frac{4}{8}\\) of the roti. Split the \\(8\\) pieces evenly between \"eaten\" and \"left\", as if the two groups had to match, giving \\(4\\) pieces each. Count them: \\(3\\) are shaded and eaten and \\(5\\) are left, so \\(\\frac{5}{8}\\) of the roti.",
         "misconceptionId": "G4-FRACQTY:d13-C"
       },
       {
@@ -1158,14 +1158,14 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-WRONGQ:d13-B",
         "description": "Chose \\(\\frac{3}{8}\\) of the roti",
-        "rootCause": "Wrong Value Reported — Counted the \\(3\\) pieces Arjun ate, naming the part he ate rather than the part on the plate.",
+        "rootCause": "Wrong Value Reported — Counted the \\(3\\) shaded pieces Arjun ate, naming the part he ate rather than the part on the plate.",
         "remediation": "\\(8\\) - \\(3 = 5\\) pieces are left, so \\(\\frac{5}{8}\\) of the roti is left."
       },
       {
         "misconceptionId": "G4-FRACQTY:d13-C",
         "description": "Chose \\(\\frac{4}{8}\\) of the roti",
         "rootCause": "Fraction of an Amount Found Wrongly (Equal Groups) — Split the \\(8\\) pieces evenly between \"eaten\" and \"left\", as if the two groups had to match, giving \\(4\\) pieces each.",
-        "remediation": "Count them: \\(3\\) were eaten and \\(5\\) are left, so \\(\\frac{5}{8}\\) of the roti."
+        "remediation": "Count them: \\(3\\) are shaded and eaten and \\(5\\) are left, so \\(\\frac{5}{8}\\) of the roti."
       }
     ]
   },
@@ -1660,7 +1660,7 @@ const diagnosticItems = [
     "order": 23,
     "cluster": "C3",
     "clusterName": "Comparing, adding and subtracting with the same denominator",
-    "question": "Two watermelons of the same size are each cut into \\(4\\) equal slices. At lunch three slices of the first watermelon are eaten. In the evening \\(\\frac{2}{4}\\) of the second watermelon is eaten. How much watermelon has been eaten in all? Give your answer as a fraction of one watermelon.",
+    "question": "The strips shown are two watermelons of the same size, each cut into equal slices. Strip A is the first watermelon, eaten from at lunch, and strip B is the second, eaten from in the evening. The shaded slices are the ones eaten. How much watermelon has been eaten in all? Give your answer as a fraction of one watermelon.<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 168\" width=\"550\" height=\"168\" role=\"img\" aria-label=\"Two strips of the same length, one above the other and lined up at the left, labelled A and B; strip A is divided into equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two strips of the same length, one above the other and lined up at the left, labelled A and B; strip A is divided into equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"168\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"A\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"120\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"16\" width=\"120\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"290\" y=\"16\" width=\"120\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"120\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"120\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"16\" width=\"120\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"290\" y=\"16\" width=\"120\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"51\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">A</text>\n</g>\n<g class=\"fig fig-bar\" data-fig=\"B\">\n<rect class=\"part t1\" x=\"50\" y=\"96\" width=\"120\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"96\" width=\"120\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"290\" y=\"96\" width=\"120\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"96\" width=\"120\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"96\" width=\"120\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"96\" width=\"120\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"131\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{5}{4}\\)",
@@ -1771,29 +1771,29 @@ const recheckItems = [
     "order": 1,
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
-    "question": "A chapati is cut into \\(12\\) equal pieces. Ravi puts ghee on \\(3\\) pieces and jaggery on \\(4\\) pieces, and the rest of the pieces are left plain. What fraction of the chapati is plain?",
+    "question": "The circle shown is a round chapati. Ravi puts ghee on some sections in the first step, and the circle shows these with one shading. He puts jaggery on more sections in the second step, shown with the other shading, and leaves the rest plain. What fraction of the chapati is plain?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\" role=\"img\" aria-label=\"A circle; it is divided into equal parts, with some of the parts shaded teal and some shaded pale yellow, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A circle; it is divided into equal parts, with some of the parts shaded teal and some shaded pale yellow, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"200\" height=\"200\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-pie\" data-fig=\"-\">\n<path class=\"part t1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 140.00 30.72 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 140.00 30.72 A 80 80 0 0 1 169.28 60.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 100.00 L 169.28 60.00 A 80 80 0 0 1 180.00 100.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t2\" d=\"M 100.00 100.00 L 180.00 100.00 A 80 80 0 0 1 169.28 140.00 Z\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t2\" d=\"M 100.00 100.00 L 169.28 140.00 A 80 80 0 0 1 140.00 169.28 Z\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t2\" d=\"M 100.00 100.00 L 140.00 169.28 A 80 80 0 0 1 100.00 180.00 Z\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t2\" d=\"M 100.00 100.00 L 100.00 180.00 A 80 80 0 0 1 60.00 169.28 Z\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 60.00 169.28 A 80 80 0 0 1 30.72 140.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 30.72 140.00 A 80 80 0 0 1 20.00 100.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 20.00 100.00 A 80 80 0 0 1 30.72 60.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 30.72 60.00 A 80 80 0 0 1 60.00 30.72 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 100.00 L 60.00 30.72 A 80 80 0 0 1 100.00 20.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 100.00 20.00 A 80 80 0 0 1 140.00 30.72 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 140.00 30.72 A 80 80 0 0 1 169.28 60.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 100.00 L 169.28 60.00 A 80 80 0 0 1 180.00 100.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h2\" d=\"M 100.00 100.00 L 180.00 100.00 A 80 80 0 0 1 169.28 140.00 Z\" fill=\"url(#h2)\"/>\n<path class=\"hatch h2\" d=\"M 100.00 100.00 L 169.28 140.00 A 80 80 0 0 1 140.00 169.28 Z\" fill=\"url(#h2)\"/>\n<path class=\"hatch h2\" d=\"M 100.00 100.00 L 140.00 169.28 A 80 80 0 0 1 100.00 180.00 Z\" fill=\"url(#h2)\"/>\n<path class=\"hatch h2\" d=\"M 100.00 100.00 L 100.00 180.00 A 80 80 0 0 1 60.00 169.28 Z\" fill=\"url(#h2)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{5}{8}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{5}{8}\\). Took the \\(4\\) jaggery pieces off the \\(12\\) pieces first and then wrote the \\(5\\) plain pieces over the \\(8\\) pieces that were left, using those \\(8\\) as the total. The total stays at \\(12\\) pieces: \\(\\frac{5}{12}\\).",
+        "feedback": "Chose \\(\\frac{5}{8}\\). Took the sections with jaggery off the total first and then wrote the plain sections over the \\(8\\) sections that were left, using those \\(8\\) as the total. The total stays at \\(12\\) sections: \\(\\frac{5}{12}\\).",
         "misconceptionId": "G4-FRACWHOLE:r1-A"
       },
       {
         "text": "\\(\\frac{5}{12}\\)",
         "correct": true,
-        "feedback": "Correct. \\(3 + 4 = 7\\) pieces have a topping and \\(12\\) - \\(7 = 5\\) pieces are plain, so \\(\\frac{5}{12}\\) of the chapati is plain."
+        "feedback": "Correct. \\(3 + 4 = 7\\) sections have a topping and \\(12\\) - \\(7 = 5\\) sections are plain, so \\(\\frac{5}{12}\\) of the chapati is plain."
       },
       {
-        "text": "\\(\\frac{6}{12}\\)",
+        "text": "\\(\\frac{5}{7}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{6}{12}\\). Counted on from the 7th piece to the 12th piece and reached \\(6\\), taking the 7th piece, which has jaggery on it, as a plain one. The plain pieces run from the 8th to the 12th: \\(5\\) pieces, or \\(\\frac{5}{12}\\).",
-        "misconceptionId": "G4-COUNT:r1-C"
+        "feedback": "Chose \\(\\frac{5}{7}\\). Wrote the \\(5\\) plain sections over the \\(7\\) sections that have a topping, comparing plain with topped instead of with the whole chapati. The total is every section of the chapati, so the plain part is \\(\\frac{5}{12}\\).",
+        "misconceptionId": "G4-FRACWHOLE:r1-C"
       },
       {
         "text": "\\(\\frac{7}{12}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{7}{12}\\). Added the \\(3\\) ghee pieces to the \\(4\\) jaggery pieces and named the pieces that have a topping instead of the plain ones. Take those \\(7\\) off the \\(12\\) and \\(5\\) pieces are plain, or \\(\\frac{5}{12}\\).",
+        "feedback": "Chose \\(\\frac{7}{12}\\). Added the \\(3\\) ghee sections to the \\(4\\) jaggery sections and named the sections that have a topping instead of the plain ones. Take those \\(7\\) off the \\(12\\) and \\(5\\) sections are plain, or \\(\\frac{5}{12}\\).",
         "misconceptionId": "G4-WRONGOP:r1-D"
       }
     ],
@@ -1803,20 +1803,20 @@ const recheckItems = [
       {
         "misconceptionId": "G4-FRACWHOLE:r1-A",
         "description": "Chose \\(\\frac{5}{8}\\)",
-        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Took the \\(4\\) jaggery pieces off the \\(12\\) pieces first and then wrote the \\(5\\) plain pieces over the \\(8\\) pieces that were left, using those \\(8\\) as the total.",
-        "remediation": "The total stays at \\(12\\) pieces: \\(\\frac{5}{12}\\)."
+        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Took the sections with jaggery off the total first and then wrote the plain sections over the \\(8\\) sections that were left, using those \\(8\\) as the total.",
+        "remediation": "The total stays at \\(12\\) sections: \\(\\frac{5}{12}\\)."
       },
       {
-        "misconceptionId": "G4-COUNT:r1-C",
-        "description": "Chose \\(\\frac{6}{12}\\)",
-        "rootCause": "Counting Off-By-One — Counted on from the 7th piece to the 12th piece and reached \\(6\\), taking the 7th piece, which has jaggery on it, as a plain one.",
-        "remediation": "The plain pieces run from the 8th to the 12th: \\(5\\) pieces, or \\(\\frac{5}{12}\\)."
+        "misconceptionId": "G4-FRACWHOLE:r1-C",
+        "description": "Chose \\(\\frac{5}{7}\\)",
+        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(5\\) plain sections over the \\(7\\) sections that have a topping, comparing plain with topped instead of with the whole chapati.",
+        "remediation": "The total is every section of the chapati, so the plain part is \\(\\frac{5}{12}\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:r1-D",
         "description": "Chose \\(\\frac{7}{12}\\)",
-        "rootCause": "Wrong Operation Substituted — Added the \\(3\\) ghee pieces to the \\(4\\) jaggery pieces and named the pieces that have a topping instead of the plain ones.",
-        "remediation": "Take those \\(7\\) off the \\(12\\) and \\(5\\) pieces are plain, or \\(\\frac{5}{12}\\)."
+        "rootCause": "Wrong Operation Substituted — Added the \\(3\\) ghee sections to the \\(4\\) jaggery sections and named the sections that have a topping instead of the plain ones.",
+        "remediation": "Take those \\(7\\) off the \\(12\\) and \\(5\\) sections are plain, or \\(\\frac{5}{12}\\)."
       }
     ]
   },
@@ -2041,30 +2041,30 @@ const recheckItems = [
     "order": 6,
     "cluster": "C6",
     "clusterName": "Mixed numbers and proportion",
-    "question": "A tall water bottle is marked in \\(10\\) equal parts. Ravi has \\(1\\) full bottle of water and \\(9\\) parts of a second bottle. Written as an improper fraction, how many bottles of water is this?",
+    "question": "The strips shown are three tall water bottles of the same size, each marked in equal parts, and each shaded part is water Ravi has. Bottle A is full. Written as an improper fraction, how many bottles of water does he have in all?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 248\" width=\"550\" height=\"248\" role=\"img\" aria-label=\"Three strips of the same length, one above the other and lined up at the left, labelled A, B and C; strip A is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white; strip C is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Three strips of the same length, one above the other and lined up at the left, labelled A, B and C; strip A is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white; strip B is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white; strip C is divided into 10 equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"248\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"A\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"98\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"146\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"194\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"242\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"290\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"338\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"386\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"434\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"482\" y=\"16\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"98\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"146\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"194\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"242\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"290\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"338\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"386\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"434\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"482\" y=\"16\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"51\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">A</text>\n</g>\n<g class=\"fig fig-bar\" data-fig=\"B\">\n<rect class=\"part t1\" x=\"50\" y=\"96\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"98\" y=\"96\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"146\" y=\"96\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"194\" y=\"96\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"242\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"290\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"338\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"386\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"434\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"482\" y=\"96\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"96\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"98\" y=\"96\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"146\" y=\"96\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"194\" y=\"96\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"131\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n<g class=\"fig fig-bar\" data-fig=\"C\">\n<rect class=\"part t1\" x=\"50\" y=\"176\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"98\" y=\"176\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"146\" y=\"176\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"194\" y=\"176\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"242\" y=\"176\" width=\"48\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"290\" y=\"176\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"338\" y=\"176\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"386\" y=\"176\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"434\" y=\"176\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"482\" y=\"176\" width=\"48\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"176\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"98\" y=\"176\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"146\" y=\"176\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"194\" y=\"176\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"242\" y=\"176\" width=\"48\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"211\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">C</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{19}{10}\\)",
         "correct": true,
-        "feedback": "Correct. The full bottle is \\(10\\) tenths, \\(10 + 9 = 19\\) tenths in all, so this is \\(\\frac{19}{10}\\)."
+        "feedback": "Correct. The full bottle is \\(10\\) tenths, \\(10 + 4 + 5 = 19\\) tenths in all, so this is \\(\\frac{19}{10}\\)."
       },
       {
         "text": "\\(\\frac{9}{10}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{9}{10}\\). Counted only the \\(9\\) parts of the second bottle and left the \\(10\\) parts of the full bottle out altogether. The full bottle is \\(10\\) tenths, so \\(10 + 9 = 19\\) and the answer is \\(\\frac{19}{10}\\).",
+        "feedback": "Chose \\(\\frac{9}{10}\\). Added only the \\(4\\) parts of bottle B and the \\(5\\) parts of bottle C, \\(4 + 5 = 9\\), and left the full bottle A out altogether. The full bottle is \\(10\\) tenths, so \\(10 + 4 + 5 = 19\\) and the answer is \\(\\frac{19}{10}\\).",
         "misconceptionId": "G4-INCOMPLETE:r6-B"
       },
       {
-        "text": "\\(\\frac{20}{10}\\)",
+        "text": "\\(\\frac{14}{10}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{20}{10}\\). Filled the second bottle up from \\(9\\) parts to \\(10\\) parts, making \\(2\\) whole bottles out of water that does not reach the top. \\(10 + 9 = 19\\) tenths, so the answer is \\(\\frac{19}{10}\\).",
-        "misconceptionId": "G4-MIXED:r6-C"
+        "feedback": "Chose \\(\\frac{14}{10}\\). Added the full bottle's \\(10\\) parts and the \\(4\\) parts of bottle B, but forgot the \\(5\\) parts of bottle C. All three bottles count, so \\(10 + 4 + 5 = 19\\) and the answer is \\(\\frac{19}{10}\\).",
+        "misconceptionId": "G4-OTHER:r6-C"
       },
       {
-        "text": "\\(\\frac{29}{10}\\)",
+        "text": "\\(\\frac{19}{30}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{29}{10}\\). Wrote the \\(10\\) parts of the full bottle into the sum a second time, \\(10 + 10 + 9 = 29\\), as though two bottles were full. \\(10 + 9 = 19\\) tenths, so the answer is \\(\\frac{19}{10}\\).",
-        "misconceptionId": "G4-DOUBLE:r6-D"
+        "feedback": "Chose \\(\\frac{19}{30}\\). Put the \\(19\\) water parts over all \\(30\\) parts of the three bottles, as if the water were part of one big bottle. Each bottle is \\(10\\) parts and the answer counts bottles, so it is \\(\\frac{19}{10}\\).",
+        "misconceptionId": "G4-OTHER:r6-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for writing \\(1\\) full string and \\(5\\) loose beads as an improper fraction.",
@@ -2073,20 +2073,20 @@ const recheckItems = [
       {
         "misconceptionId": "G4-INCOMPLETE:r6-B",
         "description": "Chose \\(\\frac{9}{10}\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Counted only the \\(9\\) parts of the second bottle and left the \\(10\\) parts of the full bottle out altogether.",
-        "remediation": "The full bottle is \\(10\\) tenths, so \\(10 + 9 = 19\\) and the answer is \\(\\frac{19}{10}\\)."
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Added only the \\(4\\) parts of bottle B and the \\(5\\) parts of bottle C, \\(4 + 5 = 9\\), and left the full bottle A out altogether.",
+        "remediation": "The full bottle is \\(10\\) tenths, so \\(10 + 4 + 5 = 19\\) and the answer is \\(\\frac{19}{10}\\)."
       },
       {
-        "misconceptionId": "G4-MIXED:r6-C",
-        "description": "Chose \\(\\frac{20}{10}\\)",
-        "rootCause": "Mixed Number Converted Wrongly (Wholes and Parts) — Filled the second bottle up from \\(9\\) parts to \\(10\\) parts, making \\(2\\) whole bottles out of water that does not reach the top.",
-        "remediation": "\\(10 + 9 = 19\\) tenths, so the answer is \\(\\frac{19}{10}\\)."
+        "misconceptionId": "G4-OTHER:r6-C",
+        "description": "Chose \\(\\frac{14}{10}\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — Added the full bottle's \\(10\\) parts and the \\(4\\) parts of bottle B, but forgot the \\(5\\) parts of bottle C.",
+        "remediation": "All three bottles count, so \\(10 + 4 + 5 = 19\\) and the answer is \\(\\frac{19}{10}\\)."
       },
       {
-        "misconceptionId": "G4-DOUBLE:r6-D",
-        "description": "Chose \\(\\frac{29}{10}\\)",
-        "rootCause": "Number Counted Twice or Left Out — Wrote the \\(10\\) parts of the full bottle into the sum a second time, \\(10 + 10 + 9 = 29\\), as though two bottles were full.",
-        "remediation": "\\(10 + 9 = 19\\) tenths, so the answer is \\(\\frac{19}{10}\\)."
+        "misconceptionId": "G4-OTHER:r6-D",
+        "description": "Chose \\(\\frac{19}{30}\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — Put the \\(19\\) water parts over all \\(30\\) parts of the three bottles, as if the water were part of one big bottle.",
+        "remediation": "Each bottle is \\(10\\) parts and the answer counts bottles, so it is \\(\\frac{19}{10}\\)."
       }
     ]
   },
@@ -2311,51 +2311,51 @@ const recheckItems = [
     "order": 11,
     "cluster": "C3",
     "clusterName": "Comparing, adding and subtracting with the same denominator",
-    "question": "Bars of chocolate of one kind each have \\(6\\) equal squares. Rehan eats \\(\\frac{5}{6}\\) of one bar and then four squares of a second bar of the same kind. How much chocolate has he eaten in all? Give your answer as a fraction of one bar.",
+    "question": "The circles shown are two chocolate tarts of the same size, each cut into equal slices. Circle A is the first tart, eaten from by Rehan at lunch, and circle B is the second tart, eaten from by him in the evening. The shaded slices are the ones he ate. How much tart has he eaten in all? Give your answer as a fraction of one tart.<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"420\" height=\"230\" role=\"img\" aria-label=\"Two circles of the same size, side by side, labelled A and B; circle A is divided into equal parts, with some of the parts shaded teal, and any remaining parts white; circle B is divided into equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two circles of the same size, side by side, labelled A and B; circle A is divided into equal parts, with some of the parts shaded teal, and any remaining parts white; circle B is divided into equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"420\" height=\"230\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-pie\" data-fig=\"A\">\n<path class=\"part t1\" d=\"M 100.00 130.00 L 100.00 50.00 A 80 80 0 0 1 169.28 90.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 130.00 L 169.28 90.00 A 80 80 0 0 1 169.28 170.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 130.00 L 169.28 170.00 A 80 80 0 0 1 100.00 210.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 130.00 L 100.00 210.00 A 80 80 0 0 1 30.72 170.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 100.00 130.00 L 30.72 170.00 A 80 80 0 0 1 30.72 90.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 100.00 130.00 L 30.72 90.00 A 80 80 0 0 1 100.00 50.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"hatch h1\" d=\"M 100.00 130.00 L 100.00 50.00 A 80 80 0 0 1 169.28 90.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 130.00 L 169.28 90.00 A 80 80 0 0 1 169.28 170.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 130.00 L 169.28 170.00 A 80 80 0 0 1 100.00 210.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 130.00 L 100.00 210.00 A 80 80 0 0 1 30.72 170.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 100.00 130.00 L 30.72 170.00 A 80 80 0 0 1 30.72 90.00 Z\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"100.00\" y=\"24\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">A</text>\n</g>\n<g class=\"fig fig-pie\" data-fig=\"B\">\n<path class=\"part t1\" d=\"M 320.00 130.00 L 320.00 50.00 A 80 80 0 0 1 389.28 90.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 320.00 130.00 L 389.28 90.00 A 80 80 0 0 1 389.28 170.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 320.00 130.00 L 389.28 170.00 A 80 80 0 0 1 320.00 210.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t1\" d=\"M 320.00 130.00 L 320.00 210.00 A 80 80 0 0 1 250.72 170.00 Z\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 320.00 130.00 L 250.72 170.00 A 80 80 0 0 1 250.72 90.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"part t0\" d=\"M 320.00 130.00 L 250.72 90.00 A 80 80 0 0 1 320.00 50.00 Z\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<path class=\"hatch h1\" d=\"M 320.00 130.00 L 320.00 50.00 A 80 80 0 0 1 389.28 90.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 320.00 130.00 L 389.28 90.00 A 80 80 0 0 1 389.28 170.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 320.00 130.00 L 389.28 170.00 A 80 80 0 0 1 320.00 210.00 Z\" fill=\"url(#h1)\"/>\n<path class=\"hatch h1\" d=\"M 320.00 130.00 L 320.00 210.00 A 80 80 0 0 1 250.72 170.00 Z\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"320.00\" y=\"24\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n</svg></div>",
     "options": [
       {
-        "text": "\\(\\frac{9}{12}\\) of a bar",
+        "text": "\\(\\frac{9}{12}\\) of a tart",
         "correct": false,
-        "feedback": "Chose \\(\\frac{9}{12}\\) of a bar. Added the denominators as well as the numerators (\\(5 + 4 = 9\\) and \\(6 + 6 = 12\\)), but both helpings are counted in sixths of one bar, so \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
+        "feedback": "Chose \\(\\frac{9}{12}\\) of a tart. Added the denominators as well as the numerators (\\(5 + 4 = 9\\) and \\(6 + 6 = 12\\)), but both helpings are counted in sixths of one tart, so \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
         "misconceptionId": "G4-FRACADD:r11-A"
       },
       {
-        "text": "\\(\\frac{9}{6}\\) of a bar",
+        "text": "\\(\\frac{9}{6}\\) of a tart",
         "correct": true,
-        "feedback": "Correct. Four squares are \\(\\frac{4}{6}\\) of a bar, so add the numerators and keep sixths: \\(5 + 4 = 9\\), giving \\(\\frac{9}{6}\\) of a bar."
+        "feedback": "Correct. Count \\(6\\) equal slices in each tart, \\(5\\) eaten from the first and \\(4\\) from the second, so add the numerators and keep sixths: \\(5 + 4 = 9\\), giving \\(\\frac{9}{6}\\) of a tart."
       },
       {
-        "text": "\\(\\frac{3}{6}\\) of a bar",
+        "text": "\\(\\frac{3}{6}\\) of a tart",
         "correct": false,
-        "feedback": "Chose \\(\\frac{3}{6}\\) of a bar. Counted only the squares past one whole bar (\\(9\\) - \\(6 = 3\\)) and gave that extra instead of everything he ate, which is \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
-        "misconceptionId": "G4-WHOLECAP:r11-C"
+        "feedback": "Chose \\(\\frac{3}{6}\\) of a tart. Counted the unshaded slices left on the two tarts \\((1 + 2 = 3)\\) instead of the shaded slices he ate; the slices eaten are \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
+        "misconceptionId": "G4-WRONGOP:r11-C"
       },
       {
-        "text": "\\(\\frac{6}{6}\\) of a bar",
+        "text": "\\(\\frac{6}{6}\\) of a tart",
         "correct": false,
-        "feedback": "Chose \\(\\frac{6}{6}\\) of a bar. Stopped at one whole bar, treating one bar as the most a fraction can show, but squares from a second bar were eaten as well: \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
+        "feedback": "Chose \\(\\frac{6}{6}\\) of a tart. Stopped at one whole tart, treating one tart as the most a fraction can show, but slices from a second tart were eaten as well: \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
         "misconceptionId": "G4-WHOLECAP:r11-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for adding three slices of watermelon to \\(\\frac{2}{4}\\) of a second watermelon.",
+    "backward": "Earlier in this chapter the same skill was used for adding the shaded slices of one watermelon to those of a second watermelon.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-FRACADD:r11-A",
-        "description": "Chose \\(\\frac{9}{12}\\) of a bar",
-        "rootCause": "Denominators Added as Well as Numerators — Added the denominators as well as the numerators (\\(5 + 4 = 9\\) and \\(6 + 6 = 12\\)), but both helpings are counted in sixths of one bar, so \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
+        "description": "Chose \\(\\frac{9}{12}\\) of a tart",
+        "rootCause": "Denominators Added as Well as Numerators — Added the denominators as well as the numerators (\\(5 + 4 = 9\\) and \\(6 + 6 = 12\\)), but both helpings are counted in sixths of one tart, so \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
         "remediation": "When the pieces are the same size, add or subtract the numerators and keep the denominator: 3/8 + 4/8 = 7/8."
       },
       {
-        "misconceptionId": "G4-WHOLECAP:r11-C",
-        "description": "Chose \\(\\frac{3}{6}\\) of a bar",
-        "rootCause": "Fraction Total Capped at One Whole — Counted only the squares past one whole bar (\\(9\\) - \\(6 = 3\\)) and gave that extra instead of everything he ate, which is \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
-        "remediation": "A fraction can be more than one whole: 8/12 + 7/12 = 15/12, which is one whole and 3/12 more."
+        "misconceptionId": "G4-WRONGOP:r11-C",
+        "description": "Chose \\(\\frac{3}{6}\\) of a tart",
+        "rootCause": "Wrong Operation Substituted — Counted the unshaded slices left on the two tarts \\((1 + 2 = 3)\\) instead of the shaded slices he ate; the slices eaten are \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
+        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
       },
       {
         "misconceptionId": "G4-WHOLECAP:r11-D",
-        "description": "Chose \\(\\frac{6}{6}\\) of a bar",
-        "rootCause": "Fraction Total Capped at One Whole — Stopped at one whole bar, treating one bar as the most a fraction can show, but squares from a second bar were eaten as well: \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a bar.",
+        "description": "Chose \\(\\frac{6}{6}\\) of a tart",
+        "rootCause": "Fraction Total Capped at One Whole — Stopped at one whole tart, treating one tart as the most a fraction can show, but slices from a second tart were eaten as well: \\(\\frac{5}{6} + \\frac{4}{6} = \\frac{9}{6}\\) of a tart.",
         "remediation": "A fraction can be more than one whole: 8/12 + 7/12 = 15/12, which is one whole and 3/12 more."
       }
     ]
@@ -2436,7 +2436,7 @@ const chapterDocs = [{
   subtitle: "Grade 4 · Level 2 · Advanced Core",
   description: "Equal parts and naming a fraction, fractions on a number line, comparing, adding and subtracting with the same denominator, equivalence, fractions of a quantity, and mixed numbers and proportion — warm-up, diagnostic, and spaced recheck for advanced core.",
   clusterNames: CLUSTER_NAMES,
-  gateReviewHTML: "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with questions that take two steps or use larger denominators. It is untimed. Write your working on paper before you choose. A fraction is written like 3/4. A mixed number is written like 1 3/4, meaning one whole and three quarters. An improper fraction like 7/4 is more than one whole.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  gateReviewHTML: "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with questions that take two steps or use larger denominators. It is untimed. Write your working on paper before you choose. A fraction is written like 3/4. A mixed number is written like 1 3/4, meaning one whole and three quarters. An improper fraction like 7/4 is more than one whole. Some questions show a picture: look at the picture before you choose.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
   timedSeconds: 0
 }];
 

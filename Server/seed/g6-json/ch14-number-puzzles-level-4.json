@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Digits and building numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Units digits and remainders"
+    },
+    {
+      "id": "C3",
+      "name": "Factors, divisors and Euclid"
+    },
+    {
+      "id": "C4",
+      "name": "Missing digits and cryptarithms"
+    },
+    {
+      "id": "C5",
+      "name": "Sums, sequences and defined operations"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 30 minutes for them. Some are quick; others take several steps, up to four, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. You will also meet working back from a result to the start; finding the first mistake in a worked solution; and deciding whether a statement must be true or is false. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>You will meet all six topics, mixed together. Read each question slowly: it tells you what a box or a letter may be and what a puzzle must satisfy. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "A \\(4\\)-digit ticket serial has thousands digit \\(3\\), hundreds digit \\(9\\) and units digit \\(4\\). It is a multiple of \\(3\\), and its tens digit is as small as possible. What is the serial?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\,924\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\,954\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\,984\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\,904\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The known digits add to \\(3 + 9 + 4 = 16\\). Tens digits \\(2\\), \\(5\\) and \\(8\\) make totals \\(18\\), \\(21\\) and \\(24\\), all multiples of \\(3\\), and the smallest is \\(2\\). The serial is \\(3\\,924\\). (bw: Chapter 3 of this grade covers the divisibility test for \\(3\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\,954\\). Found a tens digit that works, \\(3 + 9 + 5 + 4 = 21\\), but took a middle one. The tens digit should be as small as possible, and \\(2\\) also works, so the serial is \\(3\\,924\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\,984\\). Found a tens digit that works, \\(3 + 9 + 8 + 4 = 24\\), but took the largest one. The tens digit should be as small as possible, so the serial is \\(3\\,924\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\,904\\). Took the smallest digit, \\(0\\), without testing it. The digits would add to \\(3 + 9 + 0 + 4 = 16\\), which is not a multiple of \\(3\\). The smallest tens digit that works is \\(2\\)."
+        }
+      ],
+      "retry_hint": "Add the digits you know, then find which tens digits make the total a multiple of \\(3\\) and take the one you need."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "Dinesh adds the counting numbers from \\(1\\) to \\(9\\) and gets the two-digit number CD. Different letters are different digits and no number starts with \\(0\\). What is the least possible two-digit number AB? Puzzle: AB − BA = CD",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(61\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(72\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(94\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50\\). Allowed a leading zero, BA = \\(05\\), but no number starts with \\(0\\), so B cannot be \\(0\\) and the least number is \\(61\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Pairing \\(1 + 9 = 10\\) four times and adding the middle \\(5\\) gives \\(45\\), so CD = \\(45\\). AB − BA is \\(9\\) times the gap between A and B, so the gap is \\(45 ÷ 9 = 5\\), and the least valid AB is \\(61\\) \\((61 − 16 = 45)\\). (bw: new in this chapter; no Stage 6 source covers adding consecutive numbers by pairing; TWM.\\(08\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(72\\). Listed the next solution, \\(72\\), but \\(61\\) is smaller and also works: \\(61 − 16 = 45\\) with all four letters different."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(94\\). Took \\(94\\), the largest-looking number, but in \\(94 − 49 = 45\\) the digits B and C are both \\(4\\), so \\(94\\) is not allowed and \\(61\\) is the least."
+        }
+      ],
+      "retry_hint": "Add the counting numbers first, then think about what AB − BA is made of."
+    },
+    {
+      "id": "W3",
+      "tier": "H",
+      "stem": "Which of these sums is a multiple of \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2^{3}^{3} + 9^{4}^{5}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(18^{4}^{1} + 7^{3}^{9}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(13^{2}^{5} + 8^{4}^{3}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2^{2}^{8} + 14^{1}^{4}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2^{3}^{3} + 9^{4}^{5}\\). Counted each cycle from \\(0\\), so \\(2^{3}^{3}\\) gave \\(4\\) and \\(9^{4}^{5}\\) gave \\(1\\), a sum ending in \\(5\\). But \\(2^{3}^{3}\\) ends in \\(2\\) and \\(9^{4}^{5}\\) ends in \\(9\\), so the sum ends in \\(1\\), because \\(2 + 9 = 11\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18^{4}^{1} + 7^{3}^{9}\\). Used the last digit of each exponent, reading the powers as \\(18^{1}\\) and \\(7^{9}\\), which gives \\(8 + 7 = 15\\). But \\(18^{4}^{1}\\) ends in \\(8\\) and \\(7^{3}^{9}\\) ends in \\(3\\), so the sum ends in \\(1\\), because \\(8 + 3 = 11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(13^{2}^{5}\\) ends in \\(3\\) (\\(25 ÷ 4\\) leaves \\(1\\), the first digit of \\(3\\), \\(9\\), \\(7\\), \\(1\\)) and \\(8^{4}^{3}\\) ends in \\(2\\) (\\(43 ÷ 4\\) leaves \\(3\\), the third digit of \\(8\\), \\(4\\), \\(2\\), \\(6\\)). \\(3 + 2 = 5\\), so the sum ends in \\(5\\) and is a multiple of \\(5\\). (bw: new in this chapter; no Stage 6 source covers units-digit cycles; TWM.\\(01\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2^{2}^{8} + 14^{1}^{4}\\). Treated the cycle \\(2\\), \\(4\\), \\(8\\), \\(6\\) as if it had two digits, so \\(2^{2}^{8}\\) gave \\(4\\) and the sum ended in \\(0\\). But \\(28 ÷ 4\\) leaves \\(0\\), the last digit, \\(6\\), so the sum ends in \\(2\\), because \\(6 + 6 = 12\\)."
+        }
+      ],
+      "retry_hint": "Write out the first few powers of each base and check their last digits before adding."
+    },
+    {
+      "id": "W4",
+      "tier": "H",
+      "stem": "Mohan adds the first few odd numbers, starting from \\(1\\), on his cards. He adds \\(13\\), \\(14\\) or \\(15\\) of them, and his total ends in \\(6\\). What is his total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(169\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(225\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(210\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(196\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(169\\). You took the smallest count, \\(13\\), and squared it, \\(13 × 13 = 169\\), without testing the clue. The total \\(169\\) ends in \\(9\\), not \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(225\\). You took the largest count, \\(15\\), and squared it, \\(15 × 15 = 225\\), without testing the clue. The total \\(225\\) ends in \\(5\\), not \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(210\\). You multiplied the count \\(14\\) by one more than the count, \\(14 × 15 = 210\\). Small cases show the pattern is different: \\(1 + 3 + 5 = 9 = 3 × 3\\), so \\(14\\) numbers give \\(14 × 14 = 196\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The first odd numbers add to the count times itself, so the totals are \\(13 × 13 = 169\\), \\(14 × 14 = 196\\) and \\(15 × 15 = 225\\). Only \\(196\\) ends in \\(6\\). (bw: new in this chapter; no Stage 6 source covers the sum of the first odd numbers; TWM.\\(01\\) applies.)"
+        }
+      ],
+      "retry_hint": "Work out the total for each possible count, one at a time, and look at the last digit of each total."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "Yamini lists \\(27 × 2\\), \\(27 × 2^{2}\\), \\(27 × 2^{3}\\) and so on, stopping at the last number that is less than \\(500\\). Exactly one number in her list ends in \\(6\\). How many divisors does that number have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) divisors"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) divisors"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) divisors"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) divisors"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) divisors. Left out \\(1\\) and the number itself from the full list, \\(16 − 2 = 14\\), but both divide it, so the count is \\(16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) divisors. Added the exponents of \\(2^{3} × 3^{3}\\), \\(3 + 3 = 6\\), instead of adding \\(1\\) to each and multiplying, \\(4 × 4 = 16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) divisors. Added the two results, \\(4 + 4 = 8\\), after adding \\(1\\) to each exponent, but the results must be multiplied, \\(4 × 4 = 16\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The numbers are \\(54\\), \\(108\\), \\(216\\) and \\(432\\), and only \\(216\\) ends in \\(6\\). Then \\(216 = 2^{3} × 3^{3}\\), so \\(3 + 1 = 4\\) and \\(3 + 1 = 4\\), and \\(4 × 4 = 16\\) divisors. (bw: new in this chapter; no Stage 6 source covers counting divisors from the prime factorisation; TWM.\\(02\\) applies.)"
+        }
+      ],
+      "retry_hint": "Work out each number in the list first, then check its last digit before you count."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "Uday adds all the numbers in the list. Which describes dividing his total by \\(8\\)? List: \\(5\\), \\(9\\), \\(13\\), ..., \\(57\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "leaves remainder \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "leaves remainder \\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "leaves remainder \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "leaves remainder \\(1\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose leaves remainder \\(3\\). Counted \\(52 ÷ 4 = 13\\) numbers and forgot the +\\(1\\) for the first number, so the total was \\(62 × 13 ÷ 2 = 403\\). Then \\(8 × 50 = 400\\) and \\(403 − 400 = 3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The list goes up in steps of \\(4\\), so there are \\((57 − 5) ÷ 4 + 1\\) numbers, and \\(52 ÷ 4 = 13\\), \\(13 + 1 = 14\\). The first and last add to \\(5 + 57 = 62\\), and \\(7\\) pairs give \\(62 × 7 = 434\\). Then \\(8 × 54 = 432\\) and \\(434 − 432 = 2\\). (bw: new in this chapter; no Stage 6 source covers summing a list by pairs; TWM.\\(08\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose leaves remainder \\(4\\). Found \\(62 × 14 = 868\\) and forgot to halve it, so the total was twice too big. Then \\(8 × 108 = 864\\) and \\(868 − 864 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose leaves remainder \\(1\\). Divided only the last number, \\(57\\), by \\(8\\), since \\(8 × 7 = 56\\) and \\(57 − 56 = 1\\). The whole total must be divided, not one term."
+        }
+      ],
+      "retry_hint": "Count how many numbers the list has, work out the total, and only then divide it by \\(8\\)."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "A \\(2\\)-digit number and its reversal add to a \\(3\\)-digit number whose first two digits both equal the units digit of the original number. The two digits differ and neither is \\(0\\). What is the original number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(91\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(82\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(73\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Try numbers and their reversals: \\(91 + 19 = 110\\), whose first two digits are \\(1\\) and \\(1\\), and the units digit of \\(91\\) is \\(1\\). For \\(82\\) the sum is \\(82 + 28 = 110\\), but its units digit is \\(2\\), not \\(1\\). (bw: new in this chapter; no Stage 6 source covers a reversal checked against a digit clue; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(19\\). Added \\(19 + 91 = 110\\), which is right for the pair, but the units digit of \\(19\\) is \\(9\\). The first two digits of \\(110\\) are \\(1\\), so the units digit must be \\(1\\) and the number is \\(91\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(82\\). Found a number whose sum with its reversal is \\(110\\), since \\(82 + 28 = 110\\), but never matched the units digit. It is \\(2\\), and the first two digits of \\(110\\) are \\(1\\), so the number is \\(91\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(73\\). Found a number whose sum with its reversal is \\(110\\), since \\(73 + 37 = 110\\), but never matched the units digit. It is \\(3\\), and the first two digits of \\(110\\) are \\(1\\), so the number is \\(91\\)."
+        }
+      ],
+      "retry_hint": "Try a number and its reversal, add them, and compare the first two digits of the total with the units digit of the number you tried."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "A relay team's bib code is the product in the puzzle. Different letters are different digits and no number starts with \\(0\\). Is the code divisible by \\(8\\), and why? Puzzle: DE × \\(7\\) = EFD",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because the code is \\(168\\) and \\(8 × 21 = 168\\)."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the code is \\(224\\) and \\(8 × 28 = 224\\)."
+        },
+        {
+          "label": "C",
+          "text": "No, because the code is \\(294\\) and \\(8 × 36 = 288\\) leaves \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "No, because the code is \\(42\\) and \\(8 × 5 = 40\\) leaves \\(2\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because the code is \\(168\\) and \\(8 × 21 = 168\\). Read DE as ED, so \\(24 × 7 = 168\\). The puzzle multiplies DE, which is \\(42\\), so the true code is \\(294\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because the code is \\(224\\) and \\(8 × 28 = 224\\). Took E = \\(2\\) from the hundreds digit and D = \\(3\\) as the smallest digit that works for a three-digit product, so \\(7 × 32 = 224\\). The units digit \\(4\\) is not D = \\(3\\), so the true code is \\(294\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The product has three digits and starts with E, so it is below \\(700\\) and E is at most \\(6\\). The units digit of \\(7\\) × E must be D. E = \\(1\\) gives D = \\(7\\), and \\(71 × 7 = 497\\) starts with \\(4\\). E = \\(3\\) gives D = \\(1\\), and \\(13 × 7 = 91\\) has two digits. E = \\(4\\) gives D = \\(8\\), and \\(84 × 7 = 588\\) starts with \\(5\\). E = \\(5\\) gives D = \\(5\\), which repeats E. E = \\(6\\) gives D = \\(2\\), and \\(26 × 7 = 182\\) starts with \\(1\\). E = \\(2\\) gives D = \\(4\\), and \\(42 × 7 = 294\\). Then \\(8 × 36 = 288\\) and \\(294 − 288 = 6\\), so \\(294\\) is not divisible by \\(8\\). (bw: new in this chapter; no Stage 6 source covers letter puzzles; TWM.\\(03\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because the code is \\(42\\) and \\(8 × 5 = 40\\) leaves \\(2\\). Found DE = \\(42\\) but stopped there, and tested DE instead of the code EFD. The code is \\(7 × 42 = 294\\)."
+        }
+      ],
+      "retry_hint": "Look at the units column first: \\(7\\) times E must end in D. Then test each E and check the hundreds digit of the product."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Farhan's locker code is a \\(4\\)-digit multiple of \\(5\\) with no repeated digit. What is the largest code it can be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\,870\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\,785\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\,876\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\,875\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\,870\\). Ended the code in \\(0\\) because \\(0\\) is the first multiple-of-\\(5\\) digit that comes to mind. But \\(5\\) is also allowed as the last digit, and \\(9\\,875\\) is larger than \\(9\\,870\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\,785\\). Put the \\(5\\) last and used the digits \\(9\\), \\(7\\), \\(8\\), but in the wrong order. Writing the larger digit \\(8\\) before \\(7\\) gives \\(9\\,875\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\,876\\). Used the four largest distinct digits and ignored the condition. The code ends in \\(6\\), so it is not a multiple of \\(5\\). The largest code that ends in \\(5\\) or \\(0\\) is \\(9\\,875\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A multiple of \\(5\\) ends in \\(0\\) or \\(5\\). Taking the largest digits \\(9\\), \\(8\\), \\(7\\) first leaves \\(5\\) for the last place, and \\(9\\,875\\) beats \\(9\\,870\\). (bw: Chapter 3 of this grade covers the divisibility test for \\(5\\).)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "C",
+      "stem": "A subtraction is written out in letters. Different letters are different digits and no number starts with \\(0\\). What is the least possible value of the three-digit number ABA? Puzzle: ABA − CD = BC",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(131\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(121\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(111\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(181\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Taking C from the tens still leaves B, so the tens column borrows and C = \\(9\\); the units then give \\(11\\) − D = \\(9\\), so D = \\(2\\), and the hundreds digit A is \\(1\\), used up by that borrow. B may be \\(3\\), \\(4\\), \\(5\\), \\(6\\), \\(7\\) or \\(8\\), so the least ABA is \\(131\\). Check: \\(131 − 92 = 39\\). (bw: new in this chapter; no Stage 6 source covers least and greatest values of a puzzle; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(121\\). Took \\(B = 2\\), so that \\(121 − 92 = 29\\) looks like the smaller answer, but the units column forces D = \\(2\\), and B and D would then be the same digit."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(111\\). Gave B the smallest digit there is, \\(1\\), but A is \\(1\\) already in ABA, and different letters are different digits, so B starts at \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(181\\). Gave the greatest possible value of ABA, which comes from \\(181 − 92 = 89\\), instead of the least one the question asks for."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "S",
+      "stem": "What is the units digit of the sum of all the numbers on the list? List: \\(13\\), \\(23\\), \\(33\\), \\(43\\), \\(53\\), \\(63\\), \\(73\\), \\(83\\), \\(93\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "units digit \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "units digit \\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "units digit \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "units digit \\(9\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose units digit \\(3\\). Took the units digit of one number as the answer. All nine numbers are added, so their units digits add to \\(9 × 3 = 27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each of the \\(9\\) numbers ends in \\(3\\), so the units digits add to \\(9 × 3 = 27\\), and \\(27\\) has units digit \\(7\\). Indeed the whole sum is \\(477\\). (bw: Chapter 1 of this grade, place value: the units digit.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose units digit \\(4\\). Counted the numbers as \\(93 − 13 = 80\\), then \\(80 ÷ 10 = 8\\), leaving out the first one, so eight 3s give \\(8 × 3 = 24\\). There are \\(9\\) numbers, and \\(9 × 3 = 27\\), units digit \\(7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose units digit \\(9\\). Gave the number of numbers on the list instead of adding their units digits. Nine 3s make \\(9 × 3 = 27\\), units digit \\(7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "S",
+      "stem": "What is \\(17\\) ◆ \\(12\\)? Rule: a ◆ \\(b = b × b + a\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(301\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(221\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(161\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(144\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(301\\). You put \\(12\\) in place of a and \\(17\\) in place of b, so you worked out \\(17 × 17 = 289\\) and \\(289 + 12 = 301\\). The square belongs to b, which is \\(12\\), so \\(12 × 12 = 144\\) and \\(144 + 17 = 161\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(221\\). You read \\(b × b\\) as \\(a × b\\), so you worked out \\(17 × 12 = 204\\) and \\(204 + 17 = 221\\). The rule multiplies b by itself: \\(12 × 12 = 144\\) and \\(144 + 17 = 161\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The rule squares b and adds a: \\(12 × 12 = 144\\), then \\(144 + 17 = 161\\). (bw: new in this chapter; no Stage 6 source covers substituting into a defined operation; TWM.\\(01\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(144\\). You worked out \\(12 × 12 = 144\\) and stopped, leaving out the last part of the rule. The rule also adds a, so \\(144 + 17 = 161\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Wasim stacks \\(168\\) crates of rice, \\(252\\) crates of wheat and \\(294\\) crates of millet in stacks of equal size, with no crate left over and each stack holding one kind. What is the greatest number of crates in a stack?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(84\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(84\\). Stopped after the first two totals, where \\(252 ÷ 168 = 1\\) remainder \\(84\\) and \\(168 ÷ 84 = 2\\) remainder \\(0\\) give \\(84\\), but \\(294 ÷ 84 = 3\\) remainder \\(42\\), so \\(84\\) does not divide the third total."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(252 ÷ 168 = 1\\) remainder \\(84\\) and \\(168 ÷ 84 = 2\\) remainder \\(0\\), so the first two totals give \\(84\\). Then \\(294 ÷ 84 = 3\\) remainder \\(42\\) and \\(84 ÷ 42 = 2\\) remainder \\(0\\), so the greatest size for all three is \\(42\\). (bw: new in this chapter; no Stage 6 source covers repeated division for the HCF; TWM.\\(02\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\). Found a size that divides all three totals, since \\(168 ÷ 21 = 8\\) and \\(252 ÷ 21 = 12\\) and \\(294 ÷ 21 = 14\\), and stopped there, but a common size need not be the greatest, and \\(42\\) divides all three as well."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\). Took the quotient of the last division, \\(84 ÷ 42 = 2\\), as the stack size, but a quotient counts stacks, and the size is the divisor that leaves remainder \\(0\\), which is \\(42\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "C",
+      "stem": "A school quiz code is the least whole number whose digits add to \\(20\\) and that is divisible by \\(4\\). What is the code?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(596\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(299\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(398\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(488\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(596\\). Started from the last two digits \\(96\\), a multiple of \\(4\\), then \\(20 − 15 = 5\\) gave \\(596\\). It works, but it was the first number found and \\(488\\) is smaller."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(299\\). Found the least number with digit sum \\(20\\) and ignored divisibility. Then \\(99 ÷ 4 = 24\\) remainder \\(3\\), so \\(299\\) is not divisible by \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(398\\). Treated an even number as divisible by \\(4\\) and took the first even number with digit sum \\(20\\). But \\(98 ÷ 4 = 24\\) remainder \\(2\\), so \\(398\\) is not a multiple of \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Two digits add to at most \\(18\\), so the code has three digits. A hundreds digit of \\(1\\) would need the other two digits to add to \\(19\\), which is too much. A hundreds digit of \\(2\\) leaves \\(18\\), giving only \\(299\\), which is odd. A hundreds digit of \\(3\\) leaves \\(17\\), giving \\(389\\) and \\(398\\); \\(389\\) is odd and \\(98\\) is not a multiple of \\(4\\). A hundreds digit of \\(4\\) leaves \\(16\\), giving \\(479\\), \\(488\\) and \\(497\\); the odd ones are out and \\(88 ÷ 4 = 22\\), so \\(488\\) is the least. (bw: new in this chapter; no Stage 6 source covers least-number arguments; TWM.\\(05\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "C",
+      "stem": "Dev's house number is the largest \\(4\\)-digit palindrome whose digits add to \\(14\\). What is the number?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\,007\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\,559\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\,070\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\,334\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The first two digits are repeated, so they add to \\(14 ÷ 2 = 7\\). The largest first digit is \\(7\\), with \\(0\\) next, so the number is \\(7\\,007\\). (bw: new in this chapter; no Stage 6 source covers palindromes found by trial; TWM.\\(01\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\,559\\). Used \\(14\\) as the total of the first two digits, \\(9 + 5 = 14\\), and forgot that the last two digits repeat them. The digits of \\(9\\,559\\) add to \\(28\\), not \\(14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\,070\\). Repeated the pair \\(70\\) instead of mirroring it. Read from the right it gives \\(707\\), not \\(7\\,070\\), so it is not a palindrome. Mirroring \\(70\\) gives \\(7\\,007\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\,334\\). Used first digits that add to \\(7\\) but chose digits close together, \\(4\\) and \\(3\\). That number is a palindrome with digit sum \\(14\\), but \\(7\\,007\\) is larger."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "T",
+      "stem": "At the end of the lesson the teacher writes this addition in letters on the board. Different letters are different digits and no number starts with \\(0\\). What is the greatest possible value of the three-digit number DBC? Puzzle: CA + CD = DBC",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(189\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(147\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(168\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(105\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(189\\). Took \\(98 + 91 = 189\\), which fits the pattern, but \\(A = 8\\) and \\(B = 8\\) are the same digit, and different letters are different digits."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(147\\). Listed the solutions from the least and stopped one early at \\(76 + 71 = 147\\), but \\(87 + 81 = 168\\) also works and is greater."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The total is under \\(200\\), so D = \\(1\\). The solutions are \\(54 + 51 = 105\\), \\(65 + 61 = 126\\), \\(76 + 71 = 147\\) and \\(87 + 81 = 168\\); the next, \\(98 + 91\\), repeats a digit. The greatest is \\(168\\). (bw: new in this chapter; no Stage 6 source covers least and greatest values of a puzzle; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(105\\). Gave the least total \\(105\\) instead of the greatest, but the question asks for the greatest possible value."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "T",
+      "stem": "What is the units digit of \\(4^{3}^{8} + 7^{3}^{4} + 8^{4}^{4}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "units digit \\(3\\)"
+        },
+        {
+          "label": "B",
+          "text": "units digit \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "units digit \\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "units digit \\(5\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose units digit \\(3\\). Used only the last digit of each exponent, reading the powers as \\(4^{8}\\), \\(7^{4}\\) and \\(8^{4}\\), which give \\(6 + 1 + 6 = 13\\). But each whole exponent must be divided by the length of its cycle."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4^{3}^{8}\\): the cycle is \\(4\\), \\(6\\) and \\(38\\) is even, so \\(6\\). \\(7^{3}^{4}\\): \\(34 ÷ 4\\) leaves \\(2\\), the second digit of \\(7\\), \\(9\\), \\(3\\), \\(1\\), so \\(9\\). \\(8^{4}^{4}\\): \\(44 ÷ 4\\) leaves \\(0\\), the last digit of \\(8\\), \\(4\\), \\(2\\), \\(6\\), so \\(6\\). \\(6 + 9 + 6 = 21\\), units digit \\(1\\). (bw: new in this chapter; no Stage 6 source covers units-digit cycles; TWM.\\(01\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose units digit \\(9\\). Treated the cycles \\(7\\), \\(9\\), \\(3\\), \\(1\\) and \\(8\\), \\(4\\), \\(2\\), \\(6\\) as if they had two digits, so \\(8^{4}^{4}\\) gave \\(4\\) instead of \\(6\\), and \\(6 + 9 + 4 = 19\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose units digit \\(5\\). Counted each cycle from \\(0\\), so a remainder of \\(0\\) gave the first digit and a remainder of \\(2\\) gave the third digit: \\(4 + 3 + 8 = 15\\). A remainder of \\(0\\) means the last digit of the cycle, and a remainder of \\(2\\) means the second."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "H",
+      "stem": "Karthik starts with \\(7\\). He replaces it by its ★ with \\(4\\), and repeats this on each new number until he has done it three times in all. What number does he end with? Rule: a ★ \\(b = a × b − b\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(364\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(448\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(92\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(189\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. First \\(7 × 4 = 28\\) and \\(28 − 4 = 24\\). Then \\(24 × 4 = 96\\) and \\(96 − 4 = 92\\). Then \\(92 × 4 = 368\\) and \\(368 − 4 = 364\\). (bw: new in this chapter; no Stage 6 source covers applying a defined operation to its own result; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(448\\). You left out the take-away of b each time, \\(7 × 4 = 28\\), \\(28 × 4 = 112\\) and \\(112 × 4 = 448\\). The rule takes away \\(4\\) after every multiplication, so the answer is \\(364\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(92\\). You stopped after two replacements, \\(7 × 4 = 28\\), \\(28 − 4 = 24\\) and \\(24 × 4 = 96\\), \\(96 − 4 = 92\\). The third replacement is still to do: \\(92 × 4 = 368\\) and \\(368 − 4 = 364\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(189\\). You swapped a and b, putting the number in the b place each time: \\(4 × 7 = 28\\), \\(28 − 7 = 21\\), then \\(4 × 21 = 84\\), \\(84 − 21 = 63\\), then \\(4 × 63 = 252\\), \\(252 − 63 = 189\\). The number goes in place of a and the \\(4\\) stays as b."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Tarun wants the smallest whole number with exactly \\(10\\) divisors that is also divisible by \\(9\\). What is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(144\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(54\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(162\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(48\\). Took \\(2^{4} × 3 = 48\\), the least number with \\(10\\) divisors, without checking the condition, but \\(5 × 9 = 45\\) and \\(48 − 45 = 3\\), so \\(9\\) does not divide \\(48\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(144\\). Multiplied \\(48\\) by \\(3\\) to bring in a factor \\(9\\), \\(48 × 3 = 144\\), but \\(144 = 2^{4} × 3^{2}\\) has \\(5 × 3 = 15\\) divisors, not \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(54\\). Raised the power of \\(3\\) to get a factor \\(9\\), \\(2 × 3^{3} = 54\\), but then the count is \\(2 × 4 = 8\\) divisors, not \\(10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Ten divisors means a prime to the power \\(4\\) times another prime, since \\(5 × 2 = 10\\), or one prime to the power \\(9\\), which is far larger. The factor \\(9\\) needs \\(3^{2}\\) inside, so \\(3\\) takes the power \\(4\\), which gives \\(2 × 3^{4} = 162\\), and \\(5 × 2 = 10\\) divisors. (bw: new in this chapter; no Stage 6 source covers the least number with a given count of divisors; TWM.\\(01\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "H",
+      "stem": "Uday puts a number in place of a and \\(3\\) in place of b. He then puts his result in place of a and \\(2\\) in place of b, and gets \\(132\\). Which number did he start with? Rule: a ★ \\(b = a × b + 6\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "He started with \\(25\\)."
+        },
+        {
+          "label": "B",
+          "text": "He started with \\(63\\)."
+        },
+        {
+          "label": "C",
+          "text": "He started with \\(19\\)."
+        },
+        {
+          "label": "D",
+          "text": "He started with \\(21\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose He started with \\(25\\). Added \\(6\\) instead of taking it away at each undo: \\(132 + 6 = 138\\), \\(138 ÷ 2 = 69\\), \\(69 + 6 = 75\\) and \\(75 ÷ 3 = 25\\). The rule adds \\(6\\), so working back must subtract it."
+        },
+        {
+          "label": "B",
+          "text": "Chose He started with \\(63\\). Undid only the second use of the rule, so \\(63\\) is the middle result. The first use still has to be undone, which gives \\(19\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Work back from \\(132\\). Undo the second use: \\(132 − 6 = 126\\) and \\(126 ÷ 2 = 63\\). Undo the first use: \\(63 − 6 = 57\\) and \\(57 ÷ 3 = 19\\). Check: \\(19 × 3 + 6 = 63\\) and \\(63 × 2 + 6 = 132\\). (bw: new in this chapter; no Stage 6 source covers working back through a defined operation; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose He started with \\(21\\). Forgot to take away \\(6\\) at the second undo: \\(132 − 6 = 126\\), \\(126 ÷ 2 = 63\\) and then \\(63 ÷ 3 = 21\\). Both undos must take away the \\(6\\), which gives \\(19\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "S",
+      "stem": "Bhavna picks four of the five cards in the list, each card at most once, and arranges them to make a \\(4\\)-digit multiple of \\(3\\). What is the smallest number she can make? List: \\(7\\), \\(3\\), \\(8\\), \\(2\\), \\(4\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,238\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\,347\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\,478\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\,473\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,238\\). Used the \\(2\\) twice to force the digit sum, \\(2 + 2 + 3 + 8 = 15\\), which is a multiple of \\(3\\). Each card may be used at most once, so no digit may be repeated, and the cards \\(2\\), \\(4\\), \\(7\\), \\(8\\) give \\(2\\,478\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\,347\\). Took the four smallest cards, \\(2\\), \\(3\\), \\(4\\) and \\(7\\), because the number has to be small, and never tested the total. Those digits add to \\(2 + 3 + 4 + 7 = 16\\), which is not a multiple of \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The five cards add to \\(7 + 3 + 8 + 2 + 4 = 24\\), and leaving one card out takes it away from \\(24\\). Only the \\(3\\) may go, since \\(24 − 3 = 21\\). The cards \\(2\\), \\(4\\), \\(7\\), \\(8\\) in order give \\(2\\,478\\). (bw: Chapter 3 of this grade covers the divisibility test for \\(3\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\,473\\). Looked for a number ending in \\(3\\), \\(6\\) or \\(9\\), the way a multiple of \\(5\\) ends in \\(0\\) or \\(5\\), and took the smallest one. The test for \\(3\\) uses the digit sum, and \\(2 + 4 + 7 + 3 = 16\\) is not a multiple of \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "C",
+      "stem": "Three digits have worn off Eshwar's printing order sheet, where the pages are multiplied by the \\(7\\) copies ordered. What is the first number? Puzzle: ☐\\(6\\)☐ × \\(7 = 1\\,8\\)☐\\(5\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(265\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(965\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(264\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(665\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Units: \\(7\\) × ☐ ends in \\(5\\), so ☐ = \\(5\\) and the carry is \\(3\\). Tens: \\(7 × 6 + 3 = 45\\), write \\(5\\), carry \\(4\\). Hundreds: \\(7\\) × ☐ + \\(4\\) ends in \\(8\\), so ☐ = \\(2\\). Check: \\(265 × 7 = 1\\,855\\). (bw: new in this chapter; no Stage 6 source covers a missing digit in a written product; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(965\\). Used \\(5\\), the digit written in the tens column, as the carry instead of \\(4\\), so \\(7\\) × ☐ + \\(5\\) ends in \\(8\\) gave ☐ = \\(9\\), but the carry is \\(4\\) and \\(7\\) × ☐ + \\(4\\) ends in \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(264\\). Matched \\(7\\) × ☐ to end in \\(8\\), the hundreds digit of the product, instead of the units digit \\(5\\), so the units box became \\(4\\) and the number \\(264\\), but \\(7 × 4 = 28\\) does not end in \\(5\\); the units box is \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(665\\). Added the carry to the \\(8\\) instead of taking it away, so \\(7\\) × ☐ ended in \\(2\\) and gave ☐ = \\(6\\), but \\(7\\) × ☐ + \\(4\\) ends in \\(8\\) gives ☐ = \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "C",
+      "stem": "A pile has more than \\(50\\) tiles. When the tiles are put into stacks of \\(8\\), the last stack is \\(3\\) tiles short of being full. When they are put into stacks of \\(9\\), there are \\(4\\) tiles left over. What is the least number of tiles the pile could have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(67\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(85\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\). Found the least number that fits both conditions and ignored that the pile has more than \\(50\\) tiles. \\(13\\) does fit, since \\(8 × 1 = 8\\) leaves \\(5\\), which is \\(3\\) short of \\(8\\), and \\(9 × 1 = 9\\) leaves \\(4\\), but \\(13\\) is fewer than \\(50\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(60\\). Swapped the two stack sizes, taking \\(3\\) short of a full stack of \\(9\\) and \\(4\\) left over in stacks of \\(8\\), since \\(9 × 6 = 54\\) with \\(60 − 54 = 6\\), which is \\(3\\) short of \\(9\\), and \\(8 × 7 = 56\\) with \\(60 − 56 = 4\\). The stacks of \\(8\\) are the ones that fall short."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(67\\). Read the stack \\(3\\) tiles short of full as a stack with \\(3\\) tiles left over, since \\(8 × 8 = 64\\) and \\(67 − 64 = 3\\), and \\(9 × 7 = 63\\) and \\(67 − 63 = 4\\). A stack \\(3\\) short of full holds \\(5\\) of its \\(8\\) tiles, so the leftover is \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A stack of \\(8\\) that is \\(3\\) short holds \\(5\\) tiles, so the numbers that fit are \\(5\\), \\(13\\), \\(21\\), \\(29\\), \\(37\\), \\(45\\), \\(53\\), \\(61\\), \\(69\\), \\(77\\), \\(85\\). Of these, \\(13\\) and \\(85\\) also leave \\(4\\) in stacks of \\(9\\), and \\(85\\) is the least one more than \\(50\\). (bw: Chapter 13 of this grade, systematic listing in a fixed order.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "H",
+      "stem": "Mohan works out the sum of the whole numbers from \\(14\\) to \\(43\\). Which line contains the first mistake? List: \\(14\\), \\(15\\), \\(16\\), ..., \\(43\\) Line \\(1\\): \\(43 − 14 + 1 = 30\\). Line \\(2\\): \\(30 ÷ 2 = 15\\). Line \\(3\\): \\(14 + 43 = 67\\). Line \\(4\\): \\(15 × 67 = 1\\,005\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(4\\) \\((15 × 67 = 1\\,005)\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(3\\) \\((14 + 43 = 67)\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(2\\) \\((30 ÷ 2 = 15)\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(1\\) \\((43 − 14 + 1 = 30)\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(4\\) \\((15 × 67 = 1\\,005)\\). Worked out \\(15 × 67\\) as \\(15 × 60 + 7 = 907\\) and so read the product as wrong. The \\(7\\) is multiplied too: \\(900 + 105 = 1\\,005\\), which is true. The wrong number \\(67\\) came in earlier, at Line \\(3\\), where \\(14 + 43 = 57\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Line \\(1\\) is true, \\(43 − 14 = 29\\) and \\(29 + 1 = 30\\), and Line \\(2\\) is true, \\(30 ÷ 2 = 15\\). Line \\(3\\) is false because \\(14 + 43 = 57\\), not \\(67\\). Line \\(4\\) multiplies the wrong \\(67\\) correctly, so it is not the first mistake. The true sum is \\(15 × 57 = 855\\). (bw: new in this chapter; no Stage 6 source covers pairing the first with the last; TWM.\\(02\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(2\\) \\((30 ÷ 2 = 15)\\). Took the \\(30\\) numbers to make \\(30\\) pairs and so read the halving as wrong. Two numbers make one pair, so \\(30\\) numbers give \\(30 ÷ 2 = 15\\) pairs. The first wrong line is Line \\(3\\), where \\(14 + 43 = 57\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(1\\) \\((43 − 14 + 1 = 30)\\). Counted \\(43 − 14 = 29\\) numbers and took the + \\(1\\) as an error. Both ends are counted, so the list holds \\(30\\) numbers. The first wrong line is Line \\(3\\), where \\(14 + 43 = 57\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "Varun pairs each divisor of \\(360\\) with the divisor that multiplies with it to give \\(360\\). How many divisors of \\(360\\) are greater than \\(8\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) divisors"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) divisors"
+        },
+        {
+          "label": "C",
+          "text": "\\(24\\) divisors"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) divisors"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(360 = 2^{3} × 3^{2} × 5\\), so \\(4 × 3 × 2 = 24\\) divisors. The ones that are not greater than \\(8\\) are \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(6\\) and \\(8\\), which is \\(7\\), and each of those pairs with a divisor greater than \\(8\\), so \\(24 − 7 = 17\\). (bw: new in this chapter; no Stage 6 source covers pairing the divisors of a number to count them; TWM.\\(02\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) divisors. Took the count and halved it, \\(24 ÷ 2 = 12\\), as though the pairs split at \\(8\\), but only \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(6\\) and \\(8\\) are not greater than \\(8\\), which is \\(7\\) of them, so \\(24 − 7 = 17\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24\\) divisors. Counted every divisor of \\(360\\), since \\(360 = 2^{3} × 3^{2} × 5\\) gives \\(4 × 3 × 2 = 24\\), and left out the words greater than \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) divisors. Counted the divisor \\(8\\) with the larger ones, \\(17 + 1 = 18\\), but \\(8\\) is not greater than \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "T",
+      "stem": "Zainab claims that the sum of any three consecutive multiples of \\(4\\) is divisible by \\(8\\). Which example shows her claim is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4 + 8 + 12 = 24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12 + 16 + 20 = 48\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8 + 12 + 16 = 36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20 + 24 + 28 = 72\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4 + 8 + 12 = 24\\). Tested only the first example, and \\(24 ÷ 8 = 3\\) exactly, so the claim fits here. An example that fits cannot show the claim is false."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12 + 16 + 20 = 48\\). Expected a sum of multiples of \\(4\\) to fail the test for \\(8\\), but \\(8 × 6 = 48\\) shows the claim holds here, so this is not a counterexample."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Check each sum against \\(8\\). \\(24 ÷ 8 = 3\\), \\(48 ÷ 8 = 6\\) and \\(72 ÷ 8 = 9\\) all fit, but \\(8 × 4 = 32\\) and \\(36 − 32 = 4\\), so \\(36\\) is not divisible by \\(8\\). One such example is enough to show the claim is false. (bw: Chapter 3 of this grade, divisibility and multiples of \\(8\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20 + 24 + 28 = 72\\). Picked the largest numbers because they seemed likeliest to break the claim, but \\(8 × 9 = 72\\), so the claim holds here too."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "A number divided by \\(7\\) gives quotient \\(25\\) and remainder \\(2\\). What is the remainder when twice the number is divided by \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "remainder \\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "remainder \\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "remainder \\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "remainder \\(3\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose remainder \\(8\\). Built the number as \\(7 × 25 = 175\\) without adding the remainder \\(2\\), then doubled: \\(350 ÷ 9\\) leaves \\(8\\). The number is \\(175 + 2 = 177\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose remainder \\(4\\). Doubled the given remainder, \\(2 × 2 = 4\\), and used it. The remainder depends on the new divisor, and \\(354 ÷ 9\\) leaves \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose remainder \\(6\\). Found the remainder of the number itself, \\(177 ÷ 9\\) leaves \\(6\\), and forgot to double. Twice the number is \\(354\\), which leaves \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The number is \\(7 × 25 = 175\\), and \\(175 + 2 = 177\\). Twice it is \\(2 × 177 = 354\\). \\(9 × 39 = 351\\) and \\(354 − 351 = 3\\), so the remainder is \\(3\\). (bw: Chapter 3 of this grade, multiples of a number.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "T",
+      "stem": "Pranav writes the numbers in the list, adding \\(4\\) each time. What is the sum of all the numbers he writes? List: \\(9\\), \\(13\\), \\(17\\), ..., \\(93\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,244\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\,122\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\,335\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,071\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,244\\). You counted \\(22\\) terms correctly and then made \\(22\\) pairs, each \\(9 + 93 = 102\\), so \\(22 × 102 = 2\\,244\\). A pair uses two terms, so there are \\(22 ÷ 2 = 11\\) pairs and \\(11 × 102 = 1\\,122\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. There are \\(93 − 9 = 84\\), and \\(84 ÷ 4 = 21\\) steps, so \\(21 + 1 = 22\\) terms. Pair the first with the last: \\(9 + 93 = 102\\), and \\(22 ÷ 2 = 11\\) pairs, so \\(11 × 102 = 1\\,122\\). (bw: new in this chapter; no Stage 6 source covers pairing the first with the last; TWM.\\(08\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\,335\\). You treated the list as every whole number from \\(9\\) to \\(93\\), which is \\(93 − 9 + 1 = 85\\) numbers, so \\(85 × 102 = 8\\,670\\) and \\(8\\,670 ÷ 2 = 4\\,335\\). The list jumps by \\(4\\), so it has far fewer terms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\,071\\). You counted \\(93 − 9 = 84\\) and \\(84 ÷ 4 = 21\\) and used \\(21\\) as the number of terms, so \\(21 × 102 = 2\\,142\\) and \\(2\\,142 ÷ 2 = 1\\,071\\). The \\(21\\) counts steps, and one more is the first term: \\(21 + 1 = 22\\) terms."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Heena's library shelf code is a \\(4\\)-digit palindrome. Its digits add to \\(12\\), and its first digit is twice its second digit. What is the code?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,442\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\,448\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\,224\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\,006\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,442\\). Turned the relation round, so the second digit is twice the first. The digits add to \\(2 + 4 + 4 + 2 = 12\\), but the first digit must be twice the second, which gives \\(4\\,224\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\,448\\). Used the relation, \\(8\\) is twice \\(4\\), and mirrored the pair, but never checked the digit sum. \\(8 + 4 + 4 + 8 = 24\\), not \\(12\\), so the pair must be halved to \\(4\\) and \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first two digits are repeated, so they add to \\(12 ÷ 2 = 6\\). With the first digit twice the second, the pair is \\(4\\) and \\(2\\), since \\(4 + 2 = 6\\). The code is \\(4\\,224\\). (bw: earlier in this chapter the same skill was used for building a palindrome from its digit sum.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\,006\\). Matched only the digit sum, \\(6 + 0 + 0 + 6 = 12\\), with a first digit of \\(6\\). But \\(6\\) is not twice \\(0\\), so the relation fails."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "This puzzle adds a two-digit number and the same number with its digits swapped. Different letters are different digits and no number starts with \\(0\\). What is the greatest possible value of the two-digit number AB? Puzzle: AB + BA = CDC",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(93\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(92\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(83\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(38\\). Gave BA, the second number in the sum, instead of AB; the two digits are right, and AB is the greater of the pair, \\(83\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(93\\). Read the tens digit \\(2\\) of the total as \\(A + B = 12\\) and so dropped the ten the units column keeps; the tens column holds \\(A + B + 1\\), so \\(A + B = 11\\), and \\(93 + 39 = 132\\), not \\(121\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(92\\). Took \\(A = 9\\) and \\(B = 2\\) to make AB as large as possible, but D is \\(2\\) in the total \\(121\\), and different letters are different digits."
+        },
+        {
+          "label": "D",
+          "text": "Correct. AB + BA is \\(11\\) lots of \\(A + B\\), so the total is a multiple of \\(11\\). \\(A + B\\) is at most \\(9 + 8 = 17\\), so the total is at most \\(187\\), and the only multiple of \\(11\\) of the form CDC up to \\(187\\) is \\(121\\). So \\(A + B = 11\\), C = \\(1\\) and D = \\(2\\), which leaves the pairs \\(3\\) and \\(8\\), \\(4\\) and \\(7\\), and \\(5\\) and \\(6\\), since \\(9\\) and \\(2\\) would repeat D. The greatest AB is \\(83\\). Check: \\(83 + 38 = 121\\). (bw: earlier in this chapter the same skill was used for the greatest value of a letter puzzle.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Kabir adds the four numbers \\(3^{1}^{7}\\), \\(3^{1}^{8}\\), \\(3^{1}^{9}\\) and \\(3^{2}^{0}\\). What is the units digit of his total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "units digit \\(0\\)"
+        },
+        {
+          "label": "B",
+          "text": "units digit \\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "units digit \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "units digit \\(9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The four exponents leave remainders \\(1\\), \\(2\\), \\(3\\) and \\(0\\) on division by \\(4\\), so the powers end in \\(3\\), \\(9\\), \\(7\\) and \\(1\\), the whole cycle once each. \\(3 + 9 + 7 + 1 = 20\\), so the total ends in \\(0\\). (bw: earlier in this chapter the same skill was used for the units digit of a sum of powers.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose units digit \\(2\\). Added the units digits of the four bases, \\(3 + 3 + 3 + 3 = 12\\), and ignored the exponents. Each exponent decides its own digit, and those digits are \\(3\\), \\(9\\), \\(7\\) and \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose units digit \\(4\\). Treated the cycle \\(3\\), \\(9\\), \\(7\\), \\(1\\) as if it had only two digits, so the odd exponents gave \\(3\\) and the even ones gave \\(9\\), making \\(3 + 9 + 3 + 9 = 24\\). The cycle has four digits, so the endings are \\(3\\), \\(9\\), \\(7\\) and \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose units digit \\(9\\). Added the exponents instead of the powers, reading the total as a single power with exponent \\(17 + 18 + 19 + 20 = 74\\), and \\(74 ÷ 4\\) leaves remainder \\(2\\), giving \\(9\\). Adding powers does not add their exponents."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "What is (\\(3\\) ⊕ \\(4\\)) ⊕ (\\(2\\) ⊕ \\(5\\))? Rule: a ⊕ \\(b = a × b + a\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(270\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(195\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(132\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(192\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(270\\). You read the chain from left to right and ignored the brackets, \\(3 × 4 + 3 = 15\\), then \\(15 × 2 + 15 = 45\\), then \\(45 × 5 + 45 = 270\\). Each bracket must be worked out first, and its answer used as one number."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The first bracket gives \\(3 × 4 = 12\\) and \\(12 + 3 = 15\\). The second gives \\(2 × 5 = 10\\) and \\(10 + 2 = 12\\). Then \\(15 × 12 = 180\\) and \\(180 + 15 = 195\\). (bw: earlier in this chapter the same skill was used for applying a rule three times in a row.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(132\\). You treated each bracket as a plain product, \\(3 × 4 = 12\\) and \\(2 × 5 = 10\\), and then \\(12 × 10 = 120\\) and \\(120 + 12 = 132\\). Each bracket is itself a ⊕, so it also adds a: \\(12 + 3 = 15\\) and \\(10 + 2 = 12\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(192\\). You swapped a and b in the last step, \\(12 × 15 = 180\\) and \\(180 + 12 = 192\\). The left bracket, \\(15\\), is a: \\(15 × 12 = 180\\) and \\(180 + 15 = 195\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Uma seats \\(420\\) students in equal groups, so each group size is a divisor of \\(420\\). How many of the divisors of \\(420\\) are less than \\(20\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) divisors"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) divisors"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) divisors"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) divisors"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\) divisors. Counted every divisor of \\(420\\), since \\(420 = 2^{2} × 3 × 5 × 7\\) gives \\(3 × 2 × 2 × 2 = 24\\), and left out the words less than \\(20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) divisors. Left out \\(1\\) as a group size, \\(11 − 1 = 10\\), but \\(1\\) divides \\(420\\) exactly, so one student in a group is a size that works."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) divisors. Counted the group sizes greater than \\(20\\) instead, since \\(24 − 11 = 13\\) includes the size \\(20\\) itself, \\(13 − 1 = 12\\), but the question asks for the sizes less than \\(20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(420 = 2^{2} × 3 × 5 × 7\\), so \\(3 × 2 × 2 × 2 = 24\\) divisors. Those less than \\(20\\) are \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(6\\), \\(7\\), \\(10\\), \\(12\\), \\(14\\) and \\(15\\), which is \\(11\\), and each of them pairs with a divisor greater than \\(20\\). (bw: earlier in this chapter the same skill was used for counting the divisors greater than a given number.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A bell schedule uses the rule. Vimala puts \\(3\\) in place of a and \\(5\\) in place of b. She then puts her result in place of a and a secret number in place of b, and the final answer is \\(115\\). Which number was the secret one? Rule: a ◆ \\(b = a × b − 5\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "The secret number was \\(24\\)."
+        },
+        {
+          "label": "B",
+          "text": "The secret number was \\(12\\)."
+        },
+        {
+          "label": "C",
+          "text": "The secret number was \\(11\\)."
+        },
+        {
+          "label": "D",
+          "text": "The secret number was \\(8\\)."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The secret number was \\(24\\). Divided by \\(5\\), the b of the first use, instead of by the \\(10\\) that use produced, so \\(115 + 5 = 120\\) and \\(120 ÷ 5 = 24\\). The second use multiplies the first result, which is \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The first use gives \\(3 × 5 − 5 = 10\\), so the second use is \\(10 × b − 5 = 115\\). Work back: \\(115 + 5 = 120\\) and \\(120 ÷ 10 = 12\\). Check: \\(10 × 12 − 5 = 115\\). (bw: earlier in this chapter the same skill was used for working back through a rule applied twice.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The secret number was \\(11\\). Took the \\(5\\) away instead of adding it when working back, so \\(115 − 5 = 110\\) and \\(110 ÷ 10 = 11\\). The rule takes \\(5\\) away, so undoing it puts the \\(5\\) back: \\(115 + 5 = 120\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose The secret number was \\(8\\). Forgot that the first use also takes \\(5\\) away, so the middle value was read as \\(3 × 5 = 15\\), and \\(120 ÷ 15 = 8\\). The first use gives \\(15 − 5 = 10\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Omkar packs lamps in boxes of \\(8\\) and fills \\(31\\) boxes, with \\(5\\) lamps left over. The next day he gets the same number of lamps again. He packs the lamps from both days together in boxes of \\(9\\). What is the remainder when the total number of lamps is divided by \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "remainder \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "remainder \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "remainder \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "remainder \\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The lamps in one lot: \\(8 × 31 = 248\\), and \\(248 + 5 = 253\\). Twice that is \\(2 × 253 = 506\\). \\(9 × 56 = 504\\) and \\(506 − 504 = 2\\), so the remainder is \\(2\\). (bw: earlier in this chapter the same skill was used for rebuilding a number from its quotient and remainder.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose remainder \\(1\\). Found the remainder for one lot, \\(253 ÷ 9\\) leaves \\(1\\) \\((9 × 28 = 252)\\), and forgot that the same number comes again. Twice \\(253\\) is \\(506\\), which leaves \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose remainder \\(4\\). Divided the number of full boxes, \\(31\\), by \\(9\\) instead of the number of lamps: \\(31 ÷ 9\\) leaves \\(4\\). The lamps are \\(8 × 31 = 248\\) and \\(248 + 5 = 253\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose remainder \\(7\\). Added \\(8 + 31 + 5 = 44\\) instead of multiplying the box size by the number of boxes, then doubled: \\(88 ÷ 9\\) leaves \\(7\\). The lamps in one lot are \\(8 × 31 + 5 = 253\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Imran works out the sum of the numbers in the list by pairing. Which line contains the first mistake? List: \\(16\\), \\(21\\), \\(26\\), ..., \\(91\\) Line \\(1\\): \\(91 − 16 = 85\\). Line \\(2\\): \\(85 ÷ 5 + 1 = 18\\). Line \\(3\\): \\(16 + 91 = 107\\). Line \\(4\\): \\(18 ÷ 2 × 107 = 963\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(4\\) \\((18 ÷ 2 × 107 = 963)\\)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) \\((85 ÷ 5 + 1 = 18)\\)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(1\\) \\((91 − 16 = 85)\\)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(3\\) \\((16 + 91 = 107)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(4\\) \\((18 ÷ 2 × 107 = 963)\\). Paired each term with its neighbour instead of with the term at the other end, took every pair to add to \\(16 + 21 = 37\\), and so expected \\(9 × 37 = 333\\). Pairing runs from the two ends, and every such pair adds to \\(107\\), so halving the count here is right. The wrong number came in at Line \\(1\\), where \\(91 − 16 = 75\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\) \\((85 ÷ 5 + 1 = 18)\\). Added \\(1\\) at each end of the count, expecting \\(17 + 2 = 19\\) terms. One \\(1\\) covers both ends, because there is one more term than steps, so this line follows the right method. The first false line is Line \\(1\\), where \\(91 − 16 = 75\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line \\(1\\) is false, because \\(91 − 16 = 75\\), not \\(85\\). Taking the smaller digit from the larger in each column gives \\(85\\) instead. With \\(75\\) the count is \\(75 ÷ 5 + 1 = 16\\) terms, so \\(16 ÷ 2 = 8\\) pairs of \\(16 + 91 = 107\\), and \\(8 × 107 = 856\\). (bw: earlier in this chapter the same skill was used for finding the first mistake in a worked sum of \\(14\\) to \\(43\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(3\\) \\((16 + 91 = 107)\\). Added the units as \\(6 + 1 = 7\\) and the tens as \\(1 + 9 = 10\\), then wrote that \\(10\\) as a single \\(0\\) with no hundred carried, giving \\(97\\). Ten tens are \\(100\\), so \\(16 + 91 = 107\\) and this line is true. The first false line is Line \\(1\\), where \\(91 − 16 = 75\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Uday says that the total of any five consecutive whole numbers is divisible by \\(10\\). Which example shows his claim is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2 + 3 + 4 + 5 + 6 = 20\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 + 4 + 5 + 6 + 7 = 25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4 + 5 + 6 + 7 + 8 = 30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6 + 7 + 8 + 9 + 10 = 40\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2 + 3 + 4 + 5 + 6 = 20\\). Added only the first four numbers, \\(2 + 3 + 4 + 5 = 14\\), and read \\(14\\) as no multiple of \\(10\\), so this looked like the breaker. All five numbers give \\(20\\), and \\(10 × 2 = 20\\), so the claim fits here."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Five consecutive numbers add to five times the middle one, so the total is always a multiple of \\(5\\) and is a multiple of \\(10\\) only when that middle number is even. Here the middle number is \\(5\\), and \\(5 × 5 = 25\\), which \\(10\\) does not divide, since \\(10 × 2 = 20\\) and \\(25 − 20 = 5\\). The other three totals are \\(20\\), \\(30\\) and \\(40\\), and \\(10 × 2 = 20\\), \\(10 × 3 = 30\\) and \\(10 × 4 = 40\\). (bw: earlier in this chapter the same skill was used for testing a claim about the total of a run of numbers with one example.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4 + 5 + 6 + 7 + 8 = 30\\). Looked for a \\(10\\) among the five numbers and, finding none, called this the breaker. A total can be a multiple of \\(10\\) with no \\(10\\) among the numbers, and \\(10 × 3 = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6 + 7 + 8 + 9 + 10 = 40\\). Picked the largest numbers, expecting the biggest total to be the one that fails, but \\(10 × 4 = 40\\), so the claim fits here too."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The seat numbers in one block of a hall go up in equal steps, as the table gives. What is the sum of all the seat numbers in the block? Table: Block — first \\(12\\), step \\(6\\), seats \\(14\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(756\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\,080\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(714\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(672\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(756\\). You found the last seat as \\(12 + 14 × 6 = 96\\), using \\(14\\) steps, but \\(14\\) seats have only \\(13\\) steps. The last seat is \\(12 + 13 × 6 = 90\\), and \\(7\\) pairs of \\(12 + 90 = 102\\) give \\(7 × 102 = 714\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\,080\\). You multiplied the first seat number by the last, \\(12 × 90 = 1\\,080\\), and that is not the sum of the numbers between them. Pair them instead: \\(12 + 90 = 102\\), and \\(7\\) pairs give \\(7 × 102 = 714\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(14\\) seats have \\(13\\) steps, so the last seat is \\(12 + 13 × 6 = 90\\). Pair the first with the last: \\(12 + 90 = 102\\), and \\(14 ÷ 2 = 7\\) pairs, so \\(7 × 102 = 714\\). (bw: earlier in this chapter the same skill was used for the sum of the list \\(9\\), \\(13\\), \\(17\\), ..., \\(93\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(672\\). You took the last seat as \\(14 × 6 = 84\\) and forgot to start from \\(12\\), so you made \\(7\\) pairs of \\(12 + 84 = 96\\) and \\(7 × 96 = 672\\). The last seat is \\(12 + 13 × 6 = 90\\)."
+        }
+      ]
+    }
+  ]
+}

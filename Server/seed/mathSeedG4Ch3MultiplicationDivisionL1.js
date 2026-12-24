@@ -1,6 +1,6 @@
 // Multiplication and Division — Grade 4, Level 1 (Core Fluency).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch03-multiplication-division-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch03-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch3MultiplicationDivisionL1.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -34,8 +34,8 @@ const warmupItems = [
       {
         "text": "\\(36\\)",
         "correct": false,
-        "feedback": "Chose \\(36\\). Used the square fact beside it, \\(6 × 6 = 36\\) instead of \\(7 × 5 = 35\\).",
-        "misconceptionId": "G4-SQUARE:w1-A"
+        "feedback": "Chose \\(36\\). That recalls the table fact wrongly, so one digit of the product is out. \\(7 × 5 = 35\\).",
+        "misconceptionId": "G4-TABLES:w1-A"
       },
       {
         "text": "\\(12\\)",
@@ -51,19 +51,19 @@ const warmupItems = [
       {
         "text": "\\(40\\)",
         "correct": false,
-        "feedback": "Chose \\(40\\). Used the next fact up the table, \\(8 × 5 = 40\\) instead of \\(7 × 5 = 35\\).",
+        "feedback": "Chose \\(40\\). That uses the fact one row up or down the table. \\(7 × 5 = 35\\).",
         "misconceptionId": "G4-MULTIPLES:w1-D"
       }
     ],
     "retryHint": "Say the table fact first; if a number carries zeros, put them back at the end.",
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Recalling five times table facts to find the total for seven equal groups of five cups, from earlier years.",
     "forward": "In Chapter 4 these tables become factors and multiples.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-SQUARE:w1-A",
+        "misconceptionId": "G4-TABLES:w1-A",
         "description": "Chose \\(36\\)",
-        "rootCause": "Square Number Confused — Used the square fact beside it, \\(6 × 6 = 36\\) instead of \\(7 × 5 = 35\\).",
-        "remediation": "A square number is a number times itself, like 6 × 6 = 36; the two factors must be equal."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls the table fact wrongly, so one digit of the product is out.",
+        "remediation": "\\(7 × 5 = 35\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:w1-B",
@@ -74,8 +74,8 @@ const warmupItems = [
       {
         "misconceptionId": "G4-MULTIPLES:w1-D",
         "description": "Chose \\(40\\)",
-        "rootCause": "Multiple Missed When Counting in a Table — Used the next fact up the table, \\(8 × 5 = 40\\) instead of \\(7 × 5 = 35\\).",
-        "remediation": "Count in the table from the start (8, 16, 24 …) and check the number is actually said."
+        "rootCause": "Multiple Missed When Counting in a Table — That uses the fact one row up or down the table.",
+        "remediation": "\\(7 × 5 = 35\\)."
       }
     ]
   },
@@ -111,7 +111,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Think of the multiplication fact that undoes the division.",
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Using the nine times table facts backwards to share twenty-seven things into nine equal boxes, from earlier years.",
     "forward": "In Chapter 5 a division fact gives a part of a quantity.",
     "misconceptions": [
       {
@@ -150,8 +150,8 @@ const warmupItems = [
       {
         "text": "₹ \\(486\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(486\\). Added the two parts but left the ten of \\(16\\) out, \\(480 + 6 = 486\\) instead of \\(480 + 16 = 496\\).",
-        "misconceptionId": "G4-WRONGOP:w3-B"
+        "feedback": "Chose ₹ \\(486\\). That gets the last addition of the two multiplied parts wrong. \\(60 × 8 = 480\\) and \\(2 × 8 = 16\\); together \\(496\\).",
+        "misconceptionId": "G4-OTHER:w3-B"
       },
       {
         "text": "₹ \\(480\\)",
@@ -166,7 +166,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Split the number into tens and ones, multiply each part, then add the parts.",
-    "backward": "Breaking a number into hundreds, tens and ones, from earlier years.",
+    "backward": "Splitting a two-digit number into tens and ones and multiplying each part separately by eight, from earlier years.",
     "forward": "In Chapter 12 splitting by place is one of the steps you choose between.",
     "misconceptions": [
       {
@@ -176,10 +176,10 @@ const warmupItems = [
         "remediation": "\\(60 × 8 = 480\\) and \\(2 × 8 = 16\\); together \\(496\\)."
       },
       {
-        "misconceptionId": "G4-WRONGOP:w3-B",
+        "misconceptionId": "G4-OTHER:w3-B",
         "description": "Chose ₹ \\(486\\)",
-        "rootCause": "Wrong Operation Substituted — Added the two parts but left the ten of \\(16\\) out, \\(480 + 6 = 486\\) instead of \\(480 + 16 = 496\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Not Yet Grouped (Grade 4) — That gets the last addition of the two multiplied parts wrong.",
+        "remediation": "\\(60 × 8 = 480\\) and \\(2 × 8 = 16\\); together \\(496\\)."
       },
       {
         "misconceptionId": "G4-SPLIT:w3-C",
@@ -221,7 +221,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Ask what the story does: collect equal groups, or split a total?",
-    "backward": "Sharing and grouping small counts, from earlier years.",
+    "backward": "Grouping twenty objects into equal rows of five and counting how many rows there are, from earlier years.",
     "forward": "In Chapter 12 these stories grow into problems with several steps.",
     "misconceptions": [
       {
@@ -254,20 +254,20 @@ const warmupItems = [
       {
         "text": "\\(35\\)",
         "correct": false,
-        "feedback": "Chose \\(35\\). Rounded \\(66\\) up to \\(70\\) and halved that, \\(70 ÷ 2 = 35\\) instead of \\(66 ÷ 2 = 33\\).",
-        "misconceptionId": "G4-ROUND:w5-A"
+        "feedback": "Chose \\(35\\). That gets one place wrong in the doubling or halving, so the answer is out by a little. Half of \\(66\\) is \\(33\\).",
+        "misconceptionId": "G4-OTHER:w5-A"
       },
       {
         "text": "\\(330\\)",
         "correct": false,
-        "feedback": "Chose \\(330\\). Multiplied by \\(5\\) instead of halving, \\(66 × 5 = 330\\) instead of \\(66 ÷ 2 = 33\\).",
-        "misconceptionId": "G4-OPSWAP:w5-B"
+        "feedback": "Chose \\(330\\). That is ten times too large or too small. Half of \\(66\\) is \\(33\\).",
+        "misconceptionId": "G4-PLACEVALUE:w5-B"
       },
       {
         "text": "\\(132\\)",
         "correct": false,
-        "feedback": "Chose \\(132\\). Doubled \\(66\\) instead of halving it, \\(66 × 2 = 132\\). Half of \\(66\\) is \\(33\\).",
-        "misconceptionId": "G4-OPSWAP:w5-C"
+        "feedback": "Chose \\(132\\). That halves where the question doubles, or the reverse. Half of \\(66\\) is \\(33\\).",
+        "misconceptionId": "G4-OTHER:w5-C"
       },
       {
         "text": "\\(33\\)",
@@ -276,25 +276,25 @@ const warmupItems = [
       }
     ],
     "retryHint": "Double or halve place by place, and carry or regroup between places.",
-    "backward": "Doubles and halves of small numbers, from earlier years.",
+    "backward": "Halving a two-digit number by halving the tens and then halving the ones, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-ROUND:w5-A",
+        "misconceptionId": "G4-OTHER:w5-A",
         "description": "Chose \\(35\\)",
-        "rootCause": "Rounding or Significant Figures Error — Rounded \\(66\\) up to \\(70\\) and halved that, \\(70 ÷ 2 = 35\\) instead of \\(66 ÷ 2 = 33\\).",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+        "rootCause": "Not Yet Grouped (Grade 4) — That gets one place wrong in the doubling or halving, so the answer is out by a little.",
+        "remediation": "Half of \\(66\\) is \\(33\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:w5-B",
+        "misconceptionId": "G4-PLACEVALUE:w5-B",
         "description": "Chose \\(330\\)",
-        "rootCause": "Wrong Operation Substituted — Multiplied by \\(5\\) instead of halving, \\(66 × 5 = 330\\) instead of \\(66 ÷ 2 = 33\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large or too small.",
+        "remediation": "Half of \\(66\\) is \\(33\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:w5-C",
+        "misconceptionId": "G4-OTHER:w5-C",
         "description": "Chose \\(132\\)",
-        "rootCause": "Wrong Operation Substituted — Doubled \\(66\\) instead of halving it, \\(66 × 2 = 132\\).",
+        "rootCause": "Not Yet Grouped (Grade 4) — That halves where the question doubles, or the reverse.",
         "remediation": "Half of \\(66\\) is \\(33\\)."
       }
     ]
@@ -331,7 +331,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Work out or bound both products before you compare.",
-    "backward": "Comparing and ordering numbers by place value, from Ch1.",
+    "backward": "Comparing two two-digit numbers by looking at the tens digit first and then the ones, from Ch1.",
     "forward": "",
     "misconceptions": [
       {
@@ -364,8 +364,8 @@ const warmupItems = [
       {
         "text": "\\(48\\)",
         "correct": false,
-        "feedback": "Chose \\(48\\). Added the divisor to the total instead of dividing by it, \\(40 + 8 = 48\\) instead of \\(40 ÷ 8 = 5\\).",
-        "misconceptionId": "G4-OPSWAP:w7-A"
+        "feedback": "Chose \\(48\\). That adds the two numbers of the fact. \\(8 × 5 = 40\\) read backwards gives \\(40 ÷ 8 = 5\\).",
+        "misconceptionId": "G4-WRONGOP:w7-A"
       },
       {
         "text": "\\(6\\)",
@@ -386,14 +386,14 @@ const warmupItems = [
       }
     ],
     "retryHint": "The fact you are given has the answer in it: read it backwards.",
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Reading a times table fact backwards to find the matching division for equal rows, from earlier years.",
     "forward": "In Chapter 5 the inverse links sharing to parts of a quantity.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-OPSWAP:w7-A",
+        "misconceptionId": "G4-WRONGOP:w7-A",
         "description": "Chose \\(48\\)",
-        "rootCause": "Wrong Operation Substituted — Added the divisor to the total instead of dividing by it, \\(40 + 8 = 48\\) instead of \\(40 ÷ 8 = 5\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Wrong Operation Substituted — That adds the two numbers of the fact.",
+        "remediation": "\\(8 × 5 = 40\\) read backwards gives \\(40 ÷ 8 = 5\\)."
       },
       {
         "misconceptionId": "G4-TABLES:w7-B",
@@ -419,8 +419,8 @@ const warmupItems = [
       {
         "text": "\\(48 ÷ 6 = 8\\)",
         "correct": false,
-        "feedback": "Chose \\(48 ÷ 6 = 8\\). Divided by the share instead of by the number of children, writing \\(48 ÷ 6 = 8\\) instead of \\(48 ÷ 8 = 6\\).",
-        "misconceptionId": "G4-WRONGOP:w8-A"
+        "feedback": "Chose \\(48 ÷ 6 = 8\\). That uses the wrong pair of numbers from the story. Sharing divides the total by the number of shares.",
+        "misconceptionId": "G4-PAIRS:w8-A"
       },
       {
         "text": "\\(48 × 8 = 384\\)",
@@ -441,14 +441,14 @@ const warmupItems = [
       }
     ],
     "retryHint": "If the story collects equal groups, multiply; if it splits a total, divide.",
-    "backward": "Sharing and grouping small counts, from earlier years.",
+    "backward": "Sharing forty-eight things equally among eight people and writing the share as a division sentence, from earlier years.",
     "forward": "In Chapter 12 these stories grow into problems with several steps.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:w8-A",
+        "misconceptionId": "G4-PAIRS:w8-A",
         "description": "Chose \\(48 ÷ 6 = 8\\)",
-        "rootCause": "Wrong Operation Substituted — Divided by the share instead of by the number of children, writing \\(48 ÷ 6 = 8\\) instead of \\(48 ÷ 8 = 6\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That uses the wrong pair of numbers from the story.",
+        "remediation": "Sharing divides the total by the number of shares."
       },
       {
         "misconceptionId": "G4-WRONGOP:w8-B",
@@ -482,8 +482,8 @@ const diagnosticItems = [
       {
         "text": "\\(13\\)",
         "correct": false,
-        "feedback": "Chose \\(13\\). Halved the ones instead of sharing them into \\(3\\), \\(30 ÷ 3 = 10\\) and \\(6 ÷ 2 = 3\\), giving \\(13\\) instead of \\(12\\).",
-        "misconceptionId": "G4-WRONGOP:d1-B"
+        "feedback": "Chose \\(13\\). That gets the last division step wrong, so the final digit of the answer is one out. \\(36 ÷ 3 = 12\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-STEPCOUNT:d1-B"
       },
       {
         "text": "\\(11\\)",
@@ -498,14 +498,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d1-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Sharing three tens and six ones equally between three using the three times table, from earlier years.",
     "forward": "In Chapter 5 equal sharing leads to finding parts of quantities.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:d1-B",
+        "misconceptionId": "G4-STEPCOUNT:d1-B",
         "description": "Chose \\(13\\)",
-        "rootCause": "Wrong Operation Substituted — Halved the ones instead of sharing them into \\(3\\), \\(30 ÷ 3 = 10\\) and \\(6 ÷ 2 = 3\\), giving \\(13\\) instead of \\(12\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Counting Pattern Step Misapplied — That gets the last division step wrong, so the final digit of the answer is one out.",
+        "remediation": "\\(36 ÷ 3 = 12\\): divide place by place, carrying each leftover."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:d1-C",
@@ -548,11 +548,11 @@ const diagnosticItems = [
       {
         "text": "\\(79\\)",
         "correct": false,
-        "feedback": "Chose \\(79\\). Took away one glass instead of one box of eight, \\(80 − 1 = 79\\) instead of \\(80 − 8 = 72\\).",
-        "misconceptionId": "G4-WRONGOP:d2-D"
+        "feedback": "Chose \\(79\\). That adjusts by a bare \\(1\\) or \\(5\\) instead of one for each item. \\(8 × 10 = 80\\), take away \\(8\\): \\(72\\).",
+        "misconceptionId": "G4-NEARMULT:d2-D"
       }
     ],
-    "backward": "Adding and subtracting near multiples of ten and a hundred, from Ch2.",
+    "backward": "Multiplying by ten and then taking one single-digit amount away from the multiple of ten, from Ch2.",
     "forward": "",
     "misconceptions": [
       {
@@ -568,10 +568,10 @@ const diagnosticItems = [
         "remediation": "\\(8 × 10 = 80\\), take away \\(8\\): \\(72\\)."
       },
       {
-        "misconceptionId": "G4-WRONGOP:d2-D",
+        "misconceptionId": "G4-NEARMULT:d2-D",
         "description": "Chose \\(79\\)",
-        "rootCause": "Wrong Operation Substituted — Took away one glass instead of one box of eight, \\(80 − 1 = 79\\) instead of \\(80 − 8 = 72\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That adjusts by a bare \\(1\\) or \\(5\\) instead of one for each item.",
+        "remediation": "\\(8 × 10 = 80\\), take away \\(8\\): \\(72\\)."
       }
     ]
   },
@@ -585,8 +585,8 @@ const diagnosticItems = [
       {
         "text": "₹ \\(612\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(612\\). Multiplied by one slice too many, \\(9 × 68 = 612\\) instead of \\(8 × 68 = 544\\).",
-        "misconceptionId": "G4-WRONGOP:d3-A"
+        "feedback": "Chose ₹ \\(612\\). That counts one group too many or too few. \\(8 × 68 = 544\\).",
+        "misconceptionId": "G4-TABLES:d3-A"
       },
       {
         "text": "₹ \\(544\\)",
@@ -606,14 +606,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-COUNT:d3-D"
       }
     ],
-    "backward": "Adding the same number again and again, from earlier years.",
+    "backward": "Using the eight times table on the tens and the ones of a price separately, from earlier years.",
     "forward": "In Chapter 12 these stories grow into problems with several steps.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:d3-A",
+        "misconceptionId": "G4-TABLES:d3-A",
         "description": "Chose ₹ \\(612\\)",
-        "rootCause": "Wrong Operation Substituted — Multiplied by one slice too many, \\(9 × 68 = 612\\) instead of \\(8 × 68 = 544\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That counts one group too many or too few.",
+        "remediation": "\\(8 × 68 = 544\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:d3-C",
@@ -660,7 +660,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CARRY:d4-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Regrouping ones into tens when a times table product has two digits in a column, from earlier years.",
     "forward": "In Chapter 12 the column method sits inside problems with several steps.",
     "misconceptions": [
       {
@@ -705,7 +705,7 @@ const diagnosticItems = [
       {
         "text": "\\(40\\)",
         "correct": false,
-        "feedback": "Chose \\(40\\). Multiplied by one fewer than the number of terms, \\(5 × 8 = 40\\) instead of \\(6 × 8 = 48\\).",
+        "feedback": "Chose \\(40\\). That multiplies by one more or one fewer than the number of terms. \\(6\\) groups of \\(8\\) make \\(6 × 8 = 48\\).",
         "misconceptionId": "G4-WRONGOP:d5-C"
       },
       {
@@ -714,7 +714,7 @@ const diagnosticItems = [
         "feedback": "Correct. \\(6\\) groups of \\(8\\) make \\(6 × 8 = 48\\)."
       }
     ],
-    "backward": "Adding the same number again and again, from earlier years.",
+    "backward": "Adding the same number eight six times as a way to meet six groups of eight, from earlier years.",
     "forward": "In Chapter 4 these tables lead to factors and multiples.",
     "misconceptions": [
       {
@@ -732,8 +732,8 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-WRONGOP:d5-C",
         "description": "Chose \\(40\\)",
-        "rootCause": "Wrong Operation Substituted — Multiplied by one fewer than the number of terms, \\(5 × 8 = 40\\) instead of \\(6 × 8 = 48\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Wrong Operation Substituted — That multiplies by one more or one fewer than the number of terms.",
+        "remediation": "\\(6\\) groups of \\(8\\) make \\(6 × 8 = 48\\)."
       }
     ]
   },
@@ -768,7 +768,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-FACTFAMILY:d6-D"
       }
     ],
-    "backward": "Fact families for addition and subtraction, from earlier years.",
+    "backward": "Seeing that one multiplication fact has a matching division fact using the same three numbers, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -818,11 +818,11 @@ const diagnosticItems = [
       {
         "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). Copied the ones digit of the product, reading \\(6\\) from \\(456\\) instead of finding the digit whose product ends in \\(6\\). \\(7 × 8 = 56\\), so \\(57 × 8 = 456\\).",
-        "misconceptionId": "G4-NEGATIVE:d7-D"
+        "feedback": "Chose \\(6\\). That gets the carry from the column to the right wrong. \\(57 × 8 = 456\\), so the hidden digit is \\(7\\).",
+        "misconceptionId": "G4-CARRY:d7-D"
       }
     ],
-    "backward": "Finding a missing digit in a written sum, from Ch2.",
+    "backward": "Using the eight times table to find which ones digit gives a product ending in six, from earlier years.",
     "forward": "In Chapter 12 the column method is used inside problems with several steps.",
     "misconceptions": [
       {
@@ -838,10 +838,10 @@ const diagnosticItems = [
         "remediation": "\\(57 × 8 = 456\\), so the hidden digit is \\(7\\)."
       },
       {
-        "misconceptionId": "G4-NEGATIVE:d7-D",
+        "misconceptionId": "G4-CARRY:d7-D",
         "description": "Chose \\(6\\)",
-        "rootCause": "Negative Number Error (Temperature) — Copied the ones digit of the product, reading \\(6\\) from \\(456\\) instead of finding the digit whose product ends in \\(6\\).",
-        "remediation": "\\(7 × 8 = 56\\), so \\(57 × 8 = 456\\)."
+        "rootCause": "Carry Missed or Doubled When Adding — That gets the carry from the column to the right wrong.",
+        "remediation": "\\(57 × 8 = 456\\), so the hidden digit is \\(7\\)."
       }
     ]
   },
@@ -876,7 +876,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-FACTFAMILY:d8-D"
       }
     ],
-    "backward": "Fact families for addition and subtraction, from earlier years.",
+    "backward": "Writing a division sentence from a known fact about five rows of six with the total first, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -909,8 +909,8 @@ const diagnosticItems = [
       {
         "text": "\\(54\\)",
         "correct": false,
-        "feedback": "Chose \\(54\\). Counted one row twice, \\(45 + 9 = 54\\), which is \\(6 × 9\\) rather than \\(5 × 9 = 45\\).",
-        "misconceptionId": "G4-WRONGQ:d9-A"
+        "feedback": "Chose \\(54\\). That leaves out one row or counts one row twice. \\(5\\) rows of \\(9\\) make \\(5 × 9 = 45\\).",
+        "misconceptionId": "G4-DOUBLE:d9-A"
       },
       {
         "text": "\\(45\\)",
@@ -930,14 +930,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGOP:d9-D"
       }
     ],
-    "backward": "Counting objects set out in equal rows, from earlier years.",
+    "backward": "Skip counting in nines to count dots set out in equal rows, from earlier years.",
     "forward": "In Chapter 4 an array like this shows why a number has the factors it has.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:d9-A",
+        "misconceptionId": "G4-DOUBLE:d9-A",
         "description": "Chose \\(54\\)",
-        "rootCause": "Wrong Value Reported — Counted one row twice, \\(45 + 9 = 54\\), which is \\(6 × 9\\) rather than \\(5 × 9 = 45\\).",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
+        "rootCause": "Number Counted Twice or Left Out — That leaves out one row or counts one row twice.",
+        "remediation": "\\(5\\) rows of \\(9\\) make \\(5 × 9 = 45\\)."
       },
       {
         "misconceptionId": "G4-TABLES:d9-C",
@@ -963,8 +963,8 @@ const diagnosticItems = [
       {
         "text": "\\(84\\)",
         "correct": false,
-        "feedback": "Chose \\(84\\). Doubled a second time instead of trebling, \\(21 × 2 = 42\\) and \\(42 × 2 = 84\\) instead of \\(42 × 3 = 126\\).",
-        "misconceptionId": "G4-DOUBLE:d10-A"
+        "feedback": "Chose \\(84\\). That doubles where the second step trebles, or the reverse. \\(21 × 2 = 42\\), then × \\(3\\) gives \\(126\\).",
+        "misconceptionId": "G4-STEPCOUNT:d10-A"
       },
       {
         "text": "\\(42\\)",
@@ -984,14 +984,14 @@ const diagnosticItems = [
         "feedback": "Correct. \\(21 × 2 = 42\\), then × \\(3\\) gives \\(126\\)."
       }
     ],
-    "backward": "Multiplying in easy steps through factors, from earlier years.",
+    "backward": "Doubling a two-digit number such as twenty-one and then tripling the result in two easy steps, from earlier years.",
     "forward": "In Chapter 4 the factors you use here are listed for every number.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DOUBLE:d10-A",
+        "misconceptionId": "G4-STEPCOUNT:d10-A",
         "description": "Chose \\(84\\)",
-        "rootCause": "Number Counted Twice or Left Out — Doubled a second time instead of trebling, \\(21 × 2 = 42\\) and \\(42 × 2 = 84\\) instead of \\(42 × 3 = 126\\).",
-        "remediation": "Tick each number as you use it, so every number is used exactly once."
+        "rootCause": "Counting Pattern Step Misapplied — That doubles where the second step trebles, or the reverse.",
+        "remediation": "\\(21 × 2 = 42\\), then × \\(3\\) gives \\(126\\)."
       },
       {
         "misconceptionId": "G4-FACTORS:d10-B",
@@ -1038,7 +1038,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d11-D"
       }
     ],
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Using the seven times table to undo a division and find the number that was shared, from earlier years.",
     "forward": "In Chapter 5 equal sharing leads to finding parts of quantities.",
     "misconceptions": [
       {
@@ -1076,8 +1076,8 @@ const diagnosticItems = [
       {
         "text": "\\(30\\)",
         "correct": false,
-        "feedback": "Chose \\(30\\). Counted one plate too many, \\(5 × 6 = 30\\) instead of \\(4 × 6 = 24\\).",
-        "misconceptionId": "G4-COUNT:d12-B"
+        "feedback": "Chose \\(30\\). That counts one group too many or too few. \\(4 × 6 = 24\\).",
+        "misconceptionId": "G4-TABLES:d12-B"
       },
       {
         "text": "\\(28\\)",
@@ -1092,14 +1092,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d12-D"
       }
     ],
-    "backward": "Adding the same number again and again, from earlier years.",
+    "backward": "Skip counting in sixes to count equal groups of sweets on plates, from earlier years.",
     "forward": "In Chapter 12 these stories grow into problems with several steps.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-COUNT:d12-B",
+        "misconceptionId": "G4-TABLES:d12-B",
         "description": "Chose \\(30\\)",
-        "rootCause": "Counting Off-By-One — Counted one plate too many, \\(5 × 6 = 30\\) instead of \\(4 × 6 = 24\\).",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That counts one group too many or too few.",
+        "remediation": "\\(4 × 6 = 24\\)."
       },
       {
         "misconceptionId": "G4-COUNT:d12-C",
@@ -1125,8 +1125,8 @@ const diagnosticItems = [
       {
         "text": "\\(91\\)",
         "correct": false,
-        "feedback": "Chose \\(91\\). Took \\(9 × 10\\) as \\(100\\) and then took away \\(9\\), \\(100 − 9 = 91\\) instead of \\(90 − 9 = 81\\).",
-        "misconceptionId": "G4-TABLES:d13-A"
+        "feedback": "Chose \\(91\\). That recalls the multiplication by the round number wrongly. \\(9 × 10 = 90\\), take away \\(9\\): \\(81\\).",
+        "misconceptionId": "G4-ROUND:d13-A"
       },
       {
         "text": "\\(81\\)",
@@ -1142,18 +1142,18 @@ const diagnosticItems = [
       {
         "text": "\\(89\\)",
         "correct": false,
-        "feedback": "Chose \\(89\\). Took away one glass instead of one group of nine, \\(90 − 1 = 89\\) instead of \\(90 − 9 = 81\\).",
-        "misconceptionId": "G4-REPEAT:d13-D"
+        "feedback": "Chose \\(89\\). That adjusts by a bare \\(1\\) or \\(5\\) instead of one for each item. \\(9 × 10 = 90\\), take away \\(9\\): \\(81\\).",
+        "misconceptionId": "G4-NEARMULT:d13-D"
       }
     ],
-    "backward": "Adding and subtracting near multiples of ten and a hundred, from Ch2.",
+    "backward": "Using ten times a number and then taking one group away to build a nine times table fact, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-TABLES:d13-A",
+        "misconceptionId": "G4-ROUND:d13-A",
         "description": "Chose \\(91\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(9 × 10\\) as \\(100\\) and then took away \\(9\\), \\(100 − 9 = 91\\) instead of \\(90 − 9 = 81\\).",
-        "remediation": "Say the table fact slowly or count up in the table, then check it with the inverse."
+        "rootCause": "Rounding or Significant Figures Error — That recalls the multiplication by the round number wrongly.",
+        "remediation": "\\(9 × 10 = 90\\), take away \\(9\\): \\(81\\)."
       },
       {
         "misconceptionId": "G4-NEARMULT:d13-C",
@@ -1162,10 +1162,10 @@ const diagnosticItems = [
         "remediation": "\\(9 × 10 = 90\\), take away \\(9\\): \\(81\\)."
       },
       {
-        "misconceptionId": "G4-REPEAT:d13-D",
+        "misconceptionId": "G4-NEARMULT:d13-D",
         "description": "Chose \\(89\\)",
-        "rootCause": "Repeating Pattern Position Miscounted — Took away one glass instead of one group of nine, \\(90 − 1 = 89\\) instead of \\(90 − 9 = 81\\).",
-        "remediation": "Divide the position by the length of the group; the remainder says how far into the next group to count (remainder 0 means the last item)."
+        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That adjusts by a bare \\(1\\) or \\(5\\) instead of one for each item.",
+        "remediation": "\\(9 × 10 = 90\\), take away \\(9\\): \\(81\\)."
       }
     ]
   },
@@ -1179,8 +1179,8 @@ const diagnosticItems = [
       {
         "text": "\\(16\\)",
         "correct": false,
-        "feedback": "Chose \\(16\\). Counted one group too many, \\(6 × 16 = 96\\), which is past \\(90\\), instead of \\(6 × 15 = 90\\).",
-        "misconceptionId": "G4-TABLES:d14-A"
+        "feedback": "Chose \\(16\\). That gets the last division step wrong, so the final digit of the answer is one out. \\(90 ÷ 6 = 15\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-STEPCOUNT:d14-A"
       },
       {
         "text": "\\(25\\)",
@@ -1200,14 +1200,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-OPSWAP:d14-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Sharing nine tens into six groups and regrouping the leftover ten as ten ones, from earlier years.",
     "forward": "In Chapter 5 equal sharing leads to finding parts of quantities.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-TABLES:d14-A",
+        "misconceptionId": "G4-STEPCOUNT:d14-A",
         "description": "Chose \\(16\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Counted one group too many, \\(6 × 16 = 96\\), which is past \\(90\\), instead of \\(6 × 15 = 90\\).",
-        "remediation": "Say the table fact slowly or count up in the table, then check it with the inverse."
+        "rootCause": "Counting Pattern Step Misapplied — That gets the last division step wrong, so the final digit of the answer is one out.",
+        "remediation": "\\(90 ÷ 6 = 15\\): divide place by place, carrying each leftover."
       },
       {
         "misconceptionId": "G4-TABLES:d14-B",
@@ -1233,7 +1233,7 @@ const diagnosticItems = [
       {
         "text": "\\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). Divided by \\(4\\) instead of the \\(5\\) the sentence gives, \\(40 ÷ 4 = 10\\) instead of \\(40 ÷ 5 = 8\\).",
+        "feedback": "Chose \\(10\\). Multiplying back shows it does not fit: \\(5 × 10 = 50\\), not \\(40\\). \\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\).",
         "misconceptionId": "G4-WRONGOP:d15-A"
       },
       {
@@ -1254,14 +1254,14 @@ const diagnosticItems = [
         "misconceptionId": "G4-OPSWAP:d15-D"
       }
     ],
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Finding a missing factor by counting up in fives until reaching forty, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGOP:d15-A",
         "description": "Chose \\(10\\)",
-        "rootCause": "Wrong Operation Substituted — Divided by \\(4\\) instead of the \\(5\\) the sentence gives, \\(40 ÷ 4 = 10\\) instead of \\(40 ÷ 5 = 8\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Wrong Operation Substituted — Multiplying back shows it does not fit: \\(5 × 10 = 50\\), not \\(40\\).",
+        "remediation": "\\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\)."
       },
       {
         "misconceptionId": "G4-TABLES:d15-C",
@@ -1293,8 +1293,8 @@ const diagnosticItems = [
       {
         "text": "\\(118\\)",
         "correct": false,
-        "feedback": "Chose \\(118\\). Carried \\(2\\) instead of \\(1\\) out of \\(2 × 9 = 18\\), so the tens gave \\(9 + 2 = 11\\) and the answer read \\(118\\) instead of \\(108\\).",
-        "misconceptionId": "G4-CARRY:d16-B"
+        "feedback": "Chose \\(118\\). That writes one digit of the answer wrong, so it is out in one place. \\(9\\) dozen is \\(9 × 12 = 108\\).",
+        "misconceptionId": "G4-DOZEN:d16-B"
       },
       {
         "text": "\\(108\\)",
@@ -1308,7 +1308,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-OPSWAP:d16-D"
       }
     ],
-    "backward": "Counting in twelves, from earlier years.",
+    "backward": "Skip counting in twelves to count nine dozens of flowers, from earlier years.",
     "forward": "In Chapter 4 these tables lead to factors and multiples.",
     "misconceptions": [
       {
@@ -1318,10 +1318,10 @@ const diagnosticItems = [
         "remediation": "\\(9\\) dozen is \\(9 × 12 = 108\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:d16-B",
+        "misconceptionId": "G4-DOZEN:d16-B",
         "description": "Chose \\(118\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Carried \\(2\\) instead of \\(1\\) out of \\(2 × 9 = 18\\), so the tens gave \\(9 + 2 = 11\\) and the answer read \\(118\\) instead of \\(108\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "rootCause": "Dozen Counted as Ten (Unit Conversion) — That writes one digit of the answer wrong, so it is out in one place.",
+        "remediation": "\\(9\\) dozen is \\(9 × 12 = 108\\)."
       },
       {
         "misconceptionId": "G4-OPSWAP:d16-D",
@@ -1346,8 +1346,8 @@ const diagnosticItems = [
       {
         "text": "\\(20\\)",
         "correct": false,
-        "feedback": "Chose \\(20\\). Divided by \\(4\\) instead of \\(5\\), \\(80 ÷ 4 = 20\\). \\(80 ÷ 5 = 16\\), because \\(5 × 16 = 80\\).",
-        "misconceptionId": "G4-WRONGOP:d17-B"
+        "feedback": "Chose \\(20\\). That counts one group too many or too few. \\(80 ÷ 5 = 16\\), because \\(5 × 16 = 80\\).",
+        "misconceptionId": "G4-TABLES:d17-B"
       },
       {
         "text": "\\(75\\)",
@@ -1362,13 +1362,13 @@ const diagnosticItems = [
         "misconceptionId": "G4-COUNT:d17-D"
       }
     ],
-    "backward": "Sharing small counts equally, from earlier years.",
+    "backward": "Sharing tens and then ones equally using the five times table and trading the leftover tens, from earlier years.",
     "forward": "In Chapter 5 equal sharing becomes finding a part of a quantity.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:d17-B",
+        "misconceptionId": "G4-TABLES:d17-B",
         "description": "Chose \\(20\\)",
-        "rootCause": "Wrong Operation Substituted — Divided by \\(4\\) instead of \\(5\\), \\(80 ÷ 4 = 20\\).",
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That counts one group too many or too few.",
         "remediation": "\\(80 ÷ 5 = 16\\), because \\(5 × 16 = 80\\)."
       },
       {
@@ -1416,7 +1416,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CARRY:d18-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Multiplying the ones and then the tens of a two-digit number by eight in a column, from earlier years.",
     "forward": "In Chapter 12 the column method sits inside problems with several steps.",
     "misconceptions": [
       {
@@ -1470,7 +1470,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d19-D"
       }
     ],
-    "backward": "The multiplication tables up to \\(10\\), from earlier years.",
+    "backward": "Finding how many times one number fits into another using the eight times table, from earlier years.",
     "forward": "In Chapter 4 these tables lead to factors and multiples.",
     "misconceptions": [
       {
@@ -1524,7 +1524,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-TABLES:d20-D"
       }
     ],
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Using the eight times table to find the starting number that was divided into equal parts, from earlier years.",
     "forward": "In Chapter 5 equal sharing leads to finding parts of quantities.",
     "misconceptions": [
       {
@@ -1578,7 +1578,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-FACTORS:d21-D"
       }
     ],
-    "backward": "Multiplying in easy steps through factors, from earlier years.",
+    "backward": "Using the two and three times tables one after the other to build a nine times six fact, from earlier years.",
     "forward": "In Chapter 4 the factors you use here are listed for every number.",
     "misconceptions": [
       {
@@ -1632,7 +1632,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CARRY:d22-D"
       }
     ],
-    "backward": "Finding a missing digit in a written sum, from Ch2.",
+    "backward": "Using the nine times table to find which ones digit gives a product ending in two, from earlier years.",
     "forward": "In Chapter 12 the column method is used inside problems with several steps.",
     "misconceptions": [
       {
@@ -1665,8 +1665,8 @@ const diagnosticItems = [
       {
         "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). That writes one digit of the working wrongly, so the answer is out by a little. \\(20 ÷ 5 = 4\\), because \\(5 × 4 = 20\\).",
-        "misconceptionId": "G4-TABLES:d23-A"
+        "feedback": "Chose \\(6\\). Multiplying back shows it does not fit: \\(5 × 6 = 30\\), not \\(20\\). \\(20 ÷ 5 = 4\\), because \\(5 × 4 = 20\\).",
+        "misconceptionId": "G4-WRONGOP:d23-A"
       },
       {
         "text": "\\(15\\)",
@@ -1686,13 +1686,13 @@ const diagnosticItems = [
         "feedback": "Correct. \\(20 ÷ 5 = 4\\), because \\(5 × 4 = 20\\)."
       }
     ],
-    "backward": "Checking an answer by the inverse, from Ch2.",
+    "backward": "Finding a missing factor by counting in fives up to twenty, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-TABLES:d23-A",
+        "misconceptionId": "G4-WRONGOP:d23-A",
         "description": "Chose \\(6\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That writes one digit of the working wrongly, so the answer is out by a little.",
+        "rootCause": "Wrong Operation Substituted — Multiplying back shows it does not fit: \\(5 × 6 = 30\\), not \\(20\\).",
         "remediation": "\\(20 ÷ 5 = 4\\), because \\(5 × 4 = 20\\)."
       },
       {
@@ -1719,14 +1719,14 @@ const diagnosticItems = [
       {
         "text": "₹ \\(12\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(12\\). Divided by one stall too many, \\(48 ÷ 4 = 12\\) instead of \\(48 ÷ 3 = 16\\).",
-        "misconceptionId": "G4-WRONGOP:d24-A"
+        "feedback": "Chose ₹ \\(12\\). That counts one group too many or too few. \\(48 ÷ 3 = 16\\), because \\(3 × 16 = 48\\).",
+        "misconceptionId": "G4-TABLES:d24-A"
       },
       {
         "text": "₹ \\(18\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(18\\). Shared ten to each stall and gave the \\(18\\) left over as the answer, instead of sharing that as \\(6\\) more each: \\(10 + 6 = 16\\).",
-        "misconceptionId": "G4-REMAINDER:d24-B"
+        "feedback": "Chose ₹ \\(18\\). That recalls one table fact wrongly in the working. \\(48 ÷ 3 = 16\\), because \\(3 × 16 = 48\\).",
+        "misconceptionId": "G4-TABLES:d24-B"
       },
       {
         "text": "₹ \\(51\\)",
@@ -1740,20 +1740,20 @@ const diagnosticItems = [
         "feedback": "Correct. \\(48 ÷ 3 = 16\\), because \\(3 × 16 = 48\\)."
       }
     ],
-    "backward": "Sharing small counts equally, from earlier years.",
+    "backward": "Sharing forty-eight rupees equally among three using tens and ones, from earlier years.",
     "forward": "In Chapter 5 equal sharing becomes finding a part of a quantity.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGOP:d24-A",
+        "misconceptionId": "G4-TABLES:d24-A",
         "description": "Chose ₹ \\(12\\)",
-        "rootCause": "Wrong Operation Substituted — Divided by one stall too many, \\(48 ÷ 4 = 12\\) instead of \\(48 ÷ 3 = 16\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That counts one group too many or too few.",
+        "remediation": "\\(48 ÷ 3 = 16\\), because \\(3 × 16 = 48\\)."
       },
       {
-        "misconceptionId": "G4-REMAINDER:d24-B",
+        "misconceptionId": "G4-TABLES:d24-B",
         "description": "Chose ₹ \\(18\\)",
-        "rootCause": "Remainder Dropped or Misplaced (Division) — Shared ten to each stall and gave the \\(18\\) left over as the answer, instead of sharing that as \\(6\\) more each: \\(10 + 6 = 16\\).",
-        "remediation": "Write the whole-number answer, then the leftover as r; decide from the story whether the leftover needs one more group."
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly in the working.",
+        "remediation": "\\(48 ÷ 3 = 16\\), because \\(3 × 16 = 48\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:d24-C",
@@ -1771,52 +1771,52 @@ const recheckItems = [
     "order": 1,
     "cluster": "C2",
     "clusterName": "Written multiplication",
-    "question": "One digit of the answer is hidden: \\(43 × 6 = 2\\)□\\(8\\). What digit does □ stand for?",
+    "question": "One digit of a factor is hidden: \\(6\\)□ × \\(8 = 496\\). What digit does □ stand for?",
     "options": [
       {
-        "text": "\\(4\\)",
+        "text": "\\(6\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). Left out the carry of \\(1\\) from the ones, \\(4 × 6 = 24\\), so the tens read \\(4\\) instead of \\(24 + 1 = 25\\).",
-        "misconceptionId": "G4-CARRY:r1-A"
-      },
-      {
-        "text": "\\(8\\)",
-        "correct": false,
-        "feedback": "Chose \\(8\\). That takes a digit from the wrong column. \\(43 × 6 = 258\\), so the hidden digit is \\(5\\).",
-        "misconceptionId": "G4-OTHER:r1-B"
-      },
-      {
-        "text": "\\(5\\)",
-        "correct": true,
-        "feedback": "Correct. \\(43 × 6 = 258\\), so the hidden digit is \\(5\\)."
+        "feedback": "Chose \\(6\\). That copies the last digit of the product into the box instead of working it out. \\(62 × 8 = 496\\), so the hidden digit is \\(2\\).",
+        "misconceptionId": "G4-WRONGOP:r1-A"
       },
       {
         "text": "\\(7\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). That counts a carry of two where the column needs none, so the digit is two out. \\(43 × 6 = 258\\), so the hidden digit is \\(5\\).",
-        "misconceptionId": "G4-CARRY:r1-D"
+        "feedback": "Chose \\(7\\). That matches only the ones digit (\\(8 × 7 = 56\\) ends in \\(6\\)) and ignores the carry, so \\(67 × 8 = 536\\), not \\(496\\). \\(62 × 8 = 496\\), so the hidden digit is \\(2\\).",
+        "misconceptionId": "G4-CARRY:r1-B"
+      },
+      {
+        "text": "\\(2\\)",
+        "correct": true,
+        "feedback": "Correct. \\(62 × 8 = 496\\), so the hidden digit is \\(2\\)."
+      },
+      {
+        "text": "\\(8\\)",
+        "correct": false,
+        "feedback": "Chose \\(8\\). That puts the multiplier into the box, so \\(68 × 8 = 544\\), not \\(496\\). \\(62 × 8 = 496\\), so the hidden digit is \\(2\\).",
+        "misconceptionId": "G4-OTHER:r1-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a hidden digit in a worked multiplication.",
     "forward": "In Chapter 12 the column method is used inside problems with several steps.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:r1-A",
-        "description": "Chose \\(4\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Left out the carry of \\(1\\) from the ones, \\(4 × 6 = 24\\), so the tens read \\(4\\) instead of \\(24 + 1 = 25\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-WRONGOP:r1-A",
+        "description": "Chose \\(6\\)",
+        "rootCause": "Wrong Operation Substituted — That copies the last digit of the product into the box instead of working it out.",
+        "remediation": "\\(62 × 8 = 496\\), so the hidden digit is \\(2\\)."
       },
       {
-        "misconceptionId": "G4-OTHER:r1-B",
-        "description": "Chose \\(8\\)",
-        "rootCause": "Not Yet Grouped (Grade 4) — That takes a digit from the wrong column.",
-        "remediation": "\\(43 × 6 = 258\\), so the hidden digit is \\(5\\)."
-      },
-      {
-        "misconceptionId": "G4-CARRY:r1-D",
+        "misconceptionId": "G4-CARRY:r1-B",
         "description": "Chose \\(7\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — That counts a carry of two where the column needs none, so the digit is two out.",
-        "remediation": "\\(43 × 6 = 258\\), so the hidden digit is \\(5\\)."
+        "rootCause": "Carry Missed or Doubled When Adding — That matches only the ones digit (\\(8 × 7 = 56\\) ends in \\(6\\)) and ignores the carry, so \\(67 × 8 = 536\\), not \\(496\\).",
+        "remediation": "\\(62 × 8 = 496\\), so the hidden digit is \\(2\\)."
+      },
+      {
+        "misconceptionId": "G4-OTHER:r1-D",
+        "description": "Chose \\(8\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — That puts the multiplier into the box, so \\(68 × 8 = 544\\), not \\(496\\).",
+        "remediation": "\\(62 × 8 = 496\\), so the hidden digit is \\(2\\)."
       }
     ]
   },
@@ -1830,7 +1830,7 @@ const recheckItems = [
       {
         "text": "\\(60\\)",
         "correct": false,
-        "feedback": "Chose \\(60\\). Wrote the answer one place to the left, so \\(54 ÷ 9 = 6\\) was set down as \\(60\\).",
+        "feedback": "Chose \\(60\\). That is ten times too large or too small. \\(54 ÷ 9 = 6\\), so \\(54\\) is \\(6\\) times \\(9\\).",
         "misconceptionId": "G4-PLACEVALUE:r2-A"
       },
       {
@@ -1857,8 +1857,8 @@ const recheckItems = [
       {
         "misconceptionId": "G4-PLACEVALUE:r2-A",
         "description": "Chose \\(60\\)",
-        "rootCause": "Place Value Confused (Digit Value) — Wrote the answer one place to the left, so \\(54 ÷ 9 = 6\\) was set down as \\(60\\).",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large or too small.",
+        "remediation": "\\(54 ÷ 9 = 6\\), so \\(54\\) is \\(6\\) times \\(9\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:r2-C",
@@ -1879,29 +1879,29 @@ const recheckItems = [
     "order": 3,
     "cluster": "C5",
     "clusterName": "Problems in context",
-    "question": "The picture shows \\(40\\) marbles shared equally among \\(5\\) children. How many does each child get?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 674 140\" width=\"674\" height=\"140\" role=\"img\" aria-label=\"groups: a bag labelled 40 and 5 empty rings\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>groups: a bag labelled 40 and 5 empty rings</title>\n<rect width=\"674\" height=\"140\" rx=\"10\" fill=\"#effcf7\"/>\n<path class=\"bag\" d=\"M 40 44.0 q 42.0 -26 84 0 l 12 66 q -60.0 22 -96 0 z\" fill=\"#ffc533\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"82.0\" y=\"80.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#103a3a\">40</text>\n<ellipse class=\"ring\" cx=\"204\" cy=\"52\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<ellipse class=\"ring\" cx=\"306\" cy=\"52\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<ellipse class=\"ring\" cx=\"408\" cy=\"52\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<ellipse class=\"ring\" cx=\"510\" cy=\"52\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<ellipse class=\"ring\" cx=\"612\" cy=\"52\" rx=\"40\" ry=\"30\" fill=\"none\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n</svg></div>",
+    "question": "A coach shares \\(84\\) cricket stickers equally among \\(6\\) players. How many stickers does each player get?",
     "options": [
       {
-        "text": "\\(35\\)",
+        "text": "\\(78\\)",
         "correct": false,
-        "feedback": "Chose \\(35\\). That takes the number of shares away instead of dividing. \\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\).",
+        "feedback": "Chose \\(78\\). That takes the number of shares away instead of dividing. \\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\).",
         "misconceptionId": "G4-OPSWAP:r3-A"
       },
       {
-        "text": "\\(8\\)",
+        "text": "\\(14\\)",
         "correct": true,
-        "feedback": "Correct. \\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\)."
+        "feedback": "Correct. \\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\)."
       },
       {
-        "text": "\\(10\\)",
+        "text": "\\(140\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). Used \\(4 × 10 = 40\\) in place of \\(5 × 8 = 40\\) and so shared into \\(4\\) groups, \\(40 ÷ 4 = 10\\).",
-        "misconceptionId": "G4-TABLES:r3-C"
+        "feedback": "Chose \\(140\\). That puts the answer in the wrong place value, so it is ten times too large. \\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\).",
+        "misconceptionId": "G4-PLACEVALUE:r3-C"
       },
       {
-        "text": "\\(9\\)",
+        "text": "\\(15\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\). That counts the groups right but puts one item too many in each group. \\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\).",
+        "feedback": "Chose \\(15\\). That counts the shares right but puts one item too many in each share. \\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\).",
         "misconceptionId": "G4-COUNT:r3-D"
       }
     ],
@@ -1910,21 +1910,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-OPSWAP:r3-A",
-        "description": "Chose \\(35\\)",
+        "description": "Chose \\(78\\)",
         "rootCause": "Wrong Operation Substituted — That takes the number of shares away instead of dividing.",
-        "remediation": "\\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\)."
+        "remediation": "\\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:r3-C",
-        "description": "Chose \\(10\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Used \\(4 × 10 = 40\\) in place of \\(5 × 8 = 40\\) and so shared into \\(4\\) groups, \\(40 ÷ 4 = 10\\).",
-        "remediation": "Say the table fact slowly or count up in the table, then check it with the inverse."
+        "misconceptionId": "G4-PLACEVALUE:r3-C",
+        "description": "Chose \\(140\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That puts the answer in the wrong place value, so it is ten times too large.",
+        "remediation": "\\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\)."
       },
       {
         "misconceptionId": "G4-COUNT:r3-D",
-        "description": "Chose \\(9\\)",
-        "rootCause": "Counting Off-By-One — That counts the groups right but puts one item too many in each group.",
-        "remediation": "\\(40 ÷ 5 = 8\\), because \\(5 × 8 = 40\\)."
+        "description": "Chose \\(15\\)",
+        "rootCause": "Counting Off-By-One — That counts the shares right but puts one item too many in each share.",
+        "remediation": "\\(84 ÷ 6 = 14\\), because \\(6 × 14 = 84\\)."
       }
     ]
   },
@@ -1987,52 +1987,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C1",
     "clusterName": "Facts and meaning",
-    "question": "The picture shows a field with \\(5\\) rows of \\(6\\) saplings. How many saplings are planted?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 206\" width=\"240\" height=\"206\" role=\"img\" aria-label=\"array: 5 rows of 6 dots\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>array: 5 rows of 6 dots</title>\n<rect width=\"240\" height=\"206\" rx=\"10\" fill=\"#effcf7\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n</svg></div>",
+    "question": "The picture shows a school garden with \\(6\\) rows of \\(7\\) plants. How many plants are there?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 274 240\" width=\"274\" height=\"240\" role=\"img\" aria-label=\"array: 6 rows of 7 dots\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>array: 6 rows of 7 dots</title>\n<rect width=\"274\" height=\"240\" rx=\"10\" fill=\"#effcf7\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"35\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"69\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"103\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"137\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"171\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"35\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"69\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"103\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"137\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"171\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"205\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n<circle class=\"dot\" cx=\"239\" cy=\"205\" r=\"9\" fill=\"#0e9f8e\" stroke=\"#103a3a\" stroke-width=\"1.2\"/>\n</svg></div>",
     "options": [
       {
-        "text": "\\(18\\)",
+        "text": "\\(22\\)",
         "correct": false,
-        "feedback": "Chose \\(18\\). That counts the dots around the edge instead of all of them. \\(5\\) rows of \\(6\\) make \\(5 × 6 = 30\\).",
-        "misconceptionId": "G4-COUNT:r5-A"
+        "feedback": "Chose \\(22\\). That counts only the dots around the edge instead of all of them. \\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\).",
+        "misconceptionId": "G4-INCOMPLETE:r5-A"
       },
       {
         "text": "\\(36\\)",
         "correct": false,
-        "feedback": "Chose \\(36\\). Counted one row twice over, \\(30 + 6 = 36\\), which is \\(6 × 6\\) rather than \\(5 × 6 = 30\\).",
-        "misconceptionId": "G4-WRONGQ:r5-B"
+        "feedback": "Chose \\(36\\). That uses the number of rows twice instead of rows and dots in a row. \\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\).",
+        "misconceptionId": "G4-DOUBLE:r5-B"
       },
       {
-        "text": "\\(11\\)",
+        "text": "\\(48\\)",
         "correct": false,
-        "feedback": "Chose \\(11\\). That adds the rows and the columns. \\(5\\) rows of \\(6\\) make \\(5 × 6 = 30\\).",
-        "misconceptionId": "G4-WRONGOP:r5-C"
+        "feedback": "Chose \\(48\\). That recalls one table fact wrongly in the multiplication. \\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\).",
+        "misconceptionId": "G4-TABLES:r5-C"
       },
       {
-        "text": "\\(30\\)",
+        "text": "\\(42\\)",
         "correct": true,
-        "feedback": "Correct. \\(5\\) rows of \\(6\\) make \\(5 × 6 = 30\\)."
+        "feedback": "Correct. \\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for reading the total of an array of rows and columns.",
     "forward": "In Chapter 4 an array like this shows why a number has the factors it has.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-COUNT:r5-A",
-        "description": "Chose \\(18\\)",
-        "rootCause": "Counting Off-By-One — That counts the dots around the edge instead of all of them.",
-        "remediation": "\\(5\\) rows of \\(6\\) make \\(5 × 6 = 30\\)."
+        "misconceptionId": "G4-INCOMPLETE:r5-A",
+        "description": "Chose \\(22\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That counts only the dots around the edge instead of all of them.",
+        "remediation": "\\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\)."
       },
       {
-        "misconceptionId": "G4-WRONGQ:r5-B",
+        "misconceptionId": "G4-DOUBLE:r5-B",
         "description": "Chose \\(36\\)",
-        "rootCause": "Wrong Value Reported — Counted one row twice over, \\(30 + 6 = 36\\), which is \\(6 × 6\\) rather than \\(5 × 6 = 30\\).",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
+        "rootCause": "Number Counted Twice or Left Out — That uses the number of rows twice instead of rows and dots in a row.",
+        "remediation": "\\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\)."
       },
       {
-        "misconceptionId": "G4-WRONGOP:r5-C",
-        "description": "Chose \\(11\\)",
-        "rootCause": "Wrong Operation Substituted — That adds the rows and the columns.",
-        "remediation": "\\(5\\) rows of \\(6\\) make \\(5 × 6 = 30\\)."
+        "misconceptionId": "G4-TABLES:r5-C",
+        "description": "Chose \\(48\\)",
+        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly in the multiplication.",
+        "remediation": "\\(6\\) rows of \\(7\\) make \\(6 × 7 = 42\\)."
       }
     ]
   },
@@ -2041,29 +2041,29 @@ const recheckItems = [
     "order": 6,
     "cluster": "C4",
     "clusterName": "Division",
-    "question": "Find the missing divisor: \\(63\\) ÷ □ = \\(9\\).",
+    "question": "Find the number that was divided: □ ÷ \\(4 = 8\\).",
     "options": [
       {
-        "text": "\\(70\\)",
+        "text": "\\(2\\)",
         "correct": false,
-        "feedback": "Chose \\(70\\). Wrote the divisor one place to the left: \\(63 ÷ 7 = 9\\), so the divisor is \\(7\\), set down as \\(70\\).",
-        "misconceptionId": "G4-PLACEVALUE:r6-A"
+        "feedback": "Chose \\(2\\). That divides the two given numbers instead of multiplying them. \\(4 × 8 = 32\\).",
+        "misconceptionId": "G4-OPSWAP:r6-A"
       },
       {
-        "text": "\\(7\\)",
+        "text": "\\(32\\)",
         "correct": true,
-        "feedback": "Correct. \\(63 ÷ 7 = 9\\), because \\(7 × 9 = 63\\)."
+        "feedback": "Correct. \\(4 × 8 = 32\\)."
       },
       {
-        "text": "\\(9\\)",
+        "text": "\\(320\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\). That swaps the missing number with a given one. \\(63 ÷ 7 = 9\\), because \\(7 × 9 = 63\\).",
-        "misconceptionId": "G4-FACTFAMILY:r6-C"
+        "feedback": "Chose \\(320\\). That is ten times too large or too small. \\(4 × 8 = 32\\).",
+        "misconceptionId": "G4-PLACEVALUE:r6-C"
       },
       {
-        "text": "\\(72\\)",
+        "text": "\\(12\\)",
         "correct": false,
-        "feedback": "Chose \\(72\\). That adds the two given numbers. \\(63 ÷ 7 = 9\\), because \\(7 × 9 = 63\\).",
+        "feedback": "Chose \\(12\\). That adds the two given numbers. \\(4 × 8 = 32\\).",
         "misconceptionId": "G4-WRONGOP:r6-D"
       }
     ],
@@ -2071,22 +2071,22 @@ const recheckItems = [
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PLACEVALUE:r6-A",
-        "description": "Chose \\(70\\)",
-        "rootCause": "Place Value Confused (Digit Value) — Wrote the divisor one place to the left: \\(63 ÷ 7 = 9\\), so the divisor is \\(7\\), set down as \\(70\\).",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "misconceptionId": "G4-OPSWAP:r6-A",
+        "description": "Chose \\(2\\)",
+        "rootCause": "Wrong Operation Substituted — That divides the two given numbers instead of multiplying them.",
+        "remediation": "\\(4 × 8 = 32\\)."
       },
       {
-        "misconceptionId": "G4-FACTFAMILY:r6-C",
-        "description": "Chose \\(9\\)",
-        "rootCause": "Wrong Inverse Fact Used (Fact Family) — That swaps the missing number with a given one.",
-        "remediation": "\\(63 ÷ 7 = 9\\), because \\(7 × 9 = 63\\)."
+        "misconceptionId": "G4-PLACEVALUE:r6-C",
+        "description": "Chose \\(320\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large or too small.",
+        "remediation": "\\(4 × 8 = 32\\)."
       },
       {
         "misconceptionId": "G4-WRONGOP:r6-D",
-        "description": "Chose \\(72\\)",
+        "description": "Chose \\(12\\)",
         "rootCause": "Wrong Operation Substituted — That adds the two given numbers.",
-        "remediation": "\\(63 ÷ 7 = 9\\), because \\(7 × 9 = 63\\)."
+        "remediation": "\\(4 × 8 = 32\\)."
       }
     ]
   },
@@ -2095,52 +2095,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C5",
     "clusterName": "Problems in context",
-    "question": "A cycle shop charges ₹ \\(76\\) for a tube. What do \\(8\\) tubes cost?",
+    "question": "The picture shows \\(7\\) baskets with \\(8\\) mangoes in each. How many mangoes altogether?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 194\" width=\"468\" height=\"194\" role=\"img\" aria-label=\"groups: 7 rings each labelled 8\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>groups: 7 rings each labelled 8</title>\n<rect width=\"468\" height=\"194\" rx=\"10\" fill=\"#effcf7\"/>\n<ellipse class=\"ring\" cx=\"66\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"66\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"178\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"178\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"290\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"290\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"402\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"402\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"66\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"66\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"178\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"178\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n<ellipse class=\"ring\" cx=\"290\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"290\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">8</text>\n</svg></div>",
     "options": [
       {
-        "text": "₹ \\(84\\)",
+        "text": "\\(15\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(84\\). That adds the two numbers of the story. \\(8 × 76 = 608\\).",
+        "feedback": "Chose \\(15\\). That adds the two numbers of the story. \\(7 × 8 = 56\\).",
         "misconceptionId": "G4-WRONGOP:r7-A"
       },
       {
-        "text": "₹ \\(608\\)",
+        "text": "\\(56\\)",
         "correct": true,
-        "feedback": "Correct. \\(8 × 76 = 608\\)."
+        "feedback": "Correct. \\(7 × 8 = 56\\)."
       },
       {
-        "text": "₹ \\(684\\)",
+        "text": "\\(49\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(684\\). Multiplied by one tube too many, \\(9 × 76 = 684\\) instead of \\(8 × 76 = 608\\).",
-        "misconceptionId": "G4-WRONGOP:r7-C"
+        "feedback": "Chose \\(49\\). That uses the number of groups twice instead of the number in each group. \\(7 × 8 = 56\\).",
+        "misconceptionId": "G4-DOUBLE:r7-C"
       },
       {
-        "text": "₹ \\(616\\)",
+        "text": "\\(63\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(616\\). That counts the groups right but puts one item too many in each group. \\(8 × 76 = 608\\).",
+        "feedback": "Chose \\(63\\). That counts the groups right but puts one item too many in each group. \\(7 × 8 = 56\\).",
         "misconceptionId": "G4-COUNT:r7-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the total of equal groups.",
-    "forward": "",
+    "forward": "In Chapter 12 these stories grow into problems with several steps.",
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGOP:r7-A",
-        "description": "Chose ₹ \\(84\\)",
+        "description": "Chose \\(15\\)",
         "rootCause": "Wrong Operation Substituted — That adds the two numbers of the story.",
-        "remediation": "\\(8 × 76 = 608\\)."
+        "remediation": "\\(7 × 8 = 56\\)."
       },
       {
-        "misconceptionId": "G4-WRONGOP:r7-C",
-        "description": "Chose ₹ \\(684\\)",
-        "rootCause": "Wrong Operation Substituted — Multiplied by one tube too many, \\(9 × 76 = 684\\) instead of \\(8 × 76 = 608\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "misconceptionId": "G4-DOUBLE:r7-C",
+        "description": "Chose \\(49\\)",
+        "rootCause": "Number Counted Twice or Left Out — That uses the number of groups twice instead of the number in each group.",
+        "remediation": "\\(7 × 8 = 56\\)."
       },
       {
         "misconceptionId": "G4-COUNT:r7-D",
-        "description": "Chose ₹ \\(616\\)",
+        "description": "Chose \\(63\\)",
         "rootCause": "Counting Off-By-One — That counts the groups right but puts one item too many in each group.",
-        "remediation": "\\(8 × 76 = 608\\)."
+        "remediation": "\\(7 × 8 = 56\\)."
       }
     ]
   },
@@ -2149,52 +2149,52 @@ const recheckItems = [
     "order": 8,
     "cluster": "C1",
     "clusterName": "Facts and meaning",
-    "question": "\\(8\\) egg trays are shown, each holding one dozen \\((12)\\) eggs. How many eggs in all?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 194\" width=\"468\" height=\"194\" role=\"img\" aria-label=\"groups: 8 rings each labelled 12\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>groups: 8 rings each labelled 12</title>\n<rect width=\"468\" height=\"194\" rx=\"10\" fill=\"#effcf7\"/>\n<ellipse class=\"ring\" cx=\"66\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"66\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"178\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"178\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"290\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"290\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"402\" cy=\"54\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"402\" y=\"62\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"66\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"66\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"178\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"178\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"290\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"290\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n<ellipse class=\"ring\" cx=\"402\" cy=\"140\" rx=\"44\" ry=\"32\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<text x=\"402\" y=\"148\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#103a3a\">12</text>\n</svg></div>",
+    "question": "Meena buys \\(7\\) dozen eggs at a grocer's (\\(12\\) eggs to a dozen). How many eggs is that?",
     "options": [
       {
+        "text": "\\(72\\)",
+        "correct": false,
+        "feedback": "Chose \\(72\\). That counts one dozen too many or too few. \\(7\\) dozen is \\(7 × 12 = 84\\).",
+        "misconceptionId": "G4-DOZEN:r8-A"
+      },
+      {
+        "text": "\\(42\\)",
+        "correct": false,
+        "feedback": "Chose \\(42\\). That counts a dozen as six, which is only a half-dozen. \\(7\\) dozen is \\(7 × 12 = 84\\).",
+        "misconceptionId": "G4-DOZEN:r8-B"
+      },
+      {
         "text": "\\(84\\)",
-        "correct": false,
-        "feedback": "Chose \\(84\\). Counted one tray too few, \\(7 × 12 = 84\\) instead of \\(8 × 12 = 96\\).",
-        "misconceptionId": "G4-COUNT:r8-A"
-      },
-      {
-        "text": "\\(106\\)",
-        "correct": false,
-        "feedback": "Chose \\(106\\). Carried \\(2\\) instead of \\(1\\) out of \\(2 × 8 = 16\\), so the tens gave \\(8 + 2 = 10\\) and the answer read \\(106\\) instead of \\(96\\).",
-        "misconceptionId": "G4-CARRY:r8-B"
-      },
-      {
-        "text": "\\(96\\)",
         "correct": true,
-        "feedback": "Correct. \\(8\\) dozen is \\(8 × 12 = 96\\)."
+        "feedback": "Correct. \\(7\\) dozen is \\(7 × 12 = 84\\)."
       },
       {
-        "text": "\\(20\\)",
+        "text": "\\(19\\)",
         "correct": false,
-        "feedback": "Chose \\(20\\). That adds \\(12\\) instead of multiplying by it. \\(8\\) dozen is \\(8 × 12 = 96\\).",
+        "feedback": "Chose \\(19\\). That adds \\(12\\) instead of multiplying by it. \\(7\\) dozen is \\(7 × 12 = 84\\).",
         "misconceptionId": "G4-OPSWAP:r8-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting in dozens.",
-    "forward": "",
+    "forward": "In Chapter 4 these tables lead to factors and multiples.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-COUNT:r8-A",
-        "description": "Chose \\(84\\)",
-        "rootCause": "Counting Off-By-One — Counted one tray too few, \\(7 × 12 = 84\\) instead of \\(8 × 12 = 96\\).",
-        "remediation": "Count with a small case first and decide whether the end points are included."
+        "misconceptionId": "G4-DOZEN:r8-A",
+        "description": "Chose \\(72\\)",
+        "rootCause": "Dozen Counted as Ten (Unit Conversion) — That counts one dozen too many or too few.",
+        "remediation": "\\(7\\) dozen is \\(7 × 12 = 84\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:r8-B",
-        "description": "Chose \\(106\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Carried \\(2\\) instead of \\(1\\) out of \\(2 × 8 = 16\\), so the tens gave \\(8 + 2 = 10\\) and the answer read \\(106\\) instead of \\(96\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-DOZEN:r8-B",
+        "description": "Chose \\(42\\)",
+        "rootCause": "Dozen Counted as Ten (Unit Conversion) — That counts a dozen as six, which is only a half-dozen.",
+        "remediation": "\\(7\\) dozen is \\(7 × 12 = 84\\)."
       },
       {
         "misconceptionId": "G4-OPSWAP:r8-D",
-        "description": "Chose \\(20\\)",
+        "description": "Chose \\(19\\)",
         "rootCause": "Wrong Operation Substituted — That adds \\(12\\) instead of multiplying by it.",
-        "remediation": "\\(8\\) dozen is \\(8 × 12 = 96\\)."
+        "remediation": "\\(7\\) dozen is \\(7 × 12 = 84\\)."
       }
     ]
   },
@@ -2203,52 +2203,52 @@ const recheckItems = [
     "order": 9,
     "cluster": "C4",
     "clusterName": "Division",
-    "question": "A box of \\(98\\) pencils is shared equally among \\(7\\) packets. How many in each?",
+    "question": "A teacher has \\(72\\) stickers to share equally among \\(4\\) groups. How many stickers does each group get?",
     "options": [
       {
-        "text": "\\(14\\)",
+        "text": "\\(18\\)",
         "correct": true,
-        "feedback": "Correct. \\(98 ÷ 7 = 14\\): divide place by place, carrying each leftover."
+        "feedback": "Correct. \\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover."
       },
       {
-        "text": "\\(140\\)",
+        "text": "\\(180\\)",
         "correct": false,
-        "feedback": "Chose \\(140\\). Carried the division one place too far, writing a \\(0\\) after the \\(14\\) as if the total were \\(980\\).",
-        "misconceptionId": "G4-CARRY:r9-B"
-      },
-      {
-        "text": "\\(24\\)",
-        "correct": false,
-        "feedback": "Chose \\(24\\). That recalls one table fact wrongly at one step. \\(98 ÷ 7 = 14\\): divide place by place, carrying each leftover.",
-        "misconceptionId": "G4-TABLES:r9-C"
+        "feedback": "Chose \\(180\\). That is ten times too large or too small. \\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-PLACEVALUE:r9-B"
       },
       {
         "text": "\\(13\\)",
         "correct": false,
-        "feedback": "Chose \\(13\\). That counts one group too few at the last step. \\(98 ÷ 7 = 14\\): divide place by place, carrying each leftover.",
-        "misconceptionId": "G4-STEPCOUNT:r9-D"
+        "feedback": "Chose \\(13\\). That writes the leftover from the tens step in the ones place instead of carrying it on to be divided. \\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-REMAINDER:r9-C"
+      },
+      {
+        "text": "\\(68\\)",
+        "correct": false,
+        "feedback": "Chose \\(68\\). That subtracts the divisor instead of dividing by it. \\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover.",
+        "misconceptionId": "G4-OPSWAP:r9-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for dividing by one digit with the short method.",
-    "forward": "",
+    "forward": "In Chapter 5 equal sharing leads to finding parts of quantities.",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:r9-B",
-        "description": "Chose \\(140\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Carried the division one place too far, writing a \\(0\\) after the \\(14\\) as if the total were \\(980\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-PLACEVALUE:r9-B",
+        "description": "Chose \\(180\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large or too small.",
+        "remediation": "\\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover."
       },
       {
-        "misconceptionId": "G4-TABLES:r9-C",
-        "description": "Chose \\(24\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That recalls one table fact wrongly at one step.",
-        "remediation": "\\(98 ÷ 7 = 14\\): divide place by place, carrying each leftover."
-      },
-      {
-        "misconceptionId": "G4-STEPCOUNT:r9-D",
+        "misconceptionId": "G4-REMAINDER:r9-C",
         "description": "Chose \\(13\\)",
-        "rootCause": "Counting Pattern Step Misapplied — That counts one group too few at the last step.",
-        "remediation": "\\(98 ÷ 7 = 14\\): divide place by place, carrying each leftover."
+        "rootCause": "Remainder Dropped or Misplaced (Division) — That writes the leftover from the tens step in the ones place instead of carrying it on to be divided.",
+        "remediation": "\\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover."
+      },
+      {
+        "misconceptionId": "G4-OPSWAP:r9-D",
+        "description": "Chose \\(68\\)",
+        "rootCause": "Wrong Operation Substituted — That subtracts the divisor instead of dividing by it.",
+        "remediation": "\\(72 ÷ 4 = 18\\): divide place by place, carrying each leftover."
       }
     ]
   },
@@ -2257,30 +2257,30 @@ const recheckItems = [
     "order": 10,
     "cluster": "C2",
     "clusterName": "Written multiplication",
-    "question": "One shirt button card costs ₹ \\(29\\). A shop bill lists \\(9\\) cards. What is the bill?",
+    "question": "A school buys \\(6\\) boxes with \\(47\\) crayons in each box. How many crayons is that?",
     "options": [
       {
-        "text": "₹ \\(38\\)",
+        "text": "\\(53\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(38\\). That adds the two numbers. \\(29 × 9 = 261\\), working right to left and carrying between columns.",
+        "feedback": "Chose \\(53\\). That adds the two numbers. \\(47 × 6 = 282\\), working right to left and carrying between columns.",
         "misconceptionId": "G4-WRONGOP:r10-A"
       },
       {
-        "text": "₹ \\(181\\)",
+        "text": "\\(240\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(181\\). That leaves out a carry between columns. \\(29 × 9 = 261\\), working right to left and carrying between columns.",
-        "misconceptionId": "G4-CARRY:r10-B"
+        "feedback": "Chose \\(240\\). That multiplies only the tens digit and leaves out the ones digit. \\(47 × 6 = 282\\), working right to left and carrying between columns.",
+        "misconceptionId": "G4-INCOMPLETE:r10-B"
       },
       {
-        "text": "₹ \\(341\\)",
+        "text": "\\(242\\)",
         "correct": false,
-        "feedback": "Chose ₹ \\(341\\). That adds one carry twice. \\(29 × 9 = 261\\), working right to left and carrying between columns.",
+        "feedback": "Chose \\(242\\). That leaves out a carry between columns. \\(47 × 6 = 282\\), working right to left and carrying between columns.",
         "misconceptionId": "G4-CARRY:r10-C"
       },
       {
-        "text": "₹ \\(261\\)",
+        "text": "\\(282\\)",
         "correct": true,
-        "feedback": "Correct. \\(29 × 9 = 261\\), working right to left and carrying between columns."
+        "feedback": "Correct. \\(47 × 6 = 282\\), working right to left and carrying between columns."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for multiplying by one digit with the column method.",
@@ -2288,21 +2288,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGOP:r10-A",
-        "description": "Chose ₹ \\(38\\)",
+        "description": "Chose \\(53\\)",
         "rootCause": "Wrong Operation Substituted — That adds the two numbers.",
-        "remediation": "\\(29 × 9 = 261\\), working right to left and carrying between columns."
+        "remediation": "\\(47 × 6 = 282\\), working right to left and carrying between columns."
       },
       {
-        "misconceptionId": "G4-CARRY:r10-B",
-        "description": "Chose ₹ \\(181\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — That leaves out a carry between columns.",
-        "remediation": "\\(29 × 9 = 261\\), working right to left and carrying between columns."
+        "misconceptionId": "G4-INCOMPLETE:r10-B",
+        "description": "Chose \\(240\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That multiplies only the tens digit and leaves out the ones digit.",
+        "remediation": "\\(47 × 6 = 282\\), working right to left and carrying between columns."
       },
       {
         "misconceptionId": "G4-CARRY:r10-C",
-        "description": "Chose ₹ \\(341\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — That adds one carry twice.",
-        "remediation": "\\(29 × 9 = 261\\), working right to left and carrying between columns."
+        "description": "Chose \\(242\\)",
+        "rootCause": "Carry Missed or Doubled When Adding — That leaves out a carry between columns.",
+        "remediation": "\\(47 × 6 = 282\\), working right to left and carrying between columns."
       }
     ]
   },
@@ -2316,14 +2316,14 @@ const recheckItems = [
       {
         "text": "\\(44\\)",
         "correct": false,
-        "feedback": "Chose \\(44\\). Doubled again at the second step instead of trebling, \\(11 × 2 = 22\\) and \\(22 × 2 = 44\\) instead of \\(22 × 3 = 66\\).",
+        "feedback": "Chose \\(44\\). That doubles where the second step trebles, or the reverse. \\(11 × 2 = 22\\), then × \\(3\\) gives \\(66\\).",
         "misconceptionId": "G4-STEPCOUNT:r11-A"
       },
       {
         "text": "\\(69\\)",
         "correct": false,
-        "feedback": "Chose \\(69\\). Took \\(11 × 2\\) as \\(23\\) and trebled that, \\(23 × 3 = 69\\) instead of \\(22 × 3 = 66\\).",
-        "misconceptionId": "G4-TABLES:r11-B"
+        "feedback": "Chose \\(69\\). That recalls the first multiplication wrongly. \\(11 × 2 = 22\\), then × \\(3\\) gives \\(66\\).",
+        "misconceptionId": "G4-OTHER:r11-B"
       },
       {
         "text": "\\(66\\)",
@@ -2343,14 +2343,14 @@ const recheckItems = [
       {
         "misconceptionId": "G4-STEPCOUNT:r11-A",
         "description": "Chose \\(44\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Doubled again at the second step instead of trebling, \\(11 × 2 = 22\\) and \\(22 × 2 = 44\\) instead of \\(22 × 3 = 66\\).",
-        "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
+        "rootCause": "Counting Pattern Step Misapplied — That doubles where the second step trebles, or the reverse.",
+        "remediation": "\\(11 × 2 = 22\\), then × \\(3\\) gives \\(66\\)."
       },
       {
-        "misconceptionId": "G4-TABLES:r11-B",
+        "misconceptionId": "G4-OTHER:r11-B",
         "description": "Chose \\(69\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — Took \\(11 × 2\\) as \\(23\\) and trebled that, \\(23 × 3 = 69\\) instead of \\(22 × 3 = 66\\).",
-        "remediation": "Say the table fact slowly or count up in the table, then check it with the inverse."
+        "rootCause": "Not Yet Grouped (Grade 4) — That recalls the first multiplication wrongly.",
+        "remediation": "\\(11 × 2 = 22\\), then × \\(3\\) gives \\(66\\)."
       },
       {
         "misconceptionId": "G4-OPSWAP:r11-D",
@@ -2365,52 +2365,52 @@ const recheckItems = [
     "order": 12,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "Some rows of \\(8\\) chairs make \\(40\\) chairs in all. How many rows are there?",
+    "question": "Which number goes in the box: □ × \\(7 = 42\\)?",
     "options": [
       {
         "text": "\\(7\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). That writes one digit of the working wrongly, so the answer is out by a little. \\(40 ÷ 8 = 5\\), because \\(8 × 5 = 40\\).",
-        "misconceptionId": "G4-TABLES:r12-A"
+        "feedback": "Chose \\(7\\). That gives back the known factor instead of finding the missing one. \\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\).",
+        "misconceptionId": "G4-FACTORS:r12-A"
       },
       {
-        "text": "\\(40\\)",
+        "text": "\\(42\\)",
         "correct": false,
-        "feedback": "Chose \\(40\\). Copied the total instead of dividing it, when \\(40 ÷ 8 = 5\\).",
-        "misconceptionId": "G4-OPSWAP:r12-B"
+        "feedback": "Chose \\(42\\). That works one side out and gives that as the missing number. \\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\).",
+        "misconceptionId": "G4-MISSINGPART:r12-B"
       },
       {
-        "text": "\\(5\\)",
+        "text": "\\(6\\)",
         "correct": true,
-        "feedback": "Correct. \\(40 ÷ 8 = 5\\), because \\(8 × 5 = 40\\)."
+        "feedback": "Correct. \\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\)."
       },
       {
-        "text": "\\(32\\)",
+        "text": "\\(49\\)",
         "correct": false,
-        "feedback": "Chose \\(32\\). That takes the known factor away instead of dividing by it. \\(40 ÷ 8 = 5\\), because \\(8 × 5 = 40\\).",
-        "misconceptionId": "G4-OPSWAP:r12-D"
+        "feedback": "Chose \\(49\\). That adds the two given numbers. \\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\).",
+        "misconceptionId": "G4-WRONGOP:r12-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the missing number in a multiplication sentence.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-TABLES:r12-A",
+        "misconceptionId": "G4-FACTORS:r12-A",
         "description": "Chose \\(7\\)",
-        "rootCause": "Times-Table Fact Recalled Wrongly (Calculation Slip) — That writes one digit of the working wrongly, so the answer is out by a little.",
-        "remediation": "\\(40 ÷ 8 = 5\\), because \\(8 × 5 = 40\\)."
+        "rootCause": "Factor Left Off the List (or a Non-factor Added) — That gives back the known factor instead of finding the missing one.",
+        "remediation": "\\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:r12-B",
-        "description": "Chose \\(40\\)",
-        "rootCause": "Wrong Operation Substituted — Copied the total instead of dividing it, when \\(40 ÷ 8 = 5\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "misconceptionId": "G4-MISSINGPART:r12-B",
+        "description": "Chose \\(42\\)",
+        "rootCause": "Missing Part Found With the Wrong Operation — That works one side out and gives that as the missing number.",
+        "remediation": "\\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:r12-D",
-        "description": "Chose \\(32\\)",
-        "rootCause": "Wrong Operation Substituted — That takes the known factor away instead of dividing by it.",
-        "remediation": "\\(40 ÷ 8 = 5\\), because \\(8 × 5 = 40\\)."
+        "misconceptionId": "G4-WRONGOP:r12-D",
+        "description": "Chose \\(49\\)",
+        "rootCause": "Wrong Operation Substituted — That adds the two given numbers.",
+        "remediation": "\\(42 ÷ 7 = 6\\), because \\(7 × 6 = 42\\)."
       }
     ]
   }

@@ -1,6 +1,6 @@
 // Addition and Subtraction — Grade 4, Level 4 (Speed & Strategy).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch02-addition-subtraction-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch02-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch2AdditionSubtractionL4.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -57,7 +57,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Add one step to the start; check which place the step belongs to.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in fifties from a four-digit number that ends in hundreds, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -113,7 +113,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Look at the ones digit: \\(5\\) or more rounds up, less than \\(5\\) rounds down.",
-    "backward": "Rounding to the nearest ten and hundred, from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest ten by looking at the ones digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -169,7 +169,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Add the ones first; if the total is \\(10\\) or more, write the ones and carry one ten.",
-    "backward": "Adding and subtracting three-digit numbers with carrying and borrowing, from earlier years.",
+    "backward": "Adding two four-digit numbers in columns with carrying up through the thousands, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -225,7 +225,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Combining groups means adding: line up the places and carry.",
-    "backward": "Solving addition and subtraction story problems, from earlier years.",
+    "backward": "Joining two amounts of grain in kilograms by adding four-digit numbers, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -276,12 +276,12 @@ const warmupItems = [
       {
         "text": "\\(9460\\)",
         "correct": false,
-        "feedback": "Chose \\(9460\\). Left out the carry from the ones in the tens column: \\(7 + 9 = 16\\) instead of \\(7 + 9 + 1 = 17\\), giving \\(9460\\). With the carry, \\(8471 + 999 = 9470\\).",
-        "misconceptionId": "G4-CARRY:w5-D"
+        "feedback": "Chose \\(9460\\). That is a slip in the main addition with \\(1000\\). \\(8471 + 999 = 8471 + 1000 − 1 = 9470\\).",
+        "misconceptionId": "G4-ARITH:w5-D"
       }
     ],
     "retryHint": "Add the nearest multiple of ten or hundred, then take away the extra that you added.",
-    "backward": "Adding and taking away tens and hundreds, from earlier years.",
+    "backward": "Adding nine hundred ninety nine by adding one thousand and taking one away, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -297,10 +297,10 @@ const warmupItems = [
         "remediation": "\\(8471 + 999 = 8471 + 1000 − 1 = 9470\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:w5-D",
+        "misconceptionId": "G4-ARITH:w5-D",
         "description": "Chose \\(9460\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Left out the carry from the ones in the tens column: \\(7 + 9 = 16\\) instead of \\(7 + 9 + 1 = 17\\), giving \\(9460\\).",
-        "remediation": "With the carry, \\(8471 + 999 = 9470\\)."
+        "rootCause": "Computation Error — That is a slip in the main addition with \\(1000\\).",
+        "remediation": "\\(8471 + 999 = 8471 + 1000 − 1 = 9470\\)."
       }
     ]
   },
@@ -315,8 +315,8 @@ const warmupItems = [
       {
         "text": "\\(5377 − 398 = 4989\\)",
         "correct": false,
-        "feedback": "Chose \\(5377 − 398 = 4989\\). Borrowed for the ones but did not reduce the tens: \\(17 − 9 = 8\\) in the tens instead of \\(16 − 9 = 7\\), giving \\(4989\\). The true sentence is \\(5377 − 398 = 4979\\).",
-        "misconceptionId": "G4-BORROW:w6-A"
+        "feedback": "Chose \\(5377 − 398 = 4989\\). That sentence has a slip of \\(10\\) in its answer, so it is not true. The true sentence is \\(5377 − 398 = 4979\\).",
+        "misconceptionId": "G4-ARITH:w6-A"
       },
       {
         "text": "\\(5377 − 398 = 4979\\)",
@@ -326,8 +326,8 @@ const warmupItems = [
       {
         "text": "\\(5377 − 398 = 4799\\)",
         "correct": false,
-        "feedback": "Chose \\(5377 − 398 = 4799\\). Swapped the hundreds and tens digits when writing the answer down, so \\(4979\\) was set down as \\(4799\\). The true sentence is \\(5377 − 398 = 4979\\).",
-        "misconceptionId": "G4-DIGITORDER:w6-C"
+        "feedback": "Chose \\(5377 − 398 = 4799\\). That has the right digits in the wrong places. The true sentence is \\(5377 − 398 = 4979\\).",
+        "misconceptionId": "G4-OTHER:w6-C"
       },
       {
         "text": "\\(5377 − 398 = 5775\\)",
@@ -337,19 +337,19 @@ const warmupItems = [
       }
     ],
     "retryHint": "Work out each side of the sentence; a true sentence has the same value on both sides.",
-    "backward": "Adding and subtracting in more than one step, from earlier years.",
+    "backward": "Taking away a number just under a hundred by taking the hundred and giving back two, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-BORROW:w6-A",
+        "misconceptionId": "G4-ARITH:w6-A",
         "description": "Chose \\(5377 − 398 = 4989\\)",
-        "rootCause": "Borrowing Error in Subtraction — Borrowed for the ones but did not reduce the tens: \\(17 − 9 = 8\\) in the tens instead of \\(16 − 9 = 7\\), giving \\(4989\\).",
+        "rootCause": "Computation Error — That sentence has a slip of \\(10\\) in its answer, so it is not true.",
         "remediation": "The true sentence is \\(5377 − 398 = 4979\\)."
       },
       {
-        "misconceptionId": "G4-DIGITORDER:w6-C",
+        "misconceptionId": "G4-OTHER:w6-C",
         "description": "Chose \\(5377 − 398 = 4799\\)",
-        "rootCause": "Digits Arranged in the Wrong Order — Swapped the hundreds and tens digits when writing the answer down, so \\(4979\\) was set down as \\(4799\\).",
+        "rootCause": "Not Yet Grouped (Grade 4) — That has the right digits in the wrong places.",
         "remediation": "The true sentence is \\(5377 − 398 = 4979\\)."
       },
       {
@@ -393,7 +393,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Take one step off the start; if you cross a hundred or a thousand, the digit to the left changes.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting back in fifties from a four-digit number that crosses a thousand, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -427,7 +427,7 @@ const warmupItems = [
       {
         "text": "\\(87\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(87\\,000\\). Wrote \\(87\\) hundreds as \\(87\\) followed by three noughts, giving \\(87\\,000\\) instead of \\(8700\\). The tens digit decides, and \\(5\\) is \\(5\\) or more, so \\(8654\\) rounds to \\(8700\\).",
+        "feedback": "Chose \\(87\\,000\\). That is ten times too large. The digit in the tens place decides: \\(5\\) is \\(5\\) or more, so round up, and \\(8654\\) rounds to \\(8700\\).",
         "misconceptionId": "G4-PLACEVALUE:w8-A"
       },
       {
@@ -449,14 +449,14 @@ const warmupItems = [
       }
     ],
     "retryHint": "Look at the tens digit: \\(5\\) or more rounds up to the next hundred, less than \\(5\\) stays on the hundred below.",
-    "backward": "Rounding to the nearest ten and hundred, from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest hundred by looking at the tens digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PLACEVALUE:w8-A",
         "description": "Chose \\(87\\,000\\)",
-        "rootCause": "Place Value Confused (Digit Value) — Wrote \\(87\\) hundreds as \\(87\\) followed by three noughts, giving \\(87\\,000\\) instead of \\(8700\\).",
-        "remediation": "The tens digit decides, and \\(5\\) is \\(5\\) or more, so \\(8654\\) rounds to \\(8700\\)."
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large.",
+        "remediation": "The digit in the tens place decides: \\(5\\) is \\(5\\) or more, so round up, and \\(8654\\) rounds to \\(8700\\)."
       },
       {
         "misconceptionId": "G4-ROUND:w8-B",
@@ -507,7 +507,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGOP:d1-D"
       }
     ],
-    "backward": "Adding and subtracting three-digit numbers with carrying and borrowing, from earlier years.",
+    "backward": "Subtracting a three-digit number from a number with a zero in the tens place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -536,52 +536,52 @@ const diagnosticItems = [
     "cluster": "C5",
     "clusterName": "Problems in context",
     "tier": "C",
-    "question": "A water tank holds \\(2142\\) litres at the end of the day. During the day it used \\(269\\) litres, used \\(287\\) litres, used \\(169\\) litres and received \\(865\\) litres. How many litres were in the tank at the start of the day?",
+    "question": "A storeroom ends Thursday with \\(4350\\) packets of rice. Here is what happened on each day. Monday: sent out \\(412\\) packets. Tuesday: received \\(760\\) packets. Wednesday: sent out \\(358\\) packets. Thursday: sent out \\(195\\) packets. Which statement is true?",
     "options": [
       {
-        "text": "\\(3732\\)",
+        "text": "The storeroom began Monday with \\(6075\\) packets.",
         "correct": false,
-        "feedback": "Chose \\(3732\\). That treats a gain as a loss when undoing it. Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\).",
+        "feedback": "Chose The storeroom began Monday with \\(6075\\) packets. That undoes the \\(760\\) received by adding it, but a gain is undone by taking it away. Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\).",
         "misconceptionId": "G4-INVERSE:d2-A"
       },
       {
-        "text": "\\(2282\\)",
+        "text": "The storeroom began Monday with \\(3839\\) packets.",
         "correct": false,
-        "feedback": "Chose \\(2282\\). That applies the changes forward from the end, but the start is found by undoing them. Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\).",
+        "feedback": "Chose The storeroom began Monday with \\(3839\\) packets. That undoes the \\(358\\) sent out by taking it away, but a loss is undone by adding it back. Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\).",
         "misconceptionId": "G4-INVERSE:d2-B"
       },
       {
-        "text": "\\(2002\\)",
+        "text": "The storeroom began Monday with \\(4555\\) packets.",
         "correct": true,
-        "feedback": "Correct. Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\)."
+        "feedback": "Correct. Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\)."
       },
       {
-        "text": "\\(1464\\)",
+        "text": "The storeroom began Monday with \\(5315\\) packets.",
         "correct": false,
-        "feedback": "Chose \\(1464\\). That undoes the first change with the same operation instead of the inverse. Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\).",
-        "misconceptionId": "G4-INVERSE:d2-D"
+        "feedback": "Chose The storeroom began Monday with \\(5315\\) packets. That leaves out the \\(760\\) received, so only the amounts sent out are put back. Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\).",
+        "misconceptionId": "G4-INCOMPLETE:d2-D"
       }
     ],
-    "backward": "Solving addition and subtraction story problems, from earlier years.",
+    "backward": "Working backwards through a list of changes to find the starting amount, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-INVERSE:d2-A",
-        "description": "Chose \\(3732\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That treats a gain as a loss when undoing it.",
-        "remediation": "Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\)."
+        "description": "Chose The storeroom began Monday with \\(6075\\) packets.",
+        "rootCause": "Inverse Operation Not Used to Check — That undoes the \\(760\\) received by adding it, but a gain is undone by taking it away.",
+        "remediation": "Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\)."
       },
       {
         "misconceptionId": "G4-INVERSE:d2-B",
-        "description": "Chose \\(2282\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That applies the changes forward from the end, but the start is found by undoing them.",
-        "remediation": "Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\)."
+        "description": "Chose The storeroom began Monday with \\(3839\\) packets.",
+        "rootCause": "Inverse Operation Not Used to Check — That undoes the \\(358\\) sent out by taking it away, but a loss is undone by adding it back.",
+        "remediation": "Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\)."
       },
       {
-        "misconceptionId": "G4-INVERSE:d2-D",
-        "description": "Chose \\(1464\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That undoes the first change with the same operation instead of the inverse.",
-        "remediation": "Undo each change from the end: \\(2142 + 269 + 287 + 169 − 865 = 2002\\)."
+        "misconceptionId": "G4-INCOMPLETE:d2-D",
+        "description": "Chose The storeroom began Monday with \\(5315\\) packets.",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That leaves out the \\(760\\) received, so only the amounts sent out are put back.",
+        "remediation": "Undo each change from the end: \\(4350 + 195 + 358 − 760 + 412 = 4555\\)."
       }
     ]
   },
@@ -617,7 +617,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CARRY:d3-D"
       }
     ],
-    "backward": "Adding and subtracting three-digit numbers with carrying and borrowing, from earlier years.",
+    "backward": "Adding two four-digit numbers in columns with carrying into the thousands, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -646,52 +646,52 @@ const diagnosticItems = [
     "cluster": "C4",
     "clusterName": "Estimating and checking",
     "tier": "C",
-    "question": "Two columns of a table list the first week as \\(492\\), \\(697\\), \\(127\\), \\(588\\) and the second week as \\(780\\), \\(878\\), \\(286\\), \\(203\\). Which total of all eight rows is reasonable?",
+    "question": "Two columns of a table list the first week as \\(492\\), \\(697\\), \\(127\\), \\(588\\) and the second week as \\(780\\), \\(878\\), \\(286\\), \\(203\\). Which total of all eight numbers is reasonable?",
     "options": [
       {
         "text": "\\(4051\\)",
         "correct": true,
-        "feedback": "Correct. Rounding each row to the nearest hundred gives about \\(4100\\). The exact total is \\(4051\\)."
+        "feedback": "Correct. Rounding each number to the nearest hundred gives about \\(4100\\). The exact total is \\(4051\\)."
       },
       {
         "text": "\\(1904\\)",
         "correct": false,
-        "feedback": "Chose \\(1904\\). That uses only some of the rows. Rounding each row gives about \\(4100\\), and the total is \\(4051\\).",
+        "feedback": "Chose \\(1904\\). That uses only some of the numbers. Rounding each number gives about \\(4100\\), and the total is \\(4051\\).",
         "misconceptionId": "G4-DOUBLE:d4-B"
       },
       {
         "text": "\\(8102\\)",
         "correct": false,
-        "feedback": "Chose \\(8102\\). Added every row a second time: \\(4051 + 4051 = 8102\\). Each row is counted once, so the total is \\(4051\\).",
-        "misconceptionId": "G4-DOUBLE:d4-C"
+        "feedback": "Chose \\(8102\\). That is about double the total. Rounding each number gives about \\(4100\\), and the total is \\(4051\\).",
+        "misconceptionId": "G4-ROUND:d4-C"
       },
       {
         "text": "\\(405\\)",
         "correct": false,
-        "feedback": "Chose \\(405\\). Wrote the total one place too small, leaving the ones digit off, so \\(4051\\) was set down as \\(405\\).",
-        "misconceptionId": "G4-PLACEVALUE:d4-D"
+        "feedback": "Chose \\(405\\). That is far too small for the numbers added together. Rounding each number gives about \\(4100\\), and the total is \\(4051\\).",
+        "misconceptionId": "G4-ROUND:d4-D"
       }
     ],
-    "backward": "Rounding to the nearest ten and hundred, from earlier years.",
+    "backward": "Rounding eight numbers to the nearest hundred before adding to judge a total, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-DOUBLE:d4-B",
         "description": "Chose \\(1904\\)",
-        "rootCause": "Number Counted Twice or Left Out — That uses only some of the rows.",
-        "remediation": "Rounding each row gives about \\(4100\\), and the total is \\(4051\\)."
+        "rootCause": "Number Counted Twice or Left Out — That uses only some of the numbers.",
+        "remediation": "Rounding each number gives about \\(4100\\), and the total is \\(4051\\)."
       },
       {
-        "misconceptionId": "G4-DOUBLE:d4-C",
+        "misconceptionId": "G4-ROUND:d4-C",
         "description": "Chose \\(8102\\)",
-        "rootCause": "Number Counted Twice or Left Out — Added every row a second time: \\(4051 + 4051 = 8102\\).",
-        "remediation": "Each row is counted once, so the total is \\(4051\\)."
+        "rootCause": "Rounding or Significant Figures Error — That is about double the total.",
+        "remediation": "Rounding each number gives about \\(4100\\), and the total is \\(4051\\)."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:d4-D",
+        "misconceptionId": "G4-ROUND:d4-D",
         "description": "Chose \\(405\\)",
-        "rootCause": "Place Value Confused (Digit Value) — Wrote the total one place too small, leaving the ones digit off, so \\(4051\\) was set down as \\(405\\).",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "rootCause": "Rounding or Significant Figures Error — That is far too small for the numbers added together.",
+        "remediation": "Rounding each number gives about \\(4100\\), and the total is \\(4051\\)."
       }
     ]
   },
@@ -723,11 +723,11 @@ const diagnosticItems = [
       {
         "text": "\\(6509\\)",
         "correct": false,
-        "feedback": "Chose \\(6509\\). Took away \\(10\\) instead of \\(1\\) after rounding \\(299\\) to \\(300\\): \\(5418 + 300 − 10 = 5708\\), then \\(5708 − 198 + 999 = 6509\\). The true total is \\(6518\\).",
-        "misconceptionId": "G4-ROUND:d5-D"
+        "feedback": "Chose \\(6509\\). That adjusts the first step by \\(10\\) or \\(100\\) instead of the real difference. \\(5418 + 299 − 198 + 999 = 6518\\).",
+        "misconceptionId": "G4-NEARMULT:d5-D"
       }
     ],
-    "backward": "Adding and taking away tens and hundreds, from earlier years.",
+    "backward": "Adding and taking away numbers just below a multiple of a hundred or a thousand, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -743,10 +743,10 @@ const diagnosticItems = [
         "remediation": "\\(5418 + 299 − 198 + 999 = 6518\\)."
       },
       {
-        "misconceptionId": "G4-ROUND:d5-D",
+        "misconceptionId": "G4-NEARMULT:d5-D",
         "description": "Chose \\(6509\\)",
-        "rootCause": "Rounding or Significant Figures Error — Took away \\(10\\) instead of \\(1\\) after rounding \\(299\\) to \\(300\\): \\(5418 + 300 − 10 = 5708\\), then \\(5708 − 198 + 999 = 6509\\).",
-        "remediation": "The true total is \\(6518\\)."
+        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That adjusts the first step by \\(10\\) or \\(100\\) instead of the real difference.",
+        "remediation": "\\(5418 + 299 − 198 + 999 = 6518\\)."
       }
     ]
   },
@@ -756,12 +756,12 @@ const diagnosticItems = [
     "cluster": "C1",
     "clusterName": "Counting and the number line",
     "tier": "C",
-    "question": "A water tank shows \\(2900\\) litres. It is filled \\(4\\) times, \\(100\\) litres each time, and then \\(3\\) times \\(10\\) litres is let out. How many litres does it show now?",
+    "question": "A water tank shows \\(2900\\) litres. It is filled in \\(4\\) steps of \\(100\\) litres, and then \\(3\\) steps of \\(10\\) litres are let out. How many litres does it show now?",
     "options": [
       {
         "text": "\\(3270\\)",
         "correct": true,
-        "feedback": "Correct. On: \\(4 × 100 = 400\\); back: \\(3 × 10 = 30\\). \\(2900 + 400 − 30 = 3270\\)."
+        "feedback": "Correct. On: \\(4\\) steps of \\(100\\) make \\(400\\); back: \\(3\\) steps of \\(10\\) make \\(30\\). \\(2900 + 400 − 30 = 3270\\)."
       },
       {
         "text": "\\(2270\\)",
@@ -782,7 +782,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEPCOUNT:d6-D"
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in hundreds and back in tens from a number near three thousand, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -811,52 +811,52 @@ const diagnosticItems = [
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
     "tier": "T",
-    "question": "A learner must work out \\(8001 − 2998\\), where both numbers are near multiples. Which method is best, and why?",
+    "question": "A learner wants to find the answer by counting up from the smaller number. Which of these subtractions is the quickest to work out that way?",
     "options": [
       {
-        "text": "Round both numbers to near multiples and adjust, because it is the first method that was taught",
+        "text": "\\(7000 − 1996\\)",
         "correct": false,
-        "feedback": "Chose \"Round both numbers to near multiples and adjust, because it is the first method that was taught\". That picks the right method but gives a reason that does not fit these numbers. The quickest method here is: Round both numbers to near multiples and adjust, because both are close to a thousand.",
-        "misconceptionId": "G4-PAIRS:d7-A"
+        "feedback": "Chose \\(7000 − 1996\\). The two numbers are far apart, with a gap of \\(5004\\), so counting up takes many hops. Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\).",
+        "misconceptionId": "G4-NUMLINE:d7-A"
       },
       {
-        "text": "Round both numbers to near multiples and adjust, because both are close to a thousand",
+        "text": "\\(6012 − 5988\\)",
         "correct": true,
-        "feedback": "Correct. The quickest method here is: Round both numbers to near multiples and adjust, because both are close to a thousand."
+        "feedback": "Correct. \\(5988\\) to \\(6000\\) is \\(12\\) and \\(6000\\) to \\(6012\\) is \\(12\\) more, so the gap is \\(24\\) in two short hops."
       },
       {
-        "text": "Count up from the smaller number, because counting up only needs addition",
+        "text": "\\(9205 − 3178\\)",
         "correct": false,
-        "feedback": "Chose \"Count up from the smaller number, because counting up only needs addition\". Counting up is quick only when the numbers are close together. The quickest method here is: Round both numbers to near multiples and adjust, because both are close to a thousand.",
+        "feedback": "Chose \\(9205 − 3178\\). The two numbers are far apart, with a gap of \\(6027\\), so counting up is a long way. Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\).",
         "misconceptionId": "G4-COUNT:d7-C"
       },
       {
-        "text": "Subtract a near multiple and adjust, because it is always the shortest way",
+        "text": "\\(8450 − 2300\\)",
         "correct": false,
-        "feedback": "Chose \"Subtract a near multiple and adjust, because it is always the shortest way\". Claims a rule that is not always true: a near multiple does help here, but it is the word always that is wrong. The quickest way here is to round both numbers to near multiples and adjust, because both are close to a thousand.",
-        "misconceptionId": "G4-NEARMULT:d7-D"
+        "feedback": "Chose \\(8450 − 2300\\). This is easy by subtracting the thousands and hundreds, but the gap is \\(6150\\), so counting up is not short. Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\).",
+        "misconceptionId": "G4-STEPCOUNT:d7-D"
       }
     ],
-    "backward": "Adding and subtracting in more than one step, from earlier years.",
+    "backward": "Counting up from the smaller number to find the difference of two close four-digit numbers, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:d7-A",
-        "description": "Chose Round both numbers to near multiples and adjust, because it is the first method that was taught",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Because it is the first method that was taught\".",
-        "remediation": "That picks the right method but gives a reason that does not fit these numbers. The quickest method here is: Round both numbers to near multiples and adjust, because both are close to a thousand."
+        "misconceptionId": "G4-NUMLINE:d7-A",
+        "description": "Chose \\(7000 − 1996\\)",
+        "rootCause": "Number Line Reading Error — The two numbers are far apart, with a gap of \\(5004\\), so counting up takes many hops.",
+        "remediation": "Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\)."
       },
       {
         "misconceptionId": "G4-COUNT:d7-C",
-        "description": "Chose Count up from the smaller number, because counting up only needs addition",
-        "rootCause": "Counting Off-By-One — Because counting up only needs addition\".",
-        "remediation": "Counting up is quick only when the numbers are close together. The quickest method here is: Round both numbers to near multiples and adjust, because both are close to a thousand."
+        "description": "Chose \\(9205 − 3178\\)",
+        "rootCause": "Counting Off-By-One — The two numbers are far apart, with a gap of \\(6027\\), so counting up is a long way.",
+        "remediation": "Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\)."
       },
       {
-        "misconceptionId": "G4-NEARMULT:d7-D",
-        "description": "Chose Subtract a near multiple and adjust, because it is always the shortest way",
-        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — Because it is always the shortest way\".",
-        "remediation": "Claims a rule that is not always true: a near multiple does help here, but it is the word always that is wrong. The quickest way here is to round both numbers to near multiples and adjust, because both are close to a thousand."
+        "misconceptionId": "G4-STEPCOUNT:d7-D",
+        "description": "Chose \\(8450 − 2300\\)",
+        "rootCause": "Counting Pattern Step Misapplied — This is easy by subtracting the thousands and hundreds, but the gap is \\(6150\\), so counting up is not short.",
+        "remediation": "Counting up is quick only when the numbers are close, as in \\(6012 − 5988\\), where the gap is \\(24\\)."
       }
     ]
   },
@@ -866,52 +866,52 @@ const diagnosticItems = [
     "cluster": "C5",
     "clusterName": "Problems in context",
     "tier": "C",
-    "question": "A five-row table shows fees collected, in rupees. First week: \\(351\\), \\(237\\), \\(323\\), \\(402\\), \\(505\\). Second week: \\(335\\), \\(138\\), \\(341\\), \\(651\\), \\(121\\). By how much do the two column totals differ?",
+    "question": "Two classes collected money for a charity, in rupees, over five days. Class A: \\(245\\), \\(318\\), \\(126\\), \\(407\\), \\(260\\). Class B: \\(190\\), \\(275\\), \\(333\\), \\(148\\), \\(216\\). Which statement about the two totals is true?",
     "options": [
       {
-        "text": "\\(583\\)",
+        "text": "Class B collected ₹ \\(194\\) more than Class A",
         "correct": false,
-        "feedback": "Chose \\(583\\). That counts a row twice in one column. The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\).",
-        "misconceptionId": "G4-DOUBLE:d8-A"
+        "feedback": "Chose \"Class B collected ₹ \\(194\\) more than Class A\". That has the right gap but the wrong class ahead. Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\).",
+        "misconceptionId": "G4-WRONGQ:d8-A"
       },
       {
-        "text": "\\(1818\\)",
+        "text": "Class A collected ₹ \\(1356\\) more than Class B",
         "correct": false,
-        "feedback": "Chose \\(1818\\). That is the bigger column total, not how many more. The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\).",
-        "misconceptionId": "G4-COMPARE:d8-B"
+        "feedback": "Chose \"Class A collected ₹ \\(1356\\) more than Class B\". That gives Class A's whole total as the gap. Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\).",
+        "misconceptionId": "G4-STEPCOUNT:d8-B"
       },
       {
-        "text": "\\(232\\)",
+        "text": "Class A collected ₹ \\(194\\) more than Class B",
         "correct": true,
-        "feedback": "Correct. The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\)."
+        "feedback": "Correct. Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\)."
       },
       {
-        "text": "\\(1586\\)",
+        "text": "Class A collected ₹ \\(214\\) more than Class B",
         "correct": false,
-        "feedback": "Chose \\(1586\\). That is the total of one column only. The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\).",
-        "misconceptionId": "G4-DOUBLE:d8-D"
+        "feedback": "Chose \"Class A collected ₹ \\(214\\) more than Class B\". That drops the \\(2\\) carried from the ones into the tens when adding Class B, giving \\(1142\\) instead of \\(1162\\). Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\).",
+        "misconceptionId": "G4-CARRY:d8-D"
       }
     ],
-    "backward": "Solving addition and subtraction story problems, from earlier years.",
+    "backward": "Adding five three-digit amounts in a column and comparing two totals by subtraction, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DOUBLE:d8-A",
-        "description": "Chose \\(583\\)",
-        "rootCause": "Number Counted Twice or Left Out — That counts a row twice in one column.",
-        "remediation": "The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\)."
+        "misconceptionId": "G4-WRONGQ:d8-A",
+        "description": "Chose Class B collected ₹ \\(194\\) more than Class A",
+        "rootCause": "Wrong Value Reported — That has the right gap but the wrong class ahead.",
+        "remediation": "Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\)."
       },
       {
-        "misconceptionId": "G4-COMPARE:d8-B",
-        "description": "Chose \\(1818\\)",
-        "rootCause": "Values Not Actually Compared — That is the bigger column total, not how many more.",
-        "remediation": "The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\)."
+        "misconceptionId": "G4-STEPCOUNT:d8-B",
+        "description": "Chose Class A collected ₹ \\(1356\\) more than Class B",
+        "rootCause": "Counting Pattern Step Misapplied — That gives Class A's whole total as the gap.",
+        "remediation": "Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\)."
       },
       {
-        "misconceptionId": "G4-DOUBLE:d8-D",
-        "description": "Chose \\(1586\\)",
-        "rootCause": "Number Counted Twice or Left Out — That is the total of one column only.",
-        "remediation": "The two weekly totals are \\(1818\\) and \\(1586\\). \\(1818 − 1586 = 232\\)."
+        "misconceptionId": "G4-CARRY:d8-D",
+        "description": "Chose Class A collected ₹ \\(214\\) more than Class B",
+        "rootCause": "Carry Missed or Doubled When Adding — That drops the \\(2\\) carried from the ones into the tens when adding Class B, giving \\(1142\\) instead of \\(1162\\).",
+        "remediation": "Class A total is \\(1356\\) and Class B total is \\(1162\\), so Class A is ahead by \\(1356 − 1162 = 194\\)."
       }
     ]
   },
@@ -921,52 +921,52 @@ const diagnosticItems = [
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
     "tier": "C",
-    "question": "A number goes through these changes: add \\(99\\), take away \\(297\\), take away \\(398\\) and add \\(198\\). The result is \\(1886\\). What was the number at the start?",
+    "question": "A number has \\(349\\) taken away, then \\(502\\) added, then \\(188\\) taken away, then \\(99\\) added, and the result is \\(4260\\). What was the number at the start?",
     "options": [
       {
-        "text": "\\(2878\\)",
+        "text": "\\(5398\\)",
         "correct": false,
-        "feedback": "Chose \\(2878\\). That treats a gain as a loss when undoing it. Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\).",
+        "feedback": "Chose \\(5398\\). That adds all the numbers in the sentence to \\(4260\\), but each change must be undone with its inverse. Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\).",
         "misconceptionId": "G4-INVERSE:d9-A"
       },
       {
-        "text": "\\(1488\\)",
+        "text": "\\(4295\\)",
         "correct": false,
-        "feedback": "Chose \\(1488\\). That applies the changes forward from the end, but the start is found by undoing them. Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\).",
+        "feedback": "Chose \\(4295\\). That skips undoing the last change, + \\(99\\), so the \\(99\\) is never taken away. Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\).",
         "misconceptionId": "G4-INVERSE:d9-B"
       },
       {
-        "text": "\\(2284\\)",
+        "text": "\\(4196\\)",
         "correct": true,
-        "feedback": "Correct. Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\)."
+        "feedback": "Correct. Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\)."
       },
       {
-        "text": "\\(2482\\)",
+        "text": "\\(5200\\)",
         "correct": false,
-        "feedback": "Chose \\(2482\\). That undoes the first change with the same operation instead of the inverse. Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\).",
+        "feedback": "Chose \\(5200\\). That undoes + \\(502\\) by adding \\(502\\) again, but an addition is undone by taking away. Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\).",
         "misconceptionId": "G4-INVERSE:d9-D"
       }
     ],
-    "backward": "Finding a missing number in a sentence, from earlier years.",
+    "backward": "Working backwards through a list of changes to find the starting number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-INVERSE:d9-A",
-        "description": "Chose \\(2878\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That treats a gain as a loss when undoing it.",
-        "remediation": "Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\)."
+        "description": "Chose \\(5398\\)",
+        "rootCause": "Inverse Operation Not Used to Check — That adds all the numbers in the sentence to \\(4260\\), but each change must be undone with its inverse.",
+        "remediation": "Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\)."
       },
       {
         "misconceptionId": "G4-INVERSE:d9-B",
-        "description": "Chose \\(1488\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That applies the changes forward from the end, but the start is found by undoing them.",
-        "remediation": "Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\)."
+        "description": "Chose \\(4295\\)",
+        "rootCause": "Inverse Operation Not Used to Check — That skips undoing the last change, + \\(99\\), so the \\(99\\) is never taken away.",
+        "remediation": "Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\)."
       },
       {
         "misconceptionId": "G4-INVERSE:d9-D",
-        "description": "Chose \\(2482\\)",
-        "rootCause": "Inverse Operation Not Used to Check — That undoes the first change with the same operation instead of the inverse.",
-        "remediation": "Undo each change from the end: \\(1886 − 99 + 297 + 398 − 198 = 2284\\)."
+        "description": "Chose \\(5200\\)",
+        "rootCause": "Inverse Operation Not Used to Check — That undoes + \\(502\\) by adding \\(502\\) again, but an addition is undone by taking away.",
+        "remediation": "Undo each change from the end: \\(4260 − 99 = 4161\\), then \\(4161 + 188 = 4349\\), then \\(4349 − 502 = 3847\\), then \\(3847 + 349 = 4196\\)."
       }
     ]
   },
@@ -976,52 +976,52 @@ const diagnosticItems = [
     "cluster": "C3",
     "clusterName": "Near multiples and several numbers",
     "tier": "T",
-    "question": "A scorer wants to add these scores in pairs: \\(29\\), \\(47\\), \\(71\\), \\(53\\), \\(64\\), \\(36\\), \\(52\\), \\(48\\). Which pairing makes the total easiest?",
+    "question": "A scorer is adding \\(36\\), \\(64\\), \\(58\\), \\(71\\), \\(39\\), \\(47\\), \\(82\\) and \\(25\\) and wants a pair that makes exactly \\(100\\) to start with. Which pair should be used?",
     "options": [
       {
-        "text": "\\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\)",
+        "text": "\\(36 + 64\\)",
         "correct": true,
-        "feedback": "Correct. Every pair makes \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\). The total is \\(400\\)."
+        "feedback": "Correct. \\(36 + 64 = 100\\), because the ones \\(6 + 4\\) make ten and the tens \\(3 + 6\\) plus the carried one make ten."
       },
       {
-        "text": "\\(29 + 64\\), \\(36 + 53\\), \\(47 + 52\\), \\(48 + 71\\)",
+        "text": "\\(58 + 82\\)",
         "correct": false,
-        "feedback": "Chose \\(29 + 64\\), \\(36 + 53\\), \\(47 + 52\\), \\(48 + 71\\). That pairs the numbers so that no pair makes \\(100\\), so none of the pairs is easy to add. The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\).",
+        "feedback": "Chose \\(58 + 82\\). The ones \\(8 + 2\\) make ten, but the tens \\(5 + 8\\) are too big, and \\(58 + 82 = 140\\). The pair that makes exactly \\(100\\) is \\(36 + 64\\).",
         "misconceptionId": "G4-PAIRS:d10-B"
       },
       {
-        "text": "\\(29 + 48\\), \\(52 + 71\\), \\(53 + 47\\), \\(64 + 36\\)",
+        "text": "\\(39 + 71\\)",
         "correct": false,
-        "feedback": "Chose \\(29 + 48\\), \\(52 + 71\\), \\(53 + 47\\), \\(64 + 36\\). That has some pairs that do not make \\(100\\), so not every pair is easy to add. The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\).",
-        "misconceptionId": "G4-PAIRS:d10-C"
+        "feedback": "Chose \\(39 + 71\\). The ones \\(9 + 1\\) make ten, but the tens \\(3 + 7\\) plus the carried one are too big, and \\(39 + 71 = 110\\). The pair that makes exactly \\(100\\) is \\(36 + 64\\).",
+        "misconceptionId": "G4-CARRY:d10-C"
       },
       {
-        "text": "\\(71 + 64\\), \\(53 + 52\\), \\(48 + 47\\), \\(36 + 29\\)",
+        "text": "\\(39 + 64\\)",
         "correct": false,
-        "feedback": "Chose \\(71 + 64\\), \\(53 + 52\\), \\(48 + 47\\), \\(36 + 29\\). That pairs the biggest numbers together, so the pairs do not make \\(100\\). The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\).",
+        "feedback": "Chose \\(39 + 64\\). That is close to \\(100\\) but it does not reach it, since \\(39 + 64 = 103\\) and the ones \\(9 + 4\\) do not make ten. The pair that makes exactly \\(100\\) is \\(36 + 64\\).",
         "misconceptionId": "G4-PAIRS:d10-D"
       }
     ],
-    "backward": "Adding numbers in a good order, from earlier years.",
+    "backward": "Pairing two numbers whose ones digits make ten and whose tens then reach a hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-PAIRS:d10-B",
-        "description": "Chose \\(29 + 64\\), \\(36 + 53\\), \\(47 + 52\\), \\(48 + 71\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That pairs the numbers so that no pair makes \\(100\\), so none of the pairs is easy to add.",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\)."
+        "description": "Chose \\(58 + 82\\)",
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — The ones \\(8 + 2\\) make ten, but the tens \\(5 + 8\\) are too big, and \\(58 + 82 = 140\\).",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(36 + 64\\)."
       },
       {
-        "misconceptionId": "G4-PAIRS:d10-C",
-        "description": "Chose \\(29 + 48\\), \\(52 + 71\\), \\(53 + 47\\), \\(64 + 36\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That has some pairs that do not make \\(100\\), so not every pair is easy to add.",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\)."
+        "misconceptionId": "G4-CARRY:d10-C",
+        "description": "Chose \\(39 + 71\\)",
+        "rootCause": "Carry Missed or Doubled When Adding — The ones \\(9 + 1\\) make ten, but the tens \\(3 + 7\\) plus the carried one are too big, and \\(39 + 71 = 110\\).",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(36 + 64\\)."
       },
       {
         "misconceptionId": "G4-PAIRS:d10-D",
-        "description": "Chose \\(71 + 64\\), \\(53 + 52\\), \\(48 + 47\\), \\(36 + 29\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That pairs the biggest numbers together, so the pairs do not make \\(100\\).",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(29 + 71\\), \\(52 + 48\\), \\(53 + 47\\), \\(64 + 36\\)."
+        "description": "Chose \\(39 + 64\\)",
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That is close to \\(100\\) but it does not reach it, since \\(39 + 64 = 103\\) and the ones \\(9 + 4\\) do not make ten.",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(36 + 64\\)."
       }
     ]
   },
@@ -1042,8 +1042,8 @@ const diagnosticItems = [
       {
         "text": "\\(347\\)",
         "correct": false,
-        "feedback": "Chose \\(347\\). Counted the borrow twice in the tens when taking \\(6200 − 5843\\): \\(9 − 4 − 1 = 4\\), giving \\(347\\). The hops are \\(7\\), \\(150\\) and \\(200\\), so \\(7 + 150 + 200 = 357\\).",
-        "misconceptionId": "G4-BORROW:d11-B"
+        "feedback": "Chose \\(347\\). That drops \\(10\\) in the addition, so it is \\(10\\) less than the total. \\(7 + 150 + 200 = 357\\).",
+        "misconceptionId": "G4-OTHER:d11-B"
       },
       {
         "text": "\\(350\\)",
@@ -1057,7 +1057,7 @@ const diagnosticItems = [
         "feedback": "Correct. The hops are \\(7\\), \\(150\\) and \\(200\\). \\(7 + 150 + 200 = 357\\)."
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Hopping from a four-digit number to the next ten then the next thousand, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1067,10 +1067,10 @@ const diagnosticItems = [
         "remediation": "\\(7 + 150 + 200 = 357\\)."
       },
       {
-        "misconceptionId": "G4-BORROW:d11-B",
+        "misconceptionId": "G4-OTHER:d11-B",
         "description": "Chose \\(347\\)",
-        "rootCause": "Borrowing Error in Subtraction — Counted the borrow twice in the tens when taking \\(6200 − 5843\\): \\(9 − 4 − 1 = 4\\), giving \\(347\\).",
-        "remediation": "The hops are \\(7\\), \\(150\\) and \\(200\\), so \\(7 + 150 + 200 = 357\\)."
+        "rootCause": "Not Yet Grouped (Grade 4) — That drops \\(10\\) in the addition, so it is \\(10\\) less than the total.",
+        "remediation": "\\(7 + 150 + 200 = 357\\)."
       },
       {
         "misconceptionId": "G4-NUMLINE:d11-C",
@@ -1091,8 +1091,8 @@ const diagnosticItems = [
       {
         "text": "\\(4293\\)",
         "correct": false,
-        "feedback": "Chose \\(4293\\). Counted the first amount twice: the two amounts taken away are \\(1257\\) and \\(1779\\), and \\(1257 + 1779 + 1257 = 4293\\). Taken once, \\(4647 − 1611 = 3036\\).",
-        "misconceptionId": "G4-DOUBLE:d12-A"
+        "feedback": "Chose \\(4293\\). That uses the wrong number from the question in the subtraction. \\(4647 − 1611 = 3036\\).",
+        "misconceptionId": "G4-OTHER:d12-A"
       },
       {
         "text": "\\(3036\\)",
@@ -1108,18 +1108,18 @@ const diagnosticItems = [
       {
         "text": "\\(3026\\)",
         "correct": false,
-        "feedback": "Chose \\(3026\\). Borrowed in the tens where no borrow is needed: \\(4 − 1 − 1 = 2\\) instead of \\(4 − 1 = 3\\), giving \\(3026\\). Without the borrow, \\(4647 − 1611 = 3036\\).",
-        "misconceptionId": "G4-BORROW:d12-D"
+        "feedback": "Chose \\(3026\\). That is a slip in one column of the subtraction. \\(4647 − 1611 = 3036\\).",
+        "misconceptionId": "G4-ARITH:d12-D"
       }
     ],
-    "backward": "Adding and subtracting three-digit numbers with carrying and borrowing, from earlier years.",
+    "backward": "Finding what is left after two subtractions by using the start and the end, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-DOUBLE:d12-A",
+        "misconceptionId": "G4-OTHER:d12-A",
         "description": "Chose \\(4293\\)",
-        "rootCause": "Number Counted Twice or Left Out — Counted the first amount twice: the two amounts taken away are \\(1257\\) and \\(1779\\), and \\(1257 + 1779 + 1257 = 4293\\).",
-        "remediation": "Taken once, \\(4647 − 1611 = 3036\\)."
+        "rootCause": "Not Yet Grouped (Grade 4) — That uses the wrong number from the question in the subtraction.",
+        "remediation": "\\(4647 − 1611 = 3036\\)."
       },
       {
         "misconceptionId": "G4-MISSINGPART:d12-C",
@@ -1128,10 +1128,10 @@ const diagnosticItems = [
         "remediation": "\\(4647 − 1611 = 3036\\)."
       },
       {
-        "misconceptionId": "G4-BORROW:d12-D",
+        "misconceptionId": "G4-ARITH:d12-D",
         "description": "Chose \\(3026\\)",
-        "rootCause": "Borrowing Error in Subtraction — Borrowed in the tens where no borrow is needed: \\(4 − 1 − 1 = 2\\) instead of \\(4 − 1 = 3\\), giving \\(3026\\).",
-        "remediation": "Without the borrow, \\(4647 − 1611 = 3036\\)."
+        "rootCause": "Computation Error — That is a slip in one column of the subtraction.",
+        "remediation": "\\(4647 − 1611 = 3036\\)."
       }
     ]
   },
@@ -1141,52 +1141,52 @@ const diagnosticItems = [
     "cluster": "C4",
     "clusterName": "Estimating and checking",
     "tier": "T",
-    "question": "Before working out \\(1651 + 1289\\) exactly, a learner will round both numbers. Which place, the nearest ten or the nearest hundred, gives the estimate nearer the exact answer?",
+    "question": "Meena estimates \\(2764 + 1948\\) by rounding each number to the nearest ten. Farid rounds each number to the nearest hundred. Whose estimate is closer to the exact answer?",
     "options": [
       {
-        "text": "Nearest hundred, because it gives the bigger estimate",
+        "text": "Farid's, because rounding to the nearest hundred is the more careful rounding",
         "correct": false,
-        "feedback": "Chose \"Nearest hundred, because it gives the bigger estimate\". The bigger estimate is not always the closer one. The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer.",
+        "feedback": "Chose \"Farid's, because rounding to the nearest hundred is the more careful rounding\". Rounding to a bigger place moves each number further, so it is usually less exact. The exact answer is \\(4712\\). Meena's estimate is \\(2760 + 1950 = 4710\\), which is \\(2\\) away. Farid's is \\(2800 + 1900 = 4700\\), which is \\(12\\) away.",
         "misconceptionId": "G4-ROUND:d13-A"
       },
       {
-        "text": "Nearest ten, because its estimate is closer to the exact answer",
+        "text": "Meena's, because her estimate is \\(2\\) away from the exact answer and Farid's is \\(12\\) away",
         "correct": true,
-        "feedback": "Correct. The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer."
+        "feedback": "Correct. The exact answer is \\(4712\\). Meena's estimate is \\(2760 + 1950 = 4710\\), which is \\(2\\) away. Farid's is \\(2800 + 1900 = 4700\\), which is \\(12\\) away."
       },
       {
-        "text": "It cannot be told without the exact answer",
+        "text": "Both are equally close, because each estimate is within \\(20\\) of the exact answer",
         "correct": false,
-        "feedback": "Chose \"It cannot be told without the exact answer\". The exact answer can be worked out, so the two estimates can be compared with it. The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer.",
+        "feedback": "Chose \"Both are equally close, because each estimate is within \\(20\\) of the exact answer\". Being within \\(20\\) does not make them equally close: \\(2\\) away is closer than \\(12\\) away. The exact answer is \\(4712\\). Meena's estimate is \\(4710\\) and Farid's is \\(4700\\).",
         "misconceptionId": "G4-ROUND:d13-C"
       },
       {
-        "text": "Neither: both roundings give the same estimate",
+        "text": "Meena's, because her estimate of \\(4710\\) is the exact answer",
         "correct": false,
-        "feedback": "Chose \"Neither: both roundings give the same estimate\". The two roundings give different estimates. The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer.",
+        "feedback": "Chose \"Meena's, because her estimate of \\(4710\\) is the exact answer\". An estimate is not the exact answer here: \\(2764 + 1948 = 4712\\), not \\(4710\\). Meena's estimate is \\(2\\) away and Farid's \\(4700\\) is \\(12\\) away, so Meena's is closer but not exact.",
         "misconceptionId": "G4-ROUND:d13-D"
       }
     ],
-    "backward": "Rounding to the nearest ten and hundred, from earlier years.",
+    "backward": "Comparing how far a rounded estimate stays from the exact sum when rounding to ten or to hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:d13-A",
-        "description": "Chose Nearest hundred, because it gives the bigger estimate",
-        "rootCause": "Rounding or Significant Figures Error — Because it gives the bigger estimate\".",
-        "remediation": "The bigger estimate is not always the closer one. The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer."
+        "description": "Chose Farid's, because rounding to the nearest hundred is the more careful rounding",
+        "rootCause": "Rounding or Significant Figures Error — Because rounding to the nearest hundred is the more careful rounding\".",
+        "remediation": "Rounding to a bigger place moves each number further, so it is usually less exact. The exact answer is \\(4712\\). Meena's estimate is \\(2760 + 1950 = 4710\\), which is \\(2\\) away. Farid's is \\(2800 + 1900 = 4700\\), which is \\(12\\) away."
       },
       {
         "misconceptionId": "G4-ROUND:d13-C",
-        "description": "Chose It cannot be told without the exact answer",
-        "rootCause": "Rounding or Significant Figures Error — The exact answer can be worked out, so the two estimates can be compared with it.",
-        "remediation": "The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer."
+        "description": "Chose Both are equally close, because each estimate is within \\(20\\) of the exact answer",
+        "rootCause": "Rounding or Significant Figures Error — Because each estimate is within \\(20\\) of the exact answer\".",
+        "remediation": "Being within \\(20\\) does not make them equally close: \\(2\\) away is closer than \\(12\\) away. The exact answer is \\(4712\\). Meena's estimate is \\(4710\\) and Farid's is \\(4700\\)."
       },
       {
         "misconceptionId": "G4-ROUND:d13-D",
-        "description": "Chose Neither: both roundings give the same estimate",
-        "rootCause": "Rounding or Significant Figures Error — The two roundings give different estimates.",
-        "remediation": "The exact answer is \\(2940\\). Nearest ten gives \\(2940\\) and nearest hundred gives \\(3000\\), so the nearest ten is closer."
+        "description": "Chose Meena's, because her estimate of \\(4710\\) is the exact answer",
+        "rootCause": "Rounding or Significant Figures Error — Because her estimate of \\(4710\\) is the exact answer\".",
+        "remediation": "An estimate is not the exact answer here: \\(2764 + 1948 = 4712\\), not \\(4710\\). Meena's estimate is \\(2\\) away and Farid's \\(4700\\) is \\(12\\) away, so Meena's is closer but not exact."
       }
     ]
   },
@@ -1196,52 +1196,52 @@ const diagnosticItems = [
     "cluster": "C1",
     "clusterName": "Counting and the number line",
     "tier": "S",
-    "question": "Dev stops at \\(6930\\), then at \\(7000\\), then at \\(7150\\) along a number line. What is the distance from \\(6930\\) to \\(7150\\)?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 150\" width=\"760\" height=\"150\" role=\"img\" aria-label=\"number line from 6830 to 7250, marks every 10, empty line: only the numbers named are shown; a hop from 6930 to 7000; a hop from 7000 to 7150\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from 6830 to 7250, marks every 10, empty line: only the numbers named are shown; a hop from 6930 to 7000; a hop from 7000 to 7150</title>\n<rect width=\"760\" height=\"150\" rx=\"10\" fill=\"#effcf7\"/>\n<line x1=\"26\" y1=\"100\" x2=\"734\" y2=\"100\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<polygon points=\"20,100 30,95 30,105\" fill=\"#103a3a\"/>\n<polygon points=\"740,100 730,95 730,105\" fill=\"#103a3a\"/>\n<line class=\"tick\" data-value=\"6830\" x1=\"50.00\" y1=\"94\" x2=\"50.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6840\" x1=\"65.71\" y1=\"94\" x2=\"65.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6850\" x1=\"81.43\" y1=\"94\" x2=\"81.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6860\" x1=\"97.14\" y1=\"94\" x2=\"97.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6870\" x1=\"112.86\" y1=\"94\" x2=\"112.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6880\" x1=\"128.57\" y1=\"94\" x2=\"128.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6890\" x1=\"144.29\" y1=\"94\" x2=\"144.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6900\" x1=\"160.00\" y1=\"94\" x2=\"160.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6910\" x1=\"175.71\" y1=\"94\" x2=\"175.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6920\" x1=\"191.43\" y1=\"94\" x2=\"191.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6930\" x1=\"207.14\" y1=\"94\" x2=\"207.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6940\" x1=\"222.86\" y1=\"94\" x2=\"222.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6950\" x1=\"238.57\" y1=\"94\" x2=\"238.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6960\" x1=\"254.29\" y1=\"94\" x2=\"254.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6970\" x1=\"270.00\" y1=\"94\" x2=\"270.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6980\" x1=\"285.71\" y1=\"94\" x2=\"285.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"6990\" x1=\"301.43\" y1=\"94\" x2=\"301.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7000\" x1=\"317.14\" y1=\"94\" x2=\"317.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7010\" x1=\"332.86\" y1=\"94\" x2=\"332.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7020\" x1=\"348.57\" y1=\"94\" x2=\"348.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7030\" x1=\"364.29\" y1=\"94\" x2=\"364.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7040\" x1=\"380.00\" y1=\"94\" x2=\"380.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7050\" x1=\"395.71\" y1=\"94\" x2=\"395.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7060\" x1=\"411.43\" y1=\"94\" x2=\"411.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7070\" x1=\"427.14\" y1=\"94\" x2=\"427.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7080\" x1=\"442.86\" y1=\"94\" x2=\"442.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7090\" x1=\"458.57\" y1=\"94\" x2=\"458.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7100\" x1=\"474.29\" y1=\"94\" x2=\"474.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7110\" x1=\"490.00\" y1=\"94\" x2=\"490.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7120\" x1=\"505.71\" y1=\"94\" x2=\"505.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7130\" x1=\"521.43\" y1=\"94\" x2=\"521.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7140\" x1=\"537.14\" y1=\"94\" x2=\"537.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7150\" x1=\"552.86\" y1=\"94\" x2=\"552.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7160\" x1=\"568.57\" y1=\"94\" x2=\"568.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7170\" x1=\"584.29\" y1=\"94\" x2=\"584.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7180\" x1=\"600.00\" y1=\"94\" x2=\"600.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7190\" x1=\"615.71\" y1=\"94\" x2=\"615.71\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7200\" x1=\"631.43\" y1=\"94\" x2=\"631.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7210\" x1=\"647.14\" y1=\"94\" x2=\"647.14\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7220\" x1=\"662.86\" y1=\"94\" x2=\"662.86\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7230\" x1=\"678.57\" y1=\"94\" x2=\"678.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7240\" x1=\"694.29\" y1=\"94\" x2=\"694.29\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"7250\" x1=\"710.00\" y1=\"94\" x2=\"710.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"207.1\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"207.14\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">6930</text>\n<circle cx=\"317.1\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"317.14\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">7000</text>\n<circle cx=\"552.9\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"552.86\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">7150</text>\n<path class=\"hop\" d=\"M 207.14 94 Q 262.14 44.5 317.14 94\" fill=\"none\" stroke=\"#e8501f\" stroke-width=\"2.2\"/>\n<polygon points=\"317.1,94 311.1,85 322.1,86\" fill=\"#e8501f\"/>\n<path class=\"hop\" d=\"M 317.14 94 Q 435.00 38.0 552.86 94\" fill=\"none\" stroke=\"#e8501f\" stroke-width=\"2.2\"/>\n<polygon points=\"552.9,94 546.9,85 557.9,86\" fill=\"#e8501f\"/>\n</svg></div>",
+    "question": "On an empty number line Kavya hops from \\(4860\\) to \\(4900\\) and then from \\(4900\\) to \\(5130\\). Which statement about the distance from \\(4860\\) to \\(5130\\) is true?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 150\" width=\"760\" height=\"150\" role=\"img\" aria-label=\"number line from 4760 to 5230, marks every 10, empty line: only the numbers named are shown; a hop from 4860 to 4900; a hop from 4900 to 5130\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from 4760 to 5230, marks every 10, empty line: only the numbers named are shown; a hop from 4860 to 4900; a hop from 4900 to 5130</title>\n<rect width=\"760\" height=\"150\" rx=\"10\" fill=\"#effcf7\"/>\n<line x1=\"26\" y1=\"100\" x2=\"734\" y2=\"100\" stroke=\"#103a3a\" stroke-width=\"2\"/>\n<polygon points=\"20,100 30,95 30,105\" fill=\"#103a3a\"/>\n<polygon points=\"740,100 730,95 730,105\" fill=\"#103a3a\"/>\n<line class=\"tick\" data-value=\"4760\" x1=\"50.00\" y1=\"94\" x2=\"50.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4770\" x1=\"64.04\" y1=\"94\" x2=\"64.04\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4780\" x1=\"78.09\" y1=\"94\" x2=\"78.09\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4790\" x1=\"92.13\" y1=\"94\" x2=\"92.13\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4800\" x1=\"106.17\" y1=\"94\" x2=\"106.17\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4810\" x1=\"120.21\" y1=\"94\" x2=\"120.21\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4820\" x1=\"134.26\" y1=\"94\" x2=\"134.26\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4830\" x1=\"148.30\" y1=\"94\" x2=\"148.30\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4840\" x1=\"162.34\" y1=\"94\" x2=\"162.34\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4850\" x1=\"176.38\" y1=\"94\" x2=\"176.38\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4860\" x1=\"190.43\" y1=\"94\" x2=\"190.43\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4870\" x1=\"204.47\" y1=\"94\" x2=\"204.47\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4880\" x1=\"218.51\" y1=\"94\" x2=\"218.51\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4890\" x1=\"232.55\" y1=\"94\" x2=\"232.55\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4900\" x1=\"246.60\" y1=\"94\" x2=\"246.60\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4910\" x1=\"260.64\" y1=\"94\" x2=\"260.64\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4920\" x1=\"274.68\" y1=\"94\" x2=\"274.68\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4930\" x1=\"288.72\" y1=\"94\" x2=\"288.72\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4940\" x1=\"302.77\" y1=\"94\" x2=\"302.77\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4950\" x1=\"316.81\" y1=\"94\" x2=\"316.81\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4960\" x1=\"330.85\" y1=\"94\" x2=\"330.85\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4970\" x1=\"344.89\" y1=\"94\" x2=\"344.89\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4980\" x1=\"358.94\" y1=\"94\" x2=\"358.94\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"4990\" x1=\"372.98\" y1=\"94\" x2=\"372.98\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5000\" x1=\"387.02\" y1=\"94\" x2=\"387.02\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5010\" x1=\"401.06\" y1=\"94\" x2=\"401.06\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5020\" x1=\"415.11\" y1=\"94\" x2=\"415.11\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5030\" x1=\"429.15\" y1=\"94\" x2=\"429.15\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5040\" x1=\"443.19\" y1=\"94\" x2=\"443.19\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5050\" x1=\"457.23\" y1=\"94\" x2=\"457.23\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5060\" x1=\"471.28\" y1=\"94\" x2=\"471.28\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5070\" x1=\"485.32\" y1=\"94\" x2=\"485.32\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5080\" x1=\"499.36\" y1=\"94\" x2=\"499.36\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5090\" x1=\"513.40\" y1=\"94\" x2=\"513.40\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5100\" x1=\"527.45\" y1=\"94\" x2=\"527.45\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5110\" x1=\"541.49\" y1=\"94\" x2=\"541.49\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5120\" x1=\"555.53\" y1=\"94\" x2=\"555.53\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5130\" x1=\"569.57\" y1=\"94\" x2=\"569.57\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5140\" x1=\"583.62\" y1=\"94\" x2=\"583.62\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5150\" x1=\"597.66\" y1=\"94\" x2=\"597.66\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5160\" x1=\"611.70\" y1=\"94\" x2=\"611.70\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5170\" x1=\"625.74\" y1=\"94\" x2=\"625.74\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5180\" x1=\"639.79\" y1=\"94\" x2=\"639.79\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5190\" x1=\"653.83\" y1=\"94\" x2=\"653.83\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5200\" x1=\"667.87\" y1=\"94\" x2=\"667.87\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5210\" x1=\"681.91\" y1=\"94\" x2=\"681.91\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5220\" x1=\"695.96\" y1=\"94\" x2=\"695.96\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<line class=\"tick\" data-value=\"5230\" x1=\"710.00\" y1=\"94\" x2=\"710.00\" y2=\"106\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"190.4\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"190.43\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">4860</text>\n<circle cx=\"246.6\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"246.60\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">4900</text>\n<circle cx=\"569.6\" cy=\"100\" r=\"4.5\" fill=\"#103a3a\"/>\n<text class=\"lab\" x=\"569.57\" y=\"128\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#103a3a\">5130</text>\n<path class=\"hop\" d=\"M 190.43 94 Q 218.51 58.0 246.60 94\" fill=\"none\" stroke=\"#e8501f\" stroke-width=\"2.2\"/>\n<polygon points=\"246.6,94 240.6,85 251.6,86\" fill=\"#e8501f\"/>\n<path class=\"hop\" d=\"M 246.60 94 Q 408.09 38.0 569.57 94\" fill=\"none\" stroke=\"#e8501f\" stroke-width=\"2.2\"/>\n<polygon points=\"569.6,94 563.6,85 574.6,86\" fill=\"#e8501f\"/>\n</svg></div>",
     "options": [
       {
-        "text": "\\(220\\)",
+        "text": "It is \\(270\\), because the hops are \\(40\\) and \\(230\\)",
         "correct": true,
-        "feedback": "Correct. The first hop is \\(7000 − 6930 = 70\\) and the second hop is \\(7150 − 7000 = 150\\). \\(70 + 150 = 220\\)."
+        "feedback": "Correct. The first hop is \\(4900 − 4860 = 40\\) and the second hop is \\(5130 − 4900 = 230\\). \\(40 + 230 = 270\\)."
       },
       {
-        "text": "\\(80\\)",
+        "text": "It is \\(40\\), because only the first hop counts",
         "correct": false,
-        "feedback": "Chose \\(80\\). That takes one hop from the other, but both hops go on, so they are added: \\(70 + 150 = 220\\).",
+        "feedback": "Chose It is \\(40\\), because only the first hop counts. That is the first hop only. Add the second hop as well: \\(40 + 230 = 270\\).",
         "misconceptionId": "G4-NUMLINE:d14-B"
       },
       {
-        "text": "\\(85\\)",
+        "text": "It is \\(310\\), because the second hop is measured from \\(4860\\)",
         "correct": false,
-        "feedback": "Chose \\(85\\). That uses a second hop of \\(15\\); the second hop is \\(7150 − 7000 = 150\\). \\(70 + 150 = 220\\).",
+        "feedback": "Chose It is \\(310\\), because the second hop is measured from \\(4860\\). That counts the first hop twice; the second hop starts at \\(4900\\), so it is \\(5130 − 4900 = 230\\). \\(40 + 230 = 270\\).",
         "misconceptionId": "G4-NUMLINE:d14-C"
       },
       {
-        "text": "\\(150\\)",
+        "text": "It is \\(370\\), because the second hop is \\(330\\)",
         "correct": false,
-        "feedback": "Chose \\(150\\). That is the second hop only. Add the first hop as well: \\(70 + 150 = 220\\).",
-        "misconceptionId": "G4-NUMLINE:d14-D"
+        "feedback": "Chose It is \\(370\\), because the second hop is \\(330\\). That is a slip in \\(5130 − 4900\\), which is \\(230\\) and not \\(330\\). \\(40 + 230 = 270\\).",
+        "misconceptionId": "G4-ARITH:d14-D"
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Reading the distance between two marks on a scaled number line, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-NUMLINE:d14-B",
-        "description": "Chose \\(80\\)",
-        "rootCause": "Number Line Reading Error — That takes one hop from the other, but both hops go on, so they are added: \\(70 + 150 = 220\\).",
-        "remediation": "Work out how much one gap between marks is worth, then count the gaps from a labelled number."
+        "description": "Chose It is \\(40\\), because only the first hop counts",
+        "rootCause": "Number Line Reading Error — That is the first hop only.",
+        "remediation": "Add the second hop as well: \\(40 + 230 = 270\\)."
       },
       {
         "misconceptionId": "G4-NUMLINE:d14-C",
-        "description": "Chose \\(85\\)",
-        "rootCause": "Number Line Reading Error — That uses a second hop of \\(15\\); the second hop is \\(7150 − 7000 = 150\\).",
-        "remediation": "\\(70 + 150 = 220\\)."
+        "description": "Chose It is \\(310\\), because the second hop is measured from \\(4860\\)",
+        "rootCause": "Number Line Reading Error — That counts the first hop twice; the second hop starts at \\(4900\\), so it is \\(5130 − 4900 = 230\\).",
+        "remediation": "\\(40 + 230 = 270\\)."
       },
       {
-        "misconceptionId": "G4-NUMLINE:d14-D",
-        "description": "Chose \\(150\\)",
-        "rootCause": "Number Line Reading Error — That is the second hop only.",
-        "remediation": "Add the first hop as well: \\(70 + 150 = 220\\)."
+        "misconceptionId": "G4-ARITH:d14-D",
+        "description": "Chose It is \\(370\\), because the second hop is \\(330\\)",
+        "rootCause": "Computation Error — That is a slip in \\(5130 − 4900\\), which is \\(230\\) and not \\(330\\).",
+        "remediation": "\\(40 + 230 = 270\\)."
       }
     ]
   },
@@ -1251,52 +1251,52 @@ const diagnosticItems = [
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
     "tier": "C",
-    "question": "A total of \\(1593\\) visitors came in three days. \\(551\\) came on the first day and \\(298\\) on the second. How many more came on the third day than on the first?",
+    "question": "A factory made \\(2370\\) bolts in three shifts. The shift report says Shift \\(1\\): \\(742\\) bolts, Shift \\(2\\): \\(615\\) bolts and Shift \\(3\\): not yet counted. How many fewer bolts did Shift \\(2\\) make than Shift \\(3\\)?",
     "options": [
       {
-        "text": "\\(744\\)",
+        "text": "\\(127\\)",
         "correct": false,
-        "feedback": "Chose \\(744\\). That is the number on one of the days only, not how many more. The third day had \\(1593 − 551 − 298 = 744\\). The difference is \\(744 − 551 = 193\\).",
-        "misconceptionId": "G4-INCOMPLETE:d15-A"
+        "feedback": "Chose \\(127\\). That compares the two shifts that were counted, but the question is about Shift \\(3\\). Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\).",
+        "misconceptionId": "G4-COUNT:d15-A"
       },
       {
-        "text": "\\(2144\\)",
+        "text": "\\(1140\\)",
         "correct": false,
-        "feedback": "Chose \\(2144\\). That adds the numbers, but the question asks for how many more. The third day had \\(1593 − 551 − 298 = 744\\). The difference is \\(744 − 551 = 193\\).",
-        "misconceptionId": "G4-WRONGQ:d15-B"
+        "feedback": "Chose \\(1140\\). That takes Shift \\(2\\) away from the total twice and never takes away Shift \\(1\\). Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\).",
+        "misconceptionId": "G4-DOUBLE:d15-B"
       },
       {
-        "text": "\\(193\\)",
+        "text": "\\(398\\)",
         "correct": true,
-        "feedback": "Correct. The third day had \\(1593 − 551 − 298 = 744\\). The difference is \\(744 − 551 = 193\\)."
+        "feedback": "Correct. Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\)."
       },
       {
-        "text": "\\(183\\)",
+        "text": "\\(498\\)",
         "correct": false,
-        "feedback": "Chose \\(183\\). Counted up from \\(551\\) to \\(744\\) but made the step up to \\(600\\) only \\(39\\), when \\(600 − 551 = 49\\): \\(39 + 144 = 183\\). Counting up with \\(49\\), the difference is \\(49 + 144 = 193\\).",
-        "misconceptionId": "G4-STEPCOUNT:d15-D"
+        "feedback": "Chose \\(498\\). That is \\(100\\) more than the answer, a slip when borrowing across the zero in \\(1013 − 615\\). Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\).",
+        "misconceptionId": "G4-BORROW:d15-D"
       }
     ],
-    "backward": "Adding and subtracting in more than one step, from earlier years.",
+    "backward": "Finding a missing part by taking the known parts away from a total, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-INCOMPLETE:d15-A",
-        "description": "Chose \\(744\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That is the number on one of the days only, not how many more.",
-        "remediation": "The third day had \\(1593 − 551 − 298 = 744\\). The difference is \\(744 − 551 = 193\\)."
+        "misconceptionId": "G4-COUNT:d15-A",
+        "description": "Chose \\(127\\)",
+        "rootCause": "Counting Off-By-One — That compares the two shifts that were counted, but the question is about Shift \\(3\\).",
+        "remediation": "Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\)."
       },
       {
-        "misconceptionId": "G4-WRONGQ:d15-B",
-        "description": "Chose \\(2144\\)",
-        "rootCause": "Wrong Value Reported — That adds the numbers, but the question asks for how many more.",
-        "remediation": "The third day had \\(1593 − 551 − 298 = 744\\). The difference is \\(744 − 551 = 193\\)."
+        "misconceptionId": "G4-DOUBLE:d15-B",
+        "description": "Chose \\(1140\\)",
+        "rootCause": "Number Counted Twice or Left Out — That takes Shift \\(2\\) away from the total twice and never takes away Shift \\(1\\).",
+        "remediation": "Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\)."
       },
       {
-        "misconceptionId": "G4-STEPCOUNT:d15-D",
-        "description": "Chose \\(183\\)",
-        "rootCause": "Counting Pattern Step Misapplied — Counted up from \\(551\\) to \\(744\\) but made the step up to \\(600\\) only \\(39\\), when \\(600 − 551 = 49\\): \\(39 + 144 = 183\\).",
-        "remediation": "Counting up with \\(49\\), the difference is \\(49 + 144 = 193\\)."
+        "misconceptionId": "G4-BORROW:d15-D",
+        "description": "Chose \\(498\\)",
+        "rootCause": "Borrowing Error in Subtraction — That is \\(100\\) more than the answer, a slip when borrowing across the zero in \\(1013 − 615\\).",
+        "remediation": "Shift \\(3\\) made \\(2370 − 742 − 615 = 1013\\). The difference is \\(1013 − 615 = 398\\)."
       }
     ]
   },
@@ -1311,13 +1311,13 @@ const diagnosticItems = [
       {
         "text": "\\(2969\\)",
         "correct": false,
-        "feedback": "Chose \\(2969\\). Carried only \\(1\\) out of the ones column instead of \\(2\\): the ones make \\(29\\), so \\(9\\) is written and \\(2\\) carried, and a carry of \\(1\\) leaves the tens at \\(26\\) and the total \\(2969\\).",
-        "misconceptionId": "G4-CARRY:d16-A"
+        "feedback": "Chose \\(2969\\). That is a slip in one column. \\(719 + 358 + 474 + 841 + 587 = 2979\\).",
+        "misconceptionId": "G4-ARITH:d16-A"
       },
       {
         "text": "\\(759\\)",
         "correct": false,
-        "feedback": "Chose \\(759\\). Wrote only the last digit of each column total and carried nothing: the ones \\(29\\) gave \\(9\\), the tens \\(25\\) gave \\(5\\) and the hundreds \\(27\\) gave \\(7\\), making \\(759\\). With the carries, the total is \\(2979\\).",
+        "feedback": "Chose \\(759\\). That leaves out a carry. \\(719 + 358 + 474 + 841 + 587 = 2979\\).",
         "misconceptionId": "G4-CARRY:d16-B"
       },
       {
@@ -1332,20 +1332,20 @@ const diagnosticItems = [
         "feedback": "Correct. \\(719 + 358 + 474 + 841 + 587 = 2979\\)."
       }
     ],
-    "backward": "Adding and taking away tens and hundreds, from earlier years.",
+    "backward": "Adding five three-digit numbers by rounding up to a friendly number and adjusting, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:d16-A",
+        "misconceptionId": "G4-ARITH:d16-A",
         "description": "Chose \\(2969\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Carried only \\(1\\) out of the ones column instead of \\(2\\): the ones make \\(29\\), so \\(9\\) is written and \\(2\\) carried, and a carry of \\(1\\) leaves the tens at \\(26\\) and the total \\(2969\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "rootCause": "Computation Error — That is a slip in one column.",
+        "remediation": "\\(719 + 358 + 474 + 841 + 587 = 2979\\)."
       },
       {
         "misconceptionId": "G4-CARRY:d16-B",
         "description": "Chose \\(759\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Wrote only the last digit of each column total and carried nothing: the ones \\(29\\) gave \\(9\\), the tens \\(25\\) gave \\(5\\) and the hundreds \\(27\\) gave \\(7\\), making \\(759\\).",
-        "remediation": "With the carries, the total is \\(2979\\)."
+        "rootCause": "Carry Missed or Doubled When Adding — That leaves out a carry.",
+        "remediation": "\\(719 + 358 + 474 + 841 + 587 = 2979\\)."
       },
       {
         "misconceptionId": "G4-DOUBLE:d16-C",
@@ -1361,52 +1361,52 @@ const diagnosticItems = [
     "cluster": "C5",
     "clusterName": "Problems in context",
     "tier": "H",
-    "question": "Gita has ₹ \\(340\\). A price list shows cap (₹ \\(160\\)), clock (₹ \\(210\\)), bag (₹ \\(120\\)), kite (₹ \\(290\\)), torch (₹ \\(400\\)). Which two items can be bought together, leaving the least change, and how much change is left?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 92\" width=\"824\" height=\"92\" role=\"img\" aria-label=\"price list: cap ₹ 160; clock ₹ 210; bag ₹ 120; kite ₹ 290; torch ₹ 400; money 340\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>price list: cap ₹ 160; clock ₹ 210; bag ₹ 120; kite ₹ 290; torch ₹ 400; money 340</title>\n<rect width=\"824\" height=\"92\" rx=\"10\" fill=\"#effcf7\"/>\n<rect class=\"tag\" x=\"12\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"24\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"76.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">cap</text>\n<text class=\"price\" x=\"76.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 160</text>\n<rect class=\"tag\" x=\"150\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"162\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"214.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">clock</text>\n<text class=\"price\" x=\"214.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 210</text>\n<rect class=\"tag\" x=\"288\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"300\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"352.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">bag</text>\n<text class=\"price\" x=\"352.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 120</text>\n<rect class=\"tag\" x=\"426\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"438\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"490.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">kite</text>\n<text class=\"price\" x=\"490.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 290</text>\n<rect class=\"tag\" x=\"564\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"576\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"628.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">torch</text>\n<text class=\"price\" x=\"628.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 400</text>\n<rect class=\"purse\" x=\"706\" y=\"14\" width=\"96\" height=\"62\" rx=\"8\" fill=\"#ffe3a3\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<text x=\"754\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" fill=\"#103a3a\">money</text>\n<text class=\"price\" x=\"754\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 340</text>\n</svg></div>",
+    "question": "Kavya pays with ₹ \\(600\\). A price list shows ruler (₹ \\(45\\)), compass (₹ \\(120\\)), paint set (₹ \\(195\\)), torch (₹ \\(225\\)), kit (₹ \\(360\\)). She buys the kit and one other item, and has ₹ \\(15\\) left. Which other item did she buy?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 92\" width=\"824\" height=\"92\" role=\"img\" aria-label=\"price list: ruler ₹ 45; compass ₹ 120; paint set ₹ 195; torch ₹ 225; kit ₹ 360; money 600\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>price list: ruler ₹ 45; compass ₹ 120; paint set ₹ 195; torch ₹ 225; kit ₹ 360; money 600</title>\n<rect width=\"824\" height=\"92\" rx=\"10\" fill=\"#effcf7\"/>\n<rect class=\"tag\" x=\"12\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"24\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"76.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">ruler</text>\n<text class=\"price\" x=\"76.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 45</text>\n<rect class=\"tag\" x=\"150\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"162\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"214.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">compass</text>\n<text class=\"price\" x=\"214.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 120</text>\n<rect class=\"tag\" x=\"288\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"300\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"352.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">paint set</text>\n<text class=\"price\" x=\"352.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 195</text>\n<rect class=\"tag\" x=\"426\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"438\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"490.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">torch</text>\n<text class=\"price\" x=\"490.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 225</text>\n<rect class=\"tag\" x=\"564\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"576\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"628.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">kit</text>\n<text class=\"price\" x=\"628.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 360</text>\n<rect class=\"purse\" x=\"706\" y=\"14\" width=\"96\" height=\"62\" rx=\"8\" fill=\"#ffe3a3\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<text x=\"754\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" fill=\"#103a3a\">money</text>\n<text class=\"price\" x=\"754\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 600</text>\n</svg></div>",
     "options": [
       {
-        "text": "the cap and the clock, which cost ₹ \\(30\\) more than the money",
+        "text": "the ruler",
         "correct": false,
-        "feedback": "Chose the cap and the clock, which cost ₹ \\(30\\) more than the money. That pair costs more than the money given. Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-MONEY:d17-A"
+        "feedback": "Chose the ruler. With the ruler, \\(360 + 45\\) = ₹ \\(405\\) is spent, which leaves ₹ \\(195\\), not ₹ \\(15\\). Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch.",
+        "misconceptionId": "G4-OTHER:d17-A"
       },
       {
-        "text": "the clock and the bag, with ₹ \\(10\\) change",
+        "text": "the torch",
         "correct": true,
-        "feedback": "Correct. Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change."
+        "feedback": "Correct. Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch."
       },
       {
-        "text": "Only the bag, with ₹ \\(220\\) change",
+        "text": "the paint set",
         "correct": false,
-        "feedback": "Chose \"Only the bag, with ₹ \\(220\\) change\". That is one item only; two items are asked for. Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-PAIRS:d17-C"
+        "feedback": "Chose the paint set. With the paint set, \\(360 + 195\\) = ₹ \\(555\\) is spent, which leaves ₹ \\(45\\), not ₹ \\(15\\). Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch.",
+        "misconceptionId": "G4-OTHER:d17-C"
       },
       {
-        "text": "the kite and the torch, which cost ₹ \\(350\\) more than the money",
+        "text": "the compass",
         "correct": false,
-        "feedback": "Chose the kite and the torch, which cost ₹ \\(350\\) more than the money. That pair costs ₹ \\(290\\) + ₹ \\(400\\) = ₹ \\(690\\), well past the money given. Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-MONEY:d17-D"
+        "feedback": "Chose the compass. With the compass, \\(360 + 120\\) = ₹ \\(480\\) is spent, which leaves ₹ \\(120\\), not ₹ \\(15\\). Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch.",
+        "misconceptionId": "G4-OTHER:d17-D"
       }
     ],
-    "backward": "Working with money in rupees, from earlier years.",
+    "backward": "Working backwards from the money left to find a price paid in rupees, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-MONEY:d17-A",
-        "description": "Chose the cap and the clock, which cost ₹ \\(30\\) more than the money",
-        "rootCause": "Money Value Miscounted (Notes and Coins) — That pair costs more than the money given.",
-        "remediation": "Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-OTHER:d17-A",
+        "description": "Chose the ruler",
+        "rootCause": "Not Yet Grouped (Grade 4) — With the ruler, \\(360 + 45\\) = ₹ \\(405\\) is spent, which leaves ₹ \\(195\\), not ₹ \\(15\\).",
+        "remediation": "Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch."
       },
       {
-        "misconceptionId": "G4-PAIRS:d17-C",
-        "description": "Chose Only the bag, with ₹ \\(220\\) change",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — With ₹ \\(220\\) change\".",
-        "remediation": "That is one item only; two items are asked for. Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-OTHER:d17-C",
+        "description": "Chose the paint set",
+        "rootCause": "Not Yet Grouped (Grade 4) — With the paint set, \\(360 + 195\\) = ₹ \\(555\\) is spent, which leaves ₹ \\(45\\), not ₹ \\(15\\).",
+        "remediation": "Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch."
       },
       {
-        "misconceptionId": "G4-MONEY:d17-D",
-        "description": "Chose the kite and the torch, which cost ₹ \\(350\\) more than the money",
-        "rootCause": "Money Value Miscounted (Notes and Coins) — That pair costs ₹ \\(290\\) + ₹ \\(400\\) = ₹ \\(690\\), well past the money given.",
-        "remediation": "Of the pairs that cost no more than ₹ \\(340\\), the greatest total is ₹ \\(330\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-OTHER:d17-D",
+        "description": "Chose the compass",
+        "rootCause": "Not Yet Grouped (Grade 4) — With the compass, \\(360 + 120\\) = ₹ \\(480\\) is spent, which leaves ₹ \\(120\\), not ₹ \\(15\\).",
+        "remediation": "Spending ₹ \\(600\\) − ₹ \\(15\\) = ₹ \\(585\\) in all, and \\(585 − 360 = 225\\), which is the torch."
       }
     ]
   },
@@ -1416,52 +1416,52 @@ const diagnosticItems = [
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
     "tier": "H",
-    "question": "A four-digit number fits all these clues: my number is even; its tens digit is \\(2\\); my number minus \\(492\\) is \\(6640\\) when rounded to the nearest ten; my number plus \\(812\\) is \\(7900\\) when rounded to the nearest hundred. What is the number?",
+    "question": "Four friends guess Meera's four-digit number. Her clues are: its thousands digit is \\(6\\); its tens digit is \\(4\\); its ones digit is \\(8\\); the number plus \\(256\\) is \\(6600\\) when rounded to the nearest hundred; the number minus \\(182\\) is \\(6170\\) when rounded to the nearest ten. Whose guess fits every clue?",
     "options": [
       {
-        "text": "\\(7128\\)",
+        "text": "Arjun's guess, \\(6348\\)",
         "correct": true,
-        "feedback": "Correct. Only \\(7128\\) fits every clue."
+        "feedback": "Correct. Only \\(6348\\) fits every clue."
       },
       {
-        "text": "\\(7138\\)",
+        "text": "Bilal's guess, \\(6448\\)",
         "correct": false,
-        "feedback": "Chose \\(7138\\). Changed the tens digit from \\(2\\) to \\(3\\), giving \\(7128 + 10 = 7138\\), so the clue about a tens digit of \\(2\\) fails and \\(7138 − 492 = 6646\\) rounds to \\(6650\\), not \\(6640\\).",
+        "feedback": "Chose Bilal's guess, \\(6448\\). It fits the digit clues, but \\(6448 + 256 = 6704\\), which rounds to \\(6700\\), not \\(6600\\). Only \\(6348\\) fits every clue.",
         "misconceptionId": "G4-CLUE:d18-B"
       },
       {
-        "text": "\\(7228\\)",
+        "text": "Chitra's guess, \\(6358\\)",
         "correct": false,
-        "feedback": "Chose \\(7228\\). Changed the hundreds digit, giving \\(7128 + 100 = 7228\\), and \\(7228 + 812 = 8040\\) rounds to \\(8000\\), not \\(7900\\).",
+        "feedback": "Chose Chitra's guess, \\(6358\\). Its tens digit is \\(5\\), not \\(4\\), and \\(6358 − 182 = 6176\\), which rounds to \\(6180\\), not \\(6170\\). Only \\(6348\\) fits every clue.",
         "misconceptionId": "G4-ROUND:d18-C"
       },
       {
-        "text": "\\(8128\\)",
+        "text": "Dev's guess, \\(6349\\)",
         "correct": false,
-        "feedback": "Chose \\(8128\\). Changed the thousands digit, giving \\(7128 + 1000 = 8128\\), and \\(8128 + 812 = 8940\\) rounds to \\(8900\\), not \\(7900\\).",
-        "misconceptionId": "G4-ROUND:d18-D"
+        "feedback": "Chose Dev's guess, \\(6349\\). It fits both rounding clues, but its ones digit is \\(9\\), not \\(8\\). Only \\(6348\\) fits every clue.",
+        "misconceptionId": "G4-CLUE:d18-D"
       }
     ],
-    "backward": "Finding a missing number in a sentence, from earlier years.",
+    "backward": "Combining digit clues with rounding clues to test a four-digit number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:d18-B",
-        "description": "Chose \\(7138\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — Changed the tens digit from \\(2\\) to \\(3\\), giving \\(7128 + 10 = 7138\\), so the clue about a tens digit of \\(2\\) fails and \\(7138 − 492 = 6646\\) rounds to \\(6650\\), not \\(6640\\).",
-        "remediation": "Test your answer against every clue, one at a time, before choosing it."
+        "description": "Chose Bilal's guess, \\(6448\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It fits the digit clues, but \\(6448 + 256 = 6704\\), which rounds to \\(6700\\), not \\(6600\\).",
+        "remediation": "Only \\(6348\\) fits every clue."
       },
       {
         "misconceptionId": "G4-ROUND:d18-C",
-        "description": "Chose \\(7228\\)",
-        "rootCause": "Rounding or Significant Figures Error — Changed the hundreds digit, giving \\(7128 + 100 = 7228\\), and \\(7228 + 812 = 8040\\) rounds to \\(8000\\), not \\(7900\\).",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+        "description": "Chose Chitra's guess, \\(6358\\)",
+        "rootCause": "Rounding or Significant Figures Error — Its tens digit is \\(5\\), not \\(4\\), and \\(6358 − 182 = 6176\\), which rounds to \\(6180\\), not \\(6170\\).",
+        "remediation": "Only \\(6348\\) fits every clue."
       },
       {
-        "misconceptionId": "G4-ROUND:d18-D",
-        "description": "Chose \\(8128\\)",
-        "rootCause": "Rounding or Significant Figures Error — Changed the thousands digit, giving \\(7128 + 1000 = 8128\\), and \\(8128 + 812 = 8940\\) rounds to \\(8900\\), not \\(7900\\).",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+        "misconceptionId": "G4-CLUE:d18-D",
+        "description": "Chose Dev's guess, \\(6349\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It fits both rounding clues, but its ones digit is \\(9\\), not \\(8\\).",
+        "remediation": "Only \\(6348\\) fits every clue."
       }
     ]
   },
@@ -1471,52 +1471,52 @@ const diagnosticItems = [
     "cluster": "C2",
     "clusterName": "Written and mental methods",
     "tier": "H",
-    "question": "The sum \\(2\\)?\\(32\\) + ?\\(662 = 829\\)? has three hidden digits shown as ?, and the total is an even number. Add the three hidden digits.",
+    "question": "In the subtraction \\(8\\)?\\(65 − 34\\)?\\(8\\) = ?\\(787\\) three digits are hidden by ?. What three-digit number do the hidden digits make, reading them in the order they appear?",
     "options": [
       {
-        "text": "\\(51\\)",
+        "text": "\\(472\\)",
         "correct": false,
-        "feedback": "Chose \\(51\\). That writes the digits of the answer the wrong way round. The hidden digits are \\(6\\), \\(5\\), \\(4\\), so they add up to \\(15\\).",
-        "misconceptionId": "G4-ROUND:d19-A"
+        "feedback": "Chose \\(472\\). That writes the hidden digits in the wrong order. They appear as \\(2\\), \\(7\\), \\(4\\), so the number is \\(274\\).",
+        "misconceptionId": "G4-DIGITORDER:d19-A"
       },
       {
-        "text": "\\(20\\)",
+        "text": "\\(174\\)",
         "correct": false,
-        "feedback": "Chose \\(20\\). That takes the first digit that fits one column without checking the other columns. The hidden digits are \\(6\\), \\(5\\), \\(4\\), so they add up to \\(15\\).",
-        "misconceptionId": "G4-INCOMPLETE:d19-B"
+        "feedback": "Chose \\(174\\). That forgets the \\(1\\) that was borrowed in the hundreds column, so the first hidden digit is one too small. The completed subtraction is \\(8265 − 3478 = 4787\\), so the hidden digits are \\(2\\), \\(7\\), \\(4\\).",
+        "misconceptionId": "G4-BORROW:d19-B"
       },
       {
-        "text": "\\(14\\)",
+        "text": "\\(275\\)",
         "correct": false,
-        "feedback": "Chose \\(14\\). Counted the carry out of the hundreds twice in the thousands column: \\(2 + 4 + 2 = 8\\) made the hidden thousands digit \\(4\\) instead of \\(5\\), so \\(6 + 4 + 4 = 14\\). Counted once, the hidden digits are \\(6\\), \\(5\\), \\(4\\) and they add up to \\(15\\).",
-        "misconceptionId": "G4-CARRY:d19-C"
+        "feedback": "Chose \\(275\\). That forgets the \\(1\\) borrowed from the thousands, giving \\(8 − 3 = 5\\). The completed subtraction is \\(8265 − 3478 = 4787\\), so the hidden digits are \\(2\\), \\(7\\), \\(4\\).",
+        "misconceptionId": "G4-BORROW:d19-C"
       },
       {
-        "text": "\\(15\\)",
+        "text": "\\(274\\)",
         "correct": true,
-        "feedback": "Correct. The completed sum is \\(2632 + 5662 = 8294\\). The hidden digits are \\(6\\), \\(5\\), \\(4\\) and they add up to \\(15\\)."
+        "feedback": "Correct. The completed subtraction is \\(8265 − 3478 = 4787\\). The hidden digits are \\(2\\), \\(7\\), \\(4\\), so they make \\(274\\)."
       }
     ],
-    "backward": "Adding and subtracting three-digit numbers with carrying and borrowing, from earlier years.",
+    "backward": "Finding hidden digits in a subtraction by working column by column, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-ROUND:d19-A",
-        "description": "Chose \\(51\\)",
-        "rootCause": "Rounding or Significant Figures Error — That writes the digits of the answer the wrong way round.",
-        "remediation": "The hidden digits are \\(6\\), \\(5\\), \\(4\\), so they add up to \\(15\\)."
+        "misconceptionId": "G4-DIGITORDER:d19-A",
+        "description": "Chose \\(472\\)",
+        "rootCause": "Digits Arranged in the Wrong Order — That writes the hidden digits in the wrong order.",
+        "remediation": "They appear as \\(2\\), \\(7\\), \\(4\\), so the number is \\(274\\)."
       },
       {
-        "misconceptionId": "G4-INCOMPLETE:d19-B",
-        "description": "Chose \\(20\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That takes the first digit that fits one column without checking the other columns.",
-        "remediation": "The hidden digits are \\(6\\), \\(5\\), \\(4\\), so they add up to \\(15\\)."
+        "misconceptionId": "G4-BORROW:d19-B",
+        "description": "Chose \\(174\\)",
+        "rootCause": "Borrowing Error in Subtraction — That forgets the \\(1\\) that was borrowed in the hundreds column, so the first hidden digit is one too small.",
+        "remediation": "The completed subtraction is \\(8265 − 3478 = 4787\\), so the hidden digits are \\(2\\), \\(7\\), \\(4\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:d19-C",
-        "description": "Chose \\(14\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Counted the carry out of the hundreds twice in the thousands column: \\(2 + 4 + 2 = 8\\) made the hidden thousands digit \\(4\\) instead of \\(5\\), so \\(6 + 4 + 4 = 14\\).",
-        "remediation": "Counted once, the hidden digits are \\(6\\), \\(5\\), \\(4\\) and they add up to \\(15\\)."
+        "misconceptionId": "G4-BORROW:d19-C",
+        "description": "Chose \\(275\\)",
+        "rootCause": "Borrowing Error in Subtraction — That forgets the \\(1\\) borrowed from the thousands, giving \\(8 − 3 = 5\\).",
+        "remediation": "The completed subtraction is \\(8265 − 3478 = 4787\\), so the hidden digits are \\(2\\), \\(7\\), \\(4\\)."
       }
     ]
   },
@@ -1526,52 +1526,52 @@ const diagnosticItems = [
     "cluster": "C4",
     "clusterName": "Estimating and checking",
     "tier": "H",
-    "question": "Two budgets of ₹ \\(1000\\) and ₹ \\(1200\\) together pay for four items that cost ₹ \\(888\\), ₹ \\(482\\), ₹ \\(797\\) and ₹ \\(410\\). Round each price to the nearest hundred: is the money enough?",
+    "question": "A club has ₹ \\(1500\\) from fees and ₹ \\(1100\\) from a donation. It wants to buy four things that cost ₹ \\(487\\), ₹ \\(612\\), ₹ \\(903\\) and ₹ \\(349\\). Round each price to the nearest hundred. Is the money enough? Which statement is correct?",
     "options": [
       {
-        "text": "It cannot be told without the exact prices",
+        "text": "No, the estimate is about \\(2200\\), which is more than the donation of \\(1100\\)",
         "correct": false,
-        "feedback": "Chose \"It cannot be told without the exact prices\". An estimate is enough to decide here, because it is far from the money available. Round each to the nearest hundred and add: \\(900 + 500 + 800 + 400 = 2600\\). \\(2600\\) is more than \\(2200\\).",
+        "feedback": "Chose \"No, the estimate is about \\(2200\\), which is more than the donation of \\(1100\\)\". The estimate is worked out wrongly, by rounding every price down, and it is compared with only the donation, not all the money. Round each to the nearest hundred and add: \\(500 + 600 + 900 + 300 = 2300\\). The two sums of money total \\(1500 + 1100 = 2600\\), and \\(2300\\) is less than \\(2600\\).",
         "misconceptionId": "G4-ROUND:d20-A"
       },
       {
-        "text": "No, because two of the items together are about \\(1700\\)",
+        "text": "No, the estimate is about \\(2300\\), which is more than \\(2600\\)",
         "correct": false,
-        "feedback": "Chose \"No, because two of the items together are about \\(1700\\)\". That decides from two of the items only; every item must be counted. Round each to the nearest hundred and add: \\(900 + 500 + 800 + 400 = 2600\\). \\(2600\\) is more than \\(2200\\).",
-        "misconceptionId": "G4-DOUBLE:d20-B"
+        "feedback": "Chose \"No, the estimate is about \\(2300\\), which is more than \\(2600\\)\". The estimate is right but the comparison is the wrong way round: \\(2300\\) is less than \\(2600\\), not more. Round each to the nearest hundred and add: \\(500 + 600 + 900 + 300 = 2300\\).",
+        "misconceptionId": "G4-ROUND:d20-B"
       },
       {
-        "text": "No, the estimate is about \\(2500\\), which is more than \\(2200\\)",
+        "text": "No, the estimate is about \\(2300\\), which is more than the fees of \\(1500\\)",
         "correct": false,
-        "feedback": "Chose \"No, the estimate is about \\(2500\\), which is more than \\(2200\\)\". Rounded \\(888\\) down to \\(800\\) instead of up to \\(900\\): \\(800 + 500 + 800 + 400 = 2500\\). Rounded to the nearest hundred each, \\(900 + 500 + 800 + 400 = 2600\\).",
+        "feedback": "Chose \"No, the estimate is about \\(2300\\), which is more than the fees of \\(1500\\)\". That compares with only one of the two sums of money. The money is \\(1500 + 1100 = 2600\\), and round each to the nearest hundred gives \\(500 + 600 + 900 + 300 = 2300\\), which is less than \\(2600\\).",
         "misconceptionId": "G4-ROUND:d20-C"
       },
       {
-        "text": "No, the estimate is about \\(2600\\), which is more than \\(2200\\)",
+        "text": "Yes, the estimate is about \\(2300\\), which is less than \\(2600\\)",
         "correct": true,
-        "feedback": "Correct. Round each to the nearest hundred and add: \\(900 + 500 + 800 + 400 = 2600\\). \\(2600\\) is more than \\(2200\\)."
+        "feedback": "Correct. Round each to the nearest hundred and add: \\(500 + 600 + 900 + 300 = 2300\\). The money is \\(1500 + 1100 = 2600\\), and \\(2300\\) is less than \\(2600\\)."
       }
     ],
-    "backward": "Rounding to the nearest ten and hundred, from earlier years.",
+    "backward": "Rounding four prices in rupees to the nearest hundred to judge if money is enough, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:d20-A",
-        "description": "Chose It cannot be told without the exact prices",
-        "rootCause": "Rounding or Significant Figures Error — An estimate is enough to decide here, because it is far from the money available.",
-        "remediation": "Round each to the nearest hundred and add: \\(900 + 500 + 800 + 400 = 2600\\). \\(2600\\) is more than \\(2200\\)."
+        "description": "Chose No, the estimate is about \\(2200\\), which is more than the donation of \\(1100\\)",
+        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2200\\), which is more than the donation of \\(1100\\)\".",
+        "remediation": "The estimate is worked out wrongly, by rounding every price down, and it is compared with only the donation, not all the money. Round each to the nearest hundred and add: \\(500 + 600 + 900 + 300 = 2300\\). The two sums of money total \\(1500 + 1100 = 2600\\), and \\(2300\\) is less than \\(2600\\)."
       },
       {
-        "misconceptionId": "G4-DOUBLE:d20-B",
-        "description": "Chose No, because two of the items together are about \\(1700\\)",
-        "rootCause": "Number Counted Twice or Left Out — Because two of the items together are about \\(1700\\)\".",
-        "remediation": "That decides from two of the items only; every item must be counted. Round each to the nearest hundred and add: \\(900 + 500 + 800 + 400 = 2600\\). \\(2600\\) is more than \\(2200\\)."
+        "misconceptionId": "G4-ROUND:d20-B",
+        "description": "Chose No, the estimate is about \\(2300\\), which is more than \\(2600\\)",
+        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2300\\), which is more than \\(2600\\)\".",
+        "remediation": "The estimate is right but the comparison is the wrong way round: \\(2300\\) is less than \\(2600\\), not more. Round each to the nearest hundred and add: \\(500 + 600 + 900 + 300 = 2300\\)."
       },
       {
         "misconceptionId": "G4-ROUND:d20-C",
-        "description": "Chose No, the estimate is about \\(2500\\), which is more than \\(2200\\)",
-        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2500\\), which is more than \\(2200\\)\".",
-        "remediation": "Rounded \\(888\\) down to \\(800\\) instead of up to \\(900\\): \\(800 + 500 + 800 + 400 = 2500\\). Rounded to the nearest hundred each, \\(900 + 500 + 800 + 400 = 2600\\)."
+        "description": "Chose No, the estimate is about \\(2300\\), which is more than the fees of \\(1500\\)",
+        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2300\\), which is more than the fees of \\(1500\\)\".",
+        "remediation": "That compares with only one of the two sums of money. The money is \\(1500 + 1100 = 2600\\), and round each to the nearest hundred gives \\(500 + 600 + 900 + 300 = 2300\\), which is less than \\(2600\\)."
       }
     ]
   }
@@ -1583,52 +1583,52 @@ const recheckItems = [
     "order": 1,
     "cluster": "C2",
     "clusterName": "Written and mental methods",
-    "question": "In the sum ?\\(934 + 23\\)?\\(5 = 5\\)?\\(49\\) three digits are hidden by question marks and the total is odd. What is the sum of the three hidden digits?",
+    "question": "A shopkeeper's ledger shows \\(730\\)? − \\(2\\)?\\(54\\) = ?\\(455\\). Smudges hide three digits, each shown by ?. What three-digit number do the hidden digits make, reading them in the order they appear?",
     "options": [
       {
-        "text": "\\(4\\)",
+        "text": "\\(489\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). Counted the carry into the thousands twice: \\(5 − 2 − 2 = 1\\) made the hidden digit \\(1\\) instead of \\(2\\), so \\(1 + 1 + 2 = 4\\).",
-        "misconceptionId": "G4-CARRY:r1-A"
+        "feedback": "Chose \\(489\\). That writes the hidden digits in the wrong order. They appear as \\(9\\), \\(8\\), \\(4\\), so the number is \\(984\\).",
+        "misconceptionId": "G4-DIGITORDER:r1-A"
       },
       {
-        "text": "\\(7\\)",
+        "text": "\\(184\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). Added the carry instead of taking it away when finding the hidden thousands digit: \\(5 − 2 + 1 = 4\\) instead of \\(5 − 2 − 1 = 2\\), so \\(4 + 1 + 2 = 7\\).",
-        "misconceptionId": "G4-OPSWAP:r1-B"
+        "feedback": "Chose \\(184\\). That finds the hidden ones digit by taking \\(5 − 4 = 1\\), but the difference is smaller than the top number, so the hidden digit is found by adding: \\(5 + 4 = 9\\). The completed subtraction is \\(7309 − 2854 = 4455\\), so the hidden digits are \\(9\\), \\(8\\), \\(4\\).",
+        "misconceptionId": "G4-COMPARE:r1-B"
       },
       {
-        "text": "\\(5\\)",
+        "text": "\\(984\\)",
         "correct": true,
-        "feedback": "Correct. The completed sum is \\(2934 + 2315 = 5249\\). The hidden digits are \\(2\\), \\(1\\), \\(2\\) and they add up to \\(5\\)."
+        "feedback": "Correct. The completed subtraction is \\(7309 − 2854 = 4455\\). The hidden digits are \\(9\\), \\(8\\), \\(4\\), so they make \\(984\\)."
       },
       {
-        "text": "\\(10\\)",
+        "text": "\\(914\\)",
         "correct": false,
-        "feedback": "Chose \\(10\\). That takes the first digit that fits one column without checking the other columns. The hidden digits are \\(2\\), \\(1\\), \\(2\\), so they add up to \\(5\\).",
-        "misconceptionId": "G4-INCOMPLETE:r1-D"
+        "feedback": "Chose \\(914\\). That takes the smaller digit from the larger in the hundreds column \\((4 − 3 = 1)\\) and ignores that \\(1\\) was borrowed for the tens column. The hundreds column is \\(2\\) − ? = \\(4\\) with a borrow, so \\(12 − 8 = 4\\) and the hidden digit is \\(8\\). The completed subtraction is \\(7309 − 2854 = 4455\\), so the hidden digits are \\(9\\), \\(8\\), \\(4\\).",
+        "misconceptionId": "G4-BORROW:r1-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding hidden digits in a sum.",
+    "backward": "Earlier in this chapter the same skill was used for finding hidden digits in a subtraction.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:r1-A",
-        "description": "Chose \\(4\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Counted the carry into the thousands twice: \\(5 − 2 − 2 = 1\\) made the hidden digit \\(1\\) instead of \\(2\\), so \\(1 + 1 + 2 = 4\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-DIGITORDER:r1-A",
+        "description": "Chose \\(489\\)",
+        "rootCause": "Digits Arranged in the Wrong Order — That writes the hidden digits in the wrong order.",
+        "remediation": "They appear as \\(9\\), \\(8\\), \\(4\\), so the number is \\(984\\)."
       },
       {
-        "misconceptionId": "G4-OPSWAP:r1-B",
-        "description": "Chose \\(7\\)",
-        "rootCause": "Wrong Operation Substituted — Added the carry instead of taking it away when finding the hidden thousands digit: \\(5 − 2 + 1 = 4\\) instead of \\(5 − 2 − 1 = 2\\), so \\(4 + 1 + 2 = 7\\).",
-        "remediation": "Say in words what the question asks before calculating, and check the answer makes sense."
+        "misconceptionId": "G4-COMPARE:r1-B",
+        "description": "Chose \\(184\\)",
+        "rootCause": "Values Not Actually Compared — That finds the hidden ones digit by taking \\(5 − 4 = 1\\), but the difference is smaller than the top number, so the hidden digit is found by adding: \\(5 + 4 = 9\\).",
+        "remediation": "The completed subtraction is \\(7309 − 2854 = 4455\\), so the hidden digits are \\(9\\), \\(8\\), \\(4\\)."
       },
       {
-        "misconceptionId": "G4-INCOMPLETE:r1-D",
-        "description": "Chose \\(10\\)",
-        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That takes the first digit that fits one column without checking the other columns.",
-        "remediation": "The hidden digits are \\(2\\), \\(1\\), \\(2\\), so they add up to \\(5\\)."
+        "misconceptionId": "G4-BORROW:r1-D",
+        "description": "Chose \\(914\\)",
+        "rootCause": "Borrowing Error in Subtraction — That takes the smaller digit from the larger in the hundreds column \\((4 − 3 = 1)\\) and ignores that \\(1\\) was borrowed for the tens column.",
+        "remediation": "The hundreds column is \\(2\\) − ? = \\(4\\) with a borrow, so \\(12 − 8 = 4\\) and the hidden digit is \\(8\\). The completed subtraction is \\(7309 − 2854 = 4455\\), so the hidden digits are \\(9\\), \\(8\\), \\(4\\)."
       }
     ]
   },
@@ -1637,52 +1637,52 @@ const recheckItems = [
     "order": 2,
     "cluster": "C3",
     "clusterName": "Near multiples and several numbers",
-    "question": "The cricket scores \\(29\\), \\(41\\), \\(75\\), \\(59\\), \\(71\\), \\(58\\), \\(25\\), \\(42\\) are put in pairs to be added. Which pairing is easiest?",
+    "question": "Aarav has a ₹ \\(100\\) note and wants to spend all of it on exactly two stickers. The stickers cost ₹ \\(57\\), ₹ \\(43\\), ₹ \\(28\\), ₹ \\(62\\), ₹ \\(31\\), ₹ \\(75\\), ₹ \\(48\\) and ₹ \\(51\\). Which two stickers should he buy?",
     "options": [
       {
-        "text": "\\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\)",
+        "text": "the ₹ \\(57\\) sticker and the ₹ \\(43\\) sticker",
         "correct": true,
-        "feedback": "Correct. Every pair makes \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\). The total is \\(400\\)."
+        "feedback": "Correct. The ones \\(7 + 3\\) make ten, and the tens \\(5 + 4\\) plus the carried one make ten tens, so \\(57 + 43 = 100\\)."
       },
       {
-        "text": "\\(29 + 41\\), \\(75 + 59\\), \\(71 + 58\\), \\(25 + 42\\)",
+        "text": "the ₹ \\(28\\) sticker and the ₹ \\(62\\) sticker",
         "correct": false,
-        "feedback": "Chose \\(29 + 41\\), \\(75 + 59\\), \\(71 + 58\\), \\(25 + 42\\). That pairs numbers that stand next to each other in the list, so the pairs do not make \\(100\\). The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\).",
-        "misconceptionId": "G4-PAIRS:r2-B"
+        "feedback": "Chose the ₹ \\(28\\) sticker and the ₹ \\(62\\) sticker. The ones \\(8 + 2\\) make ten, but the tens \\(2 + 6\\) plus the carried one reach only nine tens, so \\(28 + 62 = 90\\), which is ₹ \\(10\\) short. The pair that makes exactly \\(100\\) is \\(57 + 43\\).",
+        "misconceptionId": "G4-CARRY:r2-B"
       },
       {
-        "text": "\\(25 + 58\\), \\(29 + 59\\), \\(41 + 71\\), \\(42 + 75\\)",
+        "text": "the ₹ \\(31\\) sticker and the ₹ \\(75\\) sticker",
         "correct": false,
-        "feedback": "Chose \\(25 + 58\\), \\(29 + 59\\), \\(41 + 71\\), \\(42 + 75\\). That has pairs that do not make a multiple of ten. The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\).",
-        "misconceptionId": "G4-PAIRS:r2-C"
+        "feedback": "Chose the ₹ \\(31\\) sticker and the ₹ \\(75\\) sticker. The tens \\(3 + 7\\) make ten tens, but that ignores the ones, and the ones \\(1 + 5\\) add six more, so \\(31 + 75 = 106\\). The pair that makes exactly \\(100\\) is \\(57 + 43\\).",
+        "misconceptionId": "G4-INCOMPLETE:r2-C"
       },
       {
-        "text": "\\(75 + 71\\), \\(59 + 58\\), \\(42 + 41\\), \\(29 + 25\\)",
+        "text": "the ₹ \\(48\\) sticker and the ₹ \\(51\\) sticker",
         "correct": false,
-        "feedback": "Chose \\(75 + 71\\), \\(59 + 58\\), \\(42 + 41\\), \\(29 + 25\\). That pairs the biggest numbers together, so the pairs do not make \\(100\\). The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\).",
+        "feedback": "Chose the ₹ \\(48\\) sticker and the ₹ \\(51\\) sticker. The tens add to nine and the ones add to nine, which looks close, but \\(48 + 51 = 99\\), which is ₹ \\(1\\) short, because the ones \\(8 + 1\\) do not make ten. The pair that makes exactly \\(100\\) is \\(57 + 43\\).",
         "misconceptionId": "G4-PAIRS:r2-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for choosing the easiest pairing to add several numbers.",
+    "backward": "Earlier in this chapter the same skill was used for finding a pair of numbers that makes exactly \\(100\\).",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r2-B",
-        "description": "Chose \\(29 + 41\\), \\(75 + 59\\), \\(71 + 58\\), \\(25 + 42\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That pairs numbers that stand next to each other in the list, so the pairs do not make \\(100\\).",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\)."
+        "misconceptionId": "G4-CARRY:r2-B",
+        "description": "Chose the ₹ \\(28\\) sticker and the ₹ \\(62\\) sticker",
+        "rootCause": "Carry Missed or Doubled When Adding — The ones \\(8 + 2\\) make ten, but the tens \\(2 + 6\\) plus the carried one reach only nine tens, so \\(28 + 62 = 90\\), which is ₹ \\(10\\) short.",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(57 + 43\\)."
       },
       {
-        "misconceptionId": "G4-PAIRS:r2-C",
-        "description": "Chose \\(25 + 58\\), \\(29 + 59\\), \\(41 + 71\\), \\(42 + 75\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That has pairs that do not make a multiple of ten.",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\)."
+        "misconceptionId": "G4-INCOMPLETE:r2-C",
+        "description": "Chose the ₹ \\(31\\) sticker and the ₹ \\(75\\) sticker",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — The tens \\(3 + 7\\) make ten tens, but that ignores the ones, and the ones \\(1 + 5\\) add six more, so \\(31 + 75 = 106\\).",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(57 + 43\\)."
       },
       {
         "misconceptionId": "G4-PAIRS:r2-D",
-        "description": "Chose \\(75 + 71\\), \\(59 + 58\\), \\(42 + 41\\), \\(29 + 25\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That pairs the biggest numbers together, so the pairs do not make \\(100\\).",
-        "remediation": "The easiest pairs are the ones that make \\(100\\): \\(42 + 58\\), \\(25 + 75\\), \\(29 + 71\\), \\(41 + 59\\)."
+        "description": "Chose the ₹ \\(48\\) sticker and the ₹ \\(51\\) sticker",
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — The tens add to nine and the ones add to nine, which looks close, but \\(48 + 51 = 99\\), which is ₹ \\(1\\) short, because the ones \\(8 + 1\\) do not make ten.",
+        "remediation": "The pair that makes exactly \\(100\\) is \\(57 + 43\\)."
       }
     ]
   },
@@ -1691,52 +1691,52 @@ const recheckItems = [
     "order": 3,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "At a uniform shop a learner finds the difference between ₹ \\(7219\\) and ₹ \\(2190\\). Which method is best, and why?",
+    "question": "Hari finds the difference between two match crowds by counting up from the smaller number. For which pair of crowds is counting up the quickest way to find the difference?",
     "options": [
       {
-        "text": "Use the column method, because the numbers are not close and not near multiples",
+        "text": "\\(7991\\) and \\(8004\\)",
         "correct": true,
-        "feedback": "Correct. The quickest method here is: Use the column method, because the numbers are not close and not near multiples."
+        "feedback": "Correct. \\(7991\\) to \\(8000\\) is \\(9\\) and \\(8000\\) to \\(8004\\) is \\(4\\) more, so the difference is \\(13\\) in two short hops."
       },
       {
-        "text": "Use the column method, because it is the first method that was taught",
+        "text": "\\(5130\\) and \\(5960\\)",
         "correct": false,
-        "feedback": "Chose \"Use the column method, because it is the first method that was taught\". That picks the right method but gives a reason that does not fit these numbers. The quickest method here is: Use the column method, because the numbers are not close and not near multiples.",
-        "misconceptionId": "G4-PAIRS:r3-B"
+        "feedback": "Chose \\(5130\\) and \\(5960\\). Both numbers start with \\(5\\) thousand, but that does not make them close: the difference is \\(830\\), which is a long way to count up. Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\).",
+        "misconceptionId": "G4-COUNT:r3-B"
       },
       {
-        "text": "Estimate by rounding both numbers, because an estimate is quick to find",
+        "text": "\\(4821\\) and \\(1248\\)",
         "correct": false,
-        "feedback": "Chose \"Estimate by rounding both numbers, because an estimate is quick to find\". An estimate does not give the exact difference that is asked for. The quickest method here is: Use the column method, because the numbers are not close and not near multiples.",
-        "misconceptionId": "G4-ROUND:r3-C"
+        "feedback": "Chose \\(4821\\) and \\(1248\\). These two numbers use the same four digits, but the digits are in different places, so the numbers are far apart and the difference is \\(3573\\). Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\).",
+        "misconceptionId": "G4-COUNT:r3-C"
       },
       {
-        "text": "Use the column method on every column in full, because it is the only method that gives an exact answer",
+        "text": "\\(9000\\) and \\(4200\\)",
         "correct": false,
-        "feedback": "Chose \"Use the column method on every column in full, because it is the only method that gives an exact answer\". Claims too much for one method: counting up and adjusting also give exact answers. The reason for choosing columns here is that the numbers are neither close together nor near a multiple.",
-        "misconceptionId": "G4-PAIRS:r3-D"
+        "feedback": "Chose \\(9000\\) and \\(4200\\). \\(9000\\) is a round number, but the difference is \\(4800\\), which is far too long to count up. Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\).",
+        "misconceptionId": "G4-ROUND:r3-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for choosing a method.",
+    "backward": "Earlier in this chapter the same skill was used for spotting which pair of four-digit numbers is close enough to count up quickly.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r3-B",
-        "description": "Chose Use the column method, because it is the first method that was taught",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Because it is the first method that was taught\".",
-        "remediation": "That picks the right method but gives a reason that does not fit these numbers. The quickest method here is: Use the column method, because the numbers are not close and not near multiples."
+        "misconceptionId": "G4-COUNT:r3-B",
+        "description": "Chose \\(5130\\) and \\(5960\\)",
+        "rootCause": "Counting Off-By-One — Both numbers start with \\(5\\) thousand, but that does not make them close: the difference is \\(830\\), which is a long way to count up.",
+        "remediation": "Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\)."
       },
       {
-        "misconceptionId": "G4-ROUND:r3-C",
-        "description": "Chose Estimate by rounding both numbers, because an estimate is quick to find",
-        "rootCause": "Rounding or Significant Figures Error — Because an estimate is quick to find\".",
-        "remediation": "An estimate does not give the exact difference that is asked for. The quickest method here is: Use the column method, because the numbers are not close and not near multiples."
+        "misconceptionId": "G4-COUNT:r3-C",
+        "description": "Chose \\(4821\\) and \\(1248\\)",
+        "rootCause": "Counting Off-By-One — These two numbers use the same four digits, but the digits are in different places, so the numbers are far apart and the difference is \\(3573\\).",
+        "remediation": "Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\)."
       },
       {
-        "misconceptionId": "G4-PAIRS:r3-D",
-        "description": "Chose Use the column method on every column in full, because it is the only method that gives an exact answer",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — Because it is the only method that gives an exact answer\".",
-        "remediation": "Claims too much for one method: counting up and adjusting also give exact answers. The reason for choosing columns here is that the numbers are neither close together nor near a multiple."
+        "misconceptionId": "G4-ROUND:r3-D",
+        "description": "Chose \\(9000\\) and \\(4200\\)",
+        "rootCause": "Rounding or Significant Figures Error — \\(9000\\) is a round number, but the difference is \\(4800\\), which is far too long to count up.",
+        "remediation": "Counting up is quick only when the numbers are close, as with \\(7991\\) and \\(8004\\), where the difference is \\(13\\)."
       }
     ]
   },
@@ -1745,52 +1745,52 @@ const recheckItems = [
     "order": 4,
     "cluster": "C4",
     "clusterName": "Estimating and checking",
-    "question": "A village mela collects ₹ \\(1400\\) in week one and ₹ \\(1000\\) in week two. Is that enough for items costing ₹ \\(278\\), ₹ \\(391\\), ₹ \\(450\\) and ₹ \\(775\\)? Estimate by rounding to the nearest hundred.",
+    "question": "A class has ₹ \\(1200\\) collected from parents and ₹ \\(900\\) from a school fund for a trip. The bus costs ₹ \\(462\\), lunch costs ₹ \\(538\\), entry costs ₹ \\(651\\) and a guide costs ₹ \\(487\\). Round each cost to the nearest hundred. Is the money enough? Which statement is correct?",
     "options": [
       {
-        "text": "Yes, the estimate is about \\(2100\\), which is less than \\(2400\\)",
+        "text": "Yes, the estimate is about \\(1700\\), which is less than \\(2100\\)",
         "correct": false,
-        "feedback": "Chose \"Yes, the estimate is about \\(2100\\), which is less than \\(2400\\)\". Rounded \\(775\\) up twice over, to \\(900\\) instead of \\(800\\): \\(300 + 400 + 500 + 900 = 2100\\). Rounded to the nearest hundred each, the estimate is \\(2000\\).",
+        "feedback": "Chose \"Yes, the estimate is about \\(1700\\), which is less than \\(2100\\)\". That leaves out one of the four costs, so the estimate is too small and the verdict is wrong. Round each to the nearest hundred and add all four: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\).",
         "misconceptionId": "G4-ROUND:r4-A"
       },
       {
-        "text": "Yes, because the dearest item alone is about \\(800\\)",
+        "text": "Yes, the estimate is about \\(2140\\), which is close enough to \\(2100\\)",
         "correct": false,
-        "feedback": "Chose \"Yes, because the dearest item alone is about \\(800\\)\". That decides from one item only; every item must be counted. Round each to the nearest hundred and add: \\(300 + 400 + 500 + 800 = 2000\\). \\(2000\\) is less than \\(2400\\).",
+        "feedback": "Chose \"Yes, the estimate is about \\(2140\\), which is close enough to \\(2100\\)\". That rounds each cost to the nearest ten, but the question asks for the nearest hundred, and being close to the money is not the same as being less than it. Round each to the nearest hundred and add: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\).",
         "misconceptionId": "G4-ROUND:r4-B"
       },
       {
-        "text": "Yes, the estimate is about \\(2000\\), which is less than \\(2400\\)",
+        "text": "No, the estimate is about \\(2200\\), which is more than \\(2100\\)",
         "correct": true,
-        "feedback": "Correct. Round each to the nearest hundred and add: \\(300 + 400 + 500 + 800 = 2000\\). \\(2000\\) is less than \\(2400\\)."
+        "feedback": "Correct. Round each to the nearest hundred and add: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\)."
       },
       {
-        "text": "No, the estimate is about \\(2000\\), which is less than \\(2400\\)",
+        "text": "Yes, because the parents' ₹ \\(1200\\) alone is enough for all four costs",
         "correct": false,
-        "feedback": "Chose \"No, the estimate is about \\(2000\\), which is less than \\(2400\\)\". That has the opposite verdict to what the estimate shows. Round each to the nearest hundred and add: \\(300 + 400 + 500 + 800 = 2000\\). \\(2000\\) is less than \\(2400\\).",
+        "feedback": "Chose \"Yes, because the parents' ₹ \\(1200\\) alone is enough for all four costs\". That ignores the school fund and the size of the bill. The four costs come to about \\(2200\\), far more than \\(1200\\). Round each to the nearest hundred and add: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\).",
         "misconceptionId": "G4-ROUND:r4-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for estimating whether an amount is enough.",
+    "backward": "Earlier in this chapter the same skill was used for rounding four prices to the nearest hundred to judge whether money is enough.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:r4-A",
-        "description": "Chose Yes, the estimate is about \\(2100\\), which is less than \\(2400\\)",
-        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2100\\), which is less than \\(2400\\)\".",
-        "remediation": "Rounded \\(775\\) up twice over, to \\(900\\) instead of \\(800\\): \\(300 + 400 + 500 + 900 = 2100\\). Rounded to the nearest hundred each, the estimate is \\(2000\\)."
+        "description": "Chose Yes, the estimate is about \\(1700\\), which is less than \\(2100\\)",
+        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(1700\\), which is less than \\(2100\\)\".",
+        "remediation": "That leaves out one of the four costs, so the estimate is too small and the verdict is wrong. Round each to the nearest hundred and add all four: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\)."
       },
       {
         "misconceptionId": "G4-ROUND:r4-B",
-        "description": "Chose Yes, because the dearest item alone is about \\(800\\)",
-        "rootCause": "Rounding or Significant Figures Error — Because the dearest item alone is about \\(800\\)\".",
-        "remediation": "That decides from one item only; every item must be counted. Round each to the nearest hundred and add: \\(300 + 400 + 500 + 800 = 2000\\). \\(2000\\) is less than \\(2400\\)."
+        "description": "Chose Yes, the estimate is about \\(2140\\), which is close enough to \\(2100\\)",
+        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2140\\), which is close enough to \\(2100\\)\".",
+        "remediation": "That rounds each cost to the nearest ten, but the question asks for the nearest hundred, and being close to the money is not the same as being less than it. Round each to the nearest hundred and add: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\)."
       },
       {
         "misconceptionId": "G4-ROUND:r4-D",
-        "description": "Chose No, the estimate is about \\(2000\\), which is less than \\(2400\\)",
-        "rootCause": "Rounding or Significant Figures Error — The estimate is about \\(2000\\), which is less than \\(2400\\)\".",
-        "remediation": "That has the opposite verdict to what the estimate shows. Round each to the nearest hundred and add: \\(300 + 400 + 500 + 800 = 2000\\). \\(2000\\) is less than \\(2400\\)."
+        "description": "Chose Yes, because the parents' ₹ \\(1200\\) alone is enough for all four costs",
+        "rootCause": "Rounding or Significant Figures Error — Because the parents' ₹ \\(1200\\) alone is enough for all four costs\".",
+        "remediation": "That ignores the school fund and the size of the bill. The four costs come to about \\(2200\\), far more than \\(1200\\). Round each to the nearest hundred and add: \\(500 + 500 + 700 + 500 = 2200\\). The money is \\(1200 + 900 = 2100\\), and \\(2200\\) is more than \\(2100\\)."
       }
     ]
   },
@@ -1799,52 +1799,52 @@ const recheckItems = [
     "order": 5,
     "cluster": "C6",
     "clusterName": "Mixed problems and reasoning",
-    "question": "A four-digit number fits all these clues: my number plus \\(496\\) is \\(4000\\) when rounded to the nearest hundred; my number is odd; my number minus \\(488\\) is \\(3070\\) when rounded to the nearest ten. What is the number?",
+    "question": "Aman's bicycle lock has a four-digit code. Its thousands digit is \\(5\\); its hundreds digit is \\(6\\); its ones digit is \\(7\\); the code plus \\(238\\) is \\(5900\\) when rounded to the nearest hundred; the code minus \\(44\\) is \\(5650\\) when rounded to the nearest ten. Which code opens the lock?",
     "options": [
       {
-        "text": "\\(3455\\)",
+        "text": "\\(5687\\)",
         "correct": false,
-        "feedback": "Chose \\(3455\\). Stopped after two clues: \\(3455\\) is odd and \\(3455 + 496 = 3951\\) rounds to \\(4000\\), but \\(3455 − 488 = 2967\\) rounds to \\(2970\\), not \\(3070\\).",
+        "feedback": "Chose \\(5687\\). It fits the digit clues, but \\(5687 − 44 = 5643\\), which rounds down to \\(5640\\), not \\(5650\\). Rounding up the \\(3\\) in the ones place is a mistake. Only \\(5697\\) fits every clue.",
         "misconceptionId": "G4-CLUE:r5-A"
       },
       {
-        "text": "\\(3553\\)",
+        "text": "\\(5697\\)",
         "correct": true,
-        "feedback": "Correct. Only \\(3553\\) fits every clue."
+        "feedback": "Correct. Only \\(5697\\) fits every clue: \\(5697 + 238 = 5935\\), which rounds to \\(5900\\), and \\(5697 − 44 = 5653\\), which rounds to \\(5650\\)."
       },
       {
-        "text": "\\(3535\\)",
+        "text": "\\(5607\\)",
         "correct": false,
-        "feedback": "Chose \\(3535\\). That swaps the tens and ones digits, so one clue fails. Only \\(3553\\) fits every clue.",
-        "misconceptionId": "G4-CLUE:r5-C"
+        "feedback": "Chose \\(5607\\). That adds \\(44\\) instead of taking it away: \\(5607 + 44 = 5651\\) would round to \\(5650\\). But the clue says minus, and \\(5607 − 44 = 5563\\), which rounds to \\(5560\\), not \\(5650\\). Only \\(5697\\) fits every clue.",
+        "misconceptionId": "G4-OPSWAP:r5-C"
       },
       {
-        "text": "\\(3563\\)",
+        "text": "\\(5695\\)",
         "correct": false,
-        "feedback": "Chose \\(3563\\). Changed the tens digit, giving \\(3553 + 10 = 3563\\), and \\(3563 − 488 = 3075\\) rounds to \\(3080\\), not \\(3070\\).",
-        "misconceptionId": "G4-ROUND:r5-D"
+        "feedback": "Chose \\(5695\\). It fits both rounding clues, but its ones digit is \\(5\\), not \\(7\\). Only \\(5697\\) fits every clue.",
+        "misconceptionId": "G4-CLUE:r5-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding a number from several clues.",
+    "backward": "Earlier in this chapter the same skill was used for combining digit clues with rounding clues to find a four-digit number.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:r5-A",
-        "description": "Chose \\(3455\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — Stopped after two clues: \\(3455\\) is odd and \\(3455 + 496 = 3951\\) rounds to \\(4000\\), but \\(3455 − 488 = 2967\\) rounds to \\(2970\\), not \\(3070\\).",
-        "remediation": "Test your answer against every clue, one at a time, before choosing it."
+        "description": "Chose \\(5687\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It fits the digit clues, but \\(5687 − 44 = 5643\\), which rounds down to \\(5640\\), not \\(5650\\).",
+        "remediation": "Rounding up the \\(3\\) in the ones place is a mistake. Only \\(5697\\) fits every clue."
       },
       {
-        "misconceptionId": "G4-CLUE:r5-C",
-        "description": "Chose \\(3535\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — That swaps the tens and ones digits, so one clue fails.",
-        "remediation": "Only \\(3553\\) fits every clue."
+        "misconceptionId": "G4-OPSWAP:r5-C",
+        "description": "Chose \\(5607\\)",
+        "rootCause": "Wrong Operation Substituted — That adds \\(44\\) instead of taking it away: \\(5607 + 44 = 5651\\) would round to \\(5650\\).",
+        "remediation": "But the clue says minus, and \\(5607 − 44 = 5563\\), which rounds to \\(5560\\), not \\(5650\\). Only \\(5697\\) fits every clue."
       },
       {
-        "misconceptionId": "G4-ROUND:r5-D",
-        "description": "Chose \\(3563\\)",
-        "rootCause": "Rounding or Significant Figures Error — Changed the tens digit, giving \\(3553 + 10 = 3563\\), and \\(3563 − 488 = 3075\\) rounds to \\(3080\\), not \\(3070\\).",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+        "misconceptionId": "G4-CLUE:r5-D",
+        "description": "Chose \\(5695\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — It fits both rounding clues, but its ones digit is \\(5\\), not \\(7\\).",
+        "remediation": "Only \\(5697\\) fits every clue."
       }
     ]
   },
@@ -1853,52 +1853,52 @@ const recheckItems = [
     "order": 6,
     "cluster": "C4",
     "clusterName": "Estimating and checking",
-    "question": "A uniform shop takes ₹ \\(2545\\) and then another ₹ \\(4655\\). To estimate the total in rupees, which rounding is closer: to the nearest ten or to the nearest hundred? The numbers are \\(2545\\) and \\(4655\\).",
+    "question": "A shopkeeper had \\(6385\\) notebooks and sold \\(2748\\). To estimate how many are left, which rounding gives the closer estimate, and why: to the nearest ten or to the nearest hundred?",
     "options": [
       {
-        "text": "Nearest hundred, because its estimate is closer to the exact answer",
+        "text": "Nearest ten, because its estimate of \\(3640\\) is \\(3\\) away from the exact answer and the other estimate is \\(63\\) away",
         "correct": true,
-        "feedback": "Correct. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer."
+        "feedback": "Correct. The exact answer is \\(3637\\). Nearest ten gives \\(6390 − 2750 = 3640\\), which is \\(3\\) away. Nearest hundred gives \\(6400 − 2700 = 3700\\), which is \\(63\\) away."
       },
       {
-        "text": "Nearest ten, because it gives the bigger estimate",
+        "text": "Nearest hundred, because its estimate of \\(3700\\) is a round number that is easier to use",
         "correct": false,
-        "feedback": "Chose \"Nearest ten, because it gives the bigger estimate\". The bigger estimate is not always the closer one. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer.",
+        "feedback": "Chose \"Nearest hundred, because its estimate of \\(3700\\) is a round number that is easier to use\". An easier number does not make the estimate closer; closeness to the exact answer is what counts. The exact answer is \\(3637\\). Nearest ten gives \\(3640\\), which is \\(3\\) away, and nearest hundred gives \\(3700\\), which is \\(63\\) away.",
         "misconceptionId": "G4-ROUND:r6-B"
       },
       {
-        "text": "Nearest ten, because its estimate is closer to the exact answer",
+        "text": "Nearest ten, because its estimate of \\(3630\\) is \\(7\\) away from the exact answer",
         "correct": false,
-        "feedback": "Chose \"Nearest ten, because its estimate is closer to the exact answer\". That picks the other place; its estimate is further from the exact answer. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer.",
+        "feedback": "Chose \"Nearest ten, because its estimate of \\(3630\\) is \\(7\\) away from the exact answer\". That rounds \\(6385\\) down to \\(6380\\), but \\(6385\\) rounds up to \\(6390\\) because the ones digit is \\(5\\). The exact answer is \\(3637\\). Nearest ten gives \\(6390 − 2750 = 3640\\), which is \\(3\\) away.",
         "misconceptionId": "G4-ROUND:r6-C"
       },
       {
-        "text": "Nearest hundred, because it rounds more of the digits",
+        "text": "Neither is closer, because both estimates are bigger than the exact answer",
         "correct": false,
-        "feedback": "Chose \"Nearest hundred, because it rounds more of the digits\". That picks the right place but gives a wrong reason: closeness to the exact answer is what counts. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer.",
+        "feedback": "Chose \"Neither is closer, because both estimates are bigger than the exact answer\". Being on the same side of the exact answer does not make estimates equally close. The exact answer is \\(3637\\). Nearest ten gives \\(3640\\), which is \\(3\\) away, and nearest hundred gives \\(3700\\), which is \\(63\\) away, so the nearest ten is closer.",
         "misconceptionId": "G4-ROUND:r6-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for choosing the rounding that gives the closer estimate.",
+    "backward": "Earlier in this chapter the same skill was used for comparing rounding to the nearest ten with rounding to the nearest hundred to see which estimate is closer to the exact answer.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:r6-B",
-        "description": "Chose Nearest ten, because it gives the bigger estimate",
-        "rootCause": "Rounding or Significant Figures Error — Because it gives the bigger estimate\".",
-        "remediation": "The bigger estimate is not always the closer one. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer."
+        "description": "Chose Nearest hundred, because its estimate of \\(3700\\) is a round number that is easier to use",
+        "rootCause": "Rounding or Significant Figures Error — Because its estimate of \\(3700\\) is a round number that is easier to use\".",
+        "remediation": "An easier number does not make the estimate closer; closeness to the exact answer is what counts. The exact answer is \\(3637\\). Nearest ten gives \\(3640\\), which is \\(3\\) away, and nearest hundred gives \\(3700\\), which is \\(63\\) away."
       },
       {
         "misconceptionId": "G4-ROUND:r6-C",
-        "description": "Chose Nearest ten, because its estimate is closer to the exact answer",
-        "rootCause": "Rounding or Significant Figures Error — Because its estimate is closer to the exact answer\".",
-        "remediation": "That picks the other place; its estimate is further from the exact answer. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer."
+        "description": "Chose Nearest ten, because its estimate of \\(3630\\) is \\(7\\) away from the exact answer",
+        "rootCause": "Rounding or Significant Figures Error — Because its estimate of \\(3630\\) is \\(7\\) away from the exact answer\".",
+        "remediation": "That rounds \\(6385\\) down to \\(6380\\), but \\(6385\\) rounds up to \\(6390\\) because the ones digit is \\(5\\). The exact answer is \\(3637\\). Nearest ten gives \\(6390 − 2750 = 3640\\), which is \\(3\\) away."
       },
       {
         "misconceptionId": "G4-ROUND:r6-D",
-        "description": "Chose Nearest hundred, because it rounds more of the digits",
-        "rootCause": "Rounding or Significant Figures Error — Because it rounds more of the digits\".",
-        "remediation": "That picks the right place but gives a wrong reason: closeness to the exact answer is what counts. The exact answer is \\(7200\\). Nearest ten gives \\(7210\\) and nearest hundred gives \\(7200\\), so the nearest hundred is closer."
+        "description": "Chose Neither is closer, because both estimates are bigger than the exact answer",
+        "rootCause": "Rounding or Significant Figures Error — Because both estimates are bigger than the exact answer\".",
+        "remediation": "Being on the same side of the exact answer does not make estimates equally close. The exact answer is \\(3637\\). Nearest ten gives \\(3640\\), which is \\(3\\) away, and nearest hundred gives \\(3700\\), which is \\(63\\) away, so the nearest ten is closer."
       }
     ]
   },
@@ -1907,30 +1907,30 @@ const recheckItems = [
     "order": 7,
     "cluster": "C3",
     "clusterName": "Near multiples and several numbers",
-    "question": "A village fund collects ₹ \\(282\\), ₹ \\(289\\), ₹ \\(884\\), ₹ \\(522\\) and ₹ \\(375\\) from five wards. How many rupees is that in all?",
+    "question": "A temple trust receives donations of ₹ \\(636\\), ₹ \\(248\\), ₹ \\(785\\), ₹ \\(519\\) and ₹ \\(462\\) on five days. How many rupees is that in all?",
     "options": [
       {
-        "text": "\\(3236\\)",
+        "text": "\\(3435\\)",
         "correct": false,
-        "feedback": "Chose \\(3236\\). That counts one number twice. \\(282 + 289 + 884 + 522 + 375 = 2352\\).",
+        "feedback": "Chose \\(3435\\). That counts one donation twice. \\(636 + 248 + 785 + 519 + 462 = 2650\\).",
         "misconceptionId": "G4-DOUBLE:r7-A"
       },
       {
-        "text": "\\(1781\\)",
+        "text": "\\(1726\\)",
         "correct": false,
-        "feedback": "Chose \\(1781\\). That leaves out two of the numbers. \\(282 + 289 + 884 + 522 + 375 = 2352\\).",
-        "misconceptionId": "G4-DOUBLE:r7-B"
+        "feedback": "Chose \\(1726\\). That takes the last donation away instead of adding it. \\(636 + 248 + 785 + 519 + 462 = 2650\\).",
+        "misconceptionId": "G4-OPSWAP:r7-B"
       },
       {
-        "text": "\\(2342\\)",
+        "text": "\\(2188\\)",
         "correct": false,
-        "feedback": "Chose \\(2342\\). Carried only \\(1\\) out of the ones column instead of \\(2\\): the ones make \\(22\\), so \\(2\\) is written and \\(2\\) carried, and a carry of \\(1\\) leaves the tens at \\(34\\) and the total \\(2342\\).",
-        "misconceptionId": "G4-CARRY:r7-C"
+        "feedback": "Chose \\(2188\\). That leaves out one of the numbers. \\(636 + 248 + 785 + 519 + 462 = 2650\\).",
+        "misconceptionId": "G4-DOUBLE:r7-C"
       },
       {
-        "text": "\\(2352\\)",
+        "text": "\\(2650\\)",
         "correct": true,
-        "feedback": "Correct. \\(282 + 289 + 884 + 522 + 375 = 2352\\)."
+        "feedback": "Correct. \\(636 + 248 + 785 + 519 + 462 = 2650\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for adding five numbers.",
@@ -1938,21 +1938,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-DOUBLE:r7-A",
-        "description": "Chose \\(3236\\)",
-        "rootCause": "Number Counted Twice or Left Out — That counts one number twice.",
-        "remediation": "\\(282 + 289 + 884 + 522 + 375 = 2352\\)."
+        "description": "Chose \\(3435\\)",
+        "rootCause": "Number Counted Twice or Left Out — That counts one donation twice.",
+        "remediation": "\\(636 + 248 + 785 + 519 + 462 = 2650\\)."
       },
       {
-        "misconceptionId": "G4-DOUBLE:r7-B",
-        "description": "Chose \\(1781\\)",
-        "rootCause": "Number Counted Twice or Left Out — That leaves out two of the numbers.",
-        "remediation": "\\(282 + 289 + 884 + 522 + 375 = 2352\\)."
+        "misconceptionId": "G4-OPSWAP:r7-B",
+        "description": "Chose \\(1726\\)",
+        "rootCause": "Wrong Operation Substituted — That takes the last donation away instead of adding it.",
+        "remediation": "\\(636 + 248 + 785 + 519 + 462 = 2650\\)."
       },
       {
-        "misconceptionId": "G4-CARRY:r7-C",
-        "description": "Chose \\(2342\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Carried only \\(1\\) out of the ones column instead of \\(2\\): the ones make \\(22\\), so \\(2\\) is written and \\(2\\) carried, and a carry of \\(1\\) leaves the tens at \\(34\\) and the total \\(2342\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-DOUBLE:r7-C",
+        "description": "Chose \\(2188\\)",
+        "rootCause": "Number Counted Twice or Left Out — That leaves out one of the numbers.",
+        "remediation": "\\(636 + 248 + 785 + 519 + 462 = 2650\\)."
       }
     ]
   },
@@ -1961,52 +1961,52 @@ const recheckItems = [
     "order": 8,
     "cluster": "C5",
     "clusterName": "Problems in context",
-    "question": "At a uniform shop Sana has ₹ \\(580\\). A price list shows shirt (₹ \\(400\\)), belt (₹ \\(430\\)), socks (₹ \\(270\\)), cap (₹ \\(420\\)), shoes (₹ \\(170\\)). Which two items can be bought together, leaving the least change, and how much change is left?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 92\" width=\"824\" height=\"92\" role=\"img\" aria-label=\"price list: shirt ₹ 400; belt ₹ 430; socks ₹ 270; cap ₹ 420; shoes ₹ 170; money 580\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>price list: shirt ₹ 400; belt ₹ 430; socks ₹ 270; cap ₹ 420; shoes ₹ 170; money 580</title>\n<rect width=\"824\" height=\"92\" rx=\"10\" fill=\"#effcf7\"/>\n<rect class=\"tag\" x=\"12\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"24\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"76.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">shirt</text>\n<text class=\"price\" x=\"76.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 400</text>\n<rect class=\"tag\" x=\"150\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"162\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"214.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">belt</text>\n<text class=\"price\" x=\"214.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 430</text>\n<rect class=\"tag\" x=\"288\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"300\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"352.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">socks</text>\n<text class=\"price\" x=\"352.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 270</text>\n<rect class=\"tag\" x=\"426\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"438\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"490.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">cap</text>\n<text class=\"price\" x=\"490.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 420</text>\n<rect class=\"tag\" x=\"564\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#c8f2e6\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"576\" cy=\"26\" r=\"3.5\" fill=\"#effcf7\" stroke=\"#103a3a\"/>\n<text x=\"628.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#103a3a\">shoes</text>\n<text class=\"price\" x=\"628.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 170</text>\n<rect class=\"purse\" x=\"706\" y=\"14\" width=\"96\" height=\"62\" rx=\"8\" fill=\"#ffe3a3\" stroke=\"#103a3a\" stroke-width=\"1.5\"/>\n<text x=\"754\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" fill=\"#103a3a\">money</text>\n<text class=\"price\" x=\"754\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#103a3a\">₹ 580</text>\n</svg></div>",
+    "question": "Zoya pays with a ₹ \\(500\\) note and gets ₹ \\(35\\) change. A price list at a craft stall shows cup (₹ \\(35\\)), bowl (₹ \\(185\\)), tray (₹ \\(220\\)), lamp (₹ \\(280\\)), jug (₹ \\(465\\)). She buys the lamp and one other item. Which other item did she buy?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 92\" width=\"824\" height=\"92\" role=\"img\" aria-label=\"price list: cup ₹ 35; bowl ₹ 185; tray ₹ 220; lamp ₹ 280; jug ₹ 465; money 500\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>price list: cup ₹ 35; bowl ₹ 185; tray ₹ 220; lamp ₹ 280; jug ₹ 465; money 500</title>\n<rect width=\"824\" height=\"92\" rx=\"10\" fill=\"#fff4d6\"/>\n<rect class=\"tag\" x=\"12\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fbd27a\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"24\" cy=\"26\" r=\"3.5\" fill=\"#fff4d6\" stroke=\"#1d2a3a\"/>\n<text x=\"76.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1d2a3a\">cup</text>\n<text class=\"price\" x=\"76.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 35</text>\n<rect class=\"tag\" x=\"150\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fbd27a\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"162\" cy=\"26\" r=\"3.5\" fill=\"#fff4d6\" stroke=\"#1d2a3a\"/>\n<text x=\"214.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1d2a3a\">bowl</text>\n<text class=\"price\" x=\"214.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 185</text>\n<rect class=\"tag\" x=\"288\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fbd27a\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"300\" cy=\"26\" r=\"3.5\" fill=\"#fff4d6\" stroke=\"#1d2a3a\"/>\n<text x=\"352.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1d2a3a\">tray</text>\n<text class=\"price\" x=\"352.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 220</text>\n<rect class=\"tag\" x=\"426\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fbd27a\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"438\" cy=\"26\" r=\"3.5\" fill=\"#fff4d6\" stroke=\"#1d2a3a\"/>\n<text x=\"490.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1d2a3a\">lamp</text>\n<text class=\"price\" x=\"490.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 280</text>\n<rect class=\"tag\" x=\"564\" y=\"14\" width=\"128\" height=\"62\" rx=\"8\" fill=\"#fbd27a\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<circle cx=\"576\" cy=\"26\" r=\"3.5\" fill=\"#fff4d6\" stroke=\"#1d2a3a\"/>\n<text x=\"628.0\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1d2a3a\">jug</text>\n<text class=\"price\" x=\"628.0\" y=\"66\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 465</text>\n<rect class=\"purse\" x=\"706\" y=\"14\" width=\"96\" height=\"62\" rx=\"8\" fill=\"#8fe0c4\" stroke=\"#1d2a3a\" stroke-width=\"1.5\"/>\n<text x=\"754\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1d2a3a\">money</text>\n<text class=\"price\" x=\"754\" y=\"64\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#1d2a3a\">₹ 500</text>\n</svg></div>",
     "options": [
       {
-        "text": "the shirt and the shoes, with ₹ \\(10\\) change",
+        "text": "the bowl",
         "correct": true,
-        "feedback": "Correct. Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change."
+        "feedback": "Correct. Change of ₹ \\(35\\) means she spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl."
       },
       {
-        "text": "It cannot be told without the exact prices",
+        "text": "the cup",
         "correct": false,
-        "feedback": "Chose \"It cannot be told without the exact prices\". The prices are given, so it can be worked out. Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-PAIRS:r8-B"
+        "feedback": "Chose the cup. Its price of ₹ \\(35\\) is the change, not the cost of the other item. She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl.",
+        "misconceptionId": "G4-WRONGQ:r8-B"
       },
       {
-        "text": "the socks and the shoes, with ₹ \\(140\\) change",
+        "text": "the jug",
         "correct": false,
-        "feedback": "Chose the socks and the shoes, with ₹ \\(140\\) change. That pair can be bought, but it does not use the money best: another pair leaves less change. Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-PAIRS:r8-C"
+        "feedback": "Chose the jug. Its price of ₹ \\(465\\) is the whole amount she spent on both items, so it cannot be the second item. She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl.",
+        "misconceptionId": "G4-OTHER:r8-C"
       },
       {
-        "text": "Only the shoes, with ₹ \\(410\\) change",
+        "text": "the tray",
         "correct": false,
-        "feedback": "Chose \"Only the shoes, with ₹ \\(410\\) change\". That is one item only; two items are asked for. Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change.",
-        "misconceptionId": "G4-PAIRS:r8-D"
+        "feedback": "Chose the tray. That finds what is left after the lamp, \\(500 − 280\\) = ₹ \\(220\\), and forgets that ₹ \\(35\\) must still be left as change. She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl.",
+        "misconceptionId": "G4-INCOMPLETE:r8-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for choosing items that fit a budget.",
+    "backward": "Earlier in this chapter the same skill was used for working backwards from the money left to find the price of the second item.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r8-B",
-        "description": "Chose It cannot be told without the exact prices",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — The prices are given, so it can be worked out.",
-        "remediation": "Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-WRONGQ:r8-B",
+        "description": "Chose the cup",
+        "rootCause": "Wrong Value Reported — Its price of ₹ \\(35\\) is the change, not the cost of the other item.",
+        "remediation": "She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl."
       },
       {
-        "misconceptionId": "G4-PAIRS:r8-C",
-        "description": "Chose the socks and the shoes, with ₹ \\(140\\) change",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That pair can be bought, but it does not use the money best: another pair leaves less change.",
-        "remediation": "Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-OTHER:r8-C",
+        "description": "Chose the jug",
+        "rootCause": "Not Yet Grouped (Grade 4) — Its price of ₹ \\(465\\) is the whole amount she spent on both items, so it cannot be the second item.",
+        "remediation": "She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl."
       },
       {
-        "misconceptionId": "G4-PAIRS:r8-D",
-        "description": "Chose Only the shoes, with ₹ \\(410\\) change",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — With ₹ \\(410\\) change\".",
-        "remediation": "That is one item only; two items are asked for. Of the pairs that cost no more than ₹ \\(580\\), the greatest total is ₹ \\(570\\), which leaves ₹ \\(10\\) change."
+        "misconceptionId": "G4-INCOMPLETE:r8-D",
+        "description": "Chose the tray",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That finds what is left after the lamp, \\(500 − 280\\) = ₹ \\(220\\), and forgets that ₹ \\(35\\) must still be left as change.",
+        "remediation": "She spent \\(500 − 35\\) = ₹ \\(465\\) in all, and \\(465 − 280 = 185\\), which is the bowl."
       }
     ]
   },
@@ -2015,52 +2015,52 @@ const recheckItems = [
     "order": 9,
     "cluster": "C3",
     "clusterName": "Near multiples and several numbers",
-    "question": "There is ₹ \\(1240\\) in a savings jar. First ₹ \\(299\\) goes in, then ₹ \\(198\\) comes out, then ₹ \\(999\\) goes in. How many rupees are in the jar now?",
+    "question": "A water tank has \\(3260\\) litres. First \\(398\\) litres are pumped in, then \\(196\\) litres are drawn out, then \\(999\\) litres are pumped in. How many litres are in the tank now?",
     "options": [
       {
-        "text": "\\(2350\\)",
+        "text": "\\(4453\\)",
         "correct": false,
-        "feedback": "Chose \\(2350\\). Counted a carry into the tens that is not there when adding \\(1240 + 299\\): \\(4 + 9 + 1 = 14\\) instead of \\(4 + 9 = 13\\), giving \\(1549\\), then \\(1549 − 198 + 999 = 2350\\).",
-        "misconceptionId": "G4-CARRY:r9-A"
+        "feedback": "Chose \\(4453\\). That adjusts the taking away the wrong way: \\(196\\) is \\(4\\) less than \\(200\\), so after taking away \\(200\\), \\(4\\) is put back, not taken away. \\(3260 + 398 − 196 + 999 = 4461\\).",
+        "misconceptionId": "G4-NEARMULT:r9-A"
       },
       {
-        "text": "\\(2341\\)",
+        "text": "\\(4460\\)",
         "correct": false,
-        "feedback": "Chose \\(2341\\). That forgets the last adjustment. \\(1240 + 299 − 198 + 999 = 2340\\).",
+        "feedback": "Chose \\(4460\\). That forgets the adjustments. \\(3260 + 398 − 196 + 999 = 4461\\).",
         "misconceptionId": "G4-NEARMULT:r9-B"
       },
       {
-        "text": "\\(2342\\)",
+        "text": "\\(4853\\)",
         "correct": false,
-        "feedback": "Chose \\(2342\\). That adjusts the first step the wrong way. \\(1240 + 299 − 198 + 999 = 2340\\).",
-        "misconceptionId": "G4-NEARMULT:r9-C"
+        "feedback": "Chose \\(4853\\). That adds the \\(196\\), but it is drawn out, so it is taken away. \\(3260 + 398 − 196 + 999 = 4461\\).",
+        "misconceptionId": "G4-WRONGOP:r9-C"
       },
       {
-        "text": "\\(2340\\)",
+        "text": "\\(4461\\)",
         "correct": true,
-        "feedback": "Correct. Work through each step with its near multiple and adjust: \\(1240 + 299 − 198 + 999 = 2340\\)."
+        "feedback": "Correct. Work through each step with its near multiple and adjust: \\(3260 + 398 − 196 + 999 = 4461\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for adding and subtracting numbers just under a multiple of ten.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-CARRY:r9-A",
-        "description": "Chose \\(2350\\)",
-        "rootCause": "Carry Missed or Doubled When Adding — Counted a carry into the tens that is not there when adding \\(1240 + 299\\): \\(4 + 9 + 1 = 14\\) instead of \\(4 + 9 = 13\\), giving \\(1549\\), then \\(1549 − 198 + 999 = 2350\\).",
-        "remediation": "When a column makes 10 or more, write the ones and carry one ten into the next column, exactly once."
+        "misconceptionId": "G4-NEARMULT:r9-A",
+        "description": "Chose \\(4453\\)",
+        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That adjusts the taking away the wrong way: \\(196\\) is \\(4\\) less than \\(200\\), so after taking away \\(200\\), \\(4\\) is put back, not taken away.",
+        "remediation": "\\(3260 + 398 − 196 + 999 = 4461\\)."
       },
       {
         "misconceptionId": "G4-NEARMULT:r9-B",
-        "description": "Chose \\(2341\\)",
-        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That forgets the last adjustment.",
-        "remediation": "\\(1240 + 299 − 198 + 999 = 2340\\)."
+        "description": "Chose \\(4460\\)",
+        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That forgets the adjustments.",
+        "remediation": "\\(3260 + 398 − 196 + 999 = 4461\\)."
       },
       {
-        "misconceptionId": "G4-NEARMULT:r9-C",
-        "description": "Chose \\(2342\\)",
-        "rootCause": "Adjustment Made the Wrong Way (Rounding and Compensating) — That adjusts the first step the wrong way.",
-        "remediation": "\\(1240 + 299 − 198 + 999 = 2340\\)."
+        "misconceptionId": "G4-WRONGOP:r9-C",
+        "description": "Chose \\(4853\\)",
+        "rootCause": "Wrong Operation Substituted — That adds the \\(196\\), but it is drawn out, so it is taken away.",
+        "remediation": "\\(3260 + 398 − 196 + 999 = 4461\\)."
       }
     ]
   },

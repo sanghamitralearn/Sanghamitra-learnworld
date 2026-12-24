@@ -1,0 +1,1855 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Triangles, quadrilaterals, circles and regular polygons"
+    },
+    {
+      "id": "C2",
+      "name": "Symmetry and congruence"
+    },
+    {
+      "id": "C3",
+      "name": "Maps, plans and distance on a grid"
+    },
+    {
+      "id": "C4",
+      "name": "Translation and reflection"
+    },
+    {
+      "id": "C5",
+      "name": "Rotation and enlargement"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: triangles, quadrilaterals, circles and regular polygons, symmetry and congruence, maps, plans and distance on a grid, translation and reflection, rotation and enlargement, and problems that need two of these at once. Write your working on paper before you choose. A point is written with its x-coordinate first and its y-coordinate second, and a minus sign marks a point to the left of or below the origin. The origin is the point O where the axes cross, P′ (read \"P prime\") is the image of P, Δ stands for a triangle and ∠ for an angle. You do not need a calculator, and you may not use one. Some questions show a coordinate grid: read it carefully; it is drawn exactly.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "D2_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 8 at px 426; y = 3 at py 34, y = -6 at py 286 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 320\" width=\"460\" height=\"320\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 8 and y from −6 to 3; point P at (2, −4).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 8 and y from −6 to 3; point P at (2, −4).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"398\" y1=\"34\" x2=\"398\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"426\" y1=\"34\" x2=\"426\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"426\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"426\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"426\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"426\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"426\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"426\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"426\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"426\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"426\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"426\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"118\" x2=\"438\" y2=\"118\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"444,118 435,113 435,123\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"296\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"442\" y=\"138\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"426\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"origin\" x=\"197\" y=\"133\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-P\" cx=\"258\" cy=\"230\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"265\" y=\"222\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n</svg>",
+    "D4_coordinateGrid": "<!-- grid: 28 px per unit; x = -5 at px 34, x = 5 at px 314; y = 5 at py 34, y = -5 at py 314 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 348\" width=\"348\" height=\"348\" role=\"img\" aria-label=\"A coordinate grid with x from −5 to 5 and y from −5 to 5; point P at (2, 4).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −5 to 5 and y from −5 to 5; point P at (2, 4).</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"314\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"314\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"314\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"314\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"314\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"314\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"314\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"314\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"314\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"314\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"314\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"174\" x2=\"326\" y2=\"174\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,174 323,169 323,179\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"174\" y1=\"324\" x2=\"174\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"174,16 169,25 179,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"194\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"184\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"62\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"90\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"118\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"146\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"202\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"230\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"258\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"286\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"314\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"169\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"169\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"169\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"169\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"169\" y=\"206\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"169\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"169\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"169\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"169\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"169\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"origin\" x=\"169\" y=\"189\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-P\" cx=\"230\" cy=\"62\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"237\" y=\"54\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n</svg>",
+    "D23_coordinateGrid": "<!-- grid: 28 px per unit; x = -6 at px 34, x = 6 at px 370; y = 6 at py 34, y = -6 at py 370 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 404 404\" width=\"404\" height=\"404\" role=\"img\" aria-label=\"A coordinate grid with x from −6 to 6 and y from −6 to 6; point P is plotted at a grid point, for its coordinates to be read from the picture.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A coordinate grid with x from −6 to 6 and y from −6 to 6; point P is plotted at a grid point, for its coordinates to be read from the picture.</title>\n<line class=\"gx\" x1=\"34\" y1=\"34\" x2=\"34\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"34\" x2=\"62\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"34\" x2=\"90\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"34\" x2=\"118\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"34\" x2=\"146\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"34\" x2=\"174\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"34\" x2=\"202\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"34\" x2=\"230\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"34\" x2=\"258\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"34\" x2=\"286\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"34\" x2=\"314\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"342\" y1=\"34\" x2=\"342\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"370\" y1=\"34\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"370\" x2=\"370\" y2=\"370\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"342\" x2=\"370\" y2=\"342\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"314\" x2=\"370\" y2=\"314\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"286\" x2=\"370\" y2=\"286\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"258\" x2=\"370\" y2=\"258\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"230\" x2=\"370\" y2=\"230\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"202\" x2=\"370\" y2=\"202\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"146\" x2=\"370\" y2=\"146\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"118\" x2=\"370\" y2=\"118\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"90\" x2=\"370\" y2=\"90\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"34\" x2=\"370\" y2=\"34\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"202\" x2=\"382\" y2=\"202\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"388,202 379,197 379,207\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"202\" y1=\"380\" x2=\"202\" y2=\"22\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"202,16 197,25 207,25\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"386\" y=\"222\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">x</text>\n<text class=\"axis-name\" x=\"212\" y=\"22\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">y</text>\n<text class=\"xt\" x=\"34\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"xt\" x=\"62\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"xt\" x=\"90\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"xt\" x=\"118\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"xt\" x=\"146\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"xt\" x=\"174\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"xt\" x=\"230\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"258\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"286\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"314\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"342\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"370\" y=\"217\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"197\" y=\"374\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−6</text>\n<text class=\"yt\" x=\"197\" y=\"346\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−5</text>\n<text class=\"yt\" x=\"197\" y=\"318\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−4</text>\n<text class=\"yt\" x=\"197\" y=\"290\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−3</text>\n<text class=\"yt\" x=\"197\" y=\"262\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−2</text>\n<text class=\"yt\" x=\"197\" y=\"234\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">−1</text>\n<text class=\"yt\" x=\"197\" y=\"178\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"yt\" x=\"197\" y=\"150\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"197\" y=\"122\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"yt\" x=\"197\" y=\"94\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"197\" y=\"66\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"197\" y=\"38\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"origin\" x=\"197\" y=\"217\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"pt\" id=\"pt-P\" cx=\"90\" cy=\"118\" r=\"4.5\" fill=\"#1f2937\"/>\n<text class=\"pt-label\" x=\"97\" y=\"110\" text-anchor=\"start\" font-size=\"16\" font-weight=\"bold\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">P</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "A closed shape has \\(6\\) straight sides. How many vertices?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) vertices"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) vertices"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) vertices"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) vertices"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) vertices. Counted two ends for every side, \\(6 × 2 = 12\\), but each vertex is shared by two sides, so every corner was counted twice. The shape has \\(6\\) vertices."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) vertices. Counted only the corners between one side and the next along the outline, as for an open line of sides, and missed the corner where the last side closes the shape. There are \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In a closed shape each side ends where the next one begins, so \\(6\\) sides meet at \\(6\\) corners: \\(6\\) vertices. (bw: 6Gs1, classifying polygons, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) vertices. Counted the starting corner a second time when the outline came back to it, so that one corner was counted twice. The shape has \\(6\\) vertices."
+        }
+      ],
+      "retry_hint": "Trace the outline once with a finger and count each corner as you reach it."
+    },
+    {
+      "id": "W2",
+      "stem": "From (\\(−4\\), \\(6\\)), move \\(5\\) squares right. Which point is reached?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−9\\), \\(6\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(1\\), \\(6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−4\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(6\\), \\(1\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−9\\), \\(6\\)). Moved \\(5\\) squares left instead of right: \\(−4 − 5 = −9\\). Moving right makes the \\(x\\)-coordinate bigger, so \\(−4 + 5 = 1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Moving right changes only the \\(x\\)-coordinate: \\(−4 + 5 = 1\\), and \\(y\\) stays \\(6\\), so the point reached is (\\(1\\), \\(6\\)). (bw: ordered pairs from Chapter 8 of this grade; adding to a negative number from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−4\\), \\(1\\)). Counted \\(5\\) squares down the column instead of along the row: \\(6 − 5 = 1\\). A move right keeps \\(y\\) at \\(6\\) and changes \\(x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(6\\), \\(1\\)). Wrote the \\(y\\)-coordinate first: the point reached is (\\(1\\), \\(6\\)), and (\\(6\\), \\(1\\)) lists \\(6\\) before \\(1\\), which names a different point."
+        }
+      ],
+      "retry_hint": "Count the squares along the row from the start, one square at a time."
+    },
+    {
+      "id": "W3",
+      "stem": "Which turn first fits a square onto itself?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a quarter turn (\\(90\\)°)"
+        },
+        {
+          "label": "B",
+          "text": "a half turn (\\(180\\)°)"
+        },
+        {
+          "label": "C",
+          "text": "a third of a turn (\\(120\\)°)"
+        },
+        {
+          "label": "D",
+          "text": "a full turn (\\(360\\)°)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A quarter turn of \\(360\\)° ÷ \\(4 = 90\\)° moves each corner of the square onto the next corner, so the square looks the same. (bw: Chapter 9 of this grade for a quarter turn, \\(90\\)°.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose a half turn (\\(180\\)°). Used the first fit of a rectangle, a half turn, for the square; the square already fits after a quarter turn, and \\(90\\)° is less than \\(180\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose a third of a turn (\\(120\\)°). Shared the full turn among the \\(3\\) corners still to come after the starting corner, \\(360\\)° ÷ \\(3 = 120\\)°; a square has \\(4\\) corners, so it fits after \\(360\\)° ÷ \\(4 = 90\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose a full turn (\\(360\\)°). Gave the full turn, which brings every shape back to its start, as the first fit; the square already fits after \\(90\\)°."
+        }
+      ],
+      "retry_hint": "Follow one corner of the square as it turns, and stop the first time the whole square looks as it did at the start."
+    },
+    {
+      "id": "W4",
+      "stem": "From facing up the \\(y\\)-axis, a quarter turn clockwise faces which way?",
+      "options": [
+        {
+          "label": "A",
+          "text": "up the \\(y\\)-axis again"
+        },
+        {
+          "label": "B",
+          "text": "along the \\(x\\)-axis, to the left"
+        },
+        {
+          "label": "C",
+          "text": "down the \\(y\\)-axis"
+        },
+        {
+          "label": "D",
+          "text": "along the \\(x\\)-axis, to the right"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose up the \\(y\\)-axis again. Went four quarter turns, all the way round, back to the start; one quarter turn stops facing right."
+        },
+        {
+          "label": "B",
+          "text": "Chose along the \\(x\\)-axis, to the left. Turned the way opposite to a clock's hands, which is anticlockwise; clockwise from facing up goes to the right."
+        },
+        {
+          "label": "C",
+          "text": "Chose down the \\(y\\)-axis. Made two quarter turns, a half turn, instead of one; a single quarter turn from facing up stops at the right."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Clockwise is the way a clock's hands move: a quarter of the way round from \\(12\\) is \\(3\\), which points right along the \\(x\\)-axis. (bw: Chapter 9 of this grade, a quarter turn is \\(90\\)° and clockwise is the way a clock's hands move.)"
+        }
+      ],
+      "retry_hint": "Hold a pencil pointing up the page and move its tip the way a clock's hands go, a quarter of the way round."
+    },
+    {
+      "id": "W5",
+      "stem": "Three \\(9\\) m buses park end to end. Find the total length.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) m"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) m. Added \\(9 + 3 = 12\\), joining the bus length and the number of buses instead of multiplying."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each bus adds another \\(9\\) m, so three buses make \\(3 × 9 = 27\\) m."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) m. Divided \\(9 ÷ 3 = 3\\), sharing one bus length among the buses instead of adding a length for each."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) m. Subtracted \\(9 − 3 = 6\\), taking the number of buses away from one bus length."
+        }
+      ],
+      "retry_hint": "Picture the buses nose to tail, and add one bus length for each bus in the row."
+    },
+    {
+      "id": "W6",
+      "stem": "L(\\(−1\\), \\(5\\)) and M(\\(−1\\), \\(−2\\)) are two points. Find the length LM.",
+      "options": [
+        {
+          "label": "A",
+          "text": "LM = \\(3\\) units"
+        },
+        {
+          "label": "B",
+          "text": "LM = \\(5\\) units"
+        },
+        {
+          "label": "C",
+          "text": "LM = \\(7\\) units"
+        },
+        {
+          "label": "D",
+          "text": "LM = \\(8\\) units"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose LM = \\(3\\) units. Subtracted \\(2\\) from \\(5\\) as if both points were above the \\(x\\)-axis: \\(5 − 2 = 3\\), but M is \\(2\\) units below it, so LM = \\(5 + 2 = 7\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Chose LM = \\(5\\) units. Measured from L down to the \\(x\\)-axis and stopped there: M is a further \\(2\\) units below the axis, so LM = \\(5 + 2 = 7\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Correct. L and M share \\(x = −1\\); L is \\(5\\) units above the \\(x\\)-axis and M is \\(2\\) units below it, so LM = \\(5 + 2 = 7\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Chose LM = \\(8\\) units. Counted the grid points from \\(y = 5\\) down to \\(y = −2\\), which are \\(8\\) points, but a length counts the \\(7\\) gaps between them: \\(5 + 2 = 7\\) units."
+        }
+      ],
+      "retry_hint": "Count the squares from L to the \\(x\\)-axis, and from the \\(x\\)-axis on to M."
+    },
+    {
+      "id": "W7",
+      "stem": "How many pairs of parallel sides does a rectangle have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\) pair"
+        },
+        {
+          "label": "B",
+          "text": "\\(0\\) pairs"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) pairs"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) pairs"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\) pair. Paired only the two long sides as parallel and left out the two short sides, which also never meet. A rectangle has \\(2\\) pairs."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0\\) pairs. Looked at sides that meet at a right angle and judged that no sides are parallel, but opposite sides never meet. There are \\(2\\) pairs."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) pairs. Counted each of the \\(4\\) sides as a pair on its own, but a pair is two sides taken together. The \\(4\\) sides make \\(2\\) pairs."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two long sides are parallel, and so are the two short sides: \\(2\\) pairs of parallel sides. (bw: 6Gs3, the properties of quadrilaterals, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Pick one side and find the side that never meets it; then do the same with a side you have not used yet."
+    },
+    {
+      "id": "W8",
+      "stem": "From O, go \\(5\\) squares right and \\(3\\) down. Which point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(−3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−3\\), \\(5\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(5\\), \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−5\\), \\(−3\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Right \\(5\\) gives \\(x = 5\\), and down \\(3\\) gives \\(0 − 3 = −3\\), so the point is (\\(5\\), \\(−3\\)). (bw: ordered pairs and points below the \\(x\\)-axis from Chapter 8 of this grade; negative numbers from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−3\\), \\(5\\)). Put the \\(y\\)-coordinate first: (\\(−3\\), \\(5\\)) is \\(3\\) squares left and \\(5\\) up. The across move, \\(5\\), is written first."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(5\\), \\(3\\)). Counted \\(3\\) squares up instead of down: a point below the \\(x\\)-axis has a negative \\(y\\)-coordinate, so going down \\(3\\) from O gives \\(−3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−5\\), \\(−3\\)). Went \\(5\\) squares left of O instead of right: left of the \\(y\\)-axis \\(x\\) is negative, but this point is \\(5\\) to the right."
+        }
+      ],
+      "retry_hint": "Write the across move first and the up-or-down move second, each with its sign."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "How many sides does a heptagon have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) sides"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) sides"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) sides"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) sides"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) sides. Named the heptagon one side short, giving it the \\(6\\) sides of a hexagon. Hepta means seven, so a heptagon has \\(7\\) sides."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Hepta means seven: a heptagon (also called a septagon in the Class VI book) has \\(7\\) sides and \\(7\\) vertices. (bw: 6Gs1, naming a polygon by its number of sides, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) sides. Gave the heptagon the \\(8\\) sides of an octagon, the next polygon up, which is one side too many. A heptagon has \\(7\\) sides."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) sides. Mixed up hepta with penta, two name parts that sound alike, and gave the heptagon the \\(5\\) sides of a pentagon. Hepta means seven, so it has \\(7\\) sides."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "diagram": "D2_coordinateGrid",
+      "stem": "In the figure, P is translated \\(5\\) squares left. Find P′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(7\\), \\(−4\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−4\\), \\(−3\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(1\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−3\\), \\(−4\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(7\\), \\(−4\\)). Moved P \\(5\\) squares right instead of left: \\(2 + 5 = 7\\). A move left makes \\(x\\) smaller, so \\(2 − 5 = −3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−4\\), \\(−3\\)). Swapped the two coordinates of the image: P′ is (\\(−3\\), \\(−4\\)), and (\\(−4\\), \\(−3\\)) writes \\(y\\) first."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(1\\)). Added the \\(5\\) squares to the \\(y\\)-coordinate, moving P up: \\(−4 + 5 = 1\\). A move left or right changes \\(x\\), not \\(y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. P is at (\\(2\\), \\(−4\\)). A move left changes only \\(x\\): \\(2 − 5 = −3\\), and \\(y\\) stays \\(−4\\), so P′ is (\\(−3\\), \\(−4\\)). (bw: 6Gp2, predicting where a polygon will be after one reflection, one translation or a \\(90\\)° rotation about a vertex, from earlier years, extended here to coordinates; coordinates from Chapter 8 of this grade.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "How many lines of symmetry does a rectangle have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). Folded the rectangle only one way, long edge onto long edge, and missed the second fold, short edge onto short edge, which also matches."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\). Added the \\(2\\) diagonals to the \\(2\\) true lines, \\(2 + 2 = 4\\); folded along a diagonal, the halves of a rectangle that is not a square do not match."
+        },
+        {
+          "label": "C",
+          "text": "Correct. One fold joins the midpoints of the long sides and one joins the midpoints of the short sides: \\(1 + 1 = 2\\) lines. (bw: new in this chapter; no Stage 6 source covers lines of symmetry.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0\\). Took a line of symmetry to need four equal sides, as in a square; a rectangle's halves still match when it is folded across its middle."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "diagram": "D4_coordinateGrid",
+      "stem": "The marked point P is rotated \\(180\\)° about the origin. Find P′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−2\\), \\(−4\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(−4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−2\\), \\(4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(−2\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. P is at (\\(2\\), \\(4\\)), \\(2\\) units right and \\(4\\) units up; a half turn about O takes it to \\(2\\) units left and \\(4\\) units down, so P′ is (\\(−2\\), \\(−4\\)). (bw: Chapter 9 of this grade, a half turn is \\(180\\)°; coordinates are from Chapter 8, and rotation on coordinates is new in this chapter, with no Stage 6 source.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(2\\), \\(−4\\)). Changed the sign of \\(y\\) only, which reflects P in the \\(x\\)-axis; a half turn changes the sign of \\(x\\) as well, giving (\\(−2\\), \\(−4\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−2\\), \\(4\\)). Made \\(x\\) negative and kept \\(y\\), a reflection in the \\(y\\)-axis; a \\(180\\)° turn about O changes both signs, so P′ is (\\(−2\\), \\(−4\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(−2\\)). Swapped the coordinates and changed one sign, which is a \\(90\\)° clockwise rotation; \\(180\\)° is two such quarter turns, giving (\\(−2\\), \\(−4\\))."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Map scale: \\(1\\) cm represents \\(2\\) km. How far is \\(8\\) cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) km"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) km. Divided \\(8 ÷ 2 = 4\\), using the scale the wrong way round; a real distance is longer than its map length."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) km. Added the scale's \\(2\\) km to the \\(8\\) cm, \\(8 + 2 = 10\\), instead of taking \\(2\\) km for every centimetre."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) km. Copied the \\(8\\) from the map as kilometres and left out the scale, so each centimetre counted as only \\(1\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each centimetre stands for \\(2\\) km, so \\(8\\) cm stands for \\(8 × 2 = 16\\) km. (bw: a scale is a ratio, from Chapter 6 of this grade.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Which transformation can change the size of triangle ABC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "translating it \\(4\\) squares right"
+        },
+        {
+          "label": "B",
+          "text": "enlarging it by scale factor \\(2\\) from the origin"
+        },
+        {
+          "label": "C",
+          "text": "rotating it \\(90\\)° clockwise about the origin"
+        },
+        {
+          "label": "D",
+          "text": "reflecting it in the \\(x\\)-axis"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose translating it \\(4\\) squares right. Took a slide to a new place for a change of size, but a translation moves every point the same way, so every length stays and the image is congruent."
+        },
+        {
+          "label": "B",
+          "text": "Correct. An enlargement by scale factor \\(2\\) makes every length \\(2\\) times as long, so the image is similar to ABC, not congruent; the other three keep the size. (bw: new in this chapter; no Stage 6 source covers congruence or enlargement.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose rotating it \\(90\\)° clockwise about the origin. Took the turned triangle for a resized one because it points a new way, but a rotation keeps every length, so the image is congruent."
+        },
+        {
+          "label": "D",
+          "text": "Chose reflecting it in the \\(x\\)-axis. Took the flipped image for a bigger or smaller triangle, but a reflection keeps every length and every angle, so the image is congruent to ABC."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "What joins a circle's centre to a point on the circle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a radius"
+        },
+        {
+          "label": "B",
+          "text": "a diameter"
+        },
+        {
+          "label": "C",
+          "text": "a chord"
+        },
+        {
+          "label": "D",
+          "text": "a tangent"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A radius runs from the centre of a circle to a point on the circle. (bw: new in this chapter; no Stage 6 source covers the parts of a circle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose a diameter. Took a line from the centre as the diameter, but a diameter runs right across the circle through the centre, so it is twice as long. A line from the centre to the circle is a radius."
+        },
+        {
+          "label": "C",
+          "text": "Chose a chord. Called any line meeting the circle a chord, but a chord has both of its ends on the circle, and this one starts at the centre. It is a radius."
+        },
+        {
+          "label": "D",
+          "text": "Chose a tangent. Took a line that meets the circle at one point as a tangent, but a tangent stays outside the circle and only touches it; this line comes from the centre inside. It is a radius."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Q(\\(−7\\), \\(2\\)) is reflected in the \\(x\\)-axis. Find Q′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(7\\), \\(2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(2\\), \\(−7\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−7\\), \\(−2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(7\\), \\(−2\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(7\\), \\(2\\)). Changed the sign of \\(x\\), which is a reflection in the \\(y\\)-axis: \\(−7\\) becomes \\(7\\). In the \\(x\\)-axis, \\(x\\) stays and \\(y\\) changes sign."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(2\\), \\(−7\\)). Swapped the coordinates of Q, putting \\(2\\) first. A reflection in the \\(x\\)-axis keeps \\(x = −7\\) and turns \\(2\\) into \\(−2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Reflecting in the \\(x\\)-axis keeps \\(x\\) and changes the sign of \\(y\\): \\(2\\) becomes \\(−2\\), so Q′ is (\\(−7\\), \\(−2\\)). (bw: new in this chapter; no Stage 6 source covers a reflection in an axis written with signs; coordinates from Chapter 8 of this grade and negative numbers from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(7\\), \\(−2\\)). Changed the signs of both coordinates, which is a half turn about O, not a reflection. Only \\(y\\) changes sign in the \\(x\\)-axis."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Which capital letter has exactly one line of symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the letter H"
+        },
+        {
+          "label": "B",
+          "text": "the letter S"
+        },
+        {
+          "label": "C",
+          "text": "the letter A"
+        },
+        {
+          "label": "D",
+          "text": "the letter F"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the letter H. Counted only the upright fold of the letter H and missed the fold across its middle, so it has \\(2\\) lines, not exactly one."
+        },
+        {
+          "label": "B",
+          "text": "Chose the letter S. Gave the letter S a line across its middle, but folded there its top curve lands facing the wrong way; the letter S fits itself only after a half turn and has \\(0\\) lines."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The letter A folds onto itself only along the upright line through its point, so it has exactly \\(1\\) line of symmetry. (bw: new in this chapter; no Stage 6 source covers the symmetry of letters.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the letter F. Took the upright stroke of the letter F as a mirror line, but both arms point to the right, so folding there puts the arms on the wrong side; it has \\(0\\) lines."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A(\\(3\\), \\(−2\\)) is enlarged by scale factor \\(2\\) from the origin. Find A′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(0\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−4\\), \\(6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(6\\), \\(−2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(6\\), \\(−4\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(5\\), \\(0\\)). Added the scale factor to each coordinate, \\(3 + 2 = 5\\) and \\(−2 + 2 = 0\\), which only moves A; an enlargement multiplies each coordinate by \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−4\\), \\(6\\)). Multiplied correctly, \\(3 × 2 = 6\\) and \\(−2 × 2 = −4\\), but wrote the coordinates in the wrong order; \\(x\\) comes first, so A′ is (\\(6\\), \\(−4\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(6\\), \\(−2\\)). Multiplied only the \\(x\\)-coordinate, \\(3 × 2 = 6\\), and left \\(y\\) at \\(−2\\); both coordinates are multiplied, and \\(−2 × 2 = −4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each coordinate is multiplied by the scale factor: \\(3 × 2 = 6\\) and \\(−2 × 2 = −4\\), so A′ is (\\(6\\), \\(−4\\)). (bw: new in this chapter; no Stage 6 source covers enlargement, and coordinates are from Chapter 8 of this grade.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Find the distance between (\\(5\\), \\(2\\)) and (\\(5\\), \\(9\\)).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) units"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) units"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) units"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) units"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) units. Took the shared \\(x\\)-coordinate \\(5\\) as the distance, but it only says both points lie on one vertical line."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Both points have \\(x = 5\\), so count up from \\(y = 2\\) to \\(y = 9\\): \\(9 − 2 = 7\\). (bw: coordinates are from Chapter 8 of this grade; a distance without a grid is new in this chapter, and no Stage 6 source covers it.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) units. Counted the \\(8\\) grid lines from \\(y = 2\\) to \\(y = 9\\) instead of the \\(7\\) gaps between them."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) units. Added the \\(y\\)-coordinates, \\(2 + 9 = 11\\), instead of finding the gap between them."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "A square is reflected. How many lines of symmetry has the image?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the image has \\(4\\) lines of symmetry"
+        },
+        {
+          "label": "B",
+          "text": "the image has \\(2\\) lines of symmetry"
+        },
+        {
+          "label": "C",
+          "text": "the image has \\(0\\) lines of symmetry"
+        },
+        {
+          "label": "D",
+          "text": "the image has \\(1\\) line of symmetry"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A reflection keeps every length and angle, so the image is a square of the same size, and a square has \\(4\\) lines of symmetry: \\(2\\) through the midpoints of opposite sides and \\(2\\) diagonals. (bw: new in this chapter; no Stage 6 source covers lines of symmetry.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the image has \\(2\\) lines of symmetry. Counted only the two lines through the midpoints of opposite sides, as for a rectangle, and left out the \\(2\\) diagonals: \\(2 + 2 = 4\\) lines."
+        },
+        {
+          "label": "C",
+          "text": "Chose the image has \\(0\\) lines of symmetry. Treated the flipped square as a changed shape that has lost its symmetry, but a reflection gives a congruent square, which still has \\(4\\) lines of symmetry."
+        },
+        {
+          "label": "D",
+          "text": "Chose the image has \\(1\\) line of symmetry. Counted only the mirror line the square was reflected in, but that line belongs to the move, not to the image; the image is a square, with \\(2\\) midlines and \\(2\\) diagonals: \\(4\\) lines."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "P is the midpoint of BC in ΔABC. Where does P lie?",
+      "options": [
+        {
+          "label": "A",
+          "text": "in the interior of ΔABC"
+        },
+        {
+          "label": "B",
+          "text": "at a vertex of ΔABC"
+        },
+        {
+          "label": "C",
+          "text": "in the exterior of ΔABC"
+        },
+        {
+          "label": "D",
+          "text": "on the boundary of ΔABC"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose in the interior of ΔABC. Called a point on a side interior because it lies between B and C, but interior points are inside the sides, not on them. P is on the boundary."
+        },
+        {
+          "label": "B",
+          "text": "Chose at a vertex of ΔABC. Took any lettered point of a triangle as a vertex, but the vertices are A, B and C, where two sides meet. P is on the boundary."
+        },
+        {
+          "label": "C",
+          "text": "Chose in the exterior of ΔABC. Took the sides as the outside edge, so that anything on them is outside, but the exterior is only the part beyond the sides. P is on the boundary."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The three sides of ΔABC form its boundary, and P lies on side BC, so P is on the boundary. (bw: new in this chapter; no Stage 6 source covers interior, boundary and exterior.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "P(\\(−2\\), \\(3\\)) is translated to P′(\\(4\\), \\(−1\\)). Describe the translation.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) squares left and \\(4\\) squares up"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) squares right and \\(4\\) squares down"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) squares right and \\(6\\) squares down"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) squares right and \\(2\\) squares down"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) squares left and \\(4\\) squares up. Measured the move from P′ back to P, so both directions came out reversed. The move goes from P to P′: \\(x\\) rises from \\(−2\\) to \\(4\\) and \\(y\\) falls from \\(3\\) to \\(−1\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Across, \\(x\\) goes from \\(−2\\) to \\(4\\), which is \\(2 + 4 = 6\\) squares right; \\(y\\) goes from \\(3\\) to \\(−1\\), which is \\(3 + 1 = 4\\) squares down. (bw: new in this chapter; no Stage 6 source covers finding a translation from a point and its image; coordinates from Chapter 8 of this grade.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) squares right and \\(6\\) squares down. Swapped the two amounts: the across move is from \\(−2\\) to \\(4\\), which is \\(2 + 4 = 6\\), and the down move is \\(3 + 1 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) squares right and \\(2\\) squares down. Ignored the minus signs and subtracted: \\(4 − 2 = 2\\) and \\(3 − 1 = 2\\). Across zero the two parts add: \\(2 + 4 = 6\\) and \\(3 + 1 = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "What is the order of rotational symmetry of a parallelogram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "order \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "order \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "order \\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "order \\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A parallelogram fits onto itself after a half turn and again after a full turn, \\(360\\)° ÷ \\(180\\)° = \\(2\\), so it has order \\(2\\). (bw: Chapter 9 of this grade for a half turn, \\(180\\)°; the order of rotational symmetry is new in this chapter.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose order \\(1\\). Checked only the full turn and missed the half turn; a parallelogram looks the same after \\(180\\)° as well as after \\(360\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose order \\(0\\). Gave the number of lines of symmetry, \\(0\\), as the order; a parallelogram has no line of symmetry but still fits onto itself after a half turn, and an order is never \\(0\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose order \\(4\\). Took the order to be the number of sides, \\(4\\), as for a square; a parallelogram fits only after the half turn and the full turn."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A quarter turn anticlockwise about the origin is which rotation?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a rotation of \\(90\\)° clockwise about the origin"
+        },
+        {
+          "label": "B",
+          "text": "a rotation of \\(180\\)° about the origin"
+        },
+        {
+          "label": "C",
+          "text": "a rotation of \\(90\\)° anticlockwise about the origin"
+        },
+        {
+          "label": "D",
+          "text": "a reflection in the \\(y\\)-axis"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a rotation of \\(90\\)° clockwise about the origin. Kept the \\(90\\)° but reversed the direction; anticlockwise is against a clock's hands, so the quarter turn is \\(90\\)° anticlockwise."
+        },
+        {
+          "label": "B",
+          "text": "Chose a rotation of \\(180\\)° about the origin. Took a quarter turn for a half turn; \\(360\\)° ÷ \\(4 = 90\\)°, and it is a half turn that is \\(180\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A full turn is \\(360\\)°, so a quarter turn is \\(360\\)° ÷ \\(4 = 90\\)°, in the same anticlockwise direction. (bw: Chapter 9 of this grade, a quarter turn is \\(90\\)° and the words clockwise and anticlockwise.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose a reflection in the \\(y\\)-axis. Took the turn for a flip over a mirror line; a reflection flips a shape over, but a turn spins it about the origin without flipping, through \\(90\\)° here."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Which scale means the same as \\(1\\) cm represents \\(20\\) cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) to \\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) to \\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1 : 2\\) \\(000\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) to \\(20\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) to \\(1\\). Wrote the real length first and the map length second, turning the scale round; the map's \\(1\\) comes first."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) to \\(21\\). Added the \\(1\\) to the \\(20\\) to make \\(21\\), writing part to whole instead of comparing the two lengths."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1 : 2\\) \\(000\\). Read the \\(20\\) cm as \\(20\\) m and multiplied by \\(100\\) to get centimetres, though this scale already uses cm on both sides."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\) cm represents \\(20\\) cm compares two lengths in the same unit, so it is the ratio \\(1\\) to \\(20\\). (bw: a scale is a ratio, from Chapter 6 of this grade; writing a scale three ways is new in this chapter.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Does every shape with \\(4\\) equal sides have \\(4\\) lines of symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes: a square has \\(4\\) equal sides and \\(4\\) lines of symmetry"
+        },
+        {
+          "label": "B",
+          "text": "No: a rectangle has \\(4\\) sides but only \\(2\\) lines of symmetry"
+        },
+        {
+          "label": "C",
+          "text": "No: a rhombus that is not a square has only \\(2\\) lines of symmetry"
+        },
+        {
+          "label": "D",
+          "text": "Yes: a rhombus has \\(4\\) lines of symmetry, just as a square has"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes: a square has \\(4\\) equal sides and \\(4\\) lines of symmetry. Accepted the claim from one example that fits it; a claim about every such shape needs a search for one that breaks it, and a rhombus that is not a square does."
+        },
+        {
+          "label": "B",
+          "text": "Chose No: a rectangle has \\(4\\) sides but only \\(2\\) lines of symmetry. Tested a shape the claim is not about: a rectangle that is not a square has \\(2\\) pairs of different sides, not \\(4\\) equal sides, so it cannot break the claim."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A rhombus has \\(4\\) equal sides, but unless its angles are \\(90\\)° only its \\(2\\) diagonals are lines of symmetry, so one such rhombus is enough to answer no. (bw: 6Gs3, the properties of quadrilaterals, from earlier years, gives the rhombus its \\(4\\) equal sides; its lines of symmetry are new in this chapter.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes: a rhombus has \\(4\\) lines of symmetry, just as a square has. Gave the rhombus the symmetry of a square, but a fold along a midline of a rhombus that is not a square does not match, so it has only its \\(2\\) diagonals."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Which quadrilateral has four equal sides but no right angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a square"
+        },
+        {
+          "label": "B",
+          "text": "a rhombus"
+        },
+        {
+          "label": "C",
+          "text": "a rectangle"
+        },
+        {
+          "label": "D",
+          "text": "a trapezium"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a square. Matched four equal sides to the square and passed over the words no right angle, but a square has four right angles. It is a rhombus."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Four equal sides with no right angle make a rhombus. (bw: 6Gs3, naming a quadrilateral from its properties, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose a rectangle. Mixed up the rectangle and the rhombus, which each keep half of what a square has; a rectangle keeps the right angles, not the equal sides. It is a rhombus."
+        },
+        {
+          "label": "D",
+          "text": "Chose a trapezium. Named a leaning shape a trapezium, but a trapezium is told by one pair of parallel sides, and four equal sides give two pairs. It is a rhombus."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "ΔABC with A(\\(2\\), \\(1\\)), B(\\(6\\), \\(1\\)), C(\\(5\\), \\(4\\)) is reflected in the \\(x\\)-axis. Find C′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(5\\), \\(−4\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−5\\), \\(4\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−5\\), \\(−4\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(5\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A reflection in the \\(x\\)-axis keeps each \\(x\\) and changes the sign of each \\(y\\), so C(\\(5\\), \\(4\\)) goes to C′(\\(5\\), \\(−4\\)). The image is congruent to ABC. (bw: 6Gp2, predicting where a polygon will be after one reflection, one translation or a \\(90\\)° rotation about a vertex, from earlier years, extended here to coordinates.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−5\\), \\(4\\)). Changed the sign of \\(x\\), as if the mirror were the \\(y\\)-axis: \\(5\\) becomes \\(−5\\). The \\(x\\)-axis mirror keeps \\(x = 5\\) and turns \\(4\\) into \\(−4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−5\\), \\(−4\\)). Turned both signs round, which sends C a half turn about O. A reflection in the \\(x\\)-axis changes only the sign of \\(y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(5\\)). Swapped the coordinates of C, as if the mirror ran slantwise through O. In the \\(x\\)-axis, \\(x\\) stays \\(5\\) and \\(y\\) becomes \\(−4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Triangle LMN is congruent to triangle XYZ. Which side matches LM?",
+      "options": [
+        {
+          "label": "A",
+          "text": "XZ"
+        },
+        {
+          "label": "B",
+          "text": "YZ"
+        },
+        {
+          "label": "C",
+          "text": "XY"
+        },
+        {
+          "label": "D",
+          "text": "LN"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose XZ. Went round triangle XYZ the other way, X then Z then Y, and paired M with Z; the letters are matched in the order written, so M goes with Y."
+        },
+        {
+          "label": "B",
+          "text": "Chose YZ. Matched the sides by where they might sit on the page instead of by the order of the letters; L goes with X and M goes with Y, so LM matches XY."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The letters match in the order written, L with X and M with Y, so LM matches XY. (bw: new in this chapter; no Stage 6 source covers congruent shapes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose LN. Named another side of triangle LMN itself; the matching side has to be a side of triangle XYZ."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "P(\\(5\\), \\(2\\)) is rotated \\(90\\)° clockwise about the origin. Find P′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−2\\), \\(5\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(5\\), \\(−2\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(2\\), \\(5\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(2\\), \\(−5\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−2\\), \\(5\\)). Went the way opposite to a clock's hands, which is anticlockwise; clockwise sends (\\(5\\), \\(2\\)) to (\\(2\\), \\(−5\\))."
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(5\\), \\(−2\\)). Changed only the sign of \\(y\\), which reflects P in the \\(x\\)-axis; a quarter turn also swaps the coordinates, giving (\\(2\\), \\(−5\\))."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(2\\), \\(5\\)). Swapped the two coordinates without changing any sign; a \\(90\\)° clockwise turn makes the new \\(y\\)-coordinate the opposite of \\(5\\), which is \\(−5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A quarter turn clockwise about O takes \\(5\\) units right to \\(5\\) units down and \\(2\\) units up to \\(2\\) units right, so P′ is (\\(2\\), \\(−5\\)). (bw: Chapter 9 of this grade, a quarter turn is \\(90\\)° and clockwise is the way a clock's hands move; rotation on coordinates is new in this chapter.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "diagram": "D23_coordinateGrid",
+      "stem": "In the figure, what are the coordinates of the marked point P?",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−4\\), \\(3\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(4\\), \\(3\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−5\\), \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(−4\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. P is \\(4\\) squares left of O, so \\(x = −4\\), and \\(3\\) squares up, so \\(y = 3\\): P is (\\(−4\\), \\(3\\)). (bw: coordinates in all four quadrants are from Chapter 8 of this grade.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(4\\), \\(3\\)). Counted \\(4\\) squares to the left but wrote \\(4\\) without its minus sign; left of the \\(y\\)-axis is negative."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−5\\), \\(3\\)). Counted the \\(5\\) grid lines from the \\(y\\)-axis to P instead of the \\(4\\) gaps between them."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(−4\\)). Wrote the up-count first and the left-count second, giving (\\(y\\), \\(x\\)) instead of (\\(x\\), \\(y\\))."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "P(\\(5\\), \\(3\\)) is reflected in the \\(y\\)-axis. Find the length PP′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "PP′ = \\(5\\) units"
+        },
+        {
+          "label": "B",
+          "text": "PP′ = \\(10\\) units"
+        },
+        {
+          "label": "C",
+          "text": "PP′ = \\(6\\) units"
+        },
+        {
+          "label": "D",
+          "text": "PP′ = \\(11\\) units"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose PP′ = \\(5\\) units. Counted from P to the \\(y\\)-axis and stopped at the mirror line: P is \\(5\\) units from it, but P′ is \\(5\\) units beyond it on the other side, so PP′ = \\(5 + 5 = 10\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Reflecting in the \\(y\\)-axis changes the sign of \\(x\\), so P′ is (\\(−5\\), \\(3\\)); P and P′ share \\(y = 3\\), and across the \\(y\\)-axis \\(5 + 5 = 10\\) units. (bw: 6Gp2, predicting where a polygon will be after one reflection, one translation or a \\(90\\)° rotation about a vertex, from earlier years, extended here to coordinates; the distance across the \\(y\\)-axis uses the negative coordinates of Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose PP′ = \\(6\\) units. Changed the sign of \\(y\\) as for the \\(x\\)-axis, giving (\\(5\\), \\(−3\\)) and \\(3 + 3 = 6\\), but the \\(y\\)-axis changes the sign of \\(x\\), so P′ is (\\(−5\\), \\(3\\)) and PP′ = \\(5 + 5 = 10\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Chose PP′ = \\(11\\) units. Counted the grid points from \\(x = −5\\) across to \\(x = 5\\), which are \\(11\\) points, but a length counts the \\(10\\) gaps between them: \\(5 + 5 = 10\\) units."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A four-sided tabletop has just one pair of parallel edges. Name it.",
+      "options": [
+        {
+          "label": "A",
+          "text": "a parallelogram"
+        },
+        {
+          "label": "B",
+          "text": "a rectangle"
+        },
+        {
+          "label": "C",
+          "text": "a kite"
+        },
+        {
+          "label": "D",
+          "text": "a trapezium"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a parallelogram. Took one pair of parallel edges as enough for a parallelogram, but a parallelogram needs both pairs of opposite sides parallel. One pair only makes a trapezium."
+        },
+        {
+          "label": "B",
+          "text": "Chose a rectangle. Pictured the usual upright table with parallel top and bottom edges, but a rectangle has two pairs of parallel sides and four right angles. It is a trapezium."
+        },
+        {
+          "label": "C",
+          "text": "Chose a kite. Read parallel as equal, since a kite has pairs of equal sides, but parallel sides are sides that never meet, which says nothing about length. It is a trapezium."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A quadrilateral with exactly one pair of parallel sides is a trapezium. (bw: earlier in this chapter the same skill was used for naming a quadrilateral from its equal sides.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "ΔXYZ with X(\\(−5\\), \\(2\\)), Y(\\(5\\), \\(2\\)), Z(\\(0\\), \\(6\\)) is reflected in the \\(y\\)-axis. Find X′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−5\\), \\(−2\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(5\\), \\(2\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−5\\), \\(2\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(0\\), \\(2\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−5\\), \\(−2\\)). Reflected X in the \\(x\\)-axis instead, so the sign of \\(y\\) changed: \\(2\\) became \\(−2\\). In the \\(y\\)-axis the sign of \\(x\\) changes and \\(y\\) stays \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In the \\(y\\)-axis, \\(x\\) changes sign and \\(y\\) stays: \\(−5\\) becomes \\(5\\), so X′ is (\\(5\\), \\(2\\)), the place where Y was. (bw: earlier in this chapter the same skill was used for finding where a vertex of a triangle lands after a reflection in the \\(x\\)-axis.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−5\\), \\(2\\)). Left X where it was, because the image covers the same place as triangle XYZ. The triangle lands on itself, but each vertex moves: X crosses the \\(y\\)-axis."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(0\\), \\(2\\)). Carried X only as far as the mirror line, onto the \\(y\\)-axis. A reflection carries it the same distance again, \\(5\\) squares, to the other side."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Triangle LMN is congruent to triangle ZYX. Which angle equals ∠L?",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠Z"
+        },
+        {
+          "label": "B",
+          "text": "∠Y"
+        },
+        {
+          "label": "C",
+          "text": "∠X"
+        },
+        {
+          "label": "D",
+          "text": "∠M"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Matching in the order written pairs L with Z, M with Y and N with X, so ∠L equals ∠Z. (bw: earlier in this chapter the same skill was used for the side of triangle XYZ that matches LM.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠Y. Read triangle ZYX as the angle name ∠ZYX, whose vertex is the middle letter Y; a triangle's name lists its vertices in matching order, so L goes with the first letter, Z."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠X. Rewrote triangle ZYX in alphabetical order as XYZ before matching, which paired L with X; the order as written pairs L with Z."
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠M. Gave another angle of triangle LMN itself; the equal angle has to be an angle of triangle ZYX."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Q(\\(−3\\), \\(−6\\)) is rotated \\(90\\)° anticlockwise about the origin. Where is Q′?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) units right and \\(6\\) units up from O"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) units right and \\(6\\) units down from O"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) units right and \\(3\\) units down from O"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) units right and \\(3\\) units up from O"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) units right and \\(6\\) units up from O. Turned Q through a half turn, \\(180\\)°, so left became right and down became up; a quarter turn goes only half as far, and anticlockwise takes left to down and down to right."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) units right and \\(6\\) units down from O. Flipped Q over the \\(y\\)-axis, so only the left became right, a reflection and not a turn; a quarter turn also swaps the two distances, giving \\(6\\) right and \\(3\\) down."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Q is \\(3\\) units left and \\(6\\) units down from O; a quarter turn anticlockwise takes left to down and down to right, so Q′ is \\(6\\) units right and \\(3\\) units down from O. (bw: earlier in this chapter the same skill was used for a point rotated \\(90\\)° about the origin.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) units right and \\(3\\) units up from O. Swapped the two distances and reversed both directions, left to right and down to up; a quarter turn reverses only one of them, so Q′ is \\(6\\) units right and \\(3\\) units down."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Find P: \\(6\\) squares down from O, then \\(4\\) squares left.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−6\\), \\(−4\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−4\\), \\(−6\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−4\\), \\(6\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(4\\), \\(−6\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(−6\\), \\(−4\\)). Wrote the \\(6\\) squares down first because the stem named them first; the count left or right is always the \\(x\\)-coordinate."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4\\) squares left of O gives \\(x = −4\\) and \\(6\\) squares down gives \\(y = −6\\), so P is (\\(−4\\), \\(−6\\)). (bw: earlier in this chapter the same skill was used for reading the coordinates of a marked point.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−4\\), \\(6\\)). Took \\(6\\) squares down as positive, but every point below the \\(x\\)-axis has a negative \\(y\\)-coordinate."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(4\\), \\(−6\\)). Took \\(4\\) squares left as positive, though a point left of the \\(y\\)-axis always has a negative \\(x\\)-coordinate."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Q(\\(−3\\), \\(−4\\)) is reflected in the \\(x\\)-axis. How far is Q′ from Q?",
+      "options": [
+        {
+          "label": "A",
+          "text": "QQ′ = \\(4\\) units"
+        },
+        {
+          "label": "B",
+          "text": "QQ′ = \\(0\\) units"
+        },
+        {
+          "label": "C",
+          "text": "QQ′ = \\(7\\) units"
+        },
+        {
+          "label": "D",
+          "text": "QQ′ = \\(8\\) units"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose QQ′ = \\(4\\) units. Counted from Q up to the \\(x\\)-axis and stopped at the mirror line: Q is \\(4\\) units below it, and Q′ is \\(4\\) units above it, so QQ′ = \\(4 + 4 = 8\\) units."
+        },
+        {
+          "label": "B",
+          "text": "Chose QQ′ = \\(0\\) units. Subtracted the sizes of the two \\(y\\)-coordinates, \\(4 − 4 = 0\\), as if Q and Q′ were on the same side of the \\(x\\)-axis; Q′ is (\\(−3\\), \\(4\\)), above the axis, so QQ′ = \\(4 + 4 = 8\\) units."
+        },
+        {
+          "label": "C",
+          "text": "Chose QQ′ = \\(7\\) units. Counted the squares from the origin to Q, \\(3\\) across and \\(4\\) down, \\(3 + 4 = 7\\), instead of the distance from Q to its image Q′: \\(4 + 4 = 8\\) units."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Reflecting in the \\(x\\)-axis keeps \\(x\\) and changes the sign of \\(y\\), so Q′ is (\\(−3\\), \\(4\\)); Q and Q′ share \\(x = −3\\), and across the \\(x\\)-axis \\(4 + 4 = 8\\) units. (bw: earlier in this chapter the same skill was used for the distance between a point and its reflection.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "The diagonals of square PQXY cross at M. Where does M lie?",
+      "options": [
+        {
+          "label": "A",
+          "text": "on the boundary of PQXY"
+        },
+        {
+          "label": "B",
+          "text": "in the exterior of PQXY"
+        },
+        {
+          "label": "C",
+          "text": "in the interior of PQXY"
+        },
+        {
+          "label": "D",
+          "text": "on side PQ of PQXY"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose on the boundary of PQXY. Saw that each diagonal joins two vertices on the boundary and placed their crossing there too, but a diagonal runs across the inside of the square. M is in the interior."
+        },
+        {
+          "label": "B",
+          "text": "Chose in the exterior of PQXY. Treated the diagonals as lines that are not sides and so not part of the square, then put M outside, but the diagonals lie within it. M is in the interior."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each diagonal crosses the inside of the square, so M, where they cross, is in the interior, away from every side. (bw: earlier in this chapter the same skill was used for placing a point on the boundary of a triangle.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose on side PQ of PQXY. Placed the crossing of the diagonals at the middle of a side, mixing a diagonal up with the line from one side to the opposite side. M is in the interior."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "P is reflected in the \\(x\\)-axis, giving P′(\\(−3\\), \\(−8\\)). Find P.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(−3\\), \\(8\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−3\\), \\(0\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(−8\\), \\(3\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(3\\), \\(−8\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A reflection in the \\(x\\)-axis changes only the sign of \\(y\\), and doing it again brings the point back, so P has \\(x = −3\\) and \\(y = 8\\): P is (\\(−3\\), \\(8\\)). (bw: earlier in this chapter the same skill was used for reflecting a point in the \\(x\\)-axis.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose (\\(−3\\), \\(0\\)). Carried P′ only as far as the mirror, \\(8\\) squares up onto the \\(x\\)-axis. P is as far above the mirror as P′ is below it, so \\(y = 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(−8\\), \\(3\\)). Swapped the coordinates of P′ and changed the sign of the new second one, which turns P′ a quarter turn clockwise about O. A reflection keeps \\(x = −3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(3\\), \\(−8\\)). Changed the sign of \\(x\\), which undoes a reflection in the \\(y\\)-axis, not the \\(x\\)-axis. Going back across the \\(x\\)-axis keeps \\(x = −3\\) and changes the sign of \\(y\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A wheel has \\(3\\) evenly spaced spokes. Order of rotational symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\). Decided that a wheel with an odd number of spokes cannot fit onto itself before a full turn; each turn of \\(360\\)° ÷ \\(3 = 120\\)° moves every spoke onto the next one."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\). Gave the wheel a half-turn fit because round things seem to fit after \\(180\\)°; a half turn points each spoke at the middle of a gap, so it does not fit."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each turn of \\(360\\)° ÷ \\(3 = 120\\)° moves every spoke onto the next, and the third such turn is the full turn, so the order is \\(3\\). (bw: earlier in this chapter the same skill was used for the order of rotational symmetry of a parallelogram.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Counted the \\(3\\) spokes and the \\(3\\) gaps between them as fits, \\(3 + 3 = 6\\); a spoke never lands on a gap, so only the \\(3\\) spoke positions count."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "X(\\(−2\\), \\(3\\)) is enlarged by scale factor \\(3\\) from the origin. Find X′.",
+      "options": [
+        {
+          "label": "A",
+          "text": "(\\(1\\), \\(6\\))"
+        },
+        {
+          "label": "B",
+          "text": "(\\(−6\\), \\(9\\))"
+        },
+        {
+          "label": "C",
+          "text": "(\\(6\\), \\(9\\))"
+        },
+        {
+          "label": "D",
+          "text": "(\\(−5\\), \\(6\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose (\\(1\\), \\(6\\)). Added the scale factor to each coordinate, \\(−2 + 3 = 1\\) and \\(3 + 3 = 6\\), which only moves X; an enlargement multiplies, so X′ is (\\(−6\\), \\(9\\))."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Multiply each coordinate by \\(3\\): \\(−2 × 3 = −6\\) and \\(3 × 3 = 9\\), so X′ is (\\(−6\\), \\(9\\)), \\(3\\) times as far from each axis as X. (bw: earlier in this chapter the same skill was used for a point enlarged from the origin.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose (\\(6\\), \\(9\\)). Dropped the minus sign when multiplying \\(x\\), \\(2 × 3 = 6\\); \\(−2 × 3 = −6\\), so X′ stays left of the \\(y\\)-axis, at (\\(−6\\), \\(9\\))."
+        },
+        {
+          "label": "D",
+          "text": "Chose (\\(−5\\), \\(6\\)). Moved X \\(3\\) units further from each axis, \\(2 + 3 = 5\\) units left and \\(3 + 3 = 6\\) units up; scale factor \\(3\\) makes each distance \\(3\\) times as long, \\(2 × 3 = 6\\) and \\(3 × 3 = 9\\), so X′ is (\\(−6\\), \\(9\\))."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A \\(7\\) cm model engine: \\(1\\) cm represents \\(3\\) m. Real length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\) m"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) m. Gave the length that \\(1\\) cm of the model stands for, \\(3\\) m, without counting it \\(7\\) times for the \\(7\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) m. Subtracted \\(7 − 3 = 4\\), taking the scale's \\(3\\) away from the model length instead of using \\(3\\) m for each centimetre."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10\\) m. Added \\(7 + 3 = 10\\), joining the model length and the scale instead of multiplying them."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each centimetre of the model stands for \\(3\\) m of the real engine, so \\(7\\) cm stands for \\(7 × 3 = 21\\) m. (bw: earlier in this chapter the same skill was used for changing a map length into a real length.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Does every letter with a line of symmetry also have rotational symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No: the letter A has a line of symmetry but only order \\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "No: the letter H has \\(2\\) lines of symmetry but order \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "Yes: the letter A has order \\(1\\), which counts as rotational symmetry"
+        },
+        {
+          "label": "D",
+          "text": "Yes: the letter H has both, so every such letter does"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The letter A has one upright line of symmetry, but it looks the same only after a full turn, so its order is \\(1\\) and it has no rotational symmetry; one such letter answers no. (bw: earlier in this chapter the same skill was used for testing a symmetry claim with a counterexample.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No: the letter H has \\(2\\) lines of symmetry but order \\(1\\). Gave the letter H order \\(1\\), missing that the letter H looks the same after a half turn, so its order is \\(2\\) and it supports the claim instead of breaking it."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes: the letter A has order \\(1\\), which counts as rotational symmetry. Counted order \\(1\\) as having rotational symmetry, but every shape matches itself after a full turn; order \\(1\\) means no rotational symmetry, so A breaks the claim."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes: the letter H has both, so every such letter does. Stopped at one letter that fits the claim; one letter with a line of symmetry and no rotational symmetry breaks it, and the letter A is one."
+        }
+      ]
+    }
+  ]
+}

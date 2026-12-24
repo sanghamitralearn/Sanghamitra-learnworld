@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Decimal place value and reading"
+    },
+    {
+      "id": "C2",
+      "name": "Comparing, ordering and rounding decimals"
+    },
+    {
+      "id": "C3",
+      "name": "Adding and subtracting decimals"
+    },
+    {
+      "id": "C4",
+      "name": "Multiplying and dividing decimals by powers of ten and by whole numbers"
+    },
+    {
+      "id": "C5",
+      "name": "Estimating, checking and easier calculations with decimals"
+    },
+    {
+      "id": "C6",
+      "name": "Mixed and multi-step decimal problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with numbers that have more decimal places and questions that take two steps. It is untimed. Write your working on paper before you choose. A decimal is written with a point, like 4.75, and money is written like ₹12.50.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which length has \\(4\\) in the hundredths place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4.31\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(7.41\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(3.14\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.304\\) m"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4.31\\) m. Took the leading \\(4\\) as the hundredths because it sounds like hundreds. That \\(4\\) is in the ones place; hundredths is the second digit after the point."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7.41\\) m. Counted the first digit after the point as hundredths. In \\(7.41\\) the \\(4\\) is tenths, so it does not fit."
+        },
+        {
+          "label": "C",
+          "text": "Correct. In \\(3.14\\) the digits after the point are \\(1\\) tenth and \\(4\\) hundredths, so \\(4\\) is in the hundredths place."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.304\\) m. Took the last digit as the hundredths. In \\(1.304\\) the \\(4\\) is third after the point, thousandths."
+        }
+      ],
+      "retry_hint": "List the places after the point in order, then check each length's second digit."
+    },
+    {
+      "id": "W2",
+      "stem": "A bus ticket costs ₹\\(9.35\\). What do \\(10\\) tickets cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(93.50\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(19.35\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(90.35\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(9.35\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each digit moves one place left: \\(9.35 × 10 = 93.5\\), which is ₹\\(93.50\\). (bw: multiplying and dividing decimals by \\(10\\) or \\(100\\), from Stage 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(19.35\\). Added \\(10\\) to the price instead of multiplying by \\(10\\): \\(9.35 + 10 = 19.35\\). Ten tickets means ten prices: \\(9.35 × 10 = 93.5\\), which is ₹\\(93.50\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(90.35\\). Multiplied only the whole part by \\(10\\) and left the \\(0.35\\) as it was: \\(9 × 10 = 90\\), so \\(90.35\\). The \\(0.35\\) moves too: \\(9.35 × 10 = 93.5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(9.35\\). Gave back the price of one ticket and multiplied nothing. Ten tickets cost ten prices: \\(9.35 × 10 = 93.5\\)."
+        }
+      ],
+      "retry_hint": "Think of ten equal prices put together, and keep the paise in their own place."
+    },
+    {
+      "id": "W3",
+      "stem": "Which is longest, and why: \\(3.4\\) km; \\(3.09\\) km; \\(3.385\\) km?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.385\\) km, because it has the most digits"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.385\\) km, because \\(385\\) is more than \\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3.09\\) km, because \\(9\\) is the biggest digit"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.4\\) km, because its \\(4\\) tenths is the most"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3.385\\) km, because it has the most digits. Picked the number with the most digits, \\(3.385\\), but more digits does not mean greater: \\(3.385\\) is less than \\(3.400\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.385\\) km, because \\(385\\) is more than \\(4\\). Compared \\(385\\) with \\(4\\) as whole numbers, but \\(3.4\\) is \\(3.400\\) and \\(400\\) thousandths is more than \\(385\\) thousandths."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3.09\\) km, because \\(9\\) is the biggest digit. Picked the number holding the biggest digit, \\(9\\), but that \\(9\\) is in the hundredths place, and \\(3.09\\) has \\(0\\) tenths."
+        },
+        {
+          "label": "D",
+          "text": "Correct. All three have \\(3\\) units, and the tenths are \\(4\\), \\(0\\) and \\(3\\), so \\(3.4\\) km is longest."
+        }
+      ],
+      "retry_hint": "Compare the whole parts first, then the digits one place at a time."
+    },
+    {
+      "id": "W4",
+      "stem": "About how many kilograms: \\(3.9\\) kg of apples plus \\(6.2\\) kg of pears?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) kg"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) kg. Subtracted the nearer whole numbers, \\(6 − 4 = 2\\), instead of adding. Adding them gives \\(4 + 6 = 10\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3.9\\) is about \\(4\\) and \\(6.2\\) is about \\(6\\), so \\(4 + 6 = 10\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) kg. Cut off the decimal part of each weight, \\(3\\) and \\(6\\), then added: \\(3 + 6 = 9\\). The weight \\(3.9\\) is nearer \\(4\\), so \\(4 + 6 = 10\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\) kg. Multiplied the nearer whole numbers, \\(4 × 6 = 24\\), instead of adding. Adding them gives \\(4 + 6 = 10\\) kg."
+        }
+      ],
+      "retry_hint": "Find the whole number each weight is closest to, then combine the two."
+    },
+    {
+      "id": "W5",
+      "stem": "A shop has \\(5.8\\) kg of sugar and gets \\(4.9\\) kg more. Total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10.17\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(9.17\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(9.7\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(10.7\\) kg"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10.17\\) kg. Carried the \\(1\\) into the units, \\(5 + 4 + 1 = 10\\), but also wrote all \\(17\\) tenths after the point. Once the \\(1\\) is carried only \\(7\\) tenths stay."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9.17\\) kg. Added the whole parts and the tenths separately, \\(5 + 4 = 9\\) and \\(8 + 9 = 17\\), and wrote them either side of the point. \\(17\\) tenths is \\(1\\) whole and \\(7\\) tenths, so the \\(1\\) carries into the units."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9.7\\) kg. Added the tenths, \\(8 + 9 = 17\\), wrote the \\(7\\) and dropped the carried \\(1\\). That \\(1\\) is a whole kilogram, so the wholes are \\(5 + 4 + 1 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(8\\) tenths + \\(9\\) tenths = \\(17\\) tenths, which is \\(1\\) whole and \\(7\\) tenths, so \\(5 + 4 + 1 = 10\\) wholes and \\(10.7\\) kg. (bw: adding and subtracting decimals using place value, from Stage 6.)"
+        }
+      ],
+      "retry_hint": "Add the tenths first, then the wholes, and carry any \\(10\\) tenths across the point as \\(1\\) whole."
+    },
+    {
+      "id": "W6",
+      "stem": "Pay ₹\\(60\\) for \\(3\\) equal cakes; change ₹\\(16.50\\). Price of one cake?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(43.50\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(5.50\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(14.50\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(20\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(43.50\\). Subtracted the change from \\(60\\), \\(60 − 16.50 = 43.50\\), which is the cost of all three cakes; one cake is a third of that, \\(43.50 ÷ 3 = 14.50\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(5.50\\). Divided the change by \\(3\\), \\(16.50 ÷ 3 = 5.50\\); the change is not shared among the cakes, so first \\(60 − 16.50 = 43.50\\) and then \\(43.50 ÷ 3 = 14.50\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The cakes cost \\(60 − 16.50 = 43.50\\) together, then \\(43.50 ÷ 3 = 14.50\\). (bw: adding and subtracting numbers with different numbers of decimal places, from Stage 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(20\\). Divided the ₹\\(60\\) by \\(3\\), \\(60 ÷ 3 = 20\\), ignoring that part of it came back as change; the cakes cost \\(60 − 16.50 = 43.50\\) and \\(43.50 ÷ 3 = 14.50\\)."
+        }
+      ],
+      "retry_hint": "First find what all three cakes cost together, then share that equally."
+    },
+    {
+      "id": "W7",
+      "stem": "Round \\(14.36\\) seconds to one decimal place.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14.4\\) seconds"
+        },
+        {
+          "label": "B",
+          "text": "\\(14.3\\) seconds"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) seconds"
+        },
+        {
+          "label": "D",
+          "text": "\\(14.6\\) seconds"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The digit after the tenths is \\(6\\), which is \\(5\\) or more, so \\(14.3\\) goes up to \\(14.4\\) seconds."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14.3\\) seconds. Cut the \\(6\\) off without rounding, leaving \\(14.3\\), but \\(6\\) hundredths is \\(5\\) or more, so the \\(3\\) tenths goes up to \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) seconds. Rounded to a whole number instead, \\(14.36\\) to \\(14\\), but one decimal place keeps the tenths digit."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14.6\\) seconds. Took the \\(6\\) as the rounded tenths digit, but the tenths digit starts as \\(3\\) and rounds up to \\(4\\)."
+        }
+      ],
+      "retry_hint": "Say which place the answer must stop at, then deal with the digit after it."
+    },
+    {
+      "id": "W8",
+      "stem": "A \\(48\\) km trek takes \\(8\\) equal days. How far is each day?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(40\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(56\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(384\\) km"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(40\\) km. Subtracted the number of days from the distance, \\(48 − 8 = 40\\), instead of sharing it equally. Sharing \\(48\\) km over \\(8\\) days gives \\(48 ÷ 8 = 6\\) km."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Share \\(48\\) km equally over \\(8\\) days: \\(48 ÷ 8 = 6\\) km each day."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(56\\) km. Added the number of days to the distance, \\(48 + 8 = 56\\). Sharing equally means \\(48 ÷ 8 = 6\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(384\\) km. Multiplied the distance by the number of days, \\(48 × 8 = 384\\). Sharing equally means \\(48 ÷ 8 = 6\\) km."
+        }
+      ],
+      "retry_hint": "Ask how many eights make \\(48\\), or share \\(48\\) into \\(8\\) equal groups."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "A tank holds four and seven thousandths litres. Write that as a decimal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4.7\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.07\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.007\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(7.004\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4.7\\) litres. Wrote the \\(7\\) in the first place after the point, which is tenths. Seven thousandths needs two zeros before the \\(7\\) in the third place."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.07\\) litres. Used two places after the point for thousandths, so the \\(7\\) sits in hundredths. Thousandths is the third place, so \\(4.007\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Seven thousandths puts the \\(7\\) in the third place after the point, with \\(0\\) tenths and \\(0\\) hundredths, so four and seven thousandths is \\(4.007\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7.004\\) litres. Swapped the two parts, so the \\(7\\) became the whole number and the \\(4\\) the thousandths. The \\(4\\) is the whole number and the \\(7\\) is thousandths."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Divide \\(63.4\\) litres by \\(100\\), then double the result.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12.68\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.268\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(126.8\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.317\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12.68\\) litres. Moved the point one place left for ÷\\(100\\): \\(63.4 ÷ 10 = 6.34\\), then doubled: \\(6.34 + 6.34 = 12.68\\). Dividing by \\(100\\) moves it two places: \\(63.4 ÷ 100 = 0.634\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Dividing by \\(100\\) moves the point two places left: \\(63.4 ÷ 100 = 0.634\\). Doubling: \\(0.634 + 0.634 = 1.268\\). (bw: multiplying and dividing decimals by \\(10\\) or \\(100\\), from Stage 6, extended here beyond two decimal places.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(126.8\\) litres. Doubled \\(63.4\\) and never divided by \\(100\\): \\(63.4 + 63.4 = 126.8\\). Divide first: \\(63.4 ÷ 100 = 0.634\\), then \\(0.634 + 0.634 = 1.268\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.317\\) litres. Halved the \\(0.634\\) instead of doubling it: \\(0.634 ÷ 2 = 0.317\\). Doubling adds it to itself: \\(0.634 + 0.634 = 1.268\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Order from smallest to greatest: \\(0.6\\); \\(0.58\\); \\(0.605\\); \\(0.059\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.605\\); \\(0.6\\); \\(0.58\\); \\(0.059\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.6\\); \\(0.58\\); \\(0.059\\); \\(0.605\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.059\\); \\(0.58\\); \\(0.605\\); \\(0.6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.059\\); \\(0.58\\); \\(0.6\\); \\(0.605\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.605\\); \\(0.6\\); \\(0.58\\); \\(0.059\\). Put the greatest first and the smallest last, but the question asks smallest to greatest."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.6\\); \\(0.58\\); \\(0.059\\); \\(0.605\\). Read the digits after the point as whole numbers, \\(6\\), \\(58\\), \\(59\\) and \\(605\\), but \\(0.6\\) is \\(0.600\\), which is more than \\(0.580\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.059\\); \\(0.58\\); \\(0.605\\); \\(0.6\\). Ordered by the tenths digit and then put the longer \\(0.605\\) ahead of \\(0.6\\) in the tie, but \\(0.6\\) is \\(0.600\\) and \\(600\\) is less than \\(605\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Write each with three places: \\(0.600\\); \\(0.580\\); \\(0.605\\); \\(0.059\\), so the order is \\(0.059\\); \\(0.58\\); \\(0.6\\); \\(0.605\\). (bw: ordering numbers with up to two decimal places, from Stage 6, extended here beyond two decimal places.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Estimate first. Potatoes \\(3.4\\) kg, onions \\(0.25\\) kg. Which total is reasonable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.65\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.29\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.9\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.59\\) kg"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(0.25\\) is about \\(0.3\\), so the total is about \\(3.4 + 0.3 = 3.7\\) kg. Only \\(3.65\\) kg is close, and \\(3.4 + 0.25 = 3.65\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.29\\) kg. Added the digits after the point as whole numbers, \\(4 + 25 = 29\\), and kept \\(3\\) as the whole part. That is less than \\(3.4\\) kg, which cannot be, and \\(3.4 + 0.25 = 3.65\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.9\\) kg. Read \\(0.25\\) as \\(2.5\\) and added: \\(3.4 + 2.5 = 5.9\\). The amount \\(0.25\\) is only a quarter of a kilogram, and \\(3.4 + 0.25 = 3.65\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.59\\) kg. Lined the digits up from the right, \\(34 + 25 = 59\\), and put the point at the front. The total must be more than \\(3.4\\) kg, and \\(3.4 + 0.25 = 3.65\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Subtract \\(0.75\\) litres from \\(2.5\\) litres.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.25\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.25\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.75\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.3\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.25\\) litres. Subtracted the smaller digit from the larger in each column, \\(2 − 0 = 2\\), \\(7 − 5 = 2\\) and \\(5 − 0 = 5\\). Each column must take the lower number from the upper one, so \\(2.50 − 0.75 = 1.75\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.25\\) litres. Added the two amounts, \\(2.5 + 0.75 = 3.25\\), instead of subtracting. Taking some away leaves less than \\(2.5\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(2.5\\) is \\(2.50\\), and \\(2.50 − 0.75 = 1.75\\), borrowing across the point. (bw: adding and subtracting numbers with different numbers of decimal places, from Stage 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.3\\) litres. Lined the digits up from the right, reading \\(2.5\\) as \\(2.05\\): \\(2.05 − 0.75 = 1.3\\). The \\(5\\) is in the tenths place, so \\(2.5\\) is \\(2.50\\) and \\(2.50 − 0.75 = 1.75\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Six pencils cost \\(85\\) paise each. Total, in rupees?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(510\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(0.51\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(51\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(5.10\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(510\\). Multiplied \\(6 × 85 = 510\\) and wrote rupees after it; \\(510\\) is in paise, and \\(510 ÷ 100 = 5.10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(0.51\\). Wrote \\(85\\) paise as ₹\\(0.085\\), dividing by \\(1000\\), and multiplied \\(6 × 0.085 = 0.51\\); \\(85\\) paise is ₹\\(0.85\\), and \\(6 × 0.85 = 5.10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(51\\). Wrote \\(85\\) paise as ₹\\(8.5\\), dividing by \\(10\\), and multiplied \\(6 × 8.5 = 51\\); \\(85\\) paise is ₹\\(0.85\\), and \\(6 × 0.85 = 5.10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(85\\) paise is \\(85 ÷ 100 = 0.85\\) rupees, then \\(6 × 0.85 = 5.10\\). (bw: multiplying and dividing decimals mentally using place value and multiplication facts, from Stage 6, extended here beyond mental facts to a written product.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A rope is \\(5 + 0.2 + 0.007\\) metres long. Write that as one decimal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5.207\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.027\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.72\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(5.27\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The \\(0.2\\) is the tenths digit and the \\(0.007\\) is the thousandths digit, with \\(0\\) in between, so \\(5 + 0.2 + 0.007\\) is \\(5.207\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5.027\\) metres. Put the \\(2\\) of \\(0.2\\) in the hundredths place, as if it were \\(0.02\\). The \\(2\\) is \\(2\\) tenths, in the first place after the point, so \\(5.207\\) metres."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.72\\) metres. Wrote the small parts backwards, \\(7\\) before \\(2\\). The \\(0.2\\) comes first, in tenths, then the \\(7\\) in thousandths, so \\(5.207\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5.27\\) metres. Closed up the gap between the parts and lost the \\(0\\) in the hundredths place. The \\(0.007\\) part needs its \\(7\\) in the third place, so \\(5.207\\) metres."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Multiply \\(4.7\\) litres by \\(6\\), then double the result.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28.2\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(56.4\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.64\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(48.84\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28.2\\) litres. Multiplied \\(4.7\\) by \\(6\\) and stopped there: \\(4.7 × 6 = 28.2\\). The result is doubled as well: \\(28.2 + 28.2 = 56.4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Six lots of \\(4.7\\) make \\(24\\) and \\(4.2\\), so \\(4.7 × 6 = 28.2\\). Doubling: \\(28.2 + 28.2 = 56.4\\). (bw: multiplying and dividing decimals mentally using place value and multiplication facts, from Stage 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.64\\) litres. Got the digits \\(564\\) right but put the point after the first digit. The product \\(28.2\\) is about \\(28\\), so its double is about \\(56\\): \\(28.2 + 28.2 = 56.4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(48.84\\) litres. Multiplied the whole part and the tenths separately with no carry: \\(6 × 4 = 24\\) and \\(6 × 7 = 42\\), written \\(24.42\\), then doubled: \\(24.42 + 24.42 = 48.84\\). The \\(42\\) tenths carry \\(4\\) whole litres: \\(4.7 × 6 = 28.2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Round \\(36.249\\) metres to one decimal place.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(36.2\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(36.3\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(36.25\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The hundredths digit is \\(4\\), which is below \\(5\\), so the \\(2\\) stays: \\(36.2\\) metres. (bw: rounding a number with two decimal places to the nearest tenth or whole number, from Stage 6, extended here beyond two decimal places.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36.3\\) metres. Rounded \\(36.249\\) up to \\(36.25\\) and then again to \\(36.3\\), but only the hundredths digit \\(4\\) decides, so the \\(2\\) stays."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36.25\\) metres. Rounded to two decimal places instead of one, \\(36.249\\) to \\(36.25\\), but the question asks for one decimal place."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\) metres. Rounded to a whole number instead, \\(36.249\\) to \\(36\\), but one decimal place keeps the tenths digit."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Round the price to whole rupees, then estimate \\(7\\) packets at ₹\\(28.75\\) each.",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(196\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(203\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(201.25\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(196\\). Cut off the paise, \\(28\\), then multiplied: \\(28 × 7 = 196\\). The price ₹\\(28.75\\) rounds up to ₹\\(29\\), so \\(29 × 7 =\\) ₹\\(203\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Round ₹\\(28.75\\) to ₹\\(29\\), then multiply: \\(29 × 7 =\\) ₹\\(203\\). (bw: rounding a number with two decimal places to the nearest tenth or whole number, from Stage 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(201.25\\). Multiplied the exact price, \\(28.75 × 7 = 201.25\\), instead of rounding first. Rounding gives \\(29 × 7 =\\) ₹\\(203\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(36\\). Added the number of packets to the rounded price, \\(29 + 7 = 36\\), instead of multiplying. The estimate is \\(29 × 7 =\\) ₹\\(203\\)."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Work out \\(8.3\\) kg − \\(2.9\\) kg.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6.6\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.2\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.3\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(5.4\\) kg"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6.6\\) kg. Subtracted the smaller digit from the larger in each column, \\(8 − 2 = 6\\) and \\(9 − 3 = 6\\), with no borrowing. The \\(9\\) tenths cannot come off \\(3\\) tenths, so \\(8.3 − 2.9 = 5.4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5.2\\) kg. Subtracted \\(3\\) from \\(8.3\\) to get \\(5.3\\), then took off \\(0.1\\) more: \\(5.3 − 0.1 = 5.2\\). Taking \\(3\\) away removes \\(0.1\\) too much, so \\(0.1\\) is added back."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.3\\) kg. Subtracted \\(3\\) from \\(8.3\\), \\(8.3 − 3 = 5.3\\), and stopped there. Taking \\(3\\) away removes \\(0.1\\) more than \\(2.9\\), so \\(0.1\\) is added back."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(2.9\\) is \\(0.1\\) less than \\(3\\), so \\(8.3 − 3 = 5.3\\) and then \\(5.3 + 0.1 = 5.4\\) kg. (bw: adding and subtracting near multiples of one, from Stage 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Estimate \\(7\\) ropes of \\(31.9\\) m each, rounding to whole metres.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(217\\) m"
+        },
+        {
+          "label": "B",
+          "text": "\\(223.3\\) m"
+        },
+        {
+          "label": "C",
+          "text": "\\(224\\) m"
+        },
+        {
+          "label": "D",
+          "text": "\\(210\\) m"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(217\\) m. Cut \\(31.9\\) down to \\(31\\) instead of rounding, \\(7 × 31 = 217\\); \\(31.9\\) is nearer \\(32\\), so \\(7 × 32 = 224\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(223.3\\) m. Multiplied the exact length, \\(7 × 31.9 = 223.3\\), without rounding; the question rounds \\(31.9\\) to \\(32\\) first, and \\(7 × 32 = 224\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(31.9\\) rounds to \\(32\\), then \\(7 × 32 = 224\\). (bw: rounding a number with two decimal places to the nearest tenth or whole number, from Stage 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(210\\) m. Rounded \\(31.9\\) to the nearest ten, \\(30\\), and multiplied \\(7 × 30 = 210\\); whole metres means \\(32\\), and \\(7 × 32 = 224\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "A price is \\(8\\) rupees and \\(5\\) paise. Write it in rupees.",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(8.50\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(85\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(5.08\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(8.05\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(8.50\\). Read \\(5\\) paise as \\(5\\) tenths of a rupee, which is \\(50\\) paise. One rupee is \\(100\\) paise, so \\(5\\) paise is \\(0.05\\) rupee and the price is ₹\\(8.05\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(85\\). Ran the \\(8\\) and the \\(5\\) together and lost the point. Five paise is \\(0.05\\) rupee, so the price is ₹\\(8.05\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(5.08\\). Swapped the two parts, so the paise became the rupees. The \\(8\\) rupees come first and the \\(5\\) paise go after the point, so ₹\\(8.05\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One rupee is \\(100\\) paise, so \\(5\\) paise is \\(0.05\\) rupee, and \\(8\\) rupees and \\(5\\) paise is ₹\\(8.05\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "A \\(9.6\\) metre ribbon is cut into \\(8\\) equal pieces. How long are \\(3\\) pieces?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.2\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(28.8\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(3.6\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.4\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1.2\\) metres. Divided \\(9.6\\) by \\(8\\) to find one piece and stopped: \\(9.6 ÷ 8 = 1.2\\). The question asks about \\(3\\) pieces: \\(1.2 + 1.2 + 1.2 = 3.6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28.8\\) metres. Multiplied \\(9.6\\) by \\(3\\) and never divided by \\(8\\): \\(9.6 × 3 = 28.8\\). Divide first: \\(9.6 ÷ 8 = 1.2\\), then \\(1.2 + 1.2 + 1.2 = 3.6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. One piece: \\(9.6 ÷ 8 = 1.2\\). Three pieces: \\(1.2 × 3 = 3.6\\). (bw: multiplying and dividing decimals mentally using place value and multiplication facts, from Stage 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.4\\) metres. Divided the piece by \\(3\\) instead of multiplying by \\(3\\): \\(1.2 ÷ 3 = 0.4\\). Three pieces are longer than one: \\(1.2 + 1.2 + 1.2 = 3.6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Is \\(7.40\\) seconds greater than \\(7.4\\) seconds, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, they are equal, because \\(40\\) hundredths is \\(4\\) tenths"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because it has more digits"
+        },
+        {
+          "label": "C",
+          "text": "No, because the zero on the end makes it smaller"
+        },
+        {
+          "label": "D",
+          "text": "Yes, because \\(40\\) is more than \\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Write \\(7.4\\) as \\(7.40\\): \\(40\\) hundredths is the same as \\(4\\) tenths, so neither is greater. (bw: ordering numbers with up to two decimal places, from Stage 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because it has more digits. Took the longer decimal as the greater, but the extra \\(0\\) is in the hundredths place and adds \\(0\\) hundredths."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because the zero on the end makes it smaller. Treated the final zero as taking something away, but \\(7 + 0.4 + 0.00 = 7.4\\), so the zero changes nothing."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because \\(40\\) is more than \\(4\\). Compared \\(40\\) with \\(4\\) as whole numbers, but \\(40\\) hundredths and \\(4\\) tenths are the same amount: \\(0.40 = 0.4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Divide to write \\(\\frac{5}{8}\\) of a metre as a decimal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.58\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.625\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.8\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.125\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.58\\) metres. Wrote the numerator and denominator, \\(5\\) and \\(8\\), as the digits after the point. Dividing gives \\(5 ÷ 8 = 0.625\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Divide the top by the bottom: \\(5 ÷ 8 = 0.625\\) metres. (bw: converting a fraction to a decimal using division, from Stage 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.8\\) metres. Wrote the numerator and denominator either side of a point, \\(5\\) and \\(8\\). The fraction \\(\\frac{5}{8}\\) is less than \\(1\\), so \\(5 ÷ 8 = 0.625\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.125\\) metres. Divided \\(1\\) by \\(8\\) to get one eighth, \\(0.125\\), and stopped there. Five eighths need \\(0.125 × 5 = 0.625\\) metres."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Items cost ₹\\(45.50\\) and ₹\\(18.25\\). Change from ₹\\(100\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(63.75\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(37.75\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(36.24\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(36.25\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(63.75\\). Added the two prices, \\(45.50 + 18.25 = 63.75\\), and stopped there. That is the cost of both items, and the change is what remains of ₹\\(100\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(37.75\\). Subtracted the rupees and paise separately, \\(100 − 63 = 37\\) and \\(0.75 − 0 = 0.75\\), with no borrow across the point. The \\(0.75\\) must come off the \\(1\\) rupee borrowed, so \\(100 − 63.75 = 36.25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(36.24\\). Subtracted \\(63.75\\) from \\(99.99\\), \\(99.99 − 63.75 = 36.24\\), instead of from \\(100\\). The bill is paid with ₹\\(100\\), so the change is \\(1\\) paisa more."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(45.50 + 18.25 = 63.75\\), and \\(100 − 63.75 = 36.25\\). (bw: adding and subtracting numbers with different numbers of decimal places, from Stage 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Check: \\(5.7 − 2.9 = 3.2\\); \\(0.6 × 10 = 6\\). Which line is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the multiplication line"
+        },
+        {
+          "label": "B",
+          "text": "the subtraction line"
+        },
+        {
+          "label": "C",
+          "text": "both lines"
+        },
+        {
+          "label": "D",
+          "text": "neither line"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the multiplication line. Moved the point two places, \\(0.6 × 100 = 60\\), and thought \\(6\\) was too small; ×\\(10\\) moves it one place, \\(0.6 × 10 = 6\\), so that line is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5.7 − 2.9 = 2.8\\), not \\(3.2\\), since \\(7\\) tenths cannot lose \\(9\\) tenths without borrowing; \\(0.6 × 10 = 6\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose both lines. Found the real slip, \\(5.7 − 2.9 = 2.8\\), but also distrusted \\(0.6 × 10 = 6\\) because the answer shows no point; a whole number needs none, and \\(0.6 × 10 = 6\\) is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose neither line. Subtracted the whole numbers and the tenths separately, \\(5 − 2 = 3\\) and \\(9 − 7 = 2\\), so \\(3.2\\) looked right; \\(7\\) tenths cannot lose \\(9\\), and \\(5.7 − 2.9 = 2.8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A parcel weighs \\(3\\) kg \\(45\\) g. Give its mass in kilograms.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.045\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.405\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.345\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.45\\) kg"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. One kilogram is \\(1000\\) g, so \\(45\\) g is \\(0.045\\) kg, and \\(3\\) kg \\(45\\) g is \\(3.045\\) kg. (bw: using decimals with up to three places in measurement, from Stage 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3.405\\) kg. Put a zero between the \\(4\\) and the \\(5\\), as if \\(45\\) g were \\(405\\) g. Forty-five grams is \\(0.045\\) kg, so \\(3.045\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.345\\) kg. Ran the numerals \\(3\\) and \\(45\\) together as \\(345\\) g and dropped the whole kilograms. The \\(3\\) kg stay, so the mass is \\(3.045\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3.45\\) kg. Treated grams like paise or centimetres, with \\(45\\) as hundredths. One kilogram is \\(1000\\) g, so \\(45\\) g is \\(0.045\\) kg and the mass is \\(3.045\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Halve \\(0.76\\) litres, then multiply the half by \\(1000\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(760\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(380\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(330\\) litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(38\\) litres. Multiplied the half by \\(100\\) instead of \\(1000\\), moving the point two places: \\(0.38 × 100 = 38\\). Three places are needed: \\(0.38 × 1000 = 380\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(760\\) litres. Multiplied \\(0.76\\) by \\(1000\\) and skipped the halving: \\(0.76 × 1000 = 760\\). Halve first: \\(0.76 ÷ 2 = 0.38\\), then \\(0.38 × 1000 = 380\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Half of \\(0.76\\) is \\(0.76 ÷ 2 = 0.38\\). The point then moves three places right: \\(0.38 × 1000 = 380\\). (bw: multiplying and dividing decimals by \\(10\\) or \\(100\\), from Stage 6, extended here beyond \\(100\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(330\\) litres. Halved each digit of \\(0.76\\) on its own and dropped the remainder from the \\(7\\): \\(3\\) and \\(3\\), written \\(0.33\\), then \\(0.33 × 1000 = 330\\). Halving the whole number gives \\(0.76 ÷ 2 = 0.38\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Round \\(5.865\\) seconds to two decimal places.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5.86\\) seconds"
+        },
+        {
+          "label": "B",
+          "text": "\\(5.9\\) seconds"
+        },
+        {
+          "label": "C",
+          "text": "\\(5.8\\) seconds"
+        },
+        {
+          "label": "D",
+          "text": "\\(5.87\\) seconds"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5.86\\) seconds. Rounded the halfway digit \\(5\\) down, cutting \\(5.865\\) to \\(5.86\\), but a \\(5\\) rounds up: \\(5.86 + 0.01 = 5.87\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5.9\\) seconds. Rounded \\(5.865\\) to \\(5.87\\) and then rounded that to one place, \\(5.9\\), but the question asks for two places, so stop at \\(5.87\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5.8\\) seconds. Cut the number after the tenths digit, keeping \\(5.8\\), but two decimal places keep the \\(6\\) as well."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The thousandths digit is \\(5\\), so round up: \\(5.86 + 0.01 = 5.87\\) seconds. (bw: rounding a number with two decimal places to the nearest tenth or whole number, from Stage 6, extended here beyond the nearest tenth or whole number.)"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Estimate first. \\(38.4\\) m of cloth cut into \\(8\\) equal pieces. Which length is reasonable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19.2\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.48\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.8\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(30.4\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19.2\\) metres. Halved \\(38.4\\) instead of dividing it by \\(8\\): \\(38.4 ÷ 2 = 19.2\\). Eight equal pieces are much shorter, and \\(38.4 ÷ 8 = 4.8\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.48\\) metres. Divided \\(384\\) by \\(8\\) to get \\(48\\) and put the point two places from the end instead of one. Each piece is about \\(40 ÷ 8 = 5\\) metres, and \\(38.4 ÷ 8 = 4.8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(38.4\\) is about \\(40\\), and \\(40 ÷ 8 = 5\\), so each piece is about \\(5\\) metres. Only \\(4.8\\) metres is near that, and \\(38.4 ÷ 8 = 4.8\\). (bw: rounding a number with two decimal places to the nearest tenth or whole number, from Stage 6, extended here beyond the nearest tenth or whole number.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30.4\\) metres. Subtracted the number of pieces, \\(38.4 − 8 = 30.4\\), instead of dividing. Eight equal pieces cannot each be that long, and \\(38.4 ÷ 8 = 4.8\\) metres."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Take \\(0.875\\) kg from \\(2.4\\) kg.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.525\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.535\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(1.129\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.275\\) kg"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(2.4\\) is \\(2.400\\), and \\(2.400 − 0.875 = 1.525\\), borrowing across the columns. (bw: adding and subtracting numbers with different numbers of decimal places, from Stage 6, extended here beyond two decimal places.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1.535\\) kg. Subtracted column by column and borrowed for the thousandths, but wrote \\(10 − 7 = 3\\) in the hundredths without taking \\(1\\) off. After lending \\(1\\) the hundredths hold \\(9\\), and \\(9 − 7 = 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1.129\\) kg. Lined the digits up from the right, reading \\(2.4\\) as \\(2.004\\): \\(2.004 − 0.875 = 1.129\\). The \\(4\\) is in the tenths place, so \\(2.4\\) is \\(2.400\\) and \\(2.400 − 0.875 = 1.525\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3.275\\) kg. Added the two masses, \\(2.4 + 0.875 = 3.275\\), instead of subtracting. Taking a mass away leaves less than \\(2.4\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "\\(3.6\\) m rope loses \\(45\\) cm; rest cut into \\(3\\) equal pieces. One piece, cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(105\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(315\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(75\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\) cm. Divided the full \\(360\\) cm by \\(3\\), \\(360 ÷ 3 = 120\\), without taking off the \\(45\\) cm; the loss comes off first, \\(360 − 45 = 315\\), and \\(315 ÷ 3 = 105\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(3.6\\) m is \\(3.6 × 100 = 360\\) cm; \\(360 − 45 = 315\\); \\(315 ÷ 3 = 105\\) cm. (bw: multiplying and dividing decimals by \\(10\\) or \\(100\\), from Stage 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(315\\) cm. Took the \\(45\\) cm off, \\(360 − 45 = 315\\), and stopped; that is the whole remaining rope, and one of three equal pieces is \\(315 ÷ 3 = 105\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(75\\) cm. Divided the full rope first, \\(360 ÷ 3 = 120\\), and then took off the whole \\(45\\), \\(120 − 45 = 75\\); the \\(45\\) cm was lost before cutting, so \\(360 − 45 = 315\\) and \\(315 ÷ 3 = 105\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A jug reads \\(1\\) litre \\(8\\) ml. Write that in litres.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1.8\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(1.008\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(0.108\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.08\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1.8\\) litres. Wrote the \\(8\\) ml as \\(8\\) tenths of a litre. One litre is \\(1000\\) ml, so \\(8\\) ml is \\(0.008\\) litre and the reading is \\(1.008\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Correct. One litre is \\(1000\\) ml, so \\(8\\) ml is \\(0.008\\) litre, and \\(1\\) litre \\(8\\) ml is \\(1.008\\) litres. (bw: earlier in this chapter the same skill was used for writing kilograms and grams as one decimal.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0.108\\) litres. Ran the \\(1\\) and the \\(8\\) together as \\(108\\) ml and dropped the whole litre. The \\(1\\) litre stays, so the reading is \\(1.008\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.08\\) litres. Used two places for millilitres, as for paise, so the \\(8\\) sits in hundredths. Millilitres need three places, so \\(1.008\\) litres."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Take half of \\(0.54\\) metres. How long are \\(1000\\) such halves together?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.27\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(135\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(220\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(270\\) metres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.27\\) metres. Halved \\(0.54\\) and stopped at one half: \\(0.54 ÷ 2 = 0.27\\). The question asks for \\(1000\\) of those halves: \\(0.27 × 1000 = 270\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(135\\) metres. Halved twice, taking a quarter of \\(0.54\\): \\(0.54 ÷ 2 = 0.27\\) and \\(0.27 ÷ 2 = 0.135\\), then \\(0.135 × 1000 = 135\\). One halving is asked for: \\(0.54 ÷ 2 = 0.27\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(220\\) metres. Halved the digits \\(5\\) and \\(4\\) separately and dropped the remainder from the \\(5\\): \\(2\\) and \\(2\\), written \\(0.22\\), then \\(0.22 × 1000 = 220\\). Halving the whole number gives \\(0.54 ÷ 2 = 0.27\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Half of \\(0.54\\) is \\(0.54 ÷ 2 = 0.27\\), and the point moves three places for \\(1000\\): \\(0.27 × 1000 = 270\\). (bw: earlier in this chapter the same skill was used for halving a two-place decimal and then multiplying by \\(1000\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A track measures \\(2.285\\) km. Record it to two decimal places.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.38\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(2.28\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.29\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(2.295\\) km"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.38\\) km. Added one tenth instead of one hundredth, \\(2.285 + 0.1 = 2.385\\), and cut it to \\(2.38\\), but the rounding step is one hundredth."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2.28\\) km. Treated the halfway digit \\(5\\) as rounding down, so kept \\(2.28\\), but a \\(5\\) rounds up: \\(2.28 + 0.01 = 2.29\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The thousandths digit is \\(5\\), so round up: \\(2.28 + 0.01 = 2.29\\) km. (bw: earlier in this chapter the same skill was used for rounding a halfway digit to two places.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2.295\\) km. Added \\(0.01\\) to the number without removing the \\(5\\), \\(2.285 + 0.01 = 2.295\\), but two decimal places leave no thousandths."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A trek of \\(47.5\\) km takes \\(5\\) equal days. Which daily distance is reasonable?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9.5\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.75\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(237.5\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(42.5\\) km"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(47.5\\) is about \\(50\\), and \\(50 ÷ 5 = 10\\), so each day is about \\(10\\) km. Only \\(9.5\\) km is near that, and \\(47.5 ÷ 5 = 9.5\\). (bw: earlier in this chapter the same skill was used for judging a quotient against an estimate.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.75\\) km. Divided by \\(10\\) instead of by \\(5\\): \\(47.5 ÷ 10 = 4.75\\). About \\(50 ÷ 5 = 10\\) km a day is expected, and \\(47.5 ÷ 5 = 9.5\\) km."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(237.5\\) km. Multiplied the distance by the number of days, \\(47.5 × 5 = 237.5\\), instead of dividing. A day cannot be longer than the whole trek, and \\(47.5 ÷ 5 = 9.5\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(42.5\\) km. Took away the number of days, \\(47.5 − 5 = 42.5\\), instead of dividing. Five equal days cannot each be nearly the whole trek, and \\(47.5 ÷ 5 = 9.5\\) km."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A tank holds \\(5.2\\) litres. \\(1.675\\) litres are used. How much is left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3.53\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(3.525\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(4.475\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.327\\) litres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3.53\\) litres. Dropped the thousandths digit and subtracted \\(1.67\\): \\(5.2 − 1.67 = 3.53\\). The \\(5\\) thousandths is part of the amount used, so \\(5.200 − 1.675 = 3.525\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5.2\\) is \\(5.200\\), and \\(5.200 − 1.675 = 3.525\\), borrowing across the columns. (bw: earlier in this chapter the same skill was used for taking a three-place mass from a one-place mass.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4.475\\) litres. Subtracted the smaller digit from the larger in each column of \\(5.200\\) and \\(1.675\\), \\(5 − 1 = 4\\), \\(6 − 2 = 4\\), \\(7 − 0 = 7\\) and \\(5 − 0 = 5\\). Each column must take the lower number from the upper one, with borrowing, so \\(5.200 − 1.675 = 3.525\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3.327\\) litres. Lined the digits up from the right, reading \\(5.2\\) as \\(5.002\\): \\(5.002 − 1.675 = 3.327\\). The \\(2\\) is in the tenths place, so \\(5.2\\) is \\(5.200\\) and \\(5.200 − 1.675 = 3.525\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A bill of ₹\\(9.60\\) loses a \\(75\\) paise discount; \\(3\\) friends share it. Each pays?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(2.95\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(3.45\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(0.70\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(2.45\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(75\\) paise is \\(0.75\\) rupees; \\(9.60 − 0.75 = 8.85\\), then \\(8.85 ÷ 3 = 2.95\\). (bw: earlier in this chapter the same skill was used for changing a length to centimetres, removing some and sharing the rest equally.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹\\(3.45\\). Added the discount instead of taking it off, \\(9.60 + 0.75 = 10.35\\), and shared \\(10.35 ÷ 3 = 3.45\\); a discount comes off, \\(9.60 − 0.75 = 8.85\\) and \\(8.85 ÷ 3 = 2.95\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(0.70\\). Wrote \\(75\\) paise as ₹\\(7.50\\), \\(9.60 − 7.50 = 2.10\\), and shared \\(2.10 ÷ 3 = 0.70\\); \\(75\\) paise is ₹\\(0.75\\), so \\(9.60 − 0.75 = 8.85\\) and \\(8.85 ÷ 3 = 2.95\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(2.45\\). Shared the bill first, \\(9.60 ÷ 3 = 3.20\\), and then took the whole discount off one share, \\(3.20 − 0.75 = 2.45\\); the discount applies before sharing, \\(9.60 − 0.75 = 8.85\\) and \\(8.85 ÷ 3 = 2.95\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "In \\(9.364\\) litres, what is the digit \\(6\\) worth?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0.6\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(0.36\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(600\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.06\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0.6\\) litres. Read the \\(6\\) as tenths, as if it were the first digit after the point. The \\(3\\) is tenths, so the \\(6\\) is hundredths, worth \\(0.06\\) litres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0.36\\) litres. Read the \\(3\\) and \\(6\\) together as one block of hundredths. The \\(6\\) alone is \\(6\\) hundredths, worth \\(0.06\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(600\\) litres. Mixed up hundredths with hundreds and gave the \\(6\\) the value of a hundreds digit. The \\(6\\) is on the right of the point, so it is worth \\(0.06\\) litres."
+        },
+        {
+          "label": "D",
+          "text": "Correct. After the point: \\(3\\) tenths, \\(6\\) hundredths, \\(4\\) thousandths, so the \\(6\\) is worth \\(0.06\\) litres. (bw: earlier in this chapter the same skill was used for finding the value of a named digit.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Two lengths of \\(8.6\\) metres are joined. What is the total length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16.12\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(8.8\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(17.2\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1.72\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16.12\\) metres. Doubled the whole part and the tenths as separate numbers and joined them: \\(2 × 8 = 16\\) and \\(2 × 6 = 12\\), written \\(16.12\\). The \\(12\\) tenths carry one whole metre: \\(8.6 + 8.6 = 17.2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8.8\\) metres. Added \\(2\\) tenths to \\(8.6\\) instead of doubling it: \\(8.6 + 0.2 = 8.8\\). Two lengths of \\(8.6\\) metres make \\(8.6 + 8.6 = 17.2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Joining two equal lengths doubles the length: \\(8.6 + 8.6 = 17.2\\), which is \\(16\\) and \\(1.2\\). (bw: earlier in this chapter the same skill was used for doubling a one-place decimal in litres.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1.72\\) metres. Doubled \\(8.6\\) to the digits \\(172\\) and put the point after the first digit. \\(8.6\\) is nearly \\(9\\), so its double is nearly \\(18\\): \\(8.6 + 8.6 = 17.2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Which statement is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4.6\\) km \\(&lt;\\) \\(4.575\\) km"
+        },
+        {
+          "label": "B",
+          "text": "\\(4.7\\) km = \\(4.07\\) km"
+        },
+        {
+          "label": "C",
+          "text": "\\(7.9\\) km = \\(7.99\\) km"
+        },
+        {
+          "label": "D",
+          "text": "\\(3.9\\) km \\(&gt;\\) \\(3.85\\) km"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4.6\\) km \\(&lt;\\) \\(4.575\\) km. Took the longer decimal as the greater, but \\(4.6\\) is \\(4.600\\), which is more than \\(4.575\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4.7\\) km = \\(4.07\\) km. Dropped the zero after the point, reading \\(4.07\\) as \\(4.7\\), but that zero holds the tenths place: \\(4.07\\) is \\(4\\) units and \\(7\\) hundredths."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7.9\\) km = \\(7.99\\) km. Rounded both to \\(8\\) before comparing, but rounding changes the numbers: \\(7.99\\) is more than \\(7.90\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Write \\(3.9\\) as \\(3.90\\): \\(90\\) hundredths is more than \\(85\\) hundredths, so \\(3.9\\) km is greater. (bw: earlier in this chapter the same skill was used for choosing the sign between \\(36.5\\) and \\(36.45\\).)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A ribbon is \\(0.8\\) metres. Write this as a fraction of a metre.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{4}{10}\\) metre"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{1}{8}\\) metre"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{4}{5}\\) metre"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{2}{25}\\) metre"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{4}{10}\\) metre. Divided the top of \\(\\frac{8}{10}\\) by \\(2\\) but left the bottom as \\(10\\). Dividing both by \\(2\\) gives \\(\\frac{4}{5}\\) metre."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{1}{8}\\) metre. Used the digit \\(8\\) as the denominator and wrote \\(1\\) on top. The decimal \\(0.8\\) is \\(8\\) tenths, \\(\\frac{8}{10} = \\frac{4}{5}\\) metre."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(0.8\\) is \\(8\\) tenths, \\(\\frac{8}{10}\\), and dividing top and bottom by \\(2\\) gives \\(\\frac{4}{5}\\) metre. (bw: earlier in this chapter the same skill was used for writing a decimal as a fraction of a kilogram.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{2}{25}\\) metre. Read the \\(8\\) as \\(8\\) hundredths: \\(\\frac{8}{100} = \\frac{2}{25}\\). The \\(8\\) is in the tenths place, so \\(0.8 = \\frac{8}{10} = \\frac{4}{5}\\) metre."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A bag costs ₹\\(34.60\\) and a bottle ₹\\(12.85\\). Change from ₹\\(80\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹\\(45.40\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹\\(32.55\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹\\(33.55\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹\\(47.45\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹\\(45.40\\). Subtracted only the bag from the money, \\(80 − 34.60 = 45.40\\), and left out the bottle. Both items are paid for, so \\(34.60 + 12.85 = 47.45\\) comes off."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(34.60 + 12.85 = 47.45\\), and \\(80 − 47.45 = 32.55\\). (bw: earlier in this chapter the same skill was used for finding the change from ₹\\(100\\) after two prices.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹\\(33.55\\). Added the paise, \\(60 + 85 = 145\\), wrote \\(45\\) and dropped the carried rupee, so \\(34.60 + 12.85\\) became \\(46.45\\) and \\(80 − 46.45 = 33.55\\). The \\(145\\) paise is \\(1\\) rupee and \\(45\\) paise, so the total is \\(47.45\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹\\(47.45\\). Added the two prices, \\(34.60 + 12.85 = 47.45\\), and stopped there. That is the cost of both items, and the change is what remains of ₹\\(80\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Check: \\(0.7 + 0.25 = 0.95\\); \\(0.95 × 100 = 9.5\\). Which line is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the multiplication line"
+        },
+        {
+          "label": "B",
+          "text": "both lines"
+        },
+        {
+          "label": "C",
+          "text": "the addition line"
+        },
+        {
+          "label": "D",
+          "text": "neither line"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(0.7 + 0.25 = 0.95\\) is right, but \\(0.95 × 100 = 95\\), not \\(9.5\\), because ×\\(100\\) moves the point two places. (bw: earlier in this chapter the same skill was used for finding the wrong line in a worked check.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose both lines. Found the real slip, \\(0.95 × 100 = 95\\), but also doubted \\(0.7 + 0.25 = 0.95\\) because the sum has more digits than \\(0.7\\); \\(0.70 + 0.25 = 0.95\\), so that line is right."
+        },
+        {
+          "label": "C",
+          "text": "Chose the addition line. Lined the \\(7\\) of \\(0.7\\) under the \\(5\\) of \\(0.25\\) and added the columns, \\(7 + 5 = 12\\) hundredths, carry \\(1\\), then \\(2 + 1 = 3\\) tenths, getting \\(0.32\\); with \\(0.70\\), \\(0.70 + 0.25 = 0.95\\) and the line is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose neither line. Moved the point one place for ×\\(100\\), \\(0.95 × 10 = 9.5\\), the same slip as the working, so \\(9.5\\) looked right; ×\\(100\\) moves it two places, \\(0.95 × 100 = 95\\)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1875 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Length"
+    },
+    {
+      "id": "C2",
+      "name": "Mass"
+    },
+    {
+      "id": "C3",
+      "name": "Capacity"
+    },
+    {
+      "id": "C4",
+      "name": "Converting between units"
+    },
+    {
+      "id": "C5",
+      "name": "Reading, ordering and rounding measurements"
+    },
+    {
+      "id": "C6",
+      "name": "Measure problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: lengths in millimetres, centimetres, metres and kilometres, masses in grams and kilograms, capacities in millilitres and litres, converting larger units to smaller ones, reading scales, ordering and rounding measurements, and measure problems. Write your working on paper before you choose. Measures are written with their unit in full, like 2600 grams or 3.5 metres. A scale is described by its two end marks, the number of equal steps between them, and where the pointer stands. Some questions show the scale as a picture instead of describing it in words: look at the picture before you choose.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "W4_meas": "<!-- meas: jug; -: unit=millilitres from=0 to=200 step=20 every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 282\" width=\"190\" height=\"282\" role=\"img\" aria-label=\"A measuring jug; its scale runs from 0 to 200 millilitres in 10 equal steps, each step being 20 millilitres, with a number printed at every 5 steps, and the liquid in it is to be read from the jug\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A measuring jug; its scale runs from 0 to 200 millilitres in 10 equal steps, each step being 20 millilitres, with a number printed at every 5 steps, and the liquid in it is to be read from the jug</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"282\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-jug\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"80.00\" height=\"234.00\" fill=\"#ffffff\"/>\n<rect class=\"liquid\" x=\"30.00\" y=\"160.00\" width=\"80.00\" height=\"88.00\" fill=\"#c55347\"/>\n<line class=\"surface\" x1=\"30.00\" y1=\"160.00\" x2=\"110.00\" y2=\"160.00\" stroke=\"#111314\" stroke-width=\"2.5\"/>\n<path class=\"handle\" d=\"M 30.00 36.00 C 6.00 36.00 6.00 84.00 30.00 84.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"80.00\" height=\"234.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"248.00\" x2=\"110.00\" y2=\"248.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"226.00\" x2=\"110.00\" y2=\"226.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"204.00\" x2=\"110.00\" y2=\"204.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"182.00\" x2=\"110.00\" y2=\"182.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"160.00\" x2=\"110.00\" y2=\"160.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"138.00\" x2=\"110.00\" y2=\"138.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"116.00\" x2=\"110.00\" y2=\"116.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"94.00\" x2=\"110.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"72.00\" x2=\"110.00\" y2=\"72.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"50.00\" x2=\"110.00\" y2=\"50.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"28.00\" x2=\"110.00\" y2=\"28.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"119.00\" y=\"252.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"119.00\" y=\"142.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"numeral\" x=\"119.00\" y=\"32.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">200</text>\n<text class=\"unit\" x=\"70.00\" y=\"274.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">millilitres</text>\n</g>\n</svg>",
+    "D1_meas": "<!-- meas: ruler; -: unit=millimetres from=0 to=100 step=5 every=2 start=0 end=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 134\" width=\"600\" height=\"134\" role=\"img\" aria-label=\"A horizontal ruler; its scale runs from 0 to 100 millimetres in 20 equal steps, each step being 5 millimetres, with a number printed at every 2 steps, and a strip lies along it, with its left end at the 0 mark and its right end to be read from the ruler\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal ruler; its scale runs from 0 to 100 millimetres in 20 equal steps, each step being 5 millimetres, with a number printed at every 2 steps, and a strip lies along it, with its left end at the 0 mark and its right end to be read from the ruler</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"600\" height=\"134\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-ruler\" data-fig=\"-\">\n<rect class=\"body\" x=\"16.00\" y=\"62.00\" width=\"568.00\" height=\"62.00\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"obj\" x=\"30.00\" y=\"28.00\" width=\"351.00\" height=\"34.00\" fill=\"#fbe6a0\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"28.00\" width=\"351.00\" height=\"34.00\" fill=\"url(#h1)\"/>\n<line class=\"tick t-num\" x1=\"30.00\" y1=\"62.00\" x2=\"30.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"57.00\" y1=\"62.00\" x2=\"57.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"84.00\" y1=\"62.00\" x2=\"84.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"111.00\" y1=\"62.00\" x2=\"111.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"138.00\" y1=\"62.00\" x2=\"138.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"165.00\" y1=\"62.00\" x2=\"165.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"192.00\" y1=\"62.00\" x2=\"192.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"219.00\" y1=\"62.00\" x2=\"219.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"246.00\" y1=\"62.00\" x2=\"246.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"273.00\" y1=\"62.00\" x2=\"273.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"300.00\" y1=\"62.00\" x2=\"300.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"327.00\" y1=\"62.00\" x2=\"327.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"354.00\" y1=\"62.00\" x2=\"354.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"381.00\" y1=\"62.00\" x2=\"381.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"408.00\" y1=\"62.00\" x2=\"408.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"435.00\" y1=\"62.00\" x2=\"435.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"462.00\" y1=\"62.00\" x2=\"462.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"489.00\" y1=\"62.00\" x2=\"489.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"516.00\" y1=\"62.00\" x2=\"516.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"543.00\" y1=\"62.00\" x2=\"543.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"570.00\" y1=\"62.00\" x2=\"570.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"30.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"84.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">10</text>\n<text class=\"numeral\" x=\"138.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">20</text>\n<text class=\"numeral\" x=\"192.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">30</text>\n<text class=\"numeral\" x=\"246.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">40</text>\n<text class=\"numeral\" x=\"300.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">50</text>\n<text class=\"numeral\" x=\"354.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">60</text>\n<text class=\"numeral\" x=\"408.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">70</text>\n<text class=\"numeral\" x=\"462.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">80</text>\n<text class=\"numeral\" x=\"516.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">90</text>\n<text class=\"numeral\" x=\"570.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"unit\" x=\"580.00\" y=\"120.00\" text-anchor=\"end\" font-size=\"13\" fill=\"#111314\">millimetres</text>\n</g>\n</svg>",
+    "D5_meas": "<!-- meas: jug; -: unit=millilitres from=0 to=1000 step=100 every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 282\" width=\"190\" height=\"282\" role=\"img\" aria-label=\"A measuring jug; its scale runs from 0 to 1000 millilitres in 10 equal steps, each step being 100 millilitres, with a number printed at every 5 steps, and the liquid in it is to be read from the jug\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A measuring jug; its scale runs from 0 to 1000 millilitres in 10 equal steps, each step being 100 millilitres, with a number printed at every 5 steps, and the liquid in it is to be read from the jug</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"282\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-jug\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"80.00\" height=\"234.00\" fill=\"#ffffff\"/>\n<rect class=\"liquid\" x=\"30.00\" y=\"116.00\" width=\"80.00\" height=\"132.00\" fill=\"#c55347\"/>\n<line class=\"surface\" x1=\"30.00\" y1=\"116.00\" x2=\"110.00\" y2=\"116.00\" stroke=\"#111314\" stroke-width=\"2.5\"/>\n<path class=\"handle\" d=\"M 30.00 36.00 C 6.00 36.00 6.00 84.00 30.00 84.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"80.00\" height=\"234.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"248.00\" x2=\"110.00\" y2=\"248.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"226.00\" x2=\"110.00\" y2=\"226.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"204.00\" x2=\"110.00\" y2=\"204.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"182.00\" x2=\"110.00\" y2=\"182.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"160.00\" x2=\"110.00\" y2=\"160.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"138.00\" x2=\"110.00\" y2=\"138.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"116.00\" x2=\"110.00\" y2=\"116.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"94.00\" x2=\"110.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"72.00\" x2=\"110.00\" y2=\"72.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"101.00\" y1=\"50.00\" x2=\"110.00\" y2=\"50.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"88.00\" y1=\"28.00\" x2=\"110.00\" y2=\"28.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"119.00\" y=\"252.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"119.00\" y=\"142.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">500</text>\n<text class=\"numeral\" x=\"119.00\" y=\"32.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">1000</text>\n<text class=\"unit\" x=\"70.00\" y=\"274.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">millilitres</text>\n</g>\n</svg>",
+    "D9_meas": "<!-- meas: scale; -: unit=kilograms from=0 to=5 step=0.5 every=2 needle=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 280\" width=\"256\" height=\"280\" role=\"img\" aria-label=\"A round weighing dial with one needle; its scale is one full turn of 5 kilograms in 10 equal steps, counted clockwise from the 0 at the top, each step being 0.5 kilograms, with a number printed at every 2 steps, and the needle is to be read from the dial\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A round weighing dial with one needle; its scale is one full turn of 5 kilograms in 10 equal steps, counted clockwise from the 0 at the top, each step being 0.5 kilograms, with a number printed at every 2 steps, and the needle is to be read from the dial</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"256\" height=\"280\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-dial\" data-fig=\"-\">\n<circle class=\"face\" cx=\"128.00\" cy=\"128.00\" r=\"122\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"128.00\" y1=\"62.00\" x2=\"128.00\" y2=\"40.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"173.85\" y1=\"64.90\" x2=\"179.73\" y2=\"56.81\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"190.77\" y1=\"107.60\" x2=\"211.69\" y2=\"100.81\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"202.18\" y1=\"152.10\" x2=\"211.69\" y2=\"155.19\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"166.79\" y1=\"181.40\" x2=\"179.73\" y2=\"199.19\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"128.00\" y1=\"206.00\" x2=\"128.00\" y2=\"216.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"89.21\" y1=\"181.40\" x2=\"76.27\" y2=\"199.19\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"53.82\" y1=\"152.10\" x2=\"44.31\" y2=\"155.19\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"65.23\" y1=\"107.60\" x2=\"44.31\" y2=\"100.81\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"82.15\" y1=\"64.90\" x2=\"76.27\" y2=\"56.81\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<text class=\"numeral\" x=\"128.00\" y=\"28.90\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"226.91\" y=\"100.76\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"numeral\" x=\"189.13\" y=\"217.04\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">2</text>\n<text class=\"numeral\" x=\"66.87\" y=\"217.04\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">3</text>\n<text class=\"numeral\" x=\"29.09\" y=\"100.76\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">4</text>\n<line class=\"needle-edge\" x1=\"128.00\" y1=\"110.00\" x2=\"128.00\" y2=\"212.00\" stroke=\"#111314\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line class=\"needle\" x1=\"128.00\" y1=\"110.00\" x2=\"128.00\" y2=\"212.00\" stroke=\"#66629c\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n<circle class=\"hub\" cx=\"128.00\" cy=\"128.00\" r=\"7\" fill=\"#111314\"/>\n<text class=\"unit\" x=\"128.00\" y=\"274.00\" text-anchor=\"middle\" font-size=\"15\" fill=\"#111314\">kilograms</text>\n</g>\n</svg>",
+    "D13_meas": "<!-- meas: ruler; -: unit=centimetres from=0 to=150 step=5 every=2 start=0 end=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 134\" width=\"600\" height=\"134\" role=\"img\" aria-label=\"A horizontal ruler; its scale runs from 0 to 150 centimetres in 30 equal steps, each step being 5 centimetres, with a number printed at every 2 steps, and a strip lies along it, with its left end at the 0 mark and its right end to be read from the ruler\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal ruler; its scale runs from 0 to 150 centimetres in 30 equal steps, each step being 5 centimetres, with a number printed at every 2 steps, and a strip lies along it, with its left end at the 0 mark and its right end to be read from the ruler</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"600\" height=\"134\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-ruler\" data-fig=\"-\">\n<rect class=\"body\" x=\"16.00\" y=\"62.00\" width=\"568.00\" height=\"62.00\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"obj\" x=\"30.00\" y=\"28.00\" width=\"306.00\" height=\"34.00\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"28.00\" width=\"306.00\" height=\"34.00\" fill=\"url(#h1)\"/>\n<line class=\"tick t-num\" x1=\"30.00\" y1=\"62.00\" x2=\"30.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"48.00\" y1=\"62.00\" x2=\"48.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"66.00\" y1=\"62.00\" x2=\"66.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"84.00\" y1=\"62.00\" x2=\"84.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"102.00\" y1=\"62.00\" x2=\"102.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"120.00\" y1=\"62.00\" x2=\"120.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"138.00\" y1=\"62.00\" x2=\"138.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"156.00\" y1=\"62.00\" x2=\"156.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"174.00\" y1=\"62.00\" x2=\"174.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"192.00\" y1=\"62.00\" x2=\"192.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"210.00\" y1=\"62.00\" x2=\"210.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"228.00\" y1=\"62.00\" x2=\"228.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"246.00\" y1=\"62.00\" x2=\"246.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"264.00\" y1=\"62.00\" x2=\"264.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"282.00\" y1=\"62.00\" x2=\"282.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"300.00\" y1=\"62.00\" x2=\"300.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"318.00\" y1=\"62.00\" x2=\"318.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"336.00\" y1=\"62.00\" x2=\"336.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"354.00\" y1=\"62.00\" x2=\"354.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"372.00\" y1=\"62.00\" x2=\"372.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"390.00\" y1=\"62.00\" x2=\"390.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"408.00\" y1=\"62.00\" x2=\"408.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"426.00\" y1=\"62.00\" x2=\"426.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"444.00\" y1=\"62.00\" x2=\"444.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"462.00\" y1=\"62.00\" x2=\"462.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"480.00\" y1=\"62.00\" x2=\"480.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"498.00\" y1=\"62.00\" x2=\"498.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"516.00\" y1=\"62.00\" x2=\"516.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"534.00\" y1=\"62.00\" x2=\"534.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"552.00\" y1=\"62.00\" x2=\"552.00\" y2=\"74.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"570.00\" y1=\"62.00\" x2=\"570.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"30.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"66.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">10</text>\n<text class=\"numeral\" x=\"102.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">20</text>\n<text class=\"numeral\" x=\"138.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">30</text>\n<text class=\"numeral\" x=\"174.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">40</text>\n<text class=\"numeral\" x=\"210.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">50</text>\n<text class=\"numeral\" x=\"246.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">60</text>\n<text class=\"numeral\" x=\"282.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">70</text>\n<text class=\"numeral\" x=\"318.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">80</text>\n<text class=\"numeral\" x=\"354.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">90</text>\n<text class=\"numeral\" x=\"390.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"numeral\" x=\"426.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">110</text>\n<text class=\"numeral\" x=\"462.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">120</text>\n<text class=\"numeral\" x=\"498.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">130</text>\n<text class=\"numeral\" x=\"534.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">140</text>\n<text class=\"numeral\" x=\"570.00\" y=\"104.00\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#111314\">150</text>\n<text class=\"unit\" x=\"580.00\" y=\"120.00\" text-anchor=\"end\" font-size=\"13\" fill=\"#111314\">centimetres</text>\n</g>\n</svg>",
+    "D16_meas": "<!-- meas: scale; -: unit=grams from=0 to=250 step=25 every=2 needle=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 280\" width=\"256\" height=\"280\" role=\"img\" aria-label=\"A round weighing dial with one needle; its scale is one full turn of 250 grams in 10 equal steps, counted clockwise from the 0 at the top, each step being 25 grams, with a number printed at every 2 steps, and the needle is to be read from the dial\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A round weighing dial with one needle; its scale is one full turn of 250 grams in 10 equal steps, counted clockwise from the 0 at the top, each step being 25 grams, with a number printed at every 2 steps, and the needle is to be read from the dial</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"256\" height=\"280\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-dial\" data-fig=\"-\">\n<circle class=\"face\" cx=\"128.00\" cy=\"128.00\" r=\"122\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"128.00\" y1=\"62.00\" x2=\"128.00\" y2=\"40.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"173.85\" y1=\"64.90\" x2=\"179.73\" y2=\"56.81\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"190.77\" y1=\"107.60\" x2=\"211.69\" y2=\"100.81\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"202.18\" y1=\"152.10\" x2=\"211.69\" y2=\"155.19\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"166.79\" y1=\"181.40\" x2=\"179.73\" y2=\"199.19\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"128.00\" y1=\"206.00\" x2=\"128.00\" y2=\"216.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"89.21\" y1=\"181.40\" x2=\"76.27\" y2=\"199.19\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"53.82\" y1=\"152.10\" x2=\"44.31\" y2=\"155.19\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"65.23\" y1=\"107.60\" x2=\"44.31\" y2=\"100.81\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"82.15\" y1=\"64.90\" x2=\"76.27\" y2=\"56.81\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<text class=\"numeral\" x=\"128.00\" y=\"28.90\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"226.91\" y=\"100.76\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">50</text>\n<text class=\"numeral\" x=\"189.13\" y=\"217.04\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"numeral\" x=\"66.87\" y=\"217.04\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">150</text>\n<text class=\"numeral\" x=\"29.09\" y=\"100.76\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">200</text>\n<line class=\"needle-edge\" x1=\"110.88\" y1=\"122.44\" x2=\"207.89\" y2=\"153.96\" stroke=\"#111314\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n<line class=\"needle\" x1=\"110.88\" y1=\"122.44\" x2=\"207.89\" y2=\"153.96\" stroke=\"#00908a\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n<circle class=\"hub\" cx=\"128.00\" cy=\"128.00\" r=\"7\" fill=\"#111314\"/>\n<text class=\"unit\" x=\"128.00\" y=\"274.00\" text-anchor=\"middle\" font-size=\"15\" fill=\"#111314\">grams</text>\n</g>\n</svg>",
+    "D17_meas": "<!-- meas: bar_scale vertical; -: unit=litres from=0 to=20 step=? every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 268\" width=\"190\" height=\"268\" role=\"img\" aria-label=\"A vertical bar with a scale beside it; its scale runs from 0 to 20 litres in 10 equal steps, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar with a scale beside it; its scale runs from 0 to 20 litres in 10 equal steps, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"268\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-vbar\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"30.00\" y=\"58.00\" width=\"44.00\" height=\"176.00\" fill=\"#fbe6a0\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"58.00\" width=\"44.00\" height=\"176.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"234.00\" x2=\"94.00\" y2=\"234.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"212.00\" x2=\"82.00\" y2=\"212.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"190.00\" x2=\"82.00\" y2=\"190.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"168.00\" x2=\"82.00\" y2=\"168.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"146.00\" x2=\"82.00\" y2=\"146.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"124.00\" x2=\"94.00\" y2=\"124.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"102.00\" x2=\"82.00\" y2=\"102.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"80.00\" x2=\"82.00\" y2=\"80.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"58.00\" x2=\"82.00\" y2=\"58.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"36.00\" x2=\"82.00\" y2=\"36.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"14.00\" x2=\"94.00\" y2=\"14.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"99.00\" y=\"238.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"99.00\" y=\"128.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">10</text>\n<text class=\"numeral\" x=\"99.00\" y=\"18.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">20</text>\n<text class=\"unit\" x=\"52.00\" y=\"260.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">litres</text>\n</g>\n</svg>",
+    "D22_meas": "<!-- meas: bar_scale horizontal; -: unit=centimetres from=120 to=130 step=1 every=10 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 142\" width=\"600\" height=\"142\" role=\"img\" aria-label=\"A horizontal bar with a scale along it; its scale runs from 120 to 130 centimetres in 10 equal steps, each step being 1 centimetre, with a number printed at every 10 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal bar with a scale along it; its scale runs from 120 to 130 centimetres in 10 equal steps, each step being 1 centimetre, with a number printed at every 10 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"600\" height=\"142\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-hbar\" data-fig=\"-\">\n<rect class=\"track\" x=\"40.00\" y=\"30.00\" width=\"540.00\" height=\"44.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"40.00\" y=\"30.00\" width=\"270.00\" height=\"44.00\" fill=\"#fdc57e\"/>\n<rect class=\"hatch\" x=\"40.00\" y=\"30.00\" width=\"270.00\" height=\"44.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"40.00\" y=\"30.00\" width=\"540.00\" height=\"44.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"40.00\" y1=\"74.00\" x2=\"40.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"94.00\" y1=\"74.00\" x2=\"94.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"148.00\" y1=\"74.00\" x2=\"148.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"202.00\" y1=\"74.00\" x2=\"202.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"256.00\" y1=\"74.00\" x2=\"256.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"310.00\" y1=\"74.00\" x2=\"310.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"364.00\" y1=\"74.00\" x2=\"364.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"418.00\" y1=\"74.00\" x2=\"418.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"472.00\" y1=\"74.00\" x2=\"472.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"526.00\" y1=\"74.00\" x2=\"526.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"580.00\" y1=\"74.00\" x2=\"580.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"40.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">120</text>\n<text class=\"numeral\" x=\"580.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">130</text>\n<text class=\"unit\" x=\"580.00\" y=\"130.00\" text-anchor=\"end\" font-size=\"14\" fill=\"#111314\">centimetres</text>\n</g>\n</svg>",
+    "R1_meas": "<!-- meas: bar_scale vertical; -: unit=millimetres from=0 to=120 step=5 every=4 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 264\" width=\"190\" height=\"264\" role=\"img\" aria-label=\"A vertical bar with a scale beside it; its scale runs from 0 to 120 millimetres in 24 equal steps, each step being 5 millimetres, with a number printed at every 4 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar with a scale beside it; its scale runs from 0 to 120 millimetres in 24 equal steps, each step being 5 millimetres, with a number printed at every 4 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"264\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-vbar\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"216.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"30.00\" y=\"95.00\" width=\"44.00\" height=\"135.00\" fill=\"#fdc57e\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"95.00\" width=\"44.00\" height=\"135.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"216.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"230.00\" x2=\"94.00\" y2=\"230.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"221.00\" x2=\"82.00\" y2=\"221.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"212.00\" x2=\"88.00\" y2=\"212.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"203.00\" x2=\"82.00\" y2=\"203.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"194.00\" x2=\"94.00\" y2=\"194.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"185.00\" x2=\"82.00\" y2=\"185.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"176.00\" x2=\"88.00\" y2=\"176.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"167.00\" x2=\"82.00\" y2=\"167.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"158.00\" x2=\"94.00\" y2=\"158.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"149.00\" x2=\"82.00\" y2=\"149.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"140.00\" x2=\"88.00\" y2=\"140.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"131.00\" x2=\"82.00\" y2=\"131.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"122.00\" x2=\"94.00\" y2=\"122.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"113.00\" x2=\"82.00\" y2=\"113.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"104.00\" x2=\"88.00\" y2=\"104.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"95.00\" x2=\"82.00\" y2=\"95.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"86.00\" x2=\"94.00\" y2=\"86.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"77.00\" x2=\"82.00\" y2=\"77.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"68.00\" x2=\"88.00\" y2=\"68.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"59.00\" x2=\"82.00\" y2=\"59.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"50.00\" x2=\"94.00\" y2=\"50.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"41.00\" x2=\"82.00\" y2=\"41.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"74.00\" y1=\"32.00\" x2=\"88.00\" y2=\"32.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"23.00\" x2=\"82.00\" y2=\"23.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"14.00\" x2=\"94.00\" y2=\"14.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"99.00\" y=\"234.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"99.00\" y=\"198.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">20</text>\n<text class=\"numeral\" x=\"99.00\" y=\"162.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">40</text>\n<text class=\"numeral\" x=\"99.00\" y=\"126.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">60</text>\n<text class=\"numeral\" x=\"99.00\" y=\"90.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">80</text>\n<text class=\"numeral\" x=\"99.00\" y=\"54.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"numeral\" x=\"99.00\" y=\"18.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">120</text>\n<text class=\"unit\" x=\"52.00\" y=\"256.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">millimetres</text>\n</g>\n</svg>",
+    "R5_meas": "<!-- meas: bar_scale vertical; -: unit=millilitres from=0 to=500 step=50 every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 268\" width=\"190\" height=\"268\" role=\"img\" aria-label=\"A vertical bar with a scale beside it; its scale runs from 0 to 500 millilitres in 10 equal steps, each step being 50 millilitres, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar with a scale beside it; its scale runs from 0 to 500 millilitres in 10 equal steps, each step being 50 millilitres, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"268\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-vbar\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"30.00\" y=\"36.00\" width=\"44.00\" height=\"198.00\" fill=\"#fdc57e\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"36.00\" width=\"44.00\" height=\"198.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"234.00\" x2=\"94.00\" y2=\"234.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"212.00\" x2=\"82.00\" y2=\"212.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"190.00\" x2=\"82.00\" y2=\"190.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"168.00\" x2=\"82.00\" y2=\"168.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"146.00\" x2=\"82.00\" y2=\"146.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"124.00\" x2=\"94.00\" y2=\"124.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"102.00\" x2=\"82.00\" y2=\"102.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"80.00\" x2=\"82.00\" y2=\"80.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"58.00\" x2=\"82.00\" y2=\"58.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"36.00\" x2=\"82.00\" y2=\"36.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"14.00\" x2=\"94.00\" y2=\"14.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"99.00\" y=\"238.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"99.00\" y=\"128.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">250</text>\n<text class=\"numeral\" x=\"99.00\" y=\"18.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">500</text>\n<text class=\"unit\" x=\"52.00\" y=\"260.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">millilitres</text>\n</g>\n</svg>",
+    "R7_meas": "<!-- meas: bar_scale horizontal; -: unit=centimetres from=0 to=300 step=5 every=4 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 142\" width=\"600\" height=\"142\" role=\"img\" aria-label=\"A horizontal bar with a scale along it; its scale runs from 0 to 300 centimetres in 60 equal steps, each step being 5 centimetres, with a number printed at every 4 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal bar with a scale along it; its scale runs from 0 to 300 centimetres in 60 equal steps, each step being 5 centimetres, with a number printed at every 4 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"600\" height=\"142\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-hbar\" data-fig=\"-\">\n<rect class=\"track\" x=\"40.00\" y=\"30.00\" width=\"540.00\" height=\"44.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"40.00\" y=\"30.00\" width=\"171.00\" height=\"44.00\" fill=\"#fdc57e\"/>\n<rect class=\"hatch\" x=\"40.00\" y=\"30.00\" width=\"171.00\" height=\"44.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"40.00\" y=\"30.00\" width=\"540.00\" height=\"44.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"40.00\" y1=\"74.00\" x2=\"40.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"49.00\" y1=\"74.00\" x2=\"49.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"58.00\" y1=\"74.00\" x2=\"58.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"67.00\" y1=\"74.00\" x2=\"67.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"76.00\" y1=\"74.00\" x2=\"76.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"85.00\" y1=\"74.00\" x2=\"85.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"94.00\" y1=\"74.00\" x2=\"94.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"103.00\" y1=\"74.00\" x2=\"103.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"112.00\" y1=\"74.00\" x2=\"112.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"121.00\" y1=\"74.00\" x2=\"121.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"130.00\" y1=\"74.00\" x2=\"130.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"139.00\" y1=\"74.00\" x2=\"139.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"148.00\" y1=\"74.00\" x2=\"148.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"157.00\" y1=\"74.00\" x2=\"157.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"166.00\" y1=\"74.00\" x2=\"166.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"175.00\" y1=\"74.00\" x2=\"175.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"184.00\" y1=\"74.00\" x2=\"184.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"193.00\" y1=\"74.00\" x2=\"193.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"202.00\" y1=\"74.00\" x2=\"202.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"211.00\" y1=\"74.00\" x2=\"211.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"220.00\" y1=\"74.00\" x2=\"220.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"229.00\" y1=\"74.00\" x2=\"229.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"238.00\" y1=\"74.00\" x2=\"238.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"247.00\" y1=\"74.00\" x2=\"247.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"256.00\" y1=\"74.00\" x2=\"256.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"265.00\" y1=\"74.00\" x2=\"265.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"274.00\" y1=\"74.00\" x2=\"274.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"283.00\" y1=\"74.00\" x2=\"283.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"292.00\" y1=\"74.00\" x2=\"292.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"301.00\" y1=\"74.00\" x2=\"301.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"310.00\" y1=\"74.00\" x2=\"310.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"319.00\" y1=\"74.00\" x2=\"319.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"328.00\" y1=\"74.00\" x2=\"328.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"337.00\" y1=\"74.00\" x2=\"337.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"346.00\" y1=\"74.00\" x2=\"346.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"355.00\" y1=\"74.00\" x2=\"355.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"364.00\" y1=\"74.00\" x2=\"364.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"373.00\" y1=\"74.00\" x2=\"373.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"382.00\" y1=\"74.00\" x2=\"382.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"391.00\" y1=\"74.00\" x2=\"391.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"400.00\" y1=\"74.00\" x2=\"400.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"409.00\" y1=\"74.00\" x2=\"409.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"418.00\" y1=\"74.00\" x2=\"418.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"427.00\" y1=\"74.00\" x2=\"427.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"436.00\" y1=\"74.00\" x2=\"436.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"445.00\" y1=\"74.00\" x2=\"445.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"454.00\" y1=\"74.00\" x2=\"454.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"463.00\" y1=\"74.00\" x2=\"463.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"472.00\" y1=\"74.00\" x2=\"472.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"481.00\" y1=\"74.00\" x2=\"481.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"490.00\" y1=\"74.00\" x2=\"490.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"499.00\" y1=\"74.00\" x2=\"499.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"508.00\" y1=\"74.00\" x2=\"508.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"517.00\" y1=\"74.00\" x2=\"517.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"526.00\" y1=\"74.00\" x2=\"526.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"535.00\" y1=\"74.00\" x2=\"535.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"544.00\" y1=\"74.00\" x2=\"544.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"553.00\" y1=\"74.00\" x2=\"553.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-mid\" x1=\"562.00\" y1=\"74.00\" x2=\"562.00\" y2=\"88.00\" stroke=\"#111314\" stroke-width=\"1.8\"/>\n<line class=\"tick t-min\" x1=\"571.00\" y1=\"74.00\" x2=\"571.00\" y2=\"82.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"580.00\" y1=\"74.00\" x2=\"580.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"40.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"76.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">20</text>\n<text class=\"numeral\" x=\"112.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">40</text>\n<text class=\"numeral\" x=\"148.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">60</text>\n<text class=\"numeral\" x=\"184.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">80</text>\n<text class=\"numeral\" x=\"220.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">100</text>\n<text class=\"numeral\" x=\"256.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">120</text>\n<text class=\"numeral\" x=\"292.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">140</text>\n<text class=\"numeral\" x=\"328.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">160</text>\n<text class=\"numeral\" x=\"364.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">180</text>\n<text class=\"numeral\" x=\"400.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">200</text>\n<text class=\"numeral\" x=\"436.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">220</text>\n<text class=\"numeral\" x=\"472.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">240</text>\n<text class=\"numeral\" x=\"508.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">260</text>\n<text class=\"numeral\" x=\"544.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">280</text>\n<text class=\"numeral\" x=\"580.00\" y=\"110.00\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">300</text>\n<text class=\"unit\" x=\"580.00\" y=\"130.00\" text-anchor=\"end\" font-size=\"14\" fill=\"#111314\">centimetres</text>\n</g>\n</svg>",
+    "R10_meas": "<!-- meas: bar_scale vertical; -: unit=millilitres from=300 to=310 step=1 every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 268\" width=\"190\" height=\"268\" role=\"img\" aria-label=\"A vertical bar with a scale beside it; its scale runs from 300 to 310 millilitres in 10 equal steps, each step being 1 millilitre, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar with a scale beside it; its scale runs from 300 to 310 millilitres in 10 equal steps, each step being 1 millilitre, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"268\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-vbar\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"30.00\" y=\"102.00\" width=\"44.00\" height=\"132.00\" fill=\"#fbe6a0\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"102.00\" width=\"44.00\" height=\"132.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"220.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"234.00\" x2=\"94.00\" y2=\"234.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"212.00\" x2=\"82.00\" y2=\"212.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"190.00\" x2=\"82.00\" y2=\"190.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"168.00\" x2=\"82.00\" y2=\"168.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"146.00\" x2=\"82.00\" y2=\"146.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"124.00\" x2=\"94.00\" y2=\"124.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"102.00\" x2=\"82.00\" y2=\"102.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"80.00\" x2=\"82.00\" y2=\"80.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"58.00\" x2=\"82.00\" y2=\"58.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"36.00\" x2=\"82.00\" y2=\"36.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"14.00\" x2=\"94.00\" y2=\"14.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"99.00\" y=\"238.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">300</text>\n<text class=\"numeral\" x=\"99.00\" y=\"128.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">305</text>\n<text class=\"numeral\" x=\"99.00\" y=\"18.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">310</text>\n<text class=\"unit\" x=\"52.00\" y=\"260.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">millilitres</text>\n</g>\n</svg>",
+    "R11_meas": "<!-- meas: bar_scale vertical; -: unit=litres from=0 to=25 step=? every=5 level=? -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 248\" width=\"190\" height=\"248\" role=\"img\" aria-label=\"A vertical bar with a scale beside it; its scale runs from 0 to 25 litres in 5 equal steps, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar with a scale beside it; its scale runs from 0 to 25 litres in 5 equal steps, with a number printed at every 5 steps, and the bar is filled to a level to be read from the scale</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n</defs>\n<rect width=\"190\" height=\"248\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-vbar\" data-fig=\"-\">\n<rect class=\"vessel\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"200.00\" fill=\"#ffffff\"/>\n<rect class=\"bar\" x=\"30.00\" y=\"54.00\" width=\"44.00\" height=\"160.00\" fill=\"#fdc57e\"/>\n<rect class=\"hatch\" x=\"30.00\" y=\"54.00\" width=\"44.00\" height=\"160.00\" fill=\"url(#h1)\"/>\n<rect class=\"frame\" x=\"30.00\" y=\"14.00\" width=\"44.00\" height=\"200.00\" fill=\"none\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"214.00\" x2=\"94.00\" y2=\"214.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"174.00\" x2=\"82.00\" y2=\"174.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"134.00\" x2=\"82.00\" y2=\"134.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"94.00\" x2=\"82.00\" y2=\"94.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-min\" x1=\"74.00\" y1=\"54.00\" x2=\"82.00\" y2=\"54.00\" stroke=\"#111314\" stroke-width=\"1.3\"/>\n<line class=\"tick t-num\" x1=\"74.00\" y1=\"14.00\" x2=\"94.00\" y2=\"14.00\" stroke=\"#111314\" stroke-width=\"2.2\"/>\n<text class=\"numeral\" x=\"99.00\" y=\"218.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"numeral\" x=\"99.00\" y=\"18.90\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#111314\">25</text>\n<text class=\"unit\" x=\"52.00\" y=\"240.00\" text-anchor=\"middle\" font-size=\"14\" fill=\"#111314\">litres</text>\n</g>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "A tailor keeps a long roll of cloth for making shirts. The roll is about as long as a classroom wall. Which unit is best for the length of the whole roll?",
+      "options": [
+        {
+          "label": "A",
+          "text": "millimetres"
+        },
+        {
+          "label": "B",
+          "text": "centimetres"
+        },
+        {
+          "label": "C",
+          "text": "metres"
+        },
+        {
+          "label": "D",
+          "text": "kilometres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose millimetres. Picked the smallest unit, but a roll as long as a classroom wall would then need a count running into thousands of tiny steps. A classroom wall is a few metres, so metres is the sensible unit."
+        },
+        {
+          "label": "B",
+          "text": "Chose centimetres. Picked the unit for a short ribbon, but a roll this long would be a count in the hundreds, too big to be handy. Metres give a small whole number."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A classroom wall is a few metres long, so metres give a small whole number for the roll."
+        },
+        {
+          "label": "D",
+          "text": "Chose kilometres. Picked the unit for long journeys, but a roll as long as a wall is far less than one kilometre, so the number would be a tiny part. Metres fit."
+        }
+      ],
+      "retry_hint": "Picture the length next to a ruler and next to a road, then pick the unit whose one step is close to the size being measured."
+    },
+    {
+      "id": "W2",
+      "stem": "A milkman's delivery route is \\(3\\) kilometres long. How many metres is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(300\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(3000\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\,000\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(300\\) metres. Multiplied \\(3\\) by \\(100\\) instead of by \\(1000\\), as if a kilometre had only \\(100\\) metres. One kilometre is \\(1000\\) metres, so \\(3 × 1000 = 3000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1\\) kilometre is \\(1000\\) metres, so \\(3 × 10 = 30\\) and \\(30 × 100 = 3000\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) metres. Multiplied \\(3\\) by \\(10\\) and stopped, which is only the first part of the job. \\(3 × 10 = 30\\) and \\(30 × 100 = 3000\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\,000\\) metres. Multiplied \\(3\\) by \\(10\\,000\\), putting four zeros after the \\(3\\) instead of three. \\(3 × 1000 = 3000\\)."
+        }
+      ],
+      "retry_hint": "Find how many metres are in \\(1\\) kilometre, then multiply that number by the number of kilometres."
+    },
+    {
+      "id": "W3",
+      "stem": "At a kirana shop and a post office, four things are weighed. Which one is best measured in grams?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a letter at the post office"
+        },
+        {
+          "label": "B",
+          "text": "a full school bag"
+        },
+        {
+          "label": "C",
+          "text": "a sack of rice for the shop"
+        },
+        {
+          "label": "D",
+          "text": "a large sack of potatoes at a stall"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A letter is very light, so the small unit grams measures it best."
+        },
+        {
+          "label": "B",
+          "text": "Chose a full school bag. Picked the object a child lifts easily and measured it in the small unit. A full bag has a mass of a few kilograms, so kilograms suit it."
+        },
+        {
+          "label": "C",
+          "text": "Chose a sack of rice for the shop. Judged by the food rather than the size of the sack, and rice is sold in small packets. A whole sack holds many kilograms, so kilograms suit it."
+        },
+        {
+          "label": "D",
+          "text": "Chose a large sack of potatoes at a stall. Matched grams to vegetables because small amounts of vegetables are weighed in grams. A large sack holds many kilograms, so kilograms suit it."
+        }
+      ],
+      "retry_hint": "Grams measure very light things, so choose the object you could hold in one hand with almost no weight."
+    },
+    {
+      "id": "W4",
+      "diagram": "W4_meas",
+      "stem": "The jug shown holds water. Each step is \\(20\\) millilitres. How much water is in the jug?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(60\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(80\\) millilitres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100\\) millilitres. Counted the marks from \\(0\\) up to the surface as \\(5\\) marks and multiplied \\(5 × 20 = 100\\), but the surface is \\(4\\) steps above \\(0\\), not \\(5\\) marks. \\(4 × 20 = 80\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(40\\) millilitres. Multiplied the \\(4\\) steps by \\(10\\), the number of steps on the scale, instead of by the step size \\(20\\). \\(4 × 10 = 40\\), but the right working is \\(4 × 20 = 80\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(60\\) millilitres. Read the mark \\(3\\) steps above \\(0\\) and multiplied \\(3 × 20 = 60\\), which is one step short of the surface. The surface is \\(4\\) steps up, so \\(4 × 20 = 80\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The surface is \\(4\\) steps above \\(0\\) and each step is \\(20\\) ml, so \\(4 × 20 = 80\\) ml. (bw: reading a simple scale, from Stage 4.)"
+        }
+      ],
+      "retry_hint": "Count the steps up from the lowest mark to the surface and multiply by the size of one step."
+    },
+    {
+      "id": "W5",
+      "stem": "Which amount is a sensible size for one spoon of cough medicine?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(500\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(50\\) millilitres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) litres. Picked litres, the unit for buckets, because the number \\(5\\) looked right; \\(5\\) litres is half a bucket, far more than a spoon holds."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A spoon holds a very small amount, so the unit is millilitres, and a medicine spoon is \\(5\\) ml."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(500\\) millilitres. Picked the size of a milk packet, which is \\(100\\) spoons of \\(5\\) ml, so it is far too big for one spoon."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(50\\) millilitres. Picked the right unit but a size ten times too big; \\(50\\) ml fills ten spoons of \\(5\\) ml."
+        }
+      ],
+      "retry_hint": "Think of what a bucket, a milk packet and a spoon hold, then pick the unit and size that fit a spoon."
+    },
+    {
+      "id": "W6",
+      "stem": "At a post office counter, each stamp for a letter costs ₹ \\(6\\). How much do \\(7\\) stamps cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(42\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(49\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(13\\). Added \\(6\\) and \\(7\\) instead of multiplying, but each of the \\(7\\) stamps costs ₹ \\(6\\), so \\(7 × 6\\) is needed."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(36\\). Multiplied \\(6\\) by \\(6\\), the price by itself, but the number of stamps is \\(7\\), so \\(7 × 6 = 42\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Seven stamps at ₹ \\(6\\) each: \\(7 × 6 = 42\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(49\\). Multiplied \\(7\\) by \\(7\\), the number of stamps by itself, but each stamp costs ₹ \\(6\\), so \\(7 × 6 = 42\\)."
+        }
+      ],
+      "retry_hint": "Every stamp costs the same, so multiply the price of one stamp by the number of stamps."
+    },
+    {
+      "id": "W7",
+      "stem": "Which of these is best measured in kilometres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the thickness of a carpenter's plank"
+        },
+        {
+          "label": "B",
+          "text": "the height of a bean plant"
+        },
+        {
+          "label": "C",
+          "text": "the length of a roll of cloth in a shop"
+        },
+        {
+          "label": "D",
+          "text": "the distance from a village to a town"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the thickness of a carpenter's plank. Matched the largest unit to a very small length, but a plank is only a few centimetres thick. Millimetres or centimetres fit it."
+        },
+        {
+          "label": "B",
+          "text": "Chose the height of a bean plant. Matched kilometres to a plant that looks tall to a child, but a bean plant is measured in centimetres. A road distance needs kilometres."
+        },
+        {
+          "label": "C",
+          "text": "Chose the length of a roll of cloth in a shop. Matched kilometres to the longest object in the shop, but a roll is only about as long as a room. Metres fit it."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A village is some kilometres from a town, so kilometres is the unit for that distance."
+        }
+      ],
+      "retry_hint": "Ask which choice is a distance you would travel by road, not something you hold in your hand."
+    },
+    {
+      "id": "W8",
+      "stem": "A shopkeeper measures a roll of cloth with a tape. How many centimetres make \\(1\\) metre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(1000\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\,000\\) centimetres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\) metre is \\(100\\) centimetres, because \\(1 × 100 = 100\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) centimetres. Gave \\(10\\), the number of millimetres in one centimetre, as the number of centimetres in a metre. A metre has \\(100\\) centimetres, since \\(1 × 100 = 100\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1000\\) centimetres. Used \\(1000\\), the number of metres in a kilometre, for centimetres in a metre. A metre has \\(100\\) centimetres, since \\(1 × 100 = 100\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\,000\\) centimetres. Multiplied \\(100\\) by \\(100\\) as if the change from metres to centimetres had to be done twice. One change gives \\(1 × 100 = 100\\)."
+        }
+      ],
+      "retry_hint": "Picture a metre ruler marked in centimetres and think how many small marks it has."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "diagram": "D1_meas",
+      "stem": "A carpenter lays a wooden strip along the ruler shown, with its left end at the \\(0\\) mark. Each step is \\(5\\) millimetres. How long is the strip?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) millimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(65\\) millimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(70\\) millimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) millimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) millimetres. Counted the \\(13\\) steps and took each step as \\(1\\) millimetre, but each step is \\(5\\) millimetres. \\(13 × 5 = 65\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The right end of the strip is \\(13\\) steps above \\(0\\) and each step is \\(5\\) millimetres, so \\(13 × 5 = 65\\) mm. (bw: reading a simple scale, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(70\\) millimetres. Counted \\(14\\) marks from \\(0\\) up to the right end and multiplied by \\(5\\), but the end is \\(13\\) steps up. \\(14 × 5 = 70\\), while \\(13 × 5 = 65\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) millimetres. Took the step size away from the number of steps instead of multiplying. \\(13 − 5 = 8\\), but \\(13\\) steps of \\(5\\) give \\(13 × 5 = 65\\) mm."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "A grocer has a sack of rice that weighs \\(5\\) kilograms. How many grams is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(500\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(50\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\,000\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(5000\\) grams"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(500\\) grams. Wrote \\(5\\) followed by only two zeros, as if each kilogram of rice were \\(100\\) grams. A kilogram is \\(1000\\) grams, so \\(5 × 1000 = 5000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(50\\) grams. Multiplied \\(5\\) by \\(10\\) only, which does not reach a thousand grams in each kilogram. \\(5 × 10 = 50\\) and \\(50 × 100 = 5000\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\,000\\) grams. Multiplied \\(5\\) by \\(10\\,000\\), writing one zero too many after the \\(5\\). \\(5 × 1000 = 5000\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\) kilogram is \\(1000\\) grams, so \\(5 × 10 = 50\\) and \\(50 × 100 = 5000\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "A post office weighs four parcels. Which of these masses is the greatest?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(98\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(890\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(908\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(809\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(98\\) grams. Looked at the first digit, \\(9\\), and chose it because it matched the biggest first digit, without counting the digits. It has only two digits, so it is the smallest number of the four."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(890\\) grams. Compared the tens digits only, and \\(9\\) tens is the biggest tens digit. The hundreds digits decide first, \\(9\\) hundreds is more than \\(8\\) hundreds."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Three-digit numbers are compared from the hundreds, and \\(9\\) hundreds is the most, so \\(908\\) is greater than \\(890\\), \\(809\\) and \\(98\\). (bw: comparing whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(809\\) grams. Compared the ones digits only, and \\(9\\) ones is the biggest ones digit. The hundreds digits decide first, \\(9\\) hundreds is more than \\(8\\) hundreds."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "The sports-day record sheet shows a shot put throw of \\(6.4\\) metres. What is the throw to the nearest whole metre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(64\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) metres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The tenths digit is \\(4\\), which is less than \\(5\\), so \\(6.4\\) rounds down to \\(6\\). (bw: rounding a decimal to the nearest whole number, from Chapter 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\) metres. Rounded up because there is a part after the point, without checking the tenths digit. The tenths digit \\(4\\) is less than \\(5\\), so \\(6.4\\) rounds down to \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(64\\) metres. Dropped the decimal point and wrote \\(6.4\\) as \\(64\\), which is ten times too big. Rounding keeps the size close to \\(6.4\\), so the answer is \\(6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) metres. Rounded to the nearest ten instead of the nearest whole metre, because \\(6\\) is closer to \\(10\\) than to \\(0\\). The question asks for the whole metre, and \\(6.4\\) rounds to \\(6\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "diagram": "D5_meas",
+      "stem": "A milk booth measures milk in the jug shown. Each step is \\(100\\) millilitres. How much milk is in the jug?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(700\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(400\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(500\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(600\\) millilitres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(700\\) millilitres. Counted the marks from \\(0\\) up to the milk level, which is \\(7\\) marks counting the \\(0\\), instead of the \\(6\\) steps; \\(7 × 100 = 700\\), but the level is \\(6\\) steps up."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(400\\) millilitres. Counted the steps down from the top mark and gave that count as the amount: the level is \\(4\\) steps below the top, \\(4 × 100 = 400\\), but milk is counted up from \\(0\\), so \\(6 × 100 = 600\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(500\\) millilitres. Read the last printed number below the milk level, \\(500\\), and did not count the step above it. The level is \\(6\\) steps up, so \\(6 × 100 = 600\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The milk is \\(6\\) steps above \\(0\\) and each step is \\(100\\) ml, so \\(6 × 100 = 600\\) ml. (bw: reading a simple scale, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "At an airport luggage check, the airline charges ₹ \\(5\\) for each kilogram of extra luggage. Ravi has \\(9\\) kilograms of extra luggage. How much does he pay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(14\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(45\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(81\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(40\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(14\\). Added \\(5\\) and \\(9\\) instead of multiplying, but every kilogram costs ₹ \\(5\\), so \\(9 × 5 = 45\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Nine kilograms at ₹ \\(5\\) each: \\(9 × 5 = 45\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(81\\). Multiplied \\(9\\) by \\(9\\), the kilograms by themselves, but each kilogram costs ₹ \\(5\\), so \\(9 × 5 = 45\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(40\\). Counted on in fives only \\(8\\) times, one kilogram short, but there are \\(9\\) kilograms, so \\(9 × 5 = 45\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Meera wants to write down how tall her small potted bean plant is. The plant is about as tall as a school ruler. Which unit is the sensible one to use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "centimetres"
+        },
+        {
+          "label": "B",
+          "text": "millimetres"
+        },
+        {
+          "label": "C",
+          "text": "metres"
+        },
+        {
+          "label": "D",
+          "text": "kilometres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A ruler is measured in centimetres, so a plant as tall as a ruler is a few tens of centimetres. (bw: measuring in centimetres, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose millimetres. Picked the smallest unit, which turns a plant as tall as a ruler into a long count of tiny steps. Centimetres give a short, handy number."
+        },
+        {
+          "label": "C",
+          "text": "Chose metres. Picked the unit for a room, but a plant as tall as a ruler is much shorter than one metre, so the number would be a fraction. Centimetres fit."
+        },
+        {
+          "label": "D",
+          "text": "Chose kilometres. Picked the unit for roads, which is thousands of times too big for a potted plant. Centimetres fit."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "A florist cuts a ribbon that is \\(27\\) centimetres long. How many millimetres long is the ribbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2.7\\) millimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(2700\\) millimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(270\\) millimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(207\\) millimetres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2.7\\) millimetres. Divided \\(27\\) by \\(10\\) instead of multiplying, so the number got smaller. A millimetre is a smaller unit, so more are needed: \\(27 × 10 = 270\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2700\\) millimetres. Multiplied \\(27\\) by \\(100\\) instead of by \\(10\\), which gives one zero too many. \\(27 × 10 = 270\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(1\\) centimetre is \\(10\\) millimetres, so \\(27 × 10 = 270\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(207\\) millimetres. Put the \\(0\\) between the \\(2\\) and the \\(7\\) instead of after them. Multiplying by \\(10\\) puts the \\(0\\) at the end: \\(27 × 10 = 270\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "diagram": "D9_meas",
+      "stem": "A kirana shop's spring balance is the dial shown, with a sack of rice hung on it. Each step is \\(0.5\\) kilograms. What mass does the balance show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(2.5\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(4.5\\) kilograms"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) kilograms. Read the printed number just before the needle, but the needle has gone past it. The needle is \\(5\\) steps up, and \\(5 × 0.5 = 2.5\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) kilograms. Read the printed number just after the needle, but the needle has not reached it. The needle is \\(5\\) steps up, and \\(5 × 0.5 = 2.5\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each step is \\(0.5\\) kg and the needle is \\(5\\) steps clockwise from the \\(0\\), so \\(5 × 0.5 = 2.5\\) kilograms. (bw: reading a simple scale, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4.5\\) kilograms. Took the step size away from the number of steps, \\(5 − 0.5 = 4.5\\), instead of multiplying them. \\(5 × 0.5 = 2.5\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A kitchen weighing machine shows a bag of atta at \\(4.6\\) kilograms. What is its mass to the nearest whole kilogram?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(46\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) kilograms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) kilograms. Cut off the part after the point without looking at the tenths digit, so the \\(0.6\\) was thrown away. The digit \\(6\\) is \\(5\\) or more, so \\(4.6\\) rounds up to \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) kilograms. Took the digit after the point, \\(6\\), as the whole number of kilograms. The whole number is the digit before the point, \\(4\\), and the \\(6\\) only decides to round up to \\(5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(46\\) kilograms. Dropped the decimal point and wrote \\(4.6\\) as \\(46\\), which is ten times too big. Rounding keeps the size near \\(4.6\\), so the answer is \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The tenths digit is \\(6\\), which is \\(5\\) or more, so \\(4.6\\) rounds up to \\(5\\). (bw: rounding a decimal to the nearest whole number, from Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Four steel pots at a milk booth hold: red \\(280\\) millilitres; blue \\(350\\) millilitres; green \\(305\\) millilitres; yellow \\(290\\) millilitres. Which pot holds the most?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The green pot"
+        },
+        {
+          "label": "B",
+          "text": "The blue pot"
+        },
+        {
+          "label": "C",
+          "text": "The red pot"
+        },
+        {
+          "label": "D",
+          "text": "The yellow pot"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the green pot. Compared the hundreds, found a tie at \\(3\\) for \\(350\\) and \\(305\\), then compared the ones digits, \\(0\\) against \\(5\\), and skipped the tens; \\(350\\) has \\(5\\) tens against \\(0\\) tens in \\(305\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Hundreds first: \\(350\\) and \\(305\\) have \\(3\\) hundreds, the others \\(2\\). Then tens: \\(5\\) against \\(0\\), so \\(350\\) is the greatest. (bw: comparing whole numbers, from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the red pot. Picked the pot with the least milk, \\(280\\), because the question was read as which holds the least."
+        },
+        {
+          "label": "D",
+          "text": "Chose the yellow pot. Compared only the tens digits, where \\(9\\) is the largest, and ignored the hundreds; \\(290\\) has \\(2\\) hundreds but \\(350\\) has \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "At an airport luggage check, the airline charges ₹ \\(35\\) for each kilogram over the limit. Kabir's suitcase is \\(6\\) kilograms over the limit. How much extra must he pay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(210\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(29\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(41\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(180\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Six kilograms at ₹ \\(35\\) each: \\(6 × 35 = 6 × 30 + 6 × 5 = 180 + 30 = 210\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(29\\). Took away \\(6\\) from \\(35\\) instead of multiplying, but each of the \\(6\\) kilograms costs ₹ \\(35\\), so \\(6 × 35 = 210\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(41\\). Added \\(35\\) and \\(6\\) instead of multiplying, but each of the \\(6\\) kilograms costs ₹ \\(35\\), so \\(6 × 35 = 210\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(180\\). Multiplied \\(6\\) by only the \\(30\\) in \\(35\\) and left out the \\(5\\) ones, so \\(6 × 30 = 180\\); the \\(6 × 5 = 30\\) must be added to give \\(210\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "diagram": "D13_meas",
+      "stem": "A florist lays a ribbon along the tape shown, with its left end at the \\(0\\) mark. Each step is \\(5\\) centimetres. How long is the ribbon?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(17\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(22\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(90\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(85\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(17\\) centimetres. Counted the \\(17\\) steps and took each step as \\(1\\) centimetre, but each step is \\(5\\) centimetres. \\(17 × 5 = 85\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(22\\) centimetres. Added the step size to the number of steps instead of multiplying. \\(17 + 5 = 22\\), but \\(17\\) steps of \\(5\\) give \\(17 × 5 = 85\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90\\) centimetres. Counted \\(18\\) marks from \\(0\\) up to the right end and multiplied by \\(5\\), but the end is \\(17\\) steps up. \\(18 × 5 = 90\\), while \\(17 × 5 = 85\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The right end of the ribbon is \\(17\\) steps above \\(0\\) and each step is \\(5\\) centimetres, so \\(17 × 5 = 85\\) cm. (bw: reading a simple scale, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "A milkman's can holds \\(4\\) litres of milk. How many millilitres is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(400\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(4000\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\,000\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) millilitres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(400\\) millilitres. Multiplied \\(4\\) by \\(100\\) instead of by \\(1000\\), so a zero was left out. \\(1\\) litre is \\(1000\\) millilitres, so \\(4 × 1000 = 4000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1\\) litre is \\(1000\\) millilitres, so \\(4 × 10 = 40\\) and \\(40 × 100 = 4000\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\,000\\) millilitres. Multiplied \\(4\\) by \\(10\\,000\\) and so added a zero too many. \\(4 × 1000 = 4000\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) millilitres. Multiplied \\(4\\) by \\(10\\) and stopped after the first of the two steps. \\(4 × 10 = 40\\) and \\(40 × 100 = 4000\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "A Grade \\(4\\) child packs books and a lunch box in a school bag. Which is the best estimate of the mass of the full bag?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(400\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) kilograms"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A full school bag is a few kilograms, so \\(4\\) kilograms is a sensible estimate."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) grams. Used the right number with the small unit grams. A bag of \\(4\\) grams would weigh as much as a few grains of rice, but a full bag is \\(4\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(400\\) grams. Used grams and also made the number a hundred times too big, \\(4 × 100 = 400\\). A full bag holds many books and weighs more than \\(400\\) grams, so it is \\(4\\) kilograms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) kilograms. Kept the unit kilograms but made the number ten times too big, \\(4 × 10 = 40\\). A child could not carry \\(40\\) kilograms, so the bag is \\(4\\) kilograms."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "diagram": "D16_meas",
+      "stem": "A kitchen weighing machine is the dial shown. Each step is \\(25\\) grams. What mass does the needle show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(100\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(75\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(175\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50\\) grams. Read the printed number just before the needle and did not count the step past it. The needle is \\(3\\) steps up, so \\(3 × 25 = 75\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(100\\) grams. Read the printed number just after the needle, but the needle has not reached it. The needle is \\(3\\) steps up, so \\(3 × 25 = 75\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each step is \\(25\\) g and the needle is \\(3\\) steps clockwise from the \\(0\\), so \\(3 × 25 = 75\\) g. (bw: reading a simple scale, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(175\\) grams. Counted the steps anticlockwise from the \\(0\\) at the top, \\(7\\) steps, instead of clockwise. \\(7 × 25 = 175\\), but the needle is \\(3\\) steps clockwise from the \\(0\\), so \\(3 × 25 = 75\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "diagram": "D17_meas",
+      "stem": "The bar shown is the water in a fish tank, standing beside the litre scale stuck on the side of the tank. How much water is in the tank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(13\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) litres. Included the zero mark in the count and so used \\(9\\) as the number of steps; \\(9 × 2 = 18\\), but the water is \\(8\\) steps above \\(0\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13\\) litres. Started at the printed \\(10\\) and added the \\(3\\) steps above it as \\(3\\) litres, \\(10 + 3 = 13\\), but each step is \\(2\\) litres. \\(3 × 2 = 6\\) and \\(10 + 6 = 16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) litres. Counted only \\(7\\) steps up from \\(0\\), one fewer than the level, so \\(7 × 2 = 14\\) litres; the water is \\(8\\) steps up."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(5\\) steps from \\(0\\) to \\(10\\) make each step \\(10 ÷ 5 = 2\\) litres, and the water is \\(8\\) steps up, so \\(8 × 2 = 16\\) litres. (bw: reading a simple scale, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "On a school trip, each of \\(8\\) children carries a bag of \\(7\\) kilograms. What is the total mass of the \\(8\\) bags?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(49\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) kilograms"
+        },
+        {
+          "label": "C",
+          "text": "\\(56\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(64\\) kilograms"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(49\\) kilograms. Multiplied \\(7\\) by \\(7\\), using the mass of one bag twice, but there are \\(8\\) bags, so \\(8 × 7 = 56\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) kilograms. Added \\(8\\) and \\(7\\) instead of multiplying, but \\(8\\) bags of \\(7\\) kilograms need \\(8 × 7 = 56\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Eight bags of \\(7\\) kilograms: \\(8 × 7 = 56\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(64\\) kilograms. Multiplied \\(8\\) by \\(8\\), using the number of children twice, but each bag is \\(7\\) kilograms, so \\(8 × 7 = 56\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Rohan tells a visitor how far his village is from the nearest town. It is a bus ride away. Which unit does he use?",
+      "options": [
+        {
+          "label": "A",
+          "text": "metres"
+        },
+        {
+          "label": "B",
+          "text": "kilometres"
+        },
+        {
+          "label": "C",
+          "text": "centimetres"
+        },
+        {
+          "label": "D",
+          "text": "millimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose metres. Picked the unit for a room or a short walk, but a bus ride to a town covers thousands of metres, a count too big to be handy. Kilometres fit."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A village is some kilometres from a town, so kilometres is the unit for a bus ride."
+        },
+        {
+          "label": "C",
+          "text": "Chose centimetres. Picked the unit for a pencil or a ribbon, but the distance to a town would be a count in the hundred thousands. Kilometres give a handy number."
+        },
+        {
+          "label": "D",
+          "text": "Chose millimetres. Picked the unit for tiny lengths, so the distance to a town would be a count in the millions. Kilometres fit."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A rope seller cuts a rope that is \\(4\\) metres long. How many centimetres long is the rope?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(400\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(4000\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(104\\) centimetres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\) metre is \\(100\\) centimetres, so \\(4 × 100 = 400\\). (bw: multiplying and dividing by \\(10\\) and \\(100\\), from Chapter 1.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4000\\) centimetres. Multiplied \\(4\\) by \\(1000\\) instead of by \\(100\\), giving a zero too many. \\(4 × 100 = 400\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\) centimetres. Multiplied \\(4\\) by \\(10\\) instead of by \\(100\\), which leaves a zero out. \\(1\\) metre is \\(100\\) centimetres, so \\(4 × 100 = 400\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(104\\) centimetres. Added \\(100\\) to \\(4\\) instead of multiplying by \\(100\\). Changing a unit is a multiplication: \\(4 × 100 = 400\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "At a vegetable stall, Asha weighs one onion. Which unit is best for the mass of one onion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kilograms"
+        },
+        {
+          "label": "B",
+          "text": "metres"
+        },
+        {
+          "label": "C",
+          "text": "grams"
+        },
+        {
+          "label": "D",
+          "text": "litres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose kilograms. Picked the big unit for a mass without checking the size of one onion. One onion is far lighter than a kilogram, so the small unit grams suits it."
+        },
+        {
+          "label": "B",
+          "text": "Chose metres. Picked a unit of length, and metres measure how long a thing is. Mass is how heavy it is, so grams suit one onion."
+        },
+        {
+          "label": "C",
+          "text": "Correct. One onion is light, so the small mass unit grams suits it."
+        },
+        {
+          "label": "D",
+          "text": "Chose litres. Picked a unit of capacity, and litres measure how much a container holds. Mass is how heavy it is, so grams suit one onion."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "diagram": "D22_meas",
+      "stem": "The bar shown lies along a measuring tape. Each step is \\(1\\) centimetre. What does the tape read at the end of the bar?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(126\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(120\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(135\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(125\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(126\\) centimetres. Counted the marks \\(120\\), \\(121\\), \\(122\\) and so on as \\(6\\) marks and added \\(6\\) to \\(120\\), but the end of the bar is \\(5\\) steps above \\(120\\), not \\(6\\) marks. \\(120 + 5 = 125\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(120\\) centimetres. Read the lowest mark as the answer and did not count up any steps. The end of the bar is \\(5\\) steps above \\(120\\), so \\(120 + 5 = 125\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(135\\) centimetres. Added the \\(5\\) steps to the top mark \\(130\\) instead of the start \\(120\\), which counts from the wrong end. The steps are counted up from \\(120\\): \\(120 + 5 = 125\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The end of the bar is \\(5\\) steps above \\(120\\) and each step is \\(1\\) cm, so \\(120 + 5 = 125\\) cm. (bw: reading a simple scale, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "A family has a fish tank at home. Which amount is a sensible size for the water in the full tank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(300\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) millilitres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A home fish tank holds a few buckets of water, and \\(30\\) litres is \\(3\\) buckets of \\(10\\) litres, so the unit is litres."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) litres. Picked a size ten times too small, about the size of a small jug; a family tank holds many jugs of water."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(300\\) litres. Picked a size ten times too big; \\(300\\) litres is three water drums of \\(100\\) litres, too much for a home fish tank."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\) millilitres. Picked millilitres, the unit for a spoon, with the right number; \\(30\\) ml is only \\(6\\) medicine spoons of \\(5\\) ml."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "A tailor orders cotton cloth in rolls of \\(12\\) metres. How many metres of cloth are in \\(7\\) rolls?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(84\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(70\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) metres. Added \\(12\\) and \\(7\\) instead of multiplying, but \\(7\\) rolls of \\(12\\) metres need \\(7 × 12 = 84\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Seven rolls of \\(12\\) metres: \\(7 × 12 = 7 × 10 + 7 × 2 = 70 + 14 = 84\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(70\\) metres. Multiplied only the ten part of \\(12\\) by \\(7\\), giving \\(70\\), and ignored the \\(2\\) ones; the \\(7 × 2 = 14\\) still has to be added to reach \\(84\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) metres. Multiplied only the \\(2\\) ones of \\(12\\) by \\(7\\), giving \\(14\\), and ignored the ten part; the \\(7 × 10 = 70\\) still has to be added to reach \\(84\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "diagram": "R1_meas",
+      "stem": "The bar shown is Anu's bean shoot, standing beside an upright ruler. Each step is \\(5\\) millimetres. How tall is the shoot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(55\\) millimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) millimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\) millimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(75\\) millimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(55\\) millimetres. Multiplied \\(15 × 5\\) in columns but forgot the carried \\(2\\) tens, so \\(5 × 5 = 25\\) gave a \\(5\\) and \\(1 × 5 = 5\\) gave the tens. With the carry the tens are \\(5 + 2 = 7\\), so \\(15 × 5 = 75\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) millimetres. Took the \\(75\\) millimetres away from the top mark of the scale, which is \\(120\\), so it measured from the wrong end. \\(120 − 75 = 45\\), but the shoot is read up from \\(0\\): \\(75\\) mm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(80\\) millimetres. Counted \\(16\\) marks from \\(0\\) up to the top of the bar and multiplied by \\(5\\), but the top is \\(15\\) steps up. \\(16 × 5 = 80\\), while \\(15 × 5 = 75\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The top of the bar is \\(15\\) steps above \\(0\\) and each step is \\(5\\) millimetres, so \\(15 × 5 = 75\\) mm. (bw: earlier in this chapter the same skill was used for turning a count of steps into a length.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A milkman's bottle is \\(19\\) centimetres tall. A drawing of it is marked in millimetres. How many millimetres tall is the bottle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) millimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(190\\) millimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(29\\) millimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(1900\\) millimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) millimetres. Kept the number \\(19\\) and changed only the unit word, so nothing was converted. A centimetre is \\(10\\) millimetres, so \\(19 × 10 = 190\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1\\) centimetre is \\(10\\) millimetres, so \\(19 × 10 = 190\\). (bw: earlier in this chapter the same skill was used for changing centimetres to millimetres.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(29\\) millimetres. Worked \\(19 + 10\\) as if one centimetre had \\(10\\) more millimetres, but every centimetre is \\(10\\) millimetres: \\(19 × 10 = 190\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1900\\) millimetres. Treated each centimetre of the bottle as \\(100\\) millimetres and worked \\(19 × 100\\). A centimetre is \\(10\\) millimetres, so \\(19 × 10 = 190\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A dal packet at the kirana shop has a mass of \\(604\\) grams. Which of these masses is greater than that of the dal packet?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(640\\) grams"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(600\\) grams"
+        },
+        {
+          "label": "D",
+          "text": "\\(460\\) grams"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Both numbers have \\(6\\) hundreds, and \\(4\\) tens is more than \\(0\\) tens, so \\(640\\) is greater than \\(604\\). (bw: earlier in this chapter the same skill was used for comparing three-digit masses by their place values.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) grams. Picked the smallest mass because the question was read as asking for less than \\(604\\), and \\(90\\) is the lightest. The question asks for greater, and \\(90\\) has only two digits, so it is less than \\(604\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(600\\) grams. Compared the hundreds only, saw \\(6\\) hundreds in both numbers, and stopped there. The tens and ones still decide, and \\(600\\) has \\(0\\) tens and \\(0\\) ones, so it is less than \\(604\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(460\\) grams. Compared the tens digits only, and \\(6\\) tens is more than \\(0\\) tens. The hundreds digits decide first, and \\(4\\) hundreds is less than \\(6\\) hundreds."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A rope seller measures a coil of rope as \\(6.8\\) metres. The shop writes the length to the nearest whole metre. What does the shop write?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\) metres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) metres. Rounded down by cutting off the \\(0.8\\), but a tenths digit of \\(8\\) rounds up. \\(6.8\\) rounds up to \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) metres. Rounded to the nearest ten instead of the nearest whole metre, because \\(6.8\\) is closer to \\(10\\) than to \\(0\\). The nearest whole metre to \\(6.8\\) is \\(7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The tenths digit is \\(8\\), which is \\(5\\) or more, so \\(6.8\\) rounds up to \\(7\\). (bw: earlier in this chapter the same skill was used for rounding a decimal measure to the nearest whole unit.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\) metres. Added the \\(6\\) and the \\(8\\) from \\(6.8\\), \\(6 + 8 = 14\\), instead of rounding. The tenths digit \\(8\\) decides that \\(6.8\\) rounds up to \\(7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "diagram": "R5_meas",
+      "stem": "The bar shown is the level of cooking oil in a bottle, standing against the scale on the side of the bottle. Each step is \\(50\\) millilitres. How much oil is in the bottle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(500\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(450\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(400\\) millilitres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(500\\) millilitres. Wrote down the largest number on the scale, as the oil is almost at the top, but the level is \\(1\\) step below the top mark: \\(500 − 50 = 450\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The oil is \\(9\\) steps above \\(0\\) and each step is \\(50\\) ml, so \\(9 × 50 = 450\\) ml. (bw: earlier in this chapter the same skill was used for reading a jug scale by counting steps and multiplying by the step size.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\) millilitres. Measured down from the top mark and gave that gap of \\(1\\) step as the amount of oil, but oil is measured up from \\(0\\): \\(9\\) steps of \\(50\\) make \\(450\\) millilitres."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(400\\) millilitres. Took the level for \\(8\\) steps by missing the top step of the oil, so \\(8 × 50 = 400\\); there are \\(9\\) steps, so \\(9 × 50 = 450\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A shopkeeper sells sugar at ₹ \\(26\\) for each kilogram. How much do \\(8\\) kilograms of sugar cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(34\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(168\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(182\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(208\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(34\\). Found \\(26 + 8\\) by adding the price and the weight, but the cost is the price taken \\(8\\) times: \\(8 × 26 = 208\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(168\\). Forgot the carried \\(4\\) tens: \\(8 × 6 = 48\\) gives \\(8\\) and carry \\(4\\), and the tens column was \\(8 × 2 = 16\\), so \\(168\\); adding the carry gives \\(16 + 4 = 20\\) tens, which is \\(208\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(182\\). Counted on in steps of ₹ \\(26\\) only \\(7\\) times, one kilogram short, giving \\(7 × 26 = 182\\), but there are \\(8\\) kilograms, so \\(8 × 26 = 208\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Eight kilograms at ₹ \\(26\\) each: \\(8 × 26 = 8 × 20 + 8 × 6 = 160 + 48 = 208\\). (bw: earlier in this chapter the same skill was used for multiplying a two-digit price for each kilogram by a number of kilograms.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "diagram": "R7_meas",
+      "stem": "A carpenter saws a plank as long as the bar shown, which lies along a tape. Each step is \\(5\\) centimetres. How long is the sawn plank?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(95\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(205\\) centimetres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100\\) centimetres. Counted \\(20\\) marks from \\(0\\) up to the end of the bar and multiplied by \\(5\\), but the end is \\(19\\) steps up. \\(20 × 5 = 100\\), while \\(19 × 5 = 95\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) centimetres. Multiplied only the \\(9\\) ones of \\(19\\) by \\(5\\) and left out the \\(1\\) ten. \\(9 × 5 = 45\\), but the ten counts too: \\(10 × 5 = 50\\), and \\(45 + 50 = 95\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The end of the bar is \\(19\\) steps above \\(0\\) and each step is \\(5\\) centimetres, so \\(19 × 5 = 95\\) cm. (bw: earlier in this chapter the same skill was used for turning a count of steps into a length.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(205\\) centimetres. Took the \\(95\\) centimetres away from the top mark of the scale, which is \\(300\\), so it measured from the wrong end. \\(300 − 95 = 205\\), but the plank is read up from \\(0\\): \\(95\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A builder's plan shows a wall as \\(7\\) metres long. The builder's tape is marked in centimetres. Which length on the tape is the same as \\(7\\) metres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(700\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(7100\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(0.7\\) centimetres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\) metre is \\(100\\) centimetres, so \\(7 × 100 = 700\\). (bw: earlier in this chapter the same skill was used for changing metres to centimetres.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\) centimetres. Read the number \\(7\\) again and changed only the unit word, so nothing was converted. \\(7 × 100 = 700\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7100\\) centimetres. Wrote \\(7\\) and then the \\(100\\) beside it, instead of multiplying \\(7\\) by \\(100\\). \\(7 × 100 = 700\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0.7\\) centimetres. Divided \\(7\\) by \\(10\\) instead of multiplying, so the number got smaller. A centimetre is a smaller unit than a metre, so more are needed: \\(7 × 100 = 700\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A parcel at the post office holds three school books. Which mass could the parcel have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(300\\) kilograms"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) grams"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) kilograms"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) grams"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(300\\) kilograms. Kept the unit kilograms but made the number a hundred times too big, \\(3 × 100 = 300\\). A post office could not lift that parcel by hand, and three books weigh \\(3\\) kilograms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) grams. Used the right number with the small unit grams. Three grams is the mass of a few grains of rice, and three books weigh \\(3\\) kilograms."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Three school books weigh a few kilograms together, so \\(3\\) kilograms is sensible. (bw: earlier in this chapter the same skill was used for estimating the mass of a school bag.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\) grams. Used grams and also made the number ten times too big, \\(3 × 10 = 30\\). Three books weigh much more than a letter, so grams are too small."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "diagram": "R10_meas",
+      "stem": "The bar shown is a close-up of one part of the scale on a measuring cylinder, and the filled part shows the liquid. One step is \\(1\\) millilitre. Which reading does the liquid show?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(305\\) millilitres"
+        },
+        {
+          "label": "B",
+          "text": "\\(306\\) millilitres"
+        },
+        {
+          "label": "C",
+          "text": "\\(307\\) millilitres"
+        },
+        {
+          "label": "D",
+          "text": "\\(310\\) millilitres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(305\\) millilitres. Read the last printed number below the liquid level, \\(305\\), and did not count the step above it. The level is \\(6\\) steps above \\(300\\), so \\(300 + 6 = 306\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The liquid is \\(6\\) steps above \\(300\\) and each step is \\(1\\) ml, so \\(300 + 6 = 306\\) ml. (bw: earlier in this chapter the same skill was used for reading a scale that starts above zero.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(307\\) millilitres. Counted the marks from \\(300\\) up to the liquid level as \\(7\\) marks, counting the \\(300\\), and added \\(7\\) to \\(300\\), but the level is \\(6\\) steps above \\(300\\), not \\(7\\) marks. \\(300 + 6 = 306\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(310\\) millilitres. Read the printed number just after the liquid level, \\(310\\), but the liquid has not reached it. The level is \\(6\\) steps above \\(300\\), so \\(300 + 6 = 306\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "diagram": "R11_meas",
+      "stem": "A water can has a litre scale printed down its side. The bar shown is the water inside the can. How much water is in it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) litres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) litres. Wrote down the largest number on the scale, though the water reaches only the fourth step."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) litres. Counted down from the top mark, where the water is \\(1\\) step below the \\(25\\), and took that step as \\(1\\) litre, \\(25 − 1 = 24\\). Each step is \\(5\\) litres, so the water is \\(25 − 5 = 20\\) litres."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) litres. Left the last step below the water level uncounted, so \\(3 × 5 = 15\\) litres; the water is \\(4\\) steps up."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The \\(5\\) steps from \\(0\\) to \\(25\\) make each step \\(25 ÷ 5 = 5\\) litres, and the water is \\(4\\) steps up, so \\(4 × 5 = 20\\) litres. (bw: earlier in this chapter the same skill was used for finding the size of one step from the printed numbers and then reading a level.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "A school has \\(8\\) water cans. Each can holds \\(15\\) litres. How many litres do the \\(8\\) cans hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) litres"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\) litres"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\) litres"
+        },
+        {
+          "label": "D",
+          "text": "\\(105\\) litres"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Eight cans of \\(15\\) litres: \\(8 × 15 = 8 × 10 + 8 × 5 = 80 + 40 = 120\\). (bw: earlier in this chapter the same skill was used for multiplying a two-digit length of one roll by a number of rolls.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\) litres. Multiplied \\(8\\) by the \\(1\\) and the \\(5\\) of \\(15\\) as if the \\(1\\) were one, so \\(8 + 40 = 48\\), but that \\(1\\) is a ten and gives \\(8 × 10 = 80\\), making \\(120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(80\\) litres. Worked out \\(8 × 10\\) for the ten in \\(15\\) and then stopped, so the \\(5\\) ones of every can were not counted; \\(8 × 5 = 40\\) more makes \\(120\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(105\\) litres. Counted on in steps of \\(15\\) litres only \\(7\\) times, one can short, giving \\(7 × 15 = 105\\), but there are \\(8\\) cans, so \\(8 × 15 = 120\\)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // Numbers and Place Value — Grade 4, Level 3 (Synthesis).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch01-numbers-place-value-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch01-level-3.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch1NumbersPlaceValueL3.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -56,7 +56,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "The value of a digit is the digit times its place: a \\(5\\) in the hundreds place is worth \\(500\\).",
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Finding the digit in the tens place of a three-digit number and knowing it is worth that many tens, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -111,7 +111,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Find how far apart the marks are, then count the marks from the nearest labelled number.",
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Counting along a number line in tens from \\(0\\) when only the hundreds are labelled, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -166,7 +166,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Put each part in its place and write a zero for any place with no part.",
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Building a four-digit number by placing thousands and hundreds and tens and ones and using zero for a gap, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -221,7 +221,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Check whether the level is above or below zero, then count the marks from zero.",
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Reading a thermometer scale in steps of one below zero and counting down from zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -276,7 +276,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "A number exactly halfway rounds up, so \\(250\\) rounds to \\(300\\) to the nearest \\(100\\).",
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Deciding whether a number exactly halfway between two thousands rounds up using the halfway rule for tens, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -331,7 +331,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Find where the digit stands in each number and work out its value.",
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Telling which digit of a four-digit number sits in the thousands place and what it is worth, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -386,7 +386,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Count the places from the right, starting with ones, until you reach the digit.",
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Counting places from the ones place leftwards through tens and hundreds and thousands to name a digit's place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -441,7 +441,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Add one step at a time, or multiply the step by the number of steps and add.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in hundreds from a four-digit number changing only the hundreds digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -498,7 +498,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CLUE:d1-D"
       }
     ],
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Placing digits in a five-digit number one place at a time and using a place-value chart to check each clue, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -552,7 +552,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d2-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding to the nearest hundred by looking at the tens digit and knowing where each hundred's rounding range ends, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -606,7 +606,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NEGATIVE:d3-D"
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Placing positive numbers and numbers just below zero on a number line to see which is lowest, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -660,7 +660,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NUMLINE:d4-D"
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Counting on in hundreds along a number line from a marked point then adding the jumps, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -714,7 +714,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d5-D"
       }
     ],
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Knowing which digit stands for hundreds and which for tens in a six-digit number and what a change in each adds, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -768,7 +768,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-CLUE:d6-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest hundred and checking the hundreds digit against the tens digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -822,7 +822,7 @@ const diagnosticItems = [
         "feedback": "Correct. The first wrong step is Step 3: \\(9 × 50 = 450\\), not \\(500\\)."
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Working out the gap between marks by counting the steps from \\(0\\) to the next labelled hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -876,7 +876,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d8-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Making the largest four-digit number by putting the biggest digit first then rounding it to the nearest hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -930,7 +930,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d9-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Comparing the worth of a digit in the thousands and hundreds and tens places of a four-digit number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -984,7 +984,7 @@ const diagnosticItems = [
         "feedback": "Correct. The first wrong step is Step 3: the order from smallest is \\(−8\\), \\(−1\\), \\(4\\)."
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Ordering numbers below zero by remembering the one further from zero is colder and smaller, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1038,7 +1038,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEP:d11-D"
       }
     ],
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Writing a number from thousands and hundreds and ones in order with a zero held in the tens place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1092,7 +1092,7 @@ const diagnosticItems = [
         "feedback": "Correct. Rounded to the nearest \\(100\\), the greatest is \\(7800\\) and the least is \\(2300\\); the difference is \\(5500\\)."
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding two four-digit numbers to the nearest hundred and subtracting the rounded values, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1146,7 +1146,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEP:d13-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Turning a number in words into digits keeping the ones place for the final single ones, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1200,7 +1200,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEP:d14-D"
       }
     ],
-    "backward": "Comparing and ordering numbers, from earlier years.",
+    "backward": "Rounding a four-digit number up to the next hundred and then reading its digit in the hundreds place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1254,7 +1254,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PAIRS:d15-D"
       }
     ],
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Finding the change in temperature from one day to the next going up through zero on a thermometer, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1308,7 +1308,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d16-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Seeing a four-digit number as groups of ten with the tens digit and all digits to its left, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1362,7 +1362,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-COUNT:d17-D"
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Spotting the step in a counting pattern of hundreds and carrying it on through a thousand, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1416,7 +1416,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d18-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Knowing which numbers within fifty either side of a hundred round to that hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1470,7 +1470,7 @@ const diagnosticItems = [
         "feedback": "Correct. \\(7\\) steps of \\(20\\) is \\(140\\); \\(7940 + 140 = 8080\\), which is past a thousand."
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting on in tens across a thousand boundary and multiplying a step by the number of steps, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1524,7 +1524,7 @@ const diagnosticItems = [
         "feedback": "Correct. The first wrong step is Step 1: rounding to the nearest \\(1000\\) depends on the hundreds digit \\((0)\\), not the tens digit."
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Choosing the digit that decides rounding such as the tens digit for hundreds and the hundreds digit for thousands, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1578,7 +1578,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-TIME:d21-D"
       }
     ],
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Counting back in ones on a thermometer from below zero to find a lower temperature, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1632,7 +1632,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d22-D"
       }
     ],
-    "backward": "Comparing and ordering numbers, from earlier years.",
+    "backward": "Ordering five four-digit numbers from greatest to least before rounding the second one to the nearest hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1686,7 +1686,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-INCOMPLETE:d23-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Writing a five-digit number from ten thousands and thousands and tens and ones with zero in the empty hundreds place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1740,7 +1740,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d24-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Writing a five-digit number from its words with zero for the missing hundreds place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1771,52 +1771,52 @@ const recheckItems = [
     "order": 1,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "Imran works out the value of the digit \\(9\\) in \\(1698\\). Step 1: The digit \\(9\\) is the 2nd digit from the right, so it is in the tens place; Step 2: The \\(9\\) stands for \\(9\\); Step 3: \\(9\\) is \\(9\\). Which step is the first one that is wrong, if any?",
+    "question": "A learner writes five thousand two hundred eight in digits. Step 1: The words give \\(5\\) thousand, \\(2\\) hundred and \\(8\\), so the \\(8\\) stands for \\(8\\) tens; Step 2: \\(5\\) thousand is \\(5000\\), \\(2\\) hundred is \\(200\\) and \\(8\\) tens is \\(80\\); Step 3: \\(5000 + 200 + 80 = 5280\\). Which step is the first one that is wrong, if any?",
     "options": [
-      {
-        "text": "There is no mistake",
-        "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 2 is wrong: the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
-        "misconceptionId": "G4-STEP:r1-A"
-      },
-      {
-        "text": "Step 1",
-        "correct": false,
-        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
-        "misconceptionId": "G4-STEP:r1-B"
-      },
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
-        "misconceptionId": "G4-STEP:r1-C"
+        "feedback": "Chose Step 3. The answer \\(5280\\) is wrong, but the sum \\(5000 + 200 + 80\\) is worked out correctly; the first mistake is already in Step 1, where the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens.",
+        "misconceptionId": "G4-STEP:r1-A"
+      },
+      {
+        "text": "There is no mistake",
+        "correct": false,
+        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens, so the number is \\(5208\\).",
+        "misconceptionId": "G4-STEP:r1-B"
       },
       {
         "text": "Step 2",
+        "correct": false,
+        "feedback": "Chose Step 2. Step 2 is correct in itself; it only carries on from Step 1. The first mistake is already in Step 1, where the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens.",
+        "misconceptionId": "G4-STEP:r1-C"
+      },
+      {
+        "text": "Step 1",
         "correct": true,
-        "feedback": "Correct. The first wrong step is Step 2: the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place."
+        "feedback": "Correct. The first wrong step is Step 1: the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first mistake in a digit-value answer.",
+    "backward": "Matching a number in words to its digits where the last part is ones and not tens, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:r1-A",
-        "description": "Chose There is no mistake",
-        "rootCause": "Error Location Misidentified — Step 2 is wrong: the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — The answer \\(5280\\) is wrong, but the sum \\(5000 + 200 + 80\\) is worked out correctly; the first mistake is already in Step 1, where the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens.",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r1-B",
-        "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 2, where the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 1 is wrong: the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens, so the number is \\(5208\\).",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r1-C",
-        "description": "Chose Step 3",
-        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 2, where the \\(9\\) stands for \\(9\\) tens, not for \\(9\\); the digit is worth its place.",
-        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct in itself; it only carries on from Step 1.",
+        "remediation": "The first mistake is already in Step 1, where the \\(8\\) stands for \\(8\\) ones, not \\(8\\) tens."
       }
     ]
   },
@@ -1825,30 +1825,30 @@ const recheckItems = [
     "order": 2,
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
-    "question": "A six-digit number is written in the Indian style. The digit in the lakhs place is \\(2\\) more than the digit in the ten thousands place. The digit in the tens place is \\(0\\). The digit in the thousands place is \\(7\\). The digit in the ones place is \\(3\\) less than the digit in the hundreds place. The digit in the hundreds place is \\(5\\). The digit in the ten thousands place is \\(7\\). Which number is it?",
+    "question": "I am a five-digit number. The digit in the ones place is \\(5\\). The digit in the tens place is \\(7\\). The digit in the thousands place is \\(6\\). The digit in the hundreds place is \\(5\\) less than the digit in the ones place. The digit in the ten thousands place is \\(4\\) less than the digit in the tens place. What number am I?",
     "options": [
       {
-        "text": "\\(7\\,97\\,502\\)",
+        "text": "\\(57\\,603\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\,97\\,502\\). Two neighbouring digits are the wrong way round, so some clues are not true.",
+        "feedback": "Chose \\(57\\,603\\). The digits are written in the order the clues are given, not from the ten thousands place down to the ones place.",
         "misconceptionId": "G4-CLUE:r2-A"
       },
       {
-        "text": "\\(9\\,77\\,502\\)",
+        "text": "\\(36\\,075\\)",
         "correct": true,
-        "feedback": "Correct. Check each clue place by place: the digits are \\(9\\), \\(7\\), \\(7\\), \\(5\\), \\(0\\), \\(2\\), so the number is \\(9\\,77\\,502\\)."
+        "feedback": "Correct. Check each clue place by place: the digits are \\(3\\), \\(6\\), \\(0\\), \\(7\\), \\(5\\), so the number is \\(36\\,075\\)."
       },
       {
-        "text": "\\(9\\,77\\,402\\)",
+        "text": "\\(3675\\)",
         "correct": false,
-        "feedback": "Chose \\(9\\,77\\,402\\). The digit in the hundreds place does not match the clue about that place.",
-        "misconceptionId": "G4-CLUE:r2-C"
+        "feedback": "Chose \\(3675\\). It leaves out a zero, so it has the wrong number of digits; \\(5 − 5 = 0\\) is still a digit in the hundreds place.",
+        "misconceptionId": "G4-PLACEVALUE:r2-C"
       },
       {
-        "text": "\\(97\\,752\\)",
+        "text": "\\(36\\,705\\)",
         "correct": false,
-        "feedback": "Chose \\(97\\,752\\). It leaves out a zero, so it has the wrong number of digits.",
-        "misconceptionId": "G4-PLACEVALUE:r2-D"
+        "feedback": "Chose \\(36\\,705\\). Two neighbouring digits are the wrong way round, so some clues are not true.",
+        "misconceptionId": "G4-CLUE:r2-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding a number from clues about its digits.",
@@ -1856,21 +1856,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-CLUE:r2-A",
-        "description": "Chose \\(7\\,97\\,502\\)",
+        "description": "Chose \\(57\\,603\\)",
+        "rootCause": "Clue Not Checked (Number Puzzle) — The digits are written in the order the clues are given, not from the ten thousands place down to the ones place.",
+        "remediation": "Test your answer against every clue, one at a time, before choosing it."
+      },
+      {
+        "misconceptionId": "G4-PLACEVALUE:r2-C",
+        "description": "Chose \\(3675\\)",
+        "rootCause": "Place Value Confused (Digit Value) — It leaves out a zero, so it has the wrong number of digits; \\(5 − 5 = 0\\) is still a digit in the hundreds place.",
+        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+      },
+      {
+        "misconceptionId": "G4-CLUE:r2-D",
+        "description": "Chose \\(36\\,705\\)",
         "rootCause": "Clue Not Checked (Number Puzzle) — Two neighbouring digits are the wrong way round, so some clues are not true.",
         "remediation": "Test your answer against every clue, one at a time, before choosing it."
-      },
-      {
-        "misconceptionId": "G4-CLUE:r2-C",
-        "description": "Chose \\(9\\,77\\,402\\)",
-        "rootCause": "Clue Not Checked (Number Puzzle) — The digit in the hundreds place does not match the clue about that place.",
-        "remediation": "Test your answer against every clue, one at a time, before choosing it."
-      },
-      {
-        "misconceptionId": "G4-PLACEVALUE:r2-D",
-        "description": "Chose \\(97\\,752\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It leaves out a zero, so it has the wrong number of digits.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       }
     ]
   },
@@ -1879,52 +1879,52 @@ const recheckItems = [
     "order": 3,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "A learner counts on \\(4\\) steps of \\(1000\\) from \\(73\\,729\\). Step 1: One step is \\(100\\); Step 2: \\(4\\) steps is \\(400\\); Step 3: \\(73\\,729 + 400 = 74\\,129\\). Which step contains the first error?",
+    "question": "A learner reads point P on the number line in the picture, which is labelled every \\(500\\). Step 1: There are \\(5\\) gaps between \\(0\\) and \\(500\\), so the marks are \\(500 ÷ 5 = 50\\) apart; Step 2: P is \\(7\\) marks from \\(0\\); Step 3: P shows \\(7 × 50 = 350\\). Which step contains the first error?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 112\" width=\"760\" height=\"112\" role=\"img\" aria-label=\"number line from 0 to 1500, labelled every 500, marks every 100, only the 500s are labelled; points: P at 700\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>number line from 0 to 1500, labelled every 500, marks every 100, only the 500s are labelled; points: P at 700</title>\n<line x1=\"26\" y1=\"62\" x2=\"734\" y2=\"62\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<polygon points=\"20,62 30,57 30,67\" fill=\"#1f2937\"/>\n<polygon points=\"740,62 730,57 730,67\" fill=\"#1f2937\"/>\n<line class=\"tick\" data-value=\"0\" x1=\"50.00\" y1=\"53\" x2=\"50.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"100\" x1=\"94.00\" y1=\"57\" x2=\"94.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"200\" x1=\"138.00\" y1=\"57\" x2=\"138.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"300\" x1=\"182.00\" y1=\"57\" x2=\"182.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"400\" x1=\"226.00\" y1=\"57\" x2=\"226.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"500\" x1=\"270.00\" y1=\"53\" x2=\"270.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"600\" x1=\"314.00\" y1=\"57\" x2=\"314.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"700\" x1=\"358.00\" y1=\"57\" x2=\"358.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"800\" x1=\"402.00\" y1=\"57\" x2=\"402.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"900\" x1=\"446.00\" y1=\"57\" x2=\"446.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1000\" x1=\"490.00\" y1=\"53\" x2=\"490.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<line class=\"tick\" data-value=\"1100\" x1=\"534.00\" y1=\"57\" x2=\"534.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1200\" x1=\"578.00\" y1=\"57\" x2=\"578.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1300\" x1=\"622.00\" y1=\"57\" x2=\"622.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1400\" x1=\"666.00\" y1=\"57\" x2=\"666.00\" y2=\"67\" stroke=\"#1f2937\" stroke-width=\"1.2\"/>\n<line class=\"tick\" data-value=\"1500\" x1=\"710.00\" y1=\"53\" x2=\"710.00\" y2=\"71\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n<text class=\"tick-label\" data-value=\"0\" x=\"50.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">0</text>\n<text class=\"tick-label\" data-value=\"500\" x=\"270.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">500</text>\n<text class=\"tick-label\" data-value=\"1000\" x=\"490.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">1000</text>\n<text class=\"tick-label\" data-value=\"1500\" x=\"710.00\" y=\"94\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">1500</text>\n<circle class=\"pt\" data-letter=\"P\" cx=\"358.00\" cy=\"62\" r=\"6\" fill=\"#1d4ed8\"/>\n<text class=\"pt-label\" x=\"358.00\" y=\"46\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#1d4ed8\">P</text>\n</svg></div>",
     "options": [
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 1, where one step is \\(1000\\), not \\(100\\).",
+        "feedback": "Chose Step 3. The answer \\(350\\) is wrong, but \\(7 × 50\\) is worked out correctly; the first mistake is already in Step 1, where \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart.",
         "misconceptionId": "G4-STEP:r3-A"
       },
       {
         "text": "Step 1",
         "correct": true,
-        "feedback": "Correct. The first wrong step is Step 1: one step is \\(1000\\), not \\(100\\)."
+        "feedback": "Correct. The first wrong step is Step 1: \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart, not \\(50\\)."
       },
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: one step is \\(1000\\), not \\(100\\).",
+        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart, not \\(50\\).",
         "misconceptionId": "G4-STEP:r3-C"
       },
       {
         "text": "Step 2",
         "correct": false,
-        "feedback": "Chose Step 2. Step 2 is not the first wrong step: the first mistake is already in Step 1, where one step is \\(1000\\), not \\(100\\).",
+        "feedback": "Chose Step 2. Step 2 is correct in itself (P is \\(7\\) marks from \\(0\\)); it only carries on from Step 1. The first mistake is already in Step 1, where \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart.",
         "misconceptionId": "G4-STEP:r3-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first mistake in a count-on.",
+    "backward": "Finding how far apart marks are by dividing the labelled gap by the number of small spaces, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:r3-A",
         "description": "Chose Step 3",
-        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 1, where one step is \\(1000\\), not \\(100\\).",
+        "rootCause": "Error Location Misidentified — The answer \\(350\\) is wrong, but \\(7 × 50\\) is worked out correctly; the first mistake is already in Step 1, where \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart.",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r3-C",
         "description": "Chose There is no mistake",
-        "rootCause": "Error Location Misidentified — Step 1 is wrong: one step is \\(1000\\), not \\(100\\).",
+        "rootCause": "Error Location Misidentified — Step 1 is wrong: \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart, not \\(50\\).",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r3-D",
         "description": "Chose Step 2",
-        "rootCause": "Error Location Misidentified — Step 2 is not the first wrong step: the first mistake is already in Step 1, where one step is \\(1000\\), not \\(100\\).",
-        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+        "rootCause": "Error Location Misidentified — Step 2 is correct in itself (P is \\(7\\) marks from \\(0\\)); it only carries on from Step 1.",
+        "remediation": "The first mistake is already in Step 1, where \\(500 ÷ 5 = 100\\), so the marks are \\(100\\) apart."
       }
     ]
   },
@@ -1933,51 +1933,51 @@ const recheckItems = [
     "order": 4,
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
-    "question": "Harsh works out the temperature after a rise of \\(12\\) degrees from \\(−9\\) degrees Celsius, a temperature below zero. Step 1: The temperature starts at \\(−9\\) and rises \\(9\\) degrees to reach \\(0\\); Step 2: The rest of the rise is \\(12 + 9 = 21\\) degrees; Step 3: The new temperature is \\(21\\). Which step is the first one that is wrong, if any?",
+    "question": "A learner puts the temperatures \\(3\\), \\(−5\\) and \\(−9\\) degrees Celsius in order from the coldest to the warmest; two of them are below zero. Step 1: Numbers with a minus sign are greater than \\(0\\), so the number \\(3\\) comes first; Step 2: Between \\(−5\\) and \\(−9\\), the one with the bigger digit is further left, so \\(−9\\) comes before \\(−5\\); Step 3: The order from the coldest is \\(3\\), \\(−9\\), \\(−5\\). Which step is the first one that is wrong, if any?",
     "options": [
+      {
+        "text": "Step 2",
+        "correct": false,
+        "feedback": "Chose Step 2. Step 2 is correct in itself: \\(−9\\) is further left than \\(−5\\). The first mistake is already in Step 1, where numbers below zero are less than \\(0\\), so they come first.",
+        "misconceptionId": "G4-STEP:r4-A"
+      },
       {
         "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
-        "misconceptionId": "G4-STEP:r4-A"
+        "feedback": "Chose Step 3. The order \\(3\\), \\(−9\\), \\(−5\\) is wrong, but it only follows from Step 1 and Step 2; the first mistake is already in Step 1, where numbers below zero are less than \\(0\\), so they come first.",
+        "misconceptionId": "G4-STEP:r4-B"
       },
       {
         "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 2 is wrong: \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
-        "misconceptionId": "G4-STEP:r4-B"
-      },
-      {
-        "text": "Step 1",
-        "correct": false,
-        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
+        "feedback": "Chose \"There is no mistake\". Step 1 is wrong: numbers below zero are less than \\(0\\), so they come first and the order from the coldest is \\(−9\\), \\(−5\\), \\(3\\).",
         "misconceptionId": "G4-STEP:r4-C"
       },
       {
-        "text": "Step 2",
+        "text": "Step 1",
         "correct": true,
-        "feedback": "Correct. The first wrong step is Step 2: \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\)."
+        "feedback": "Correct. The first wrong step is Step 1: numbers below zero are less than \\(0\\), so they come first and the order from the coldest is \\(−9\\), \\(−5\\), \\(3\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first mistake in a negative-number working.",
+    "backward": "Ordering warmer and colder temperatures by remembering that numbers below zero are less than numbers above zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:r4-A",
-        "description": "Chose Step 3",
-        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
-        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+        "description": "Chose Step 2",
+        "rootCause": "Error Location Misidentified — Step 2 is correct in itself: \\(−9\\) is further left than \\(−5\\).",
+        "remediation": "The first mistake is already in Step 1, where numbers below zero are less than \\(0\\), so they come first."
       },
       {
         "misconceptionId": "G4-STEP:r4-B",
-        "description": "Chose There is no mistake",
-        "rootCause": "Error Location Misidentified — Step 2 is wrong: \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — The order \\(3\\), \\(−9\\), \\(−5\\) is wrong, but it only follows from Step 1 and Step 2; the first mistake is already in Step 1, where numbers below zero are less than \\(0\\), so they come first.",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r4-C",
-        "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 2, where \\(9\\) degrees of the \\(12\\)-degree rise were used to reach \\(0\\), so \\(3\\) degrees are left, not \\(21\\).",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 1 is wrong: numbers below zero are less than \\(0\\), so they come first and the order from the coldest is \\(−9\\), \\(−5\\), \\(3\\).",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
@@ -1987,51 +1987,51 @@ const recheckItems = [
     "order": 5,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "Count on from \\(150\\) in steps of \\(50\\). Which is the first number greater than \\(371\\)?",
+    "question": "Box numbers on a shelf start \\(1200\\), \\(1500\\) and go on in the same steps. What is the first number in the pattern that is greater than \\(3320\\)?",
     "options": [
       {
-        "text": "\\(400\\)",
+        "text": "\\(3600\\)",
         "correct": true,
-        "feedback": "Correct. The pattern goes \\(150\\), \\(200\\), \\(250\\), … and the first term above \\(371\\) is \\(400\\)."
+        "feedback": "Correct. The pattern goes \\(1200\\), \\(1500\\), \\(1800\\), … in steps of \\(300\\), and the first term above \\(3320\\) is \\(3600\\)."
       },
       {
-        "text": "\\(375\\)",
+        "text": "\\(3300\\)",
         "correct": false,
-        "feedback": "Chose \\(375\\). It counts in steps of \\(5\\) (\\(150\\), \\(155\\), \\(160\\), …) instead of \\(50\\); those steps first pass \\(371\\) at \\(375\\).",
-        "misconceptionId": "G4-STEPCOUNT:r5-B"
+        "feedback": "Chose \\(3300\\). That is the last number before \\(3320\\); the question asks for the first number above it.",
+        "misconceptionId": "G4-WRONGQ:r5-B"
       },
       {
-        "text": "\\(371\\)",
+        "text": "\\(3900\\)",
         "correct": false,
-        "feedback": "Chose \\(371\\). That is the limit itself, which is not in the counting pattern.",
-        "misconceptionId": "G4-COUNT:r5-C"
+        "feedback": "Chose \\(3900\\). That is one step further than needed; the number before it is already above \\(3320\\).",
+        "misconceptionId": "G4-STEPCOUNT:r5-C"
       },
       {
-        "text": "\\(450\\)",
+        "text": "\\(3620\\)",
         "correct": false,
-        "feedback": "Chose \\(450\\). That is one step further than needed; the number before it is already above \\(371\\).",
+        "feedback": "Chose \\(3620\\). It adds one step of \\(300\\) to the limit instead of counting on in the pattern; \\(3620\\) is not a term of the pattern.",
         "misconceptionId": "G4-STEPCOUNT:r5-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first term past a limit.",
+    "backward": "Finding the step of a counting pattern in hundreds and carrying it on past a large number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-STEPCOUNT:r5-B",
-        "description": "Chose \\(375\\)",
-        "rootCause": "Counting Pattern Step Misapplied — It counts in steps of \\(5\\) (\\(150\\), \\(155\\), \\(160\\), …) instead of \\(50\\); those steps first pass \\(371\\) at \\(375\\).",
+        "misconceptionId": "G4-WRONGQ:r5-B",
+        "description": "Chose \\(3300\\)",
+        "rootCause": "Wrong Value Reported — That is the last number before \\(3320\\); the question asks for the first number above it.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
+        "misconceptionId": "G4-STEPCOUNT:r5-C",
+        "description": "Chose \\(3900\\)",
+        "rootCause": "Counting Pattern Step Misapplied — That is one step further than needed; the number before it is already above \\(3320\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
-        "misconceptionId": "G4-COUNT:r5-C",
-        "description": "Chose \\(371\\)",
-        "rootCause": "Counting Off-By-One — That is the limit itself, which is not in the counting pattern.",
-        "remediation": "Count with a small case first and decide whether the end points are included."
-      },
-      {
         "misconceptionId": "G4-STEPCOUNT:r5-D",
-        "description": "Chose \\(450\\)",
-        "rootCause": "Counting Pattern Step Misapplied — That is one step further than needed; the number before it is already above \\(371\\).",
+        "description": "Chose \\(3620\\)",
+        "rootCause": "Counting Pattern Step Misapplied — It adds one step of \\(300\\) to the limit instead of counting on in the pattern; \\(3620\\) is not a term of the pattern.",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]
@@ -2041,51 +2041,51 @@ const recheckItems = [
     "order": 6,
     "cluster": "C3",
     "clusterName": "Comparing, ordering and rounding",
-    "question": "Passengers on a bus route on two days were \\(6768\\) and \\(1542\\). Round each number to the nearest \\(100\\), then find how many more passengers travelled on the busier day.",
+    "question": "Two village fairs had \\(6482\\) and \\(1936\\) visitors. Round each number to the nearest \\(100\\). How many more visitors came to the busier fair, using the rounded numbers?",
     "options": [
       {
-        "text": "\\(5226\\)",
+        "text": "\\(4546\\)",
         "correct": false,
-        "feedback": "Chose \\(5226\\). That subtracts the numbers as they are; the question asks for the difference after rounding.",
+        "feedback": "Chose \\(4546\\). That subtracts the numbers as they are; the question asks for the difference after rounding.",
         "misconceptionId": "G4-WRONGQ:r6-A"
       },
       {
-        "text": "\\(5200\\)",
+        "text": "\\(8400\\)",
         "correct": false,
-        "feedback": "Chose \\(5200\\). One number is rounded the wrong way; check the tens digit.",
+        "feedback": "Chose \\(8400\\). It adds the two rounded numbers; \"how many more\" needs a subtraction.",
         "misconceptionId": "G4-ROUND:r6-B"
       },
       {
-        "text": "\\(5258\\)",
+        "text": "\\(4582\\)",
         "correct": false,
-        "feedback": "Chose \\(5258\\). Only one number is rounded; both must be rounded to the nearest \\(100\\) first.",
+        "feedback": "Chose \\(4582\\). Only one number is rounded (\\(6482\\) is left as it is); both must be rounded to the nearest \\(100\\) first.",
         "misconceptionId": "G4-ROUND:r6-C"
       },
       {
-        "text": "\\(5300\\)",
+        "text": "\\(4600\\)",
         "correct": true,
-        "feedback": "Correct. Rounded to the nearest \\(100\\), the greatest is \\(6800\\) and the least is \\(1500\\); the difference is \\(5300\\)."
+        "feedback": "Correct. Rounded to the nearest \\(100\\), the greater is \\(6500\\) and the other is \\(1900\\); the difference is \\(4600\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for comparing two rounded numbers.",
+    "backward": "Rounding two four-digit numbers to the nearest hundred and subtracting the rounded values to compare, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGQ:r6-A",
-        "description": "Chose \\(5226\\)",
+        "description": "Chose \\(4546\\)",
         "rootCause": "Wrong Value Reported — That subtracts the numbers as they are; the question asks for the difference after rounding.",
         "remediation": "Underline what the question asks for and check the final answer matches it."
       },
       {
         "misconceptionId": "G4-ROUND:r6-B",
-        "description": "Chose \\(5200\\)",
-        "rootCause": "Rounding or Significant Figures Error — One number is rounded the wrong way; check the tens digit.",
+        "description": "Chose \\(8400\\)",
+        "rootCause": "Rounding or Significant Figures Error — It adds the two rounded numbers; \"how many more\" needs a subtraction.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-ROUND:r6-C",
-        "description": "Chose \\(5258\\)",
-        "rootCause": "Rounding or Significant Figures Error — Only one number is rounded; both must be rounded to the nearest \\(100\\) first.",
+        "description": "Chose \\(4582\\)",
+        "rootCause": "Rounding or Significant Figures Error — Only one number is rounded (\\(6482\\) is left as it is); both must be rounded to the nearest \\(100\\) first.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
@@ -2203,52 +2203,52 @@ const recheckItems = [
     "order": 9,
     "cluster": "C6",
     "clusterName": "Number puzzles and mixed problems",
-    "question": "Four stalls raised \\(8246\\), \\(5875\\), \\(9308\\), \\(9553\\) rupees. What do you get by rounding the second greatest amount to the nearest \\(100\\)?",
+    "question": "The numbers of books in five libraries are \\(5936\\), \\(8741\\), \\(3095\\), \\(8257\\) and \\(6718\\). Round the second greatest to the nearest \\(100\\). What do you get?",
     "options": [
       {
-        "text": "\\(9300\\)",
+        "text": "\\(8300\\)",
         "correct": true,
-        "feedback": "Correct. The second greatest is \\(9308\\), which rounds to \\(9300\\)."
+        "feedback": "Correct. The second greatest is \\(8257\\), which rounds to \\(8300\\)."
+      },
+      {
+        "text": "\\(8260\\)",
+        "correct": false,
+        "feedback": "Chose \\(8260\\). It rounds to the nearest \\(10\\); the question asks for the nearest \\(100\\), so the tens digit decides and the tens and ones become zeros.",
+        "misconceptionId": "G4-WRONGQ:r9-B"
+      },
+      {
+        "text": "\\(8000\\)",
+        "correct": false,
+        "feedback": "Chose \\(8000\\). It rounds to the nearest \\(1000\\); the question asks for the nearest \\(100\\), so look at the tens digit.",
+        "misconceptionId": "G4-WRONGQ:r9-C"
       },
       {
         "text": "\\(8200\\)",
         "correct": false,
-        "feedback": "Chose \\(8200\\). That rounds the next number down the ranking, not the one asked about.",
-        "misconceptionId": "G4-WRONGQ:r9-B"
-      },
-      {
-        "text": "\\(9400\\)",
-        "correct": false,
-        "feedback": "Chose \\(9400\\). It rounds the wrong way; look at the tens digit.",
-        "misconceptionId": "G4-ROUND:r9-C"
-      },
-      {
-        "text": "\\(9600\\)",
-        "correct": false,
-        "feedback": "Chose \\(9600\\). It ranks by the first digit only, so numbers that start with the same digit stay in the order listed; compare the next digits too.",
-        "misconceptionId": "G4-ORDER:r9-D"
+        "feedback": "Chose \\(8200\\). It rounds the wrong way; the tens digit is \\(5\\), so the number rounds up to \\(8300\\).",
+        "misconceptionId": "G4-ROUND:r9-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for ranking numbers and rounding one.",
+    "backward": "Ordering five four-digit numbers from greatest to least before rounding the second one to the nearest hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-WRONGQ:r9-B",
-        "description": "Chose \\(8200\\)",
-        "rootCause": "Wrong Value Reported — That rounds the next number down the ranking, not the one asked about.",
+        "description": "Chose \\(8260\\)",
+        "rootCause": "Wrong Value Reported — It rounds to the nearest \\(10\\); the question asks for the nearest \\(100\\), so the tens digit decides and the tens and ones become zeros.",
         "remediation": "Underline what the question asks for and check the final answer matches it."
       },
       {
-        "misconceptionId": "G4-ROUND:r9-C",
-        "description": "Chose \\(9400\\)",
-        "rootCause": "Rounding or Significant Figures Error — It rounds the wrong way; look at the tens digit.",
-        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
+        "misconceptionId": "G4-WRONGQ:r9-C",
+        "description": "Chose \\(8000\\)",
+        "rootCause": "Wrong Value Reported — It rounds to the nearest \\(1000\\); the question asks for the nearest \\(100\\), so look at the tens digit.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
       },
       {
-        "misconceptionId": "G4-ORDER:r9-D",
-        "description": "Chose \\(9600\\)",
-        "rootCause": "Numbers Compared or Ordered Incorrectly — It ranks by the first digit only, so numbers that start with the same digit stay in the order listed; compare the next digits too.",
-        "remediation": "Compare the number of digits first, then the digits place by place from the left."
+        "misconceptionId": "G4-ROUND:r9-D",
+        "description": "Chose \\(8200\\)",
+        "rootCause": "Rounding or Significant Figures Error — It rounds the wrong way; the tens digit is \\(5\\), so the number rounds up to \\(8300\\).",
+        "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
     ]
   },
@@ -2257,51 +2257,51 @@ const recheckItems = [
     "order": 10,
     "cluster": "C3",
     "clusterName": "Comparing, ordering and rounding",
-    "question": "A learner rounds \\(7057\\) to the nearest \\(100\\). Step 1: Look at the tens digit: it is \\(5\\); Step 2: \\(5\\) is \\(5\\) or more, so the number rounds down; Step 3: \\(7057\\) rounded to the nearest \\(100\\) is \\(7000\\). Which step is the first one that is wrong, if any?",
+    "question": "A learner rounds \\(4256\\) to the nearest \\(100\\). Step 1: Look at the tens digit: it is \\(5\\); Step 2: \\(5\\) is not more than \\(5\\), so the number rounds down; Step 3: Rounding down to the nearest \\(100\\) gives \\(4200\\). Which step is the first one that is wrong, if any?",
     "options": [
       {
-        "text": "There is no mistake",
+        "text": "Step 1",
         "correct": false,
-        "feedback": "Chose \"There is no mistake\". Step 2 is wrong: \\(5\\) is \\(5\\) or more, so the number rounds up.",
+        "feedback": "Chose Step 1. Step 1 is correct: the tens digit of \\(4256\\) is \\(5\\). The first mistake comes later, in Step 2, where a tens digit of \\(5\\) means the number rounds up.",
         "misconceptionId": "G4-STEP:r10-A"
       },
       {
-        "text": "Step 3",
+        "text": "There is no mistake",
         "correct": false,
-        "feedback": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(5\\) is \\(5\\) or more, so the number rounds up.",
+        "feedback": "Chose \"There is no mistake\". Step 2 is wrong: a tens digit of \\(5\\) or more rounds up, so \\(4256\\) rounds to \\(4300\\).",
         "misconceptionId": "G4-STEP:r10-B"
       },
       {
         "text": "Step 2",
         "correct": true,
-        "feedback": "Correct. The first wrong step is Step 2: \\(5\\) is \\(5\\) or more, so the number rounds up."
+        "feedback": "Correct. The first wrong step is Step 2: a tens digit of \\(5\\) rounds up, so \\(4256\\) rounds to \\(4300\\)."
       },
       {
-        "text": "Step 1",
+        "text": "Step 3",
         "correct": false,
-        "feedback": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where \\(5\\) is \\(5\\) or more, so the number rounds up.",
+        "feedback": "Chose Step 3. Step 3 follows correctly from Step 2, so it is not where the mistake is; the mistake is in Step 2, where a tens digit of \\(5\\) means the number rounds up.",
         "misconceptionId": "G4-STEP:r10-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the first mistake in a rounding.",
+    "backward": "Knowing that a digit of exactly five in the tens place makes a number round up to the next hundred, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
         "misconceptionId": "G4-STEP:r10-A",
-        "description": "Chose There is no mistake",
-        "rootCause": "Error Location Misidentified — Step 2 is wrong: \\(5\\) is \\(5\\) or more, so the number rounds up.",
-        "remediation": "Check each step against the one before it; the first line that does not follow is the error."
+        "description": "Chose Step 1",
+        "rootCause": "Error Location Misidentified — Step 1 is correct: the tens digit of \\(4256\\) is \\(5\\).",
+        "remediation": "The first mistake comes later, in Step 2, where a tens digit of \\(5\\) means the number rounds up."
       },
       {
         "misconceptionId": "G4-STEP:r10-B",
-        "description": "Chose Step 3",
-        "rootCause": "Error Location Misidentified — Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(5\\) is \\(5\\) or more, so the number rounds up.",
+        "description": "Chose There is no mistake",
+        "rootCause": "Error Location Misidentified — Step 2 is wrong: a tens digit of \\(5\\) or more rounds up, so \\(4256\\) rounds to \\(4300\\).",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       },
       {
         "misconceptionId": "G4-STEP:r10-D",
-        "description": "Chose Step 1",
-        "rootCause": "Error Location Misidentified — Step 1 is correct; the first mistake comes later, in Step 2, where \\(5\\) is \\(5\\) or more, so the number rounds up.",
+        "description": "Chose Step 3",
+        "rootCause": "Error Location Misidentified — Step 3 follows correctly from Step 2, so it is not where the mistake is; the mistake is in Step 2, where a tens digit of \\(5\\) means the number rounds up.",
         "remediation": "Check each step against the one before it; the first line that does not follow is the error."
       }
     ]
@@ -2311,52 +2311,52 @@ const recheckItems = [
     "order": 11,
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
-    "question": "The daily readings in degrees Celsius are day \\(0\\): \\(−8\\); day \\(1\\): \\(−6\\); day \\(2\\): \\(1\\); day \\(3\\): \\(5\\). Find the biggest rise from one day to the next.",
+    "question": "Temperatures at a hill station in degrees Celsius: day \\(0\\): \\(5\\); day \\(1\\): \\(1\\); day \\(2\\): \\(4\\); day \\(3\\): \\(−6\\). What is the greatest rise between two neighbouring days?",
     "options": [
       {
-        "text": "\\(4\\)",
+        "text": "\\(11\\)",
         "correct": false,
-        "feedback": "Chose \\(4\\). That is the last change only; every pair of neighbouring days must be checked.",
-        "misconceptionId": "G4-PAIRS:r11-A"
+        "feedback": "Chose \\(11\\). That is the gap between the highest and lowest readings; the question is about neighbouring days.",
+        "misconceptionId": "G4-NEGATIVE:r11-A"
       },
       {
-        "text": "\\(7\\)",
+        "text": "\\(3\\)",
         "correct": true,
-        "feedback": "Correct. The changes are \\(2\\), \\(7\\), \\(4\\); the greatest rise is \\(7\\)."
+        "feedback": "Correct. The changes are \\(−4\\), \\(3\\), \\(−10\\); the greatest rise is \\(3\\)."
       },
       {
-        "text": "\\(5\\)",
+        "text": "\\(−4\\)",
         "correct": false,
-        "feedback": "Chose \\(5\\). It compares the readings as if the signs were not there; use the signs to work out each rise.",
-        "misconceptionId": "G4-NEGATIVE:r11-C"
+        "feedback": "Chose \\(−4\\). That is the first change only; every pair of neighbouring days must be checked.",
+        "misconceptionId": "G4-PAIRS:r11-C"
       },
       {
-        "text": "\\(13\\)",
+        "text": "\\(10\\)",
         "correct": false,
-        "feedback": "Chose \\(13\\). That is the gap between the highest and lowest readings; the question is about neighbouring days.",
-        "misconceptionId": "G4-NEGATIVE:r11-D"
+        "feedback": "Chose \\(10\\). That is the biggest change, but it is a fall; a rise is a change upwards.",
+        "misconceptionId": "G4-OTHER:r11-D"
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for finding the greatest rise in a table of temperatures.",
+    "backward": "Finding the change in temperature between neighbouring days when the reading drops below zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PAIRS:r11-A",
-        "description": "Chose \\(4\\)",
-        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That is the last change only; every pair of neighbouring days must be checked.",
+        "misconceptionId": "G4-NEGATIVE:r11-A",
+        "description": "Chose \\(11\\)",
+        "rootCause": "Negative Number Error (Temperature) — That is the gap between the highest and lowest readings; the question is about neighbouring days.",
+        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+      },
+      {
+        "misconceptionId": "G4-PAIRS:r11-C",
+        "description": "Chose \\(−4\\)",
+        "rootCause": "Adding in a Good Order Not Used (Method Choice) — That is the first change only; every pair of neighbouring days must be checked.",
         "remediation": "Look for numbers that make 10 or 100 together and add those first; pick the method that suits the numbers."
       },
       {
-        "misconceptionId": "G4-NEGATIVE:r11-C",
-        "description": "Chose \\(5\\)",
-        "rootCause": "Negative Number Error (Temperature) — It compares the readings as if the signs were not there; use the signs to work out each rise.",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
-      },
-      {
-        "misconceptionId": "G4-NEGATIVE:r11-D",
-        "description": "Chose \\(13\\)",
-        "rootCause": "Negative Number Error (Temperature) — That is the gap between the highest and lowest readings; the question is about neighbouring days.",
-        "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
+        "misconceptionId": "G4-OTHER:r11-D",
+        "description": "Chose \\(10\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — That is the biggest change, but it is a fall; a rise is a change upwards.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
       }
     ]
   },
@@ -2365,52 +2365,52 @@ const recheckItems = [
     "order": 12,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "In a place-value chart, one digit is marked in each of three numbers: the digit \\(0\\) in \\(5908\\), the digit \\(2\\) in \\(2435\\) and the digit \\(3\\) in \\(6365\\). Which has the greatest value?",
+    "question": "Find the greatest value among the digit \\(4\\) in \\(5430\\), the digit \\(6\\) in \\(3862\\) and the digit \\(3\\) in \\(3195\\).",
     "options": [
       {
-        "text": "\\(300\\)",
+        "text": "\\(3\\)",
         "correct": false,
-        "feedback": "Chose \\(300\\). That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
-        "misconceptionId": "G4-PLACEVALUE:r12-A"
+        "feedback": "Chose \\(3\\). That is the digit itself, not its value; the value depends on the place the digit is in.",
+        "misconceptionId": "G4-OTHER:r12-A"
       },
       {
-        "text": "\\(200\\)",
+        "text": "\\(30\\,000\\)",
         "correct": false,
-        "feedback": "Chose \\(200\\). That is ten times smaller than the greatest value; count the zeros that the place gives.",
+        "feedback": "Chose \\(30\\,000\\). That is ten times too large; the \\(3\\) in \\(3195\\) is in the thousands place, so the value has only three zeros.",
         "misconceptionId": "G4-PLACEVALUE:r12-B"
       },
       {
-        "text": "\\(0\\)",
+        "text": "\\(60\\)",
         "correct": false,
-        "feedback": "Chose \\(0\\). That is the value in the first number only; the others must be worked out and compared too.",
-        "misconceptionId": "G4-COMPARE:r12-C"
+        "feedback": "Chose \\(60\\). That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
+        "misconceptionId": "G4-PLACEVALUE:r12-C"
       },
       {
-        "text": "\\(2000\\)",
+        "text": "\\(3000\\)",
         "correct": true,
-        "feedback": "Correct. The values are \\(0\\), \\(2000\\), \\(300\\); the greatest is \\(2000\\)."
+        "feedback": "Correct. The values are \\(400\\), \\(60\\), \\(3000\\); the greatest is \\(3000\\)."
       }
     ],
-    "backward": "Earlier in this chapter the same skill was used for comparing the values of underlined digits.",
+    "backward": "Comparing what a digit is worth in thousands and hundreds and tens places across different four-digit numbers, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-PLACEVALUE:r12-A",
-        "description": "Chose \\(300\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "misconceptionId": "G4-OTHER:r12-A",
+        "description": "Chose \\(3\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — That is the digit itself, not its value; the value depends on the place the digit is in.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
       },
       {
         "misconceptionId": "G4-PLACEVALUE:r12-B",
-        "description": "Chose \\(200\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is ten times smaller than the greatest value; count the zeros that the place gives.",
+        "description": "Chose \\(30\\,000\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is ten times too large; the \\(3\\) in \\(3195\\) is in the thousands place, so the value has only three zeros.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
-        "misconceptionId": "G4-COMPARE:r12-C",
-        "description": "Chose \\(0\\)",
-        "rootCause": "Values Not Actually Compared — That is the value in the first number only; the others must be worked out and compared too.",
-        "remediation": "Work out each value before comparing; do not judge by how a number looks."
+        "misconceptionId": "G4-PLACEVALUE:r12-C",
+        "description": "Chose \\(60\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is the value of the digit that is largest by itself, but the greatest value depends on the place the digit is in, not on the digit alone.",
+        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       }
     ]
   }

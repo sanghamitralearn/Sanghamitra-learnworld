@@ -1,0 +1,1629 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Facts and meaning"
+    },
+    {
+      "id": "C2",
+      "name": "Written multiplication"
+    },
+    {
+      "id": "C3",
+      "name": "Strategies and estimating"
+    },
+    {
+      "id": "C4",
+      "name": "Division"
+    },
+    {
+      "id": "C5",
+      "name": "Problems in context"
+    },
+    {
+      "id": "C6",
+      "name": "Mixed problems and reasoning"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 40 minutes for them. Some are quick one-step questions that should take well under a minute; others are longer problems that can take two or three minutes, so plan your time. Some of the timed questions are traps: they look routine but hide a common pitfall. Read each one carefully before you answer. The last three diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. A remainder is written like 5 r 3. A box like □ stands for a missing number, and where a question shows two shapes, □ and △, they stand for two different digits. If a question is eating your time, make your best choice and move on.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "S",
+      "stem": "Quick one: \\(6 × 7\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(43\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\). That adds the two numbers. \\(6 × 7 = 42\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(49\\). That uses the fact one row up or down the table. \\(6 × 7 = 42\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(6 × 7 = 42\\). (bw: knowing that six sevens make \\(42\\) from the \\(6\\) times table, from earlier years. fw: in Chapter 4 these tables become factors and multiples.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(43\\). That recalls the table fact wrongly, so one digit of the product is out. \\(6 × 7 = 42\\)."
+        }
+      ],
+      "retry_hint": "Say the table fact first; if a number carries zeros, put them back at the end."
+    },
+    {
+      "id": "W2",
+      "tier": "S",
+      "stem": "Quick one: \\(456 ÷ 3\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(453\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(152\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(153\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(252\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(453\\). That subtracts the divisor instead of dividing by it. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover. (bw: dividing a three-digit number by \\(3\\) one place at a time with table facts, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(153\\). That gets the last division step wrong, so the final digit of the answer is one out. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(252\\). That recalls one table fact wrongly at one step. \\(456 ÷ 3 = 152\\): divide place by place, carrying each leftover."
+        }
+      ],
+      "retry_hint": "Divide place by place from the left, carrying each leftover to the next place."
+    },
+    {
+      "id": "W3",
+      "tier": "S",
+      "stem": "Quick one: \\(437 × 8\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3496\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3696\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3446\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(445\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(437 × 8 = 3496\\), working right to left and carrying between columns. (bw: adding in columns with carrying across the ones and tens and hundreds places, from Ch2. fw: in Chapter 12 the column method sits inside problems with several steps.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3696\\). That adds one carry twice. \\(437 × 8 = 3496\\), working right to left and carrying between columns."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3446\\). That leaves out a carry between columns. \\(437 × 8 = 3496\\), working right to left and carrying between columns."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(445\\). That adds the two numbers. \\(437 × 8 = 3496\\), working right to left and carrying between columns."
+        }
+      ],
+      "retry_hint": "Multiply the ones first, carry if needed, then the tens, then the hundreds."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "Quick one: \\(6\\) groups of \\(387\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2332\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2328\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2709\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2322\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2332\\). That writes one digit of the product wrong, so the answer is out in one place. \\(6 × 387 = 2322\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2328\\). That counts the groups right but puts one item too many in each group. \\(6 × 387 = 2322\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2709\\). That counts one group too many or too few. \\(6 × 387 = 2322\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6 × 387 = 2322\\). (bw: adding the same three-digit number six times as equal groups before using multiplication, from earlier years.)"
+        }
+      ],
+      "retry_hint": "Multiply the number of groups by the size of one group."
+    },
+    {
+      "id": "W5",
+      "tier": "S",
+      "stem": "Quick estimate: round \\(42\\) to the nearest ten — about how much is \\(42 × 6\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(300\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(240\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(252\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(46\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(300\\). That rounds up where the number rounds down, or the reverse. \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\). (bw: rounding \\(42\\) to the nearest ten by using the ones digit before multiplying by \\(6\\), from Ch1. fw: in Chapter 12 an estimate is how you check a long answer is sensible.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(252\\). That works out the exact answer, not the estimate. \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(46\\). That adds the rounded numbers instead of multiplying them. \\(42\\) rounds to \\(40\\), and \\(40 × 6 = 240\\)."
+        }
+      ],
+      "retry_hint": "Round each number as asked, then multiply the rounded numbers."
+    },
+    {
+      "id": "W6",
+      "tier": "S",
+      "stem": "Two products race: \\(7 × 6\\) against \\(8 × 5\\). Pick the winner.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8 × 5\\) is greater, because \\(8\\) is the biggest number there"
+        },
+        {
+          "label": "B",
+          "text": "\\(7 × 6\\) is greater: it makes \\(42\\) against \\(40\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8 × 5\\) is greater: it makes \\(45\\)"
+        },
+        {
+          "label": "D",
+          "text": "The two products are equal"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8 × 5\\) is greater, because \\(8\\) is the biggest number there. That picks the side holding the single biggest number, without working out either product. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\). (bw: comparing two two-digit numbers by reading the tens first and then the ones, from Ch1.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8 × 5\\) is greater: it makes \\(45\\). That works out one side and guesses the other. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"The two products are equal\". That calls the two products equal after a slip in one of them. \\(7 × 6 = 42\\) and \\(8 × 5 = 40\\)."
+        }
+      ],
+      "retry_hint": "Find each product, or compare them by size before working them out."
+    },
+    {
+      "id": "W7",
+      "tier": "S",
+      "stem": "Quick one: \\(90 × 3\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(93\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(260\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(27\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(270\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(93\\). That adds the two numbers. \\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(260\\). That recalls the table fact in front of the zeros wrongly. \\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(27\\). That writes one zero too few. \\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(90 × 3 = 270\\): multiply the plain numbers, then put the zeros back. (bw: reading \\(90\\) as nine tens and using the \\(9\\) times table fact for \\(9 × 3\\), from Ch1. fw: in Chapter 12 this shift keeps long calculations in the right place.)"
+        }
+      ],
+      "retry_hint": "Multiply the plain numbers first, then count every zero back on."
+    },
+    {
+      "id": "W8",
+      "tier": "S",
+      "stem": "Quick estimate: about how many times does \\(7\\) go into \\(436\\)? Round \\(436\\) down to the nearest ten that \\(7\\) divides exactly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(70\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(62\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(600\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(70\\). That rounds to the wrong multiple of the divisor. \\(420\\) is near \\(436\\) and divides evenly: \\(420 ÷ 7 = 60\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(62\\). That works out the exact answer, not the estimate. \\(420\\) is near \\(436\\) and divides evenly: \\(420 ÷ 7 = 60\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(600\\). That writes one zero too many in the quotient. \\(420\\) is near \\(436\\) and divides evenly: \\(420 ÷ 7 = 60\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(420\\) is near \\(436\\) and divides evenly: \\(420 ÷ 7 = 60\\). (bw: rounding a three-digit number to a nearby ten that a times table fact divides exactly, from Ch1. fw: in Chapter 12 estimating a quotient keeps longer divisions in check.)"
+        }
+      ],
+      "retry_hint": "Shift the number to one the divisor fits exactly, then divide."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Spot the slip at speed in this division of \\(857\\) by \\(6\\). Step 1: quotient recorded: \\(142\\); Step 2: remainder recorded: \\(4\\); Step 3: test: \\(6\\) by \\(142\\), plus \\(4\\), gives \\(856\\). Which step is the first one that is wrong, if any?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 2"
+        },
+        {
+          "label": "D",
+          "text": "Step 3"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"There is no mistake\". Step 2 is wrong: \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first wrong step is Step 2: \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\). (bw: subtracting full groups from a three-digit number to find what is left over, from Ch2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where \\(6 × 142 = 852\\), and \\(857 − 852 = 5\\), so the leftover is \\(5\\), not \\(4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "C",
+      "stem": "Against the clock: which wording splits \\(367\\) into hundreds and the rest to multiply by \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(367 × 8\\) and \\(367 × 1\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9 × 300\\) only"
+        },
+        {
+          "label": "C",
+          "text": "\\(9 × 300\\) and \\(9 × 67\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9 × 367\\) added to \\(9\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(367 × 8\\) and \\(367 × 1\\). That splits the number being multiplied by instead of the number itself. \\(367\\) splits into \\(300\\) and \\(67\\), so \\(367 × 9\\) is \\(9 × 300\\) and \\(9 × 67\\), which make \\(2700\\) and \\(603\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9 × 300\\) only. That says only the first part of the split. \\(367\\) splits into \\(300\\) and \\(67\\), so \\(367 × 9\\) is \\(9 × 300\\) and \\(9 × 67\\), which make \\(2700\\) and \\(603\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(367\\) splits into \\(300\\) and \\(67\\), so \\(367 × 9\\) is \\(9 × 300\\) and \\(9 × 67\\), which make \\(2700\\) and \\(603\\). (bw: writing a three-digit number as hundreds plus a two-digit rest so each part is worked separately, from earlier years. fw: in Chapter 12 this split is written with brackets.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9 × 367\\) added to \\(9\\). That multiplies the whole number and then adds the multiplier, instead of splitting it. \\(367\\) splits into \\(300\\) and \\(67\\), so \\(367 × 9\\) is \\(9 × 300\\) and \\(9 × 67\\), which make \\(2700\\) and \\(603\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "T",
+      "stem": "Against the clock: which method gets the exact answer for \\(33 × 4\\) quickest, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Split into factors and multiply in easy steps, because it is the first method that was taught"
+        },
+        {
+          "label": "B",
+          "text": "Split into factors and multiply in easy steps, because one number breaks into small factors"
+        },
+        {
+          "label": "C",
+          "text": "Use the column method on the digits, because it works for every pair of numbers"
+        },
+        {
+          "label": "D",
+          "text": "Use the near multiple: multiply by the round number and adjust, because every number is near a round one"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Split into factors and multiply in easy steps, because it is the first method that was taught\". That is the right method with a reason that does not fit these numbers. \\(4\\) splits into easy factors, so multiply in steps."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4\\) splits into easy factors, so multiply in steps. (bw: multiplying by \\(4\\) through doubling twice because \\(4\\) is \\(2 × 2\\), from earlier years. fw: in Chapter 12 choosing the method comes before every long calculation.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Use the column method on the digits, because it works for every pair of numbers\". That is the column method where a quicker method fits these numbers. \\(4\\) splits into easy factors, so multiply in steps."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Use the near multiple: multiply by the round number and adjust, because every number is near a round one\". That treats a number as a near multiple when it is not one. \\(4\\) splits into easy factors, so multiply in steps."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "H",
+      "stem": "Against the clock: \\(91 × 78\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7098\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7106\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6098\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1365\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\). (bw: adding two partial answers in columns when one of them is a four-digit number, from Ch2. fw: in Chapter 12 two-digit products appear inside longer problems.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7106\\). That recalls one table fact wrongly inside a partial product. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6098\\). That gets the last addition of the two partial products wrong. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1365\\). That writes the tens partial product without its end zero. \\(91 × 8 = 728\\) and \\(91 × 70 = 6370\\); added, \\(7098\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "Against the clock: which pair, each between \\(2\\) and \\(12\\), multiplies to \\(28\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) and \\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) and \\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) and \\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) and \\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) and \\(6\\). That takes one number of the pair up and the other down, which changes the product. \\(4 × 7 = 28\\), and no other pair between \\(2\\) and \\(12\\) makes \\(28\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4 × 7 = 28\\), and no other pair between \\(2\\) and \\(12\\) makes \\(28\\). (bw: using the \\(4\\) times table and \\(7\\) times table to find which pair makes \\(28\\), from earlier years. fw: in Chapter 4 a pair like this is called a factor pair.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) and \\(20\\). That picks a pair that adds to the number instead of multiplying to it. \\(4 × 7 = 28\\), and no other pair between \\(2\\) and \\(12\\) makes \\(28\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) and \\(8\\). That picks a pair one table row off, so the product is close but wrong. \\(4 × 7 = 28\\), and no other pair between \\(2\\) and \\(12\\) makes \\(28\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "C",
+      "stem": "Against the clock: \\(216 ÷ 24\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(24 × 9 = 216\\), so the answer is \\(9\\). (bw: building up a two-digit number in equal jumps until a target total is reached, from earlier years.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\). That counts one group too many. \\(24 × 9 = 216\\), so the answer is \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90\\). That is ten times too large or too small. \\(24 × 9 = 216\\), so the answer is \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\). That recalls one table fact wrongly at one step. \\(24 × 9 = 216\\), so the answer is \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "S",
+      "stem": "Against the clock: \\(11\\) dozen is how many? (A dozen is \\(12\\).)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(132\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(142\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(23\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\). That counts one dozen too many or too few. \\(11\\) dozen is \\(11 × 12 = 132\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(11\\) dozen is \\(11 × 12 = 132\\). (bw: knowing that a dozen means twelve and counting in twelves, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(142\\). That writes one digit of the answer wrong, so it is out in one place. \\(11\\) dozen is \\(11 × 12 = 132\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(23\\). That adds \\(12\\) instead of multiplying by it. \\(11\\) dozen is \\(11 × 12 = 132\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "C",
+      "stem": "Quick check — a classmate has split \\(15\\) as \\(5 × 3\\) to multiply \\(36\\). Step 1: one factor first, recorded as \\(36 × 5 = 180\\); Step 2: the other factor next, recorded as \\(180 × 3 = 540\\); Step 3: result recorded: \\(550\\). Which step is the first one that is wrong, if any?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "Step 2"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "There is no mistake"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2. Step 2 is correct; the first mistake comes later, in Step 3, where the second step gave \\(540\\), but the answer written is \\(550\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first wrong step is Step 3: the second step gave \\(540\\), but the answer written is \\(550\\). (bw: reading the result of one line carefully and carrying it correctly into the next line, from Ch2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"There is no mistake\". Step 3 is wrong: the second step gave \\(540\\), but the answer written is \\(550\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "C",
+      "stem": "Against the clock: \\(3\\) items cost ₹ \\(81\\). Cost of \\(7\\) items?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(567\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(189\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(203\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(27\\). That finds the cost of one item and stops. One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(567\\). That multiplies the total given by the new count without finding one item first. One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\). (bw: dividing a total price by the number of items to find the cost of one, from earlier years. fw: in Chapter 12 rates appear inside multi-step problems.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(203\\). That recalls one table fact wrongly in the first step. One costs ₹ \\(81 ÷ 3\\) = ₹ \\(27\\), so \\(7\\) cost \\(7\\) × ₹ \\(27\\) = ₹ \\(189\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "Against the clock: which check settles whether \\(48 × 7 = 346\\), without multiplying again?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Work out \\(346 ÷ 7\\) and see whether it gives \\(48\\)"
+        },
+        {
+          "label": "B",
+          "text": "Work out \\(346 − 7\\) and see whether it gives \\(48\\)"
+        },
+        {
+          "label": "C",
+          "text": "Work out \\(48 × 7\\) again, more carefully"
+        },
+        {
+          "label": "D",
+          "text": "Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undo the multiplication with a division to test the claimed answer. (bw: checking an addition by taking one part away to see whether the other part is left, from Ch2. fw: in Chapter 12 checking the answer is the last step of every problem.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Work out \\(346 − 7\\) and see whether it gives \\(48\\)\". That subtracts instead of multiplying back, so it checks nothing. Undo the multiplication with a division to test the claimed answer."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Work out \\(48 × 7\\) again, more carefully\". That is a check that repeats the working instead of undoing it. Undo the multiplication with a division to test the claimed answer."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Work out \\(346 ÷ 7\\) and see whether it gives \\(7\\)\". That is the right kind of check, but it compares with the claimed answer instead of with the number you started from. Undo the multiplication with a division to test the claimed answer."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Quick check — a classmate has multiplied \\(569\\) by \\(8\\) like this. Step 1: right-hand column: \\(9\\) by \\(8\\), recorded as \\(81\\); Step 2: middle column: \\(6\\) by \\(8\\) plus the carry \\(8\\), recorded as \\(56\\); Step 3: result recorded: \\(4561\\). Which step is the first one that is wrong, if any?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "Step 1"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 2. Step 2 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"There is no mistake\". Step 1 is wrong: \\(9 × 8\\) is \\(72\\), not \\(81\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 1, where \\(9 × 8\\) is \\(72\\), not \\(81\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The first wrong step is Step 1: \\(9 × 8\\) is \\(72\\), not \\(81\\). (bw: carrying tens to the next column when a column total goes above nine, from Ch2. fw: in Chapter 12 the column method is used inside problems with several steps.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "T",
+      "stem": "Against the clock: which working checks \\(252 ÷ 7 = 36\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Work out \\(36 + 7\\) and compare with \\(252\\)"
+        },
+        {
+          "label": "B",
+          "text": "Work out \\(7 × 36\\) and compare with \\(252\\)"
+        },
+        {
+          "label": "C",
+          "text": "Work out \\(36 ÷ 7\\) and compare with \\(252\\)"
+        },
+        {
+          "label": "D",
+          "text": "Work out \\(7 × 252\\) and compare with \\(36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Work out \\(36 + 7\\) and compare with \\(252\\)\". That adds the divisor to the answer instead of multiplying by it. \\(7 × 36 = 252\\), which matches the starting number."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(7 × 36 = 252\\), which matches the starting number. (bw: writing a related multiplication fact to match a division as a fact family, from earlier years.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Work out \\(36 ÷ 7\\) and compare with \\(252\\)\". That divides again, and the wrong way round, instead of multiplying back. \\(7 × 36 = 252\\), which matches the starting number."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Work out \\(7 × 252\\) and compare with \\(36\\)\". That multiplies by the starting number instead of the answer. \\(7 × 36 = 252\\), which matches the starting number."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "H",
+      "stem": "Against the clock: \\(65 × 3\\) — the first working gives \\(195\\), the second \\(205\\). Which is right?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The second working"
+        },
+        {
+          "label": "B",
+          "text": "The first working"
+        },
+        {
+          "label": "C",
+          "text": "Both workings are right"
+        },
+        {
+          "label": "D",
+          "text": "The second working, because its answer looks rounder"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"The second working\". That picks the working that has the mistake. \\(65 × 3 = 195\\), so the first working is the right one and the other is \\(10\\) too much."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(65 × 3 = 195\\), so the first working is the right one and the other is \\(10\\) too much. (bw: rounding to \\(70 × 3\\) to tell which of two answers is sensible, from Ch1. fw: in Chapter 12 you will check longer workings the same way.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Both workings are right\". That says both workings are right when one is not. \\(65 × 3 = 195\\), so the first working is the right one and the other is \\(10\\) too much."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"The second working, because its answer looks rounder\". That picks a working because its answer looks rounder, not because the arithmetic is right. \\(65 × 3 = 195\\), so the first working is the right one and the other is \\(10\\) too much."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "C",
+      "stem": "Against the clock: \\(34 × 12\\) = ? Use easy factors.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(408\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(272\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(136\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(405\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\). (bw: multiplying by \\(4\\) through repeated doubling and then multiplying by \\(3\\) in easy steps, from earlier years. fw: in Chapter 4 the factors you use here are listed for every number.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(272\\). That doubles where the second step trebles, or the reverse. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(136\\). That multiplies by the first factor and stops, leaving the second step out. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(405\\). That recalls the first multiplication wrongly. \\(34 × 4 = 136\\), then × \\(3\\) gives \\(408\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "S",
+      "stem": "Against the clock: \\(21 + 21 + 21 + 21 + 21\\) = ?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(84\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(105\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(115\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\). That adds the two numbers of the sentence. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(84\\). That multiplies by one more or one fewer than the number of terms. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\). (bw: adding five equal groups of \\(21\\) as repeated addition to see the link with multiplying, from earlier years.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(115\\). That adds one of the equal numbers wrongly, so the total is out by a little. \\(5\\) groups of \\(21\\) make \\(5 × 21 = 105\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "H",
+      "stem": "A store room holds \\(6\\) packs of \\(38\\) chalk sticks and \\(6\\) loose sticks. How many sticks in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(228\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(222\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(50\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(234\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(228\\). That does the first step and stops. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(222\\). That adds where the second step takes away, or the reverse. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(50\\). That puts every number in the story together, whatever each one counts. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6 × 38 = 228\\), then + \\(6\\) gives \\(234\\). (bw: adding a loose number to a three-digit total with carrying in columns, from Ch2. fw: in Chapter 12 stories like this take three or four steps.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A prize fund is multiplied by \\(3\\) and then ₹ \\(12\\) is added, reaching ₹ \\(105\\). What was the fund at the start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(327\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(31\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(279\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(33\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(327\\). That applies the steps forwards to the result. Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\). (bw: taking away the added amount first because subtraction undoes addition on three-digit numbers, from Ch2. fw: in Chapter 12 working backwards solves problems with several steps.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(279\\). That undoes a multiplication with another multiplication. Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(33\\). That writes one digit of the answer wrong, so it is out in one place. Undo in reverse: \\(105 − 12 = 93\\), then ÷ \\(3\\) gives \\(31\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Inspect this change working for \\(5\\) notebooks at ₹ \\(38\\) each, paid with ₹ \\(200\\). Step 1: cost first, recorded as \\(5 × 38 = 190\\); Step 2: change next, recorded as \\(200 + 190 = 390\\); Step 3: result recorded: ₹ \\(390\\). Which step is the first one that is wrong, if any?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2"
+        },
+        {
+          "label": "B",
+          "text": "Step 1"
+        },
+        {
+          "label": "C",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "D",
+          "text": "Step 3"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The first wrong step is Step 2: the change takes the cost away: \\(200 − 190 = 10\\), it is not added. (bw: finding change by subtracting the cost from the money paid with three-digit amounts, from Ch2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 1. Step 1 is correct; the first mistake comes later, in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"There is no mistake\". Step 2 is wrong: the change takes the cost away: \\(200 − 190 = 10\\), it is not added."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 3. Step 3 is not the first wrong step: the first mistake is already in Step 2, where the change takes the cost away: \\(200 − 190 = 10\\), it is not added."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "\\(5\\)□ × \\(9 = 50\\)△. What do □ and △ add up to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\). That gets the carry from the column to the right wrong. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\). That counts the carry as one where the column needs none, so the digit is one out. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\). That adds the box to the wrong digit of the product, the tens instead of the ones. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(56 × 9 = 504\\), so □ is \\(6\\) and △ is \\(4\\), and \\(6 + 4 = 10\\). (bw: finding a missing digit by using the \\(9\\) times table on the ones digit, from earlier years.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Two workings of \\(74 × 4\\) end at \\(296\\) and \\(286\\). Which one is right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither working is right"
+        },
+        {
+          "label": "B",
+          "text": "The second working"
+        },
+        {
+          "label": "C",
+          "text": "The first working, because it is the one written first"
+        },
+        {
+          "label": "D",
+          "text": "The first working"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Neither working is right\". That throws out both workings when one of them is right. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"The second working\". That picks the working that has the mistake. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"The first working, because it is the one written first\". That picks the right working but gives a reason that is not true of it. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(74 × 4 = 296\\), so the first working is the right one and the other is \\(10\\) too little. (bw: earlier in this chapter the same skill was used for judging which of two complete workings is right. fw: in Chapter 12 you will check longer workings the same way.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "From ₹ \\(300\\), Neha sets aside the cost of \\(3\\) tiffins at ₹ \\(45\\) each. How much remains?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(175\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(135\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(165\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(765\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(175\\). That writes one digit of the product wrong, so the answer is out in one place. \\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(135\\). That does the first step and stops. \\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\). (bw: earlier in this chapter the same skill was used for solving a story that takes two steps. fw: in Chapter 12 stories like this take three or four steps.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(765\\). That does the two steps the other way round. \\(3\\) × ₹ \\(45\\) = ₹ \\(135\\), and ₹ \\(300\\) − ₹ \\(135\\) = ₹ \\(165\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "At speed: \\(9\\) dozen is how many? (A dozen is \\(12\\).)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(108\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(98\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(9\\) dozen is \\(9 × 12 = 108\\). (bw: earlier in this chapter the same skill was used for counting in dozens.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\). That counts a dozen as ten. \\(9\\) dozen is \\(9 × 12 = 108\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(98\\). That forgets to carry the ten from \\(9 × 2 = 18\\), so the tens digit is one short. \\(9\\) dozen is \\(9 × 12 = 108\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(21\\). That adds \\(12\\) instead of multiplying by it. \\(9\\) dozen is \\(9 × 12 = 108\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Arjun says \\(63 × 9 = 576\\). Pick the working that settles whether he is right.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Work out \\(576 ÷ 9\\) and see whether it gives \\(63\\)"
+        },
+        {
+          "label": "B",
+          "text": "Round \\(63\\) to \\(60\\), work out \\(60 × 9\\) and see whether it is near \\(576\\)"
+        },
+        {
+          "label": "C",
+          "text": "Work out \\(576 × 9\\) and see whether it gives \\(63\\)"
+        },
+        {
+          "label": "D",
+          "text": "Work out \\(63 × 9\\) again, more carefully"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undo the multiplication with a division to test the claimed answer. (bw: earlier in this chapter the same skill was used for choosing the check that settles an answer. fw: in Chapter 12 checking the answer is the last step of every problem.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Round \\(63\\) to \\(60\\), work out \\(60 × 9\\) and see whether it is near \\(576\\)\". That is an estimate, and being near does not show that the exact answer is right. Undo the multiplication with a division to test the claimed answer."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Work out \\(576 × 9\\) and see whether it gives \\(63\\)\". That multiplies the claimed answer again instead of dividing it back. Undo the multiplication with a division to test the claimed answer."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Work out \\(63 × 9\\) again, more carefully\". That is a check that repeats the working instead of undoing it. Undo the multiplication with a division to test the claimed answer."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Zoya shares \\(144\\) stickers equally among \\(8\\) friends and says each friend gets \\(18\\). Pick the working that checks her answer.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Work out \\(8 × 18\\) and compare with \\(8\\)"
+        },
+        {
+          "label": "B",
+          "text": "Work out \\(144 − 8\\) and compare with \\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "Work out \\(8 × 18\\) and compare with \\(144\\)"
+        },
+        {
+          "label": "D",
+          "text": "Work out \\(8 × 18\\) and compare with \\(18\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Work out \\(8 × 18\\) and compare with \\(8\\)\". That multiplies back but compares with the number of friends instead of the starting number. \\(8 × 18 = 144\\), which matches the starting number."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Work out \\(144 − 8\\) and compare with \\(18\\)\". That takes the divisor away from the starting number instead of multiplying back. \\(8 × 18 = 144\\), which matches the starting number."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(8 × 18 = 144\\), which matches the starting number. (bw: earlier in this chapter the same skill was used for choosing the multiplication that checks a division.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"Work out \\(8 × 18\\) and compare with \\(18\\)\". That multiplies back but compares with the claimed answer itself, which can never settle anything. \\(8 × 18 = 144\\), which matches the starting number."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A workbook shows \\(3\\)□ × \\(8 = 26\\)△. Find □ and △, then add them.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). That gives the digit of the product only and forgets to add the box. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\). (bw: earlier in this chapter the same skill was used for finding hidden digits in a product.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\). That counts a carry of two where the column needs none, so the digit is two out. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\). That counts the carry as one where the column needs none, so the digit is one out. \\(33 × 8 = 264\\), so □ is \\(3\\) and △ is \\(4\\), and \\(3 + 4 = 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "\\(45\\) chairs are set out in equal rows, with between \\(2\\) and \\(12\\) rows and between \\(2\\) and \\(12\\) chairs in each row. Which pair multiplies to \\(45\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) and \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) and \\(10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) and \\(15\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) and \\(8\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\). (bw: earlier in this chapter the same skill was used for finding a pair of numbers that multiply to a given number. fw: in Chapter 4 a pair like this is called a factor pair.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) and \\(10\\). That takes both numbers of the pair one step up, so the product is too big. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) and \\(15\\). That makes \\(45\\) but one number is outside the range of \\(2\\) to \\(12\\). \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) and \\(8\\). That picks a pair one table row off, so the product is close but wrong. \\(5 × 9 = 45\\), and no other pair between \\(2\\) and \\(12\\) makes \\(45\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Pick the quickest method for the exact product \\(59 × 7\\), and the reason why.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Estimate by rounding \\(59\\) to \\(60\\), because an estimate is quick to find"
+        },
+        {
+          "label": "B",
+          "text": "Add \\(59\\) seven times, because adding is the simplest operation"
+        },
+        {
+          "label": "C",
+          "text": "Split into factors and multiply in easy steps, because every number breaks into small factors"
+        },
+        {
+          "label": "D",
+          "text": "Use the near multiple: multiply by \\(60\\) and take away one group of \\(7\\), because \\(59\\) is one less than \\(60\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"Estimate by rounding \\(59\\) to \\(60\\), because an estimate is quick to find\". That is an estimate where the exact answer is asked for. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"Add \\(59\\) seven times, because adding is the simplest operation\". That is a long method, not the quickest, when a round number is close by. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Split into factors and multiply in easy steps, because every number breaks into small factors\". That splits into factors on the claim that every number breaks into small factors, which is not so. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(60 × 7 = 420\\), and taking away one group of \\(7\\) gives \\(413\\). (bw: earlier in this chapter the same skill was used for choosing the quickest method for a product. fw: in Chapter 12 choosing the method comes before every long calculation.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A classmate worked out the change for \\(9\\) pens at ₹ \\(18\\) each, paid with ₹ \\(200\\). Step 1: cost first, recorded as \\(9 × 15 = 135\\); Step 2: change next, recorded as \\(200 − 135 = 65\\); Step 3: result recorded: ₹ \\(65\\). Which step is the first one that is wrong, if any?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1"
+        },
+        {
+          "label": "B",
+          "text": "There is no mistake"
+        },
+        {
+          "label": "C",
+          "text": "Step 3"
+        },
+        {
+          "label": "D",
+          "text": "Step 2"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The first wrong step is Step 1: each pen costs ₹ \\(18\\), not \\(15\\), so the cost is \\(9 × 18 = 162\\). (bw: earlier in this chapter the same skill was used for finding the first mistake in a worked story.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"There is no mistake\". That checks only that each sum works (\\(9 × 15 = 135\\) and \\(200 − 135 = 65\\)) and not that the figures match the story. Step 1 is wrong: each pen costs ₹ \\(18\\), not \\(15\\), so the cost is \\(9 × 18 = 162\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3. Step 3 correctly copies the result of Step 2; the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 2. That doubts a subtraction that works for the figures it was given, \\(200 − 135 = 65\\); the first mistake comes earlier, in Step 1, where \\(15\\) is used instead of the price ₹ \\(18\\), so the cost is \\(9 × 18 = 162\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "The number of seats in a hall is multiplied by \\(4\\) and then \\(8\\) seats are taken away, leaving \\(92\\). How many seats were there at the start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(31\\). That undoes the steps in story order, not reverse order. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21\\). That takes away again where the step must be undone by adding. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(100\\). That undoes only the last step and stops. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Undo in reverse: \\(92 + 8 = 100\\), then ÷ \\(4\\) gives \\(25\\). (bw: earlier in this chapter the same skill was used for working back from a result through inverse steps. fw: in Chapter 12 working backwards solves problems with several steps.)"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A factory packs \\(87\\) bolts in each of \\(64\\) boxes. How many bolts is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(348\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5468\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5568\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5220\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(348\\). That multiplies by the ones digit only. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5468\\). That gets the last addition of the two partial products wrong. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\). (bw: earlier in this chapter the same skill was used for multiplying two two-digit numbers by partial products. fw: in Chapter 12 two-digit products appear inside longer problems.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5220\\). That multiplies by the tens digit only. \\(87 × 4 = 348\\) and \\(87 × 60 = 5220\\); added, \\(5568\\)."
+        }
+      ]
+    }
+  ]
+}

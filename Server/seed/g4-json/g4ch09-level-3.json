@@ -1,0 +1,1855 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "2D shapes and triangles"
+    },
+    {
+      "id": "C2",
+      "name": "Parallel and perpendicular lines"
+    },
+    {
+      "id": "C3",
+      "name": "3D shapes"
+    },
+    {
+      "id": "C4",
+      "name": "Views and nets"
+    },
+    {
+      "id": "C5",
+      "name": "Perimeter"
+    },
+    {
+      "id": "C6",
+      "name": "Area and mixed problems"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working backwards from a perimeter or an area to a missing side, combining perimeter with the cost of a fence, and testing whether a statement about a shape is true. Many questions join two ideas, so write your working before you choose. It is untimed. Some questions show a picture of a solid, a net or a stack of cubes, and the rest are described in words and by their side lengths. Lengths are in centimetres and metres, and areas in square centimetres and square metres, always written in full.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "W7_solidFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304.621 343.697\" width=\"304.621\" height=\"343.697\" role=\"img\" aria-label=\"A solid with two triangular ends and three rectangular sides, lying on one of its rectangular sides with a triangular end facing you, drawn in an isometric style as seen from above and in front of its right-hand side. The edges that cannot be seen from the viewer are drawn dashed.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A solid with two triangular ends and three rectangular sides, lying on one of its rectangular sides with a triangular end facing you, drawn in an isometric style as seen from above and in front of its right-hand side. The edges that cannot be seen from the viewer are drawn dashed.</title>\n<line class=\"edge-hidden\" x1=\"107.5\" y1=\"215.47\" x2=\"244.621\" y2=\"248.927\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-hidden\" x1=\"107.5\" y1=\"215.47\" x2=\"176.06\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-hidden\" x1=\"107.5\" y1=\"215.47\" x2=\"60\" y2=\"250.24\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"244.621\" y1=\"248.927\" x2=\"176.06\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"244.621\" y1=\"248.927\" x2=\"197.121\" y2=\"283.697\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"176.06\" y1=\"60\" x2=\"128.56\" y2=\"94.77\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"60\" y1=\"250.24\" x2=\"197.121\" y2=\"283.697\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"60\" y1=\"250.24\" x2=\"128.56\" y2=\"94.77\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"197.121\" y1=\"283.697\" x2=\"128.56\" y2=\"94.77\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>",
+    "D2_solidFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 249.904 285\" width=\"249.904\" height=\"285\" role=\"img\" aria-label=\"An isometric picture of unit cubes stacked on a base grid of 1 row by 4 columns, seen from above and from the front corner on the right, so the left-hand faces are front faces and the right-hand faces are right-hand sides. The front is the long side of the base grid, the side that is 4 cubes wide. Number of cubes in each column of the stack, the back row first and each row from left to right: the only row: 3, 3, 2, 1.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>An isometric picture of unit cubes stacked on a base grid of 1 row by 4 columns, seen from above and from the front corner on the right, so the left-hand faces are front faces and the right-hand faces are right-hand sides. The front is the long side of the base grid, the side that is 4 cubes wide. Number of cubes in each column of the stack, the back row first and each row from left to right: the only row: 3, 3, 2, 1.</title>\n<polygon class=\"face-front\" points=\"60,165 85.981,180 85.981,150 60,135\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"85.981,180 111.962,195 111.962,165 85.981,150\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"60,135 85.981,150 85.981,120 60,105\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"111.962,195 137.942,210 137.942,180 111.962,165\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"85.981,150 111.962,165 111.962,135 85.981,120\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-top\" points=\"85.981,60 111.962,75 85.981,90 60,75\" fill=\"#e4e5e7\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"60,105 85.981,120 85.981,90 60,75\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-top\" points=\"163.923,165 189.904,180 163.923,195 137.942,180\" fill=\"#e4e5e7\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"137.942,210 163.923,225 163.923,195 137.942,180\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-side\" points=\"189.904,210 163.923,225 163.923,195 189.904,180\" fill=\"#838a93\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-top\" points=\"137.942,120 163.923,135 137.942,150 111.962,135\" fill=\"#e4e5e7\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"111.962,165 137.942,180 137.942,150 111.962,135\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-side\" points=\"163.923,165 137.942,180 137.942,150 163.923,135\" fill=\"#838a93\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-top\" points=\"111.962,75 137.942,90 111.962,105 85.981,90\" fill=\"#e4e5e7\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-front\" points=\"85.981,120 111.962,135 111.962,105 85.981,90\" fill=\"#b7bbc0\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n<polygon class=\"face-side\" points=\"137.942,120 111.962,135 111.962,105 137.942,90\" fill=\"#838a93\" stroke=\"#1d2a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n</svg>",
+    "R11_solidFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256.136 259.133\" width=\"256.136\" height=\"259.133\" role=\"img\" aria-label=\"A solid with two triangular ends and three rectangular sides, lying on one of its rectangular sides with a triangular end facing you, drawn in an isometric style as seen from above and in front of its right-hand side. The edges that cannot be seen from the viewer are drawn dashed.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A solid with two triangular ends and three rectangular sides, lying on one of its rectangular sides with a triangular end facing you, drawn in an isometric style as seen from above and in front of its right-hand side. The edges that cannot be seen from the viewer are drawn dashed.</title>\n<line class=\"edge-hidden\" x1=\"155\" y1=\"119.556\" x2=\"196.136\" y2=\"129.593\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-hidden\" x1=\"155\" y1=\"119.556\" x2=\"175.568\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-hidden\" x1=\"155\" y1=\"119.556\" x2=\"60\" y2=\"189.095\" stroke=\"#1d2a3a\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"196.136\" y1=\"129.593\" x2=\"175.568\" y2=\"60\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"196.136\" y1=\"129.593\" x2=\"101.136\" y2=\"199.133\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"175.568\" y1=\"60\" x2=\"80.568\" y2=\"129.54\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"60\" y1=\"189.095\" x2=\"101.136\" y2=\"199.133\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"60\" y1=\"189.095\" x2=\"80.568\" y2=\"129.54\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"edge-visible\" x1=\"101.136\" y1=\"199.133\" x2=\"80.568\" y2=\"129.54\" stroke=\"#1d2a3a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "A flag has four equal sides and four square corners. Meena says the flag is also a rectangle. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because a rectangle must have two long sides and two short sides"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because any shape with four sides is a rectangle"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because a rectangle has four square corners and the flag has four square corners"
+        },
+        {
+          "label": "D",
+          "text": "No, because only a slanted shape with no square corners has four equal sides"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, a rectangle needs two long and two short sides. Held that unequal sides are required, but a rectangle only needs four square corners and equal opposite sides."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, any four-sided shape. Counted four sides and stopped, but a rectangle also needs four square corners, so this reason would make a slanted shape with no square corners a rectangle."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A rectangle has four sides and four square corners, and this flag has both, so a square is a rectangle with four equal sides. (bw: naming shapes, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No, only a slanted shape has four equal sides. Gave four equal sides to the slanted shape alone, but the flag also has four equal sides with square corners."
+        }
+      ],
+      "retry_hint": "Ask what a rectangle needs, then check whether the flag has all of it."
+    },
+    {
+      "id": "W2",
+      "stem": "A chocolate box is shaped like a triangular prism. Its two ends are triangles and its other three faces are rectangles. How many faces are in the net of the chocolate box?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) faces in the net of the chocolate box"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) faces in the net of the chocolate box"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) faces in the net of the chocolate box"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) faces in the net of the chocolate box"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) faces. Counted only the rectangles along the box and left out the two triangular ends. The ends are faces of the net too, so \\(2\\) more are added."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) faces. Counted the \\(6\\) corners of the prism and used that number for faces. A corner is a point, not a face, and the net has one piece for each face."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) faces. Counted the \\(9\\) edges of the prism and used that number for faces. An edge is a line where two faces meet, and the net has one piece for each face."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The net has \\(2\\) triangles and \\(3\\) rectangles, so \\(2 + 3 = 5\\) faces. (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ],
+      "retry_hint": "Count the triangles first, then the rectangles, and join the two counts."
+    },
+    {
+      "id": "W3",
+      "stem": "A straight road crosses a railway track and meets it at a square corner. Which sentence is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The road and the track are perpendicular"
+        },
+        {
+          "label": "B",
+          "text": "The road and the track are parallel"
+        },
+        {
+          "label": "C",
+          "text": "The two rails of the track are perpendicular"
+        },
+        {
+          "label": "D",
+          "text": "Two neighbouring sleepers laid across the track are perpendicular"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The road meets the track at a square corner, so the road and the track are perpendicular. (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose The road and the track are parallel. Used parallel for a road and a track that meet at a square corner. Two lines that meet like that are perpendicular."
+        },
+        {
+          "label": "C",
+          "text": "Chose The two rails of the track are perpendicular. Called the two rails perpendicular, but they run side by side and never meet. That makes them parallel."
+        },
+        {
+          "label": "D",
+          "text": "Chose Two neighbouring sleepers laid across the track are perpendicular. Called two sleepers perpendicular because each one crosses the rails at a square corner. The two sleepers stay the same distance apart, so they are parallel to each other."
+        }
+      ],
+      "retry_hint": "For each pair, ask whether the lines meet at a square corner or stay the same distance apart."
+    },
+    {
+      "id": "W4",
+      "stem": "A rectangular park is \\(30\\) metres long and \\(20\\) metres wide. A fence all the way round it costs ₹ \\(40\\) for each metre. What is the cost of the fence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(3\\),\\(200\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(4\\),\\(000\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(140\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(2\\),\\(000\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(3\\),\\(200\\). Added \\(30 + 30 + 20 = 80\\) for three sides and multiplied \\(80 × 40 = 3200\\), so one side was left unpriced."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(30 + 20 = 50\\), doubled is \\(100\\) metres of fence; then \\(100 × 40\\) = ₹ \\(4\\),\\(000\\). (bw: multiplying by a two-digit number, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(140\\). Found \\(100\\) metres round, then added the rate, \\(100 + 40 = 140\\), instead of multiplying."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(2\\),\\(000\\). Multiplied \\(30 + 20 = 50\\) by \\(40 = 2000\\), which prices only two sides."
+        }
+      ],
+      "retry_hint": "Find the length of fence all the way round first, then multiply by the cost for each metre."
+    },
+    {
+      "id": "W5",
+      "stem": "A ball of wool on the kitchen shelf is a sphere. How can the ball of wool move?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The ball of wool, a sphere, rolls on its curved face and slides on its flat face."
+        },
+        {
+          "label": "B",
+          "text": "The ball of wool, a sphere, slides and cannot roll."
+        },
+        {
+          "label": "C",
+          "text": "The ball of wool, a sphere, rolls and has no flat face to slide on."
+        },
+        {
+          "label": "D",
+          "text": "The ball of wool, a sphere, neither rolls nor slides."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \"rolls and slides\". Copied the answer for a tin, but a sphere has no flat face for the sliding part."
+        },
+        {
+          "label": "B",
+          "text": "Chose \"slides and cannot roll\". Matched the wool to a flat-faced block, but a sphere has no flat face to slide on."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A sphere has one curved face and no flat face, so it only rolls. (bw: naming shapes, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \"neither\". Thought the wool is too soft to move, but any sphere rolls on its curved face."
+        }
+      ],
+      "retry_hint": "Ask whether a sphere has any flat face, and what a curved face does on a table."
+    },
+    {
+      "id": "W6",
+      "stem": "A floor mat covers \\(2400\\) square centimetres. It is \\(60\\) centimetres long. How wide is the mat?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2460\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(2340\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2460\\) centimetres. Added \\(2400\\) and \\(60\\) to get \\(2460\\), instead of dividing the area by the length."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\) centimetres. Divided \\(2400\\) by \\(50\\), rounding \\(60\\) down to \\(50\\), which makes the answer too large."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2340\\) centimetres. Subtracted \\(60\\) from \\(2400\\) to get \\(2340\\), instead of dividing the area by the length."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Area ÷ length is \\(2400 ÷ 60 = 40\\), so the mat is \\(40\\) centimetres wide. (bw: sharing into equal groups, from Chapter 3.)"
+        }
+      ],
+      "retry_hint": "A missing side is the area divided by the side you know."
+    },
+    {
+      "id": "W7",
+      "diagram": "W7_solidFigure",
+      "stem": "The prism shown is a cake box at a bakery. How many corners does the cake box have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The cake box has \\(6\\) corners."
+        },
+        {
+          "label": "B",
+          "text": "The cake box has \\(9\\) corners."
+        },
+        {
+          "label": "C",
+          "text": "The cake box has \\(3\\) corners."
+        },
+        {
+          "label": "D",
+          "text": "The cake box has \\(5\\) corners."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each triangular end has \\(3\\) corners and there are two ends, so \\(3 + 3 = 6\\) corners. (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\). Counted the edges of the cake box as corners, and a triangular prism has \\(9\\) edges but \\(6\\) corners."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). Counted the \\(3\\) corners of the triangular front and never added the \\(3\\) at the back."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\). Counted the faces of the cake box in place of its corners, and a triangular prism has \\(5\\) faces but \\(6\\) corners."
+        }
+      ],
+      "retry_hint": "Count the corners on one triangular end, then on the other end."
+    },
+    {
+      "id": "W8",
+      "stem": "A rectangular plot has a distance round of \\(180\\) metres. It is \\(50\\) metres long. How wide is the plot?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(80\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(45\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(130\\) metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(80\\) metres. Took away both lengths, \\(180 − 50 − 50 = 80\\), which is the two widths together, and did not halve it to get one width."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Length plus width is \\(180 ÷ 2 = 90\\), so the width is \\(90 − 50 = 40\\) metres. (bw: halves and quarters, from Chapter 5.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(45\\) metres. Divided the distance round by \\(4\\), \\(180 ÷ 4 = 45\\), as if the plot were a square and not a rectangle."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(130\\) metres. Subtracted the length once, \\(180 − 50 = 130\\), but that still holds the other length and both widths."
+        }
+      ],
+      "retry_hint": "Halve the distance round to get a length plus a width, then take away the length."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "A rangoli has four equal sides, but its corners are not square corners. Ravi says it must be a square. Is Ravi right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because a shape with four equal sides is always a square"
+        },
+        {
+          "label": "B",
+          "text": "No, because a square also needs four square corners"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because it has four sides and four corners like a square"
+        },
+        {
+          "label": "D",
+          "text": "No, because a square has two long sides and two short sides"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, four equal sides always make a square. Counted the equal sides and stopped, but a square also needs square corners and this rangoli has none."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Four equal sides are not enough, because a square needs four square corners as well, which this rangoli lacks, so it is not a square. (bw: naming shapes, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, four sides and four corners. Matched the number of sides and corners only, but many shapes have four of each without being squares."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, a square has two long and two short sides. Gave a square the sides of a rectangle, but a square has four equal sides."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "diagram": "D2_solidFigure",
+      "stem": "The stack shown is built like steps. You look at it from the front. How many square faces do you see?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) squares in the view"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) squares in the view"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) squares in the view"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) squares in the view"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each row shows one front face for each cube: \\(4 + 3 + 2 = 9\\) squares in the view. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) squares. Multiplied the longest row by the three rows, \\(4 × 3 = 12\\), as if the steps were a full wall. The upper rows are shorter, so squares are missing."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) squares. Counted the rows of the steps instead of the squares. Each row shows more than one square."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) squares. Counted only the bottom row, which is the longest row. The two rows above also show their front faces."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "A flat shape on a notebook page has four sides. All four sides are equal and all four corners are square. Which sentence about the shape is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a four-sided shape with equal sides that is not a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        },
+        {
+          "label": "B",
+          "text": "It is a rectangle that is not a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        },
+        {
+          "label": "C",
+          "text": "It is a square, so neighbouring sides are parallel and opposite sides are perpendicular"
+        },
+        {
+          "label": "D",
+          "text": "It is a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose It is a four-sided shape with equal sides that is not a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular. Stopped at the equal sides and ruled out a square. The four square corners also make it a square, so it is a square."
+        },
+        {
+          "label": "B",
+          "text": "Chose It is a rectangle that is not a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular. Named the shape from its four square corners and ignored its equal sides. All four sides are equal, so it is a square."
+        },
+        {
+          "label": "C",
+          "text": "Chose It is a square, so neighbouring sides are parallel and opposite sides are perpendicular. Swapped the two words, so the sides that meet at square corners were called parallel. Neighbouring sides are perpendicular and opposite sides are parallel."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Four equal sides and four square corners make a square. Its opposite sides are parallel, giving \\(2\\) pairs, and neighbouring sides meet at square corners, so they are perpendicular. (bw: naming shapes, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "A home garden is \\(28\\) metres long and \\(19\\) metres wide. A fence is put all the way round it at ₹ \\(35\\) for each metre. How much does the fence cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(1\\),\\(645\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(2\\),\\(625\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(3\\),\\(290\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(129\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(1\\),\\(645\\). Multiplied \\(28 + 19 = 47\\) by \\(35 = 1645\\), which prices only two sides of the garden."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(2\\),\\(625\\). Added \\(28 + 28 + 19 = 75\\) and multiplied by \\(35 = 2625\\), so one short side was not priced."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(28 + 19 = 47\\), doubled is \\(94\\) metres of fence; then \\(94 × 35\\) = ₹ \\(3\\),\\(290\\). (bw: multiplying by a two-digit number, from Chapter 3. fw: in Chapter 12 several measures are combined in one problem.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(129\\). Found \\(94\\) metres round, then added the rate, \\(94 + 35 = 129\\), instead of multiplying the length by the rate."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "A toy box holds two cube blocks and one triangular prism block. How many faces and corners do the three blocks have in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The three blocks have \\(40\\) faces and corners in all."
+        },
+        {
+          "label": "B",
+          "text": "The three blocks have \\(28\\) faces and corners in all."
+        },
+        {
+          "label": "C",
+          "text": "The three blocks have \\(39\\) faces and corners in all."
+        },
+        {
+          "label": "D",
+          "text": "The three blocks have \\(17\\) faces and corners in all."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(40\\). Gave the prism \\(6\\) faces like a cube, so \\(3 × 6 = 18\\) faces, and added the \\(22\\) corners, but a prism has \\(5\\) faces."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\). Added the faces and corners of the two cubes, \\(12 + 16\\), and left the prism block out."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Faces are \\(2 × 6 + 5 = 17\\) and corners are \\(2 × 8 + 6 = 22\\), so \\(17 + 22 = 39\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\). Added the faces of the three blocks, \\(12 + 5\\), and stopped without adding any corners."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "A village plot covers \\(2400\\) square metres and is \\(40\\) metres long. A fence goes round all four sides at ₹ \\(60\\) for each metre. What does the fence cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(12\\),\\(000\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(1\\),\\(44\\),\\(000\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(6\\),\\(000\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(9\\),\\(600\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Width is \\(2400 ÷ 40 = 60\\) metres, the distance round is \\(40 + 60 = 100\\) doubled, which is \\(200\\) metres, and \\(200 × 60 = 12\\),\\(000\\) rupees. (bw: sharing into equal groups, from Chapter 3. fw: in Chapter 12 several measures are combined in one problem.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(1\\),\\(44\\),\\(000\\). Multiplied the area by the rate, \\(2400 × 60 = 1\\),\\(44\\),\\(000\\), but the fence is paid for by the metre round the plot and not by the square metre."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(6\\),\\(000\\). Added only the length and the width, \\(40 + 60 = 100\\), and multiplied by \\(60\\) so the other two sides were left unpaid."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(9\\),\\(600\\). Added three sides, \\(40 + 60 + 60 = 160\\), and left one length unfenced before multiplying by \\(60\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A model road sign is an isosceles triangle. Two of its sides are \\(14\\) centimetres and \\(6\\) centimetres, and the two equal sides are the longer ones. What is its perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(28\\) centimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) centimetres. Added the two sides given, \\(14 + 6\\), and left out the second equal side."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The equal sides are both \\(14\\) centimetres, so the perimeter is \\(14 + 14 + 6 = 34\\) centimetres. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(26\\) centimetres. Took the \\(6\\) centimetre side as the equal pair and added \\(6 + 6 + 14\\), but the stem says the equal sides are the longer ones."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28\\) centimetres. Added the two equal sides, \\(14 + 14\\), and left out the \\(6\\) centimetre side."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "A tiffin box is a cuboid with \\(2\\) square faces and \\(4\\) rectangle faces. A child has already cut \\(3\\) rectangle pieces and \\(1\\) square piece for its net. How many more pieces must she cut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) squares more in the net"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) square and \\(3\\) rectangles more in the net"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) squares and \\(1\\) rectangle more in the net"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) square and \\(1\\) rectangle more in the net"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) squares. Subtracted \\(4\\) from \\(6\\) to get \\(2\\) pieces and called both pieces squares. The squares needed are only \\(1\\), so the other piece is a rectangle."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\) square and \\(3\\) rectangles. Subtracted her \\(1\\) cut square from the \\(4\\) rectangles needed, \\(4 − 1 = 3\\). The cut square is not a rectangle piece, so \\(4 − 3 = 1\\) rectangle is left."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) squares and \\(1\\) rectangle. Ignored the square she had already cut and kept the full \\(2\\) squares. Subtracting the cut square leaves \\(1\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Squares needed: \\(2 − 1 = 1\\). Rectangles needed: \\(4 − 3 = 1\\). So she cuts \\(1\\) square and \\(1\\) rectangle. (bw: column addition and subtraction, from Chapter 2.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "A window grille frame is a square. Mina says that the sides of a square are only parallel and never perpendicular. Is Mina right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because all four sides of a square are equal, so every pair stays the same distance apart"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because a square has \\(2\\) pairs of parallel sides, so none of its sides can meet at a square corner"
+        },
+        {
+          "label": "C",
+          "text": "No, because a square has no parallel sides at all, only sides that meet at square corners"
+        },
+        {
+          "label": "D",
+          "text": "No, because a square has \\(2\\) pairs of parallel sides and its neighbouring sides meet at square corners"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because all four sides of a square are equal, so every pair stays the same distance apart. Took equal length to mean parallel for every pair. Neighbouring sides meet at square corners, so they are perpendicular."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because a square has \\(2\\) pairs of parallel sides, so none of its sides can meet at a square corner. Assumed that having parallel sides rules out square corners. A square has both, so the claim is wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because a square has no parallel sides at all, only sides that meet at square corners. Rejected the claim for the wrong reason by dropping the parallel sides. Opposite sides never meet, so a square does have parallel sides."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Opposite sides are parallel, which gives \\(2\\) pairs, and neighbouring sides meet at square corners, so they are perpendicular. Mina is wrong. (bw: sides and corners of shapes, from Stage 4.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A village field has five sides. Four of the sides are \\(14\\) metres, \\(17\\) metres, \\(15\\) metres and \\(17\\) metres. The distance all the way round the field is \\(91\\) metres. A wall along the fifth side costs ₹ \\(80\\) for each metre. What does the wall on the fifth side cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(2\\),\\(560\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(5\\),\\(040\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(2\\),\\(240\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(7\\),\\(280\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(2\\),\\(560\\). Subtracted \\(91 − 63\\) column by column without borrowing, \\(9 − 6 = 3\\) and \\(3 − 1 = 2\\), so the side came out as \\(32\\) metres, and then multiplied \\(32 × 80 = 2560\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(5\\),\\(040\\). Multiplied the four known sides, \\(63 × 80 = 5040\\), which prices those sides and not the fifth."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The four sides add to \\(14 + 17 + 15 + 17 = 63\\). The fifth side is \\(91 − 63 = 28\\) metres, and \\(28 × 80\\) = ₹ \\(2\\),\\(240\\). (bw: multiplying by a two-digit number, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(7\\),\\(280\\). Multiplied the whole distance round, \\(91 × 80 = 7280\\), which prices all five sides instead of the fifth only."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Ravi has a cube-shaped eraser and a cuboid pencil box in his school bag. He says that a cube and a cuboid have the same number of faces, edges and corners. Is Ravi right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because both have \\(6\\) faces, \\(12\\) edges and \\(8\\) corners."
+        },
+        {
+          "label": "B",
+          "text": "No, because a cuboid has rectangle faces and a cube has square faces, so the counts must differ."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because every face of both solids is a square."
+        },
+        {
+          "label": "D",
+          "text": "No, because a cube has \\(12\\) edges but a cuboid has only \\(8\\), one for each corner."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A cube has \\(6\\) faces, \\(12\\) edges and \\(8\\) corners, and a cuboid has the same \\(6\\), \\(12\\) and \\(8\\). (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"No, the face shapes differ\". Compared the shapes of the faces instead of counting them, but square or rectangle faces do not change how many faces there are."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Yes, all squares\". Reached the right verdict from a false reason, because a cuboid has rectangle faces and only a cube has all squares."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"No, a cuboid has only \\(8\\) edges\". Counted the \\(8\\) corners and called them edges, but a cuboid has \\(12\\) edges."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "A school playground is \\(60\\) metres long and \\(45\\) metres wide. A child runs once all the way round it. Which pair gives the distance round and the area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The distance round is \\(2700\\) metres and the area is \\(210\\) square metres"
+        },
+        {
+          "label": "B",
+          "text": "The distance round is \\(210\\) metres and the area is \\(2700\\) square metres"
+        },
+        {
+          "label": "C",
+          "text": "The distance round is \\(105\\) metres and the area is \\(2700\\) square metres"
+        },
+        {
+          "label": "D",
+          "text": "The distance round is \\(210\\) metres and the area is \\(105\\) square metres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The distance round is \\(2700\\) metres and the area is \\(210\\) square metres. Multiplied for the distance and added for the area, so the distance round and the area were swapped."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Distance round is \\(60 + 45 = 105\\) doubled, which is \\(210\\) metres, and area is \\(60 × 45 = 2700\\) square metres. (bw: multiplying by a two-digit number, from Chapter 3.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The distance round is \\(105\\) metres and the area is \\(2700\\) square metres. Added only the length and the width, \\(60 + 45 = 105\\), for the distance round and left out the other two sides."
+        },
+        {
+          "label": "D",
+          "text": "Chose The distance round is \\(210\\) metres and the area is \\(105\\) square metres. Added the length and the width, \\(60 + 45 = 105\\), for the area, instead of multiplying them."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Meena has a set-square with sides of \\(8\\) centimetres, \\(8\\) centimetres and \\(13\\) centimetres. She says, \"It is equilateral, so the perimeter is \\(8 × 3 = 24\\) centimetres.\" What are the true type and perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Scalene, with a perimeter of \\(29\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "Isosceles, with a perimeter of \\(21\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "Isosceles, with a perimeter of \\(29\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "Equilateral, with a perimeter of \\(24\\) centimetres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose scalene with \\(29\\) centimetres. Added the three sides correctly but swapped the names, calling a triangle with two equal sides scalene."
+        },
+        {
+          "label": "B",
+          "text": "Chose isosceles with \\(21\\) centimetres. Named the type correctly but added only \\(8 + 13\\) and left out the second \\(8\\) centimetre side."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Two sides are \\(8\\) centimetres and one is \\(13\\), so it is isosceles, and \\(8 + 8 + 13 = 29\\) centimetres. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose equilateral with \\(24\\) centimetres. Trusted Meena's working, \\(8 × 3\\), without checking that the third side is \\(13\\) centimetres."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "A child has \\(9\\) equal squares. She uses \\(2\\) of them for a card and joins all the squares that are left edge to edge. She says the joined squares fold into one die with none left over. Is she right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because she has \\(9\\) squares and a die needs only \\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "No, a die has \\(6\\) faces, so its net has \\(6\\) squares, not \\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "No, a die has \\(8\\) corners, so its net needs \\(8\\) squares"
+        },
+        {
+          "label": "D",
+          "text": "No, a die has \\(12\\) edges, so its net needs \\(12\\) squares"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose yes. Compared the whole \\(9\\) squares with the \\(6\\) faces and forgot the \\(2\\) squares used for the card. Only \\(9 − 2 = 7\\) squares are left, which is one too many."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The squares left are \\(9 − 2 = 7\\), and a die has \\(6\\) faces, so its net has \\(6\\) squares. One square would be left over. (bw: column addition and subtraction, from Chapter 2.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the corners. Counted the \\(8\\) corners of the die and used that as the number of faces. A face is a flat side, and a die has \\(6\\) of them."
+        },
+        {
+          "label": "D",
+          "text": "Chose the edges. Counted the \\(12\\) edges of the die and used that as the number of faces. Each square of the net is a face, so the net has \\(6\\) squares."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Aman looked at a ruler. He said: The two long edges meet at a square corner, so they are perpendicular. A short end and a long edge stay the same distance apart, so they are parallel. What did Aman get wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "He swapped the two words both times: the long edges are parallel and a short end meets a long edge at a square corner"
+        },
+        {
+          "label": "B",
+          "text": "Only his first sentence is wrong, because a short end and a long edge are parallel as he said"
+        },
+        {
+          "label": "C",
+          "text": "Only his second sentence is wrong, because the two long edges are perpendicular as he said"
+        },
+        {
+          "label": "D",
+          "text": "Nothing is wrong, because every pair of edges on a ruler meets at a corner of the ruler"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The long edges stay the same distance apart, so they are parallel. A short end meets a long edge at a square corner, so those two are perpendicular. Both sentences swap the words. (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Only his first sentence is wrong, because a short end and a long edge are parallel as he said. Corrected the long edges but kept his second sentence. A short end meets a long edge at a square corner, so that sentence is wrong too."
+        },
+        {
+          "label": "C",
+          "text": "Chose Only his second sentence is wrong, because the two long edges are perpendicular as he said. Corrected the short end but kept his first sentence. The long edges never meet, so that sentence is wrong too."
+        },
+        {
+          "label": "D",
+          "text": "Chose Nothing is wrong, because every pair of edges on a ruler meets at a corner of the ruler. Accepted Aman because edges touch at the ends of the ruler. The two long edges never touch, so they are parallel."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A jogging track goes round a rectangular lawn that is \\(24\\) metres long and \\(17\\) metres wide. Ravi jogs \\(2\\) times all the way round the edge of the lawn and then walks one more length of \\(24\\) metres. How far does he go in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(246\\) metres"
+        },
+        {
+          "label": "B",
+          "text": "\\(164\\) metres"
+        },
+        {
+          "label": "C",
+          "text": "\\(106\\) metres"
+        },
+        {
+          "label": "D",
+          "text": "\\(188\\) metres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(246\\) metres. Counted the extra length as a third round, \\(82 × 3 = 246\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(164\\) metres. Found one round of \\(82\\) and doubled it to \\(164\\), but the extra length of \\(24\\) was not added."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(106\\) metres. Counted a round as only \\(24 + 17 = 41\\), so two rounds came to \\(82\\), and then added \\(24\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. One round: \\(24 + 17 = 41\\), doubled is \\(82\\). Two rounds: \\(82 × 2 = 164\\). Then \\(164 + 24 = 188\\) metres. (bw: adding and taking away measures in one unit, from Chapter 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Tara says that a lamp cover at a festival stall, shaped like a triangular prism, has \\(6\\) faces, because she counted its corners. Which line gives the correct number of faces and edges?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A triangular prism has \\(5\\) faces and \\(9\\) edges."
+        },
+        {
+          "label": "B",
+          "text": "A triangular prism has \\(5\\) faces and \\(6\\) edges."
+        },
+        {
+          "label": "C",
+          "text": "A triangular prism has \\(6\\) faces and \\(9\\) edges."
+        },
+        {
+          "label": "D",
+          "text": "A triangular prism has \\(9\\) faces and \\(5\\) edges."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Two triangles and three rectangles make \\(5\\) faces, and \\(3 + 3 + 3 = 9\\) edges. (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\) faces and \\(6\\) edges. Gave the prism \\(6\\) edges by counting its corners as edges, though the prism has \\(9\\) edges."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) faces and \\(9\\) edges. Kept Tara's count of \\(6\\) faces, which is the \\(6\\) corners, and fixed only the edges."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) faces and \\(5\\) edges. Swapped the two counts, putting the edges in the place of the faces."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Asha says that two floor mats with the same distance round always cover the same area. Mat P is \\(70\\) centimetres long and \\(30\\) centimetres wide. Mat Q is a square of \\(50\\) centimetres on each side. Is Asha right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because the square mat has the longer distance round, \\(200\\) against \\(100\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because both mats have a distance round of \\(200\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because \\(70 + 30\\) and \\(50 + 50\\) both make \\(100\\)"
+        },
+        {
+          "label": "D",
+          "text": "No, because the areas are \\(2100\\) square centimetres and \\(2500\\) square centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, because the square mat has the longer distance round, \\(200\\) against \\(100\\). Added \\(70 + 30 = 100\\) for the long mat but \\(4 × 50 = 200\\) for the square mat, so the long mat's two other sides were left out."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because both mats have a distance round of \\(200\\) centimetres. Added the sides to find both distances round, \\(200\\) each, and then took equal distances round to mean equal areas, which was never checked."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because \\(70 + 30\\) and \\(50 + 50\\) both make \\(100\\). Added the length and width of each mat to get \\(100\\) each, and then took that to mean the areas match, without multiplying."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Both mats go \\(2 × 100 = 200\\) centimetres round, but \\(70 × 30 = 2100\\) and \\(50 × 50 = 2500\\), so equal distances round can have different areas. (bw: multiplying by a two-digit number, from Chapter 3.)"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A flag maker has four paper triangles. Which triangle is the odd one out by its type?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The triangle with sides of \\(7\\) centimetres, \\(7\\) centimetres and \\(11\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "The triangle with sides of \\(12\\) centimetres, \\(12\\) centimetres and \\(12\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "The triangle with sides of \\(9\\) centimetres, \\(12\\) centimetres and \\(12\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "The triangle with sides of \\(10\\) centimetres, \\(10\\) centimetres and \\(5\\) centimetres"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the \\(7\\), \\(7\\) and \\(11\\) triangle. Looked for the odd side and not the odd type, spotting the \\(11\\) that differs from the two equal sides, but the \\(9\\), \\(12\\), \\(12\\) and \\(10\\), \\(10\\), \\(5\\) triangles have such a side too."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The \\(7\\), \\(7\\), \\(11\\) triangle, the \\(9\\), \\(12\\), \\(12\\) triangle and the \\(10\\), \\(10\\), \\(5\\) triangle each have exactly two equal sides, but \\(12\\), \\(12\\), \\(12\\) has all three equal, so it is equilateral. (bw: naming shapes, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the \\(9\\), \\(12\\), \\(12\\) triangle. Compared only the first two sides, \\(9\\) and \\(12\\), and called it scalene."
+        },
+        {
+          "label": "D",
+          "text": "Chose the \\(10\\), \\(10\\), \\(5\\) triangle. Saw the short third side of \\(5\\) and called it scalene, but two sides of \\(10\\) are equal."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Kabir says that a tent looks the same from the front as from the top. The tent is a triangular prism that stands on a rectangular face, with a triangular end facing the front. Which statement is true about the views of the tent?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The front view is a rectangle and the top view is a triangle"
+        },
+        {
+          "label": "B",
+          "text": "The front view and the top view are both triangles"
+        },
+        {
+          "label": "C",
+          "text": "The front view is a triangle and the top view is a rectangle"
+        },
+        {
+          "label": "D",
+          "text": "The front view and the top view are both rectangles"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a rectangle from the front and a triangle from the top. Swapped the two views and gave the view of the long face to the front. The triangle is the end that faces the front."
+        },
+        {
+          "label": "B",
+          "text": "Chose a triangle for both. Matched the triangular ends to every view, as Kabir did. From above you see a long rectangular face, not a triangle."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The end facing the front is a triangle, and looking down you see the long sloping face, which is a rectangle. So the views are not the same. (bw: naming shapes, from Stage 4.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose a rectangle for both. Matched the three rectangular faces to every view. The front shows the triangular end, so the front view is a triangle."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "The classroom door is a rectangle. Ria says that each side of the door is perpendicular to two sides and parallel to one side. Is Ria right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because each side meets all three other sides at square corners"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because each side meets its two neighbouring sides at square corners and faces one parallel side"
+        },
+        {
+          "label": "C",
+          "text": "No, because each side is parallel to the opposite side and also to both neighbouring sides"
+        },
+        {
+          "label": "D",
+          "text": "No, because neighbouring sides never meet, so each side is parallel to two sides"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because each side meets all three other sides at square corners. Gave the right verdict with a wrong reason by counting the opposite side as a square corner too. The opposite side never meets it, so it is parallel."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each side meets its two neighbours at square corners, so it is perpendicular to \\(2\\) sides. The side facing it is parallel, so it is parallel to \\(1\\) side. Ria is right. (bw: sides and corners of shapes, from Stage 4.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because each side is parallel to the opposite side and also to both neighbouring sides. Counted the neighbouring sides as parallel as well. They meet at square corners, so they are perpendicular."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because neighbouring sides never meet, so each side is parallel to two sides. Thought sides that sit next to each other stay apart. Neighbouring sides meet at the corners of the door."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A school has a square playground with sides of \\(28\\) metres and a rectangular playground \\(40\\) metres long and \\(14\\) metres wide. Asha says the rectangular playground needs more fence than the square one. Is Asha right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because the square playground needs \\(112\\) metres of fence and the rectangular playground needs \\(108\\) metres."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the rectangular playground has the longest side, \\(40\\) metres, and a longer side means more fence."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because the two sides of the rectangle, \\(40\\) and \\(14\\), add to \\(54\\) metres, which is more than a side of \\(28\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "No, because the square playground covers more flat ground, \\(784\\) square metres, than the rectangular one, \\(560\\) square metres."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Square: \\(28 × 4 = 112\\) metres. Rectangle: \\(40 + 14 = 54\\), doubled is \\(108\\) metres. \\(108\\) is less than \\(112\\), so Asha is not right. (bw: adding and taking away measures in one unit, from Chapter 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because the rectangular playground has the longest side, \\(40\\) metres, and a longer side means more fence. Compared only the longest side, \\(40\\) with \\(28\\), and did not work out the distance all the way round either playground."
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because the two sides of the rectangle, \\(40\\) and \\(14\\), add to \\(54\\) metres, which is more than a side of \\(28\\) metres. Added \\(40 + 14 = 54\\) for two sides of the rectangle and compared it with a single side of the square, \\(28\\), so the square was never counted all the way round."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because the square playground covers more flat ground, \\(784\\) square metres, than the rectangular one, \\(560\\) square metres. Multiplied \\(28 × 28 = 784\\) and \\(40 × 14 = 560\\), which are areas, and more flat ground does not show how much fence goes round."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "A stationery shop in a school market sells \\(2\\) geometry boxes shaped like cuboids and \\(2\\) pencil boxes shaped like triangular prisms. How many faces and corners do the four boxes have in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The four boxes have \\(56\\) faces and corners in all."
+        },
+        {
+          "label": "B",
+          "text": "The four boxes have \\(28\\) faces and corners in all."
+        },
+        {
+          "label": "C",
+          "text": "The four boxes have \\(50\\) faces and corners in all."
+        },
+        {
+          "label": "D",
+          "text": "The four boxes have \\(58\\) faces and corners in all."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(56\\). Gave all four boxes the \\(6\\) faces and \\(8\\) corners of a cuboid, so \\(4 × 6 + 4 × 8 = 56\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\). Counted only the corners, \\(2 × 8 + 2 × 6\\), and never added the faces."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Faces are \\(2 × 6 + 2 × 5 = 22\\) and corners are \\(2 × 8 + 2 × 6 = 28\\), so \\(22 + 28 = 50\\). (bw: multiplying by a single digit, from Chapter 3.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(58\\). Took the \\(9\\) edges of each prism for its faces, so the faces came to \\(2 × 6 + 2 × 9 = 30\\) and the corners to \\(28\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "A classroom floor needs \\(16\\) rows of \\(12\\) square tiles. The school already has \\(22\\) tiles left from an earlier job, so it buys only the rest. Each tile costs ₹ \\(80\\). How much does the school pay?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(15\\),\\(360\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(17\\),\\(120\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(1\\),\\(760\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(13\\),\\(600\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(15\\),\\(360\\). Multiplied all \\(192\\) tiles by \\(80\\) and never took away the \\(22\\) tiles the school already has."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(17\\),\\(120\\). Added the \\(22\\) tiles to the \\(192\\), getting \\(214\\), instead of taking them away, and then multiplied by \\(80\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(1\\),\\(760\\). Multiplied the \\(22\\) tiles in the store by \\(80\\), which is the value of the tiles already owned and not the cost of the rest."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The floor needs \\(16 × 12 = 192\\) tiles, the school buys \\(192 − 22 = 170\\) tiles, and \\(170 × 80 = 13\\),\\(600\\) rupees. (bw: multiplying by a two-digit number, from Chapter 3.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Ravi sews a triangular badge. Two of its sides are \\(11\\) centimetres each, and its third side is \\(5\\) centimetres longer than each of them. Ravi says, \"All three sides are the same, so the perimeter is \\(11 × 3 = 33\\) centimetres.\" What are the true type and perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Equilateral, with a perimeter of \\(33\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "Isosceles, with a perimeter of \\(27\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "Isosceles, with a perimeter of \\(43\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "Isosceles, with a perimeter of \\(38\\) centimetres"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose equilateral with \\(33\\) centimetres. Accepted Ravi's claim that all sides are \\(11\\) and kept his \\(11 × 3\\), without using the \\(5\\) centimetres longer."
+        },
+        {
+          "label": "B",
+          "text": "Chose isosceles with \\(27\\) centimetres. Took the third side as \\(5\\) centimetres and added \\(11 + 11 + 5\\), but \\(5\\) is only how much longer it is than \\(11\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose isosceles with \\(43\\) centimetres. Gave the longer side to two places and added \\(11 + 16 + 16\\), but the two equal sides are the ones of \\(11\\) centimetres."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The third side is \\(11 + 5 = 16\\), so two sides are \\(11\\) and one is \\(16\\), which is isosceles, and \\(11 + 11 + 16 = 38\\) centimetres. (bw: earlier in this chapter the same skill was used for finding the type and perimeter of a triangle when a child's working is wrong.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A Diwali sweets box is a cuboid with \\(2\\) square faces and \\(4\\) rectangle faces. Anil has cut \\(2\\) rectangle pieces and \\(1\\) square piece for its net. How many more pieces must he cut?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) rectangles more in the net"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\) square and \\(2\\) rectangles more in the net"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\) square and \\(4\\) rectangles more in the net"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) squares and \\(4\\) rectangles more in the net"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) rectangles. Subtracted the \\(3\\) pieces cut from \\(6\\) faces to get \\(3\\) and called all of them rectangles. One of the pieces still needed is a square."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Squares needed: \\(2 − 1 = 1\\). Rectangles needed: \\(4 − 2 = 2\\). So he cuts \\(1\\) square and \\(2\\) rectangles. (bw: earlier in this chapter the same skill was used for working out how many pieces of each kind a net still needs.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\) square and \\(4\\) rectangles. Took away the cut square but left the \\(4\\) rectangles untouched. The \\(2\\) rectangles already cut come off too, so \\(4 − 2 = 2\\) are needed."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) squares and \\(4\\) rectangles. Wrote down the full set of faces and took nothing away for the pieces already cut. Three pieces are done, so fewer are needed."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A window grille panel has four sides. Opposite sides are equal, the two long sides are longer than the two short sides, and all four corners are square. Which sentence about the panel is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        },
+        {
+          "label": "B",
+          "text": "It is a four-sided shape with four equal sides, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        },
+        {
+          "label": "C",
+          "text": "It is a rectangle, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        },
+        {
+          "label": "D",
+          "text": "It is a rectangle, so it has \\(4\\) pairs of parallel sides and neighbouring sides are perpendicular"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose It is a square, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular. Named the panel a square because all four corners are square. Its sides are not all equal, so it is a rectangle."
+        },
+        {
+          "label": "B",
+          "text": "Chose It is a four-sided shape with four equal sides, so it has \\(2\\) pairs of parallel sides and neighbouring sides are perpendicular. Took the equal opposite sides to mean that all four sides are equal. The long sides here are longer than the short sides, so the sides are not all equal."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Opposite sides equal with four square corners make a rectangle. Its opposite sides are parallel, giving \\(2\\) pairs, and neighbouring sides are perpendicular. (bw: earlier in this chapter the same skill was used for working out the parallel and perpendicular sides of a shape described by its sides and corners.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose It is a rectangle, so it has \\(4\\) pairs of parallel sides and neighbouring sides are perpendicular. Counted each of the four sides as its own pair. A pair needs two sides, so four sides make \\(2\\) pairs of parallel sides."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A rope fence goes all the way round a school ground and is \\(148\\) metres long in all. Four stretches of the fence are already up, of \\(23\\) metres, \\(31\\) metres, \\(27\\) metres and \\(9\\) metres. The last stretch is still to be built at ₹ \\(45\\) for each metre. What does the last stretch cost?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(2\\),\\(610\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(3\\),\\(015\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(4\\),\\(050\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(10\\),\\(710\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The four stretches add to \\(23 + 31 + 27 + 9 = 90\\). The last stretch is \\(148 − 90 = 58\\) metres, and \\(58 × 45\\) = ₹ \\(2\\),\\(610\\). (bw: earlier in this chapter the same skill was used for finding the fifth side of a field from the distance all the way round and then pricing it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(3\\),\\(015\\). Added only three of the built stretches, \\(23 + 31 + 27 = 81\\), so \\(148 − 81 = 67\\) metres came out for the last stretch, and \\(67 × 45 = 3015\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(4\\),\\(050\\). Multiplied the four stretches already up, \\(90 × 45 = 4050\\), which prices the fence that is built and not the last stretch."
+        },
+        {
+          "label": "D",
+          "text": "Chose ₹ \\(10\\),\\(710\\). Added the built stretches to the total, \\(148 + 90 = 238\\) metres, instead of taking them away, and multiplied \\(238 × 45 = 10\\,710\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Meena puts a cube-shaped salt box and a cuboid tiffin box on the kitchen shelf. She says that both have more corners than faces, but fewer corners than edges. Is Meena right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because both have \\(8\\) corners, which is more than \\(6\\) faces and fewer than \\(12\\) edges."
+        },
+        {
+          "label": "B",
+          "text": "No, because both have \\(6\\) corners, the same as their faces."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because both have \\(12\\) corners, as many as their edges, which is more than the \\(6\\) faces."
+        },
+        {
+          "label": "D",
+          "text": "No, because the cube has \\(8\\) corners and the cuboid has \\(12\\), as it is longer."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each has \\(8\\) corners, which is more than \\(6\\) faces and fewer than \\(12\\) edges. (bw: earlier in this chapter the same skill was used for testing a claim about a cube and a cuboid.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \"No, \\(6\\) corners\". Took the \\(6\\) faces as the corners, though a corner is a point where edges meet and a cuboid has \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \"Yes, \\(12\\) corners\". Counted the \\(12\\) edges as corners and so reached the right verdict from a wrong count."
+        },
+        {
+          "label": "D",
+          "text": "Chose \"No, a cuboid has \\(12\\) corners\". Thought a longer box needs more corners, but stretching a box does not add corners."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Ravi says that two village fields with the same distance round must cover the same area. Field P is \\(50\\) metres long and \\(20\\) metres wide. Field Q is \\(40\\) metres long and \\(30\\) metres wide. Is Ravi right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because both fields are \\(140\\) metres all the way round"
+        },
+        {
+          "label": "B",
+          "text": "No, because the areas are \\(1000\\) square metres and \\(1200\\) square metres"
+        },
+        {
+          "label": "C",
+          "text": "Yes, because each field covers \\(140\\) square metres"
+        },
+        {
+          "label": "D",
+          "text": "No, because Field P has the longer side, \\(50\\) against \\(40\\), so it covers more"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes, because both fields are \\(140\\) metres all the way round. Worked out \\(70\\) doubled for each field and stopped at \\(140\\) metres each, so the areas were never found."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each field is \\(70\\) doubled, \\(140\\) metres, all the way round, but \\(50 × 20 = 1000\\) and \\(40 × 30 = 1200\\), so the same distance round can give different areas. (bw: earlier in this chapter the same skill was used for testing a claim that equal distance round means equal area.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Yes, because each field covers \\(140\\) square metres. Used the distance round, \\(140\\), as the area of each field, so the way round and the ground covered were mixed up."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because Field P has the longer side, \\(50\\) against \\(40\\), so it covers more. Compared only the two long sides and never multiplied length by width, which makes Field Q larger at \\(1200\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A signal flag is an isosceles triangle. Its two equal sides are \\(18\\) centimetres each, and its third side is \\(7\\) centimetres shorter than each of them. What is its perimeter?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(43\\) centimetres"
+        },
+        {
+          "label": "B",
+          "text": "\\(54\\) centimetres"
+        },
+        {
+          "label": "C",
+          "text": "\\(47\\) centimetres"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) centimetres"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(43\\) centimetres. Used the \\(7\\) centimetres as the third side and added \\(18 + 18 + 7\\), but \\(7\\) is only how much shorter that side is."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(54\\) centimetres. Treated all three sides as \\(18\\) centimetres and added \\(18 × 3\\), but the third side is shorter than the equal sides."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The third side is \\(18 − 7 = 11\\), so the perimeter is \\(18 + 18 + 11 = 47\\) centimetres. (bw: earlier in this chapter the same skill was used for finding the perimeter of an isosceles triangle when the equal sides are the longer ones.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) centimetres. Took the \\(11\\) centimetre side as the equal pair and added \\(11 + 11 + 18\\), but the stem says the \\(18\\) centimetre sides are equal."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Dev has \\(10\\) paper rectangles. He gives \\(2\\) of them to a friend and joins all the rest edge to edge. He says the joined rectangles fold into one cuboid box with none left over. Is he right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because every face of a cuboid is a rectangle and all his pieces are rectangles"
+        },
+        {
+          "label": "B",
+          "text": "No, a cuboid net has \\(3\\) rectangles, one for each pair of equal faces"
+        },
+        {
+          "label": "C",
+          "text": "No, a cuboid net has \\(4\\) rectangles, one for each long side"
+        },
+        {
+          "label": "D",
+          "text": "No, a cuboid has \\(6\\) faces, so its net has \\(6\\) rectangles, not \\(8\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose yes. Checked only the shape of the pieces and never counted them. After giving \\(2\\) away he has \\(10 − 2 = 8\\) rectangles, and a cuboid net needs \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose the three pairs. Counted each pair of equal faces once, \\(6 ÷ 2 = 3\\). Every face of the net is its own piece, so the net has \\(6\\) rectangles."
+        },
+        {
+          "label": "C",
+          "text": "Chose the four long sides. Counted only the faces that go round the box and left out the top and the bottom. Those two faces are rectangles too, so the net has \\(4 + 2 = 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The rectangles left are \\(10 − 2 = 8\\), and a cuboid has \\(6\\) faces, so its net has \\(6\\) rectangles. Two would be left over. (bw: earlier in this chapter the same skill was used for testing whether a set of equal pieces can make a net with the right number of faces.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A classroom blackboard is a rectangle. Neel says that each side of the blackboard is perpendicular to two sides and parallel to one side, so the board has \\(2\\) pairs of parallel sides. Is Neel right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, because each side faces one parallel side, so the \\(4\\) sides make \\(2\\) pairs of parallel sides"
+        },
+        {
+          "label": "B",
+          "text": "Yes, because every side is perpendicular to all three other sides, so the \\(4\\) sides make \\(2\\) pairs"
+        },
+        {
+          "label": "C",
+          "text": "No, because each side has one parallel side, so the \\(4\\) sides make \\(4\\) pairs of parallel sides"
+        },
+        {
+          "label": "D",
+          "text": "No, because a rectangle has only \\(1\\) pair of parallel sides, the two long sides"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each side faces exactly one parallel side, and \\(2\\) sides make one pair, so \\(4\\) sides make \\(2\\) pairs of parallel sides. Neel is right. (bw: earlier in this chapter the same skill was used for testing a claim about how each side of a rectangle is parallel or perpendicular to the others.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because every side is perpendicular to all three other sides, so the \\(4\\) sides make \\(2\\) pairs. Gave the right verdict with a wrong reason, since the opposite side is parallel and not perpendicular. Each side is perpendicular to only two sides."
+        },
+        {
+          "label": "C",
+          "text": "Chose No, because each side has one parallel side, so the \\(4\\) sides make \\(4\\) pairs of parallel sides. Counted one pair for every side. Each pair is made of two sides, so \\(4\\) sides make \\(2\\) pairs."
+        },
+        {
+          "label": "D",
+          "text": "Chose No, because a rectangle has only \\(1\\) pair of parallel sides, the two long sides. Counted only the long sides as parallel. The two short sides face each other too, so there are \\(2\\) pairs."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Two village fields each cover \\(1200\\) square metres. One is \\(48\\) metres long and \\(25\\) metres wide. The other is \\(40\\) metres long and \\(30\\) metres wide. Meena says both fields need the same length of fence all the way round. Is Meena right, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, because the first field has the longest side, \\(48\\) metres, and the field with the longest side always needs more fence."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because both fields cover \\(1200\\) square metres, and the same flat ground needs the same length of fence."
+        },
+        {
+          "label": "C",
+          "text": "No, because the first field needs \\(146\\) metres of fence and the second field needs \\(140\\) metres."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because both fields have four sides, and four sides always make the same distance all the way round."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, because the first field has the longest side, \\(48\\) metres, and the field with the longest side always needs more fence. Picked the field with the single longest side, \\(48\\) metres, and gave a verdict from that without adding up the sides of either field."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes, because both fields cover \\(1200\\) square metres, and the same flat ground needs the same length of fence. Treated the equal flat ground, \\(48 × 25 = 1200\\) and \\(40 × 30 = 1200\\), as if it meant equal fence, but area is the surface covered and not the distance round."
+        },
+        {
+          "label": "C",
+          "text": "Correct. First field: \\(48 + 25 = 73\\), doubled is \\(146\\) metres. Second field: \\(40 + 30 = 70\\), doubled is \\(140\\) metres. \\(146\\) is more than \\(140\\), so Meena is not right. (bw: earlier in this chapter the same skill was used for comparing the fence needed for two enclosures.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because both fields have four sides, and four sides always make the same distance all the way round. Counted four sides on each field and stopped there, so the different side lengths were never used."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "diagram": "R11_solidFigure",
+      "stem": "Dev says that the prism shown, a wooden wedge in the toy box, has \\(9\\) corners, because he counted its edges. Which line gives the correct number of corners and faces?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The wedge has \\(9\\) corners and \\(5\\) faces."
+        },
+        {
+          "label": "B",
+          "text": "The wedge has \\(6\\) corners and \\(5\\) faces."
+        },
+        {
+          "label": "C",
+          "text": "The wedge has \\(6\\) corners and \\(6\\) faces."
+        },
+        {
+          "label": "D",
+          "text": "The wedge has \\(3\\) corners and \\(5\\) faces."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) corners and \\(5\\) faces. Kept Dev's count of \\(9\\), which is the number of edges, and fixed nothing."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each triangular end has \\(3\\) corners, so \\(3 + 3 = 6\\) corners, and two triangles with three rectangles make \\(5\\) faces. (bw: earlier in this chapter the same skill was used for finding a prism's real counts after a child mixed up faces, edges and corners.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) corners and \\(6\\) faces. Gave the wedge \\(6\\) faces like a cuboid, but a prism has two triangles and three rectangles, which is \\(5\\) faces."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\) corners and \\(5\\) faces. Fixed Dev by giving the wedge the \\(3\\) corners of a triangle, so the corners of the other triangular end were never added on."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "A school verandah floor needs \\(14\\) rows of \\(15\\) square tiles. The store already holds \\(30\\) tiles, so only the rest are bought. Each tile costs ₹ \\(70\\). How much is paid for the tiles bought?",
+      "options": [
+        {
+          "label": "A",
+          "text": "₹ \\(14\\),\\(700\\)"
+        },
+        {
+          "label": "B",
+          "text": "₹ \\(10\\),\\(500\\)"
+        },
+        {
+          "label": "C",
+          "text": "₹ \\(8\\),\\(050\\)"
+        },
+        {
+          "label": "D",
+          "text": "₹ \\(12\\),\\(600\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ₹ \\(14\\),\\(700\\). Multiplied all \\(210\\) tiles by \\(70\\) and ignored the \\(30\\) tiles already in the store."
+        },
+        {
+          "label": "B",
+          "text": "Chose ₹ \\(10\\),\\(500\\). Took the \\(30\\) tiles away twice, \\(210 − 30 − 30 = 150\\), and then multiplied by \\(70\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose ₹ \\(8\\),\\(050\\). Added the ones instead of multiplying them, \\(140 + 5 = 145\\) tiles, then took away \\(30\\) and multiplied the \\(115\\) tiles left by \\(70\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The floor needs \\(14 × 15 = 210\\) tiles, the store gives \\(30\\), and \\(180 × 70 = 12\\),\\(600\\) rupees are paid for the \\(180\\) tiles bought. (bw: earlier in this chapter the same skill was used for finding the cost of the tiles that must be bought after the tiles already held are taken away.)"
+        }
+      ]
+    }
+  ]
+}

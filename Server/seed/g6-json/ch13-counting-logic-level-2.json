@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Systematic listing"
+    },
+    {
+      "id": "C2",
+      "name": "The rule of product"
+    },
+    {
+      "id": "C3",
+      "name": "Casework and complementary counting"
+    },
+    {
+      "id": "C4",
+      "name": "Two-set overlap"
+    },
+    {
+      "id": "C5",
+      "name": "Logical deduction"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level goes one step further than Level 1: the same six topics, with more questions that need two steps. It is untimed. Write your working on paper before you choose. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Read each question slowly: it says whether order matters and whether something may be used twice. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Two different digits from \\(1\\), \\(2\\), \\(3\\) and \\(4\\) are chosen one after the other, and the order matters. List the outcomes in numerical order. How many different outcomes are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) outcomes"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\) outcomes"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) outcomes"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) outcomes"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) outcomes. Counted each pair of digits once, but the order matters, so \\(12\\) and \\(21\\) are different outcomes. Each of the \\(6\\) pairs gives \\(2\\) outcomes, and \\(6 × 2 = 12\\) outcomes."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(16\\) outcomes. Multiplied \\(4 × 4 = 16\\), which lets a digit repeat, but the two digits are different. Taking away the \\(4\\) repeats \\(11\\), \\(22\\), \\(33\\) and \\(44\\) leaves \\(16 − 4 = 12\\) outcomes."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each of the \\(4\\) first digits can be followed by \\(3\\) other digits: \\(12\\), \\(13\\), \\(14\\), then \\(21\\), \\(23\\), \\(24\\), then \\(31\\), \\(32\\), \\(34\\), then \\(41\\), \\(42\\), \\(43\\). That is \\(3 + 3 + 3 + 3 = 12\\) outcomes. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) outcomes. Added the \\(4\\) choices for the first digit and the \\(3\\) choices for the second, \\(4 + 3 = 7\\), but each first digit can be followed by each of the \\(3\\) other digits. So \\(4 × 3 = 12\\) outcomes."
+        }
+      ],
+      "retry_hint": "List the outcomes that start with \\(1\\), then those that start with \\(2\\), and so on, never using the same digit twice."
+    },
+    {
+      "id": "W2",
+      "stem": "A team list has \\(9\\) pupils who play only hockey, \\(4\\) who play both games and \\(7\\) who play only football. How many pupils play at least one of the two games?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\) pupils"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each pupil is in one group only: \\(9 + 4 + 7 = 20\\), so \\(20\\) pupils play at least one game. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies to sorting pupils into groups that do not overlap.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) pupils. Added the hockey group, \\(9 + 4 = 13\\), and the football group, \\(7 + 4 = 11\\), and then \\(13 + 11 = 24\\), which counts the \\(4\\) who play both twice. Each group once gives \\(9 + 4 + 7 = 20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\) pupils. Added the two only-groups, \\(9 + 7 = 16\\), and left out the \\(4\\) who play both. Those \\(4\\) play a game, so \\(16 + 4 = 20\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(13\\) pupils. Added \\(9 + 4 = 13\\), which counts only the hockey players and leaves out the \\(7\\) who play only football. All three groups give \\(9 + 4 + 7 = 20\\)."
+        }
+      ],
+      "retry_hint": "List the three groups the team list gives and make sure each pupil is counted in only one of them."
+    },
+    {
+      "id": "W3",
+      "stem": "A tailor offers \\(6\\) cloth designs and \\(3\\) sleeve styles. An outfit is one design with one sleeve style. How many different outfits are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) outfits"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) outfits"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) outfits"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) outfits"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) outfits. Added the \\(6\\) designs and the \\(3\\) sleeve styles, \\(6 + 3 = 9\\), but each design can have every sleeve style, so one design alone gives \\(3\\) outfits and six designs give \\(3 + 3 + 3 + 3 + 3 + 3 = 18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) outfits. Counted only the sleeve styles and left the designs out, but each of the \\(6\\) designs has its own \\(3\\) outfits, so \\(3 + 3 + 3 + 3 + 3 + 3 = 18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\) outfits. Multiplied \\(6 × 6\\), using the number of designs for the sleeves as well, but there are only \\(3\\) sleeve styles, so the outfits are \\(6 × 3 = 18\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each of the \\(6\\) designs goes with \\(3\\) sleeve styles, so the outfits are \\(3 + 3 + 3 + 3 + 3 + 3 = 18\\) outfits."
+        }
+      ],
+      "retry_hint": "Pick one cloth design, count the sleeve styles it can have, then do the same for the next design."
+    },
+    {
+      "id": "W4",
+      "stem": "Three plants in a pot differ in height. Which list shows them from tallest to shortest? Clues: \\(1\\). The rose is taller than the tulip. \\(2\\). The jasmine is taller than the rose.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tulip, rose, jasmine"
+        },
+        {
+          "label": "B",
+          "text": "Jasmine, rose, tulip"
+        },
+        {
+          "label": "C",
+          "text": "Rose, jasmine, tulip"
+        },
+        {
+          "label": "D",
+          "text": "Jasmine, tulip, rose"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Tulip, rose, jasmine. Read \"taller than\" as \"shorter than\" in both clues and wrote the list upside down. The jasmine is the tallest, so it comes first."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Clue \\(2\\) puts the jasmine above the rose and clue \\(1\\) puts the rose above the tulip, so the list is jasmine, rose, tulip. (bw: no Stage 7 objective covers ordering from clues; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Rose, jasmine, tulip. Turned clue \\(2\\) round and put the rose above the jasmine, but clue \\(2\\) says the jasmine is taller than the rose. Only clue \\(1\\) was followed."
+        },
+        {
+          "label": "D",
+          "text": "Chose Jasmine, tulip, rose. Turned clue \\(1\\) round and put the tulip above the rose, but clue \\(1\\) says the rose is taller than the tulip. Only clue \\(2\\) was followed."
+        }
+      ],
+      "retry_hint": "Write the three names in a column, tallest at the top, and place the pair from each clue one at a time."
+    },
+    {
+      "id": "W5",
+      "stem": "A choir has six songs, P, Q, R, S, T and U. Two different songs are sung, one after the other. The first song must be P or Q. How many ways are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) ways"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\) ways"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\) ways"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) ways"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) ways. Counted the second songs that can follow P only, so the case of Q first was missed. Each first song leaves \\(5\\) choices: \\(5 + 5 = 10\\), so \\(10\\) ways."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\) ways. Multiplied \\(6 × 5 = 30\\), letting any of the six songs be first, so the condition on the first song was ignored. Only P or Q may be first: \\(5 + 5 = 10\\), so \\(10\\) ways."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\) ways. Multiplied \\(5 × 5 = 25\\), treating the two cases as stages that happen together, but the first song is P or Q, never both. Add: \\(5 + 5 = 10\\), so \\(10\\) ways."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Split by the first song. P first leaves \\(5\\) songs for the second place, Q first leaves \\(5\\), and the cases do not overlap: \\(5 + 5 = 10\\) ways. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies.)"
+        }
+      ],
+      "retry_hint": "Take the first song one letter at a time, and ask which songs may follow it."
+    },
+    {
+      "id": "W6",
+      "stem": "A bowl holds \\(6\\) mint, \\(3\\) lemon and \\(7\\) orange sweets. One sweet is picked at random. What is the probability that it is orange?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{7}{9}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{9}{16}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{7}{16}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{7}{17}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{7}{9}\\). Divided the \\(7\\) orange sweets by the \\(9\\) sweets that are not orange, which compares orange with the rest. All \\(6 + 3 + 7 = 16\\) sweets are possible picks, so the probability is \\(\\frac{7}{16}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{9}{16}\\). Counted the sweets that are not orange, \\(6 + 3 = 9\\), as the favourable sweets. The orange sweets are \\(7\\), so the probability is \\(\\frac{7}{16}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Orange sweets: \\(7\\). All sweets: \\(6 + 3 + 7 = 16\\). So the probability is \\(\\frac{7}{16}\\), already in lowest terms. (bw: Chapter 12 of this grade found a probability by counting outcomes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{7}{17}\\). Counted \\(17\\) sweets in all, one more than the bowl holds. The total is \\(6 + 3 + 7 = 16\\), so the probability is \\(\\frac{7}{16}\\)."
+        }
+      ],
+      "retry_hint": "Count the orange sweets. Then count every sweet in the bowl. Use the two counts to build the fraction and check it is in lowest terms."
+    },
+    {
+      "id": "W7",
+      "stem": "A lunch box has one snack, one fruit and one drink. There are \\(3\\) snacks, \\(5\\) fruits and \\(2\\) drinks. How many different meals are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\) meals"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) meals"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) meals"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) meals"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. There are \\(3\\) snacks, \\(5\\) fruits and \\(2\\) drinks, so the meals are \\(3 × 5 × 2 = 30\\) meals."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) meals. Added the three counts, \\(3 + 5 + 2 = 10\\), but each choice opens all the later ones, so the meals are \\(3 × 5 × 2 = 30\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) meals. Multiplied only the snacks and the fruits, \\(3 × 5 = 15\\), and left out the drink, but \\(2\\) drinks double the count: \\(15 × 2 = 30\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) meals. Multiplied the snacks and the drinks, \\(3 × 2 = 6\\), and left out the fruit, but \\(5\\) fruits multiply in as well: \\(6 × 5 = 30\\)."
+        }
+      ],
+      "retry_hint": "Draw three boxes in a row, one for each choice, and write in each box how many options it has."
+    },
+    {
+      "id": "W8",
+      "stem": "Kavya, Lekha and Manoj each choose a different drink: tea, juice or milk. Which list gives each friend's drink? Clues: \\(1\\). Kavya chooses juice. \\(2\\). Manoj does not choose tea.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Kavya juice, Lekha milk, Manoj tea"
+        },
+        {
+          "label": "B",
+          "text": "Kavya juice, Lekha tea, Manoj milk"
+        },
+        {
+          "label": "C",
+          "text": "Kavya juice, Lekha tea, Manoj tea"
+        },
+        {
+          "label": "D",
+          "text": "Kavya tea, Lekha juice, Manoj milk"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Kavya juice, Lekha milk, Manoj tea. Gave Manoj the tea, but clue \\(2\\) says Manoj does not choose tea. With Kavya on juice, Manoj must take milk and Lekha takes tea."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Kavya has juice. Manoj is not tea, so Manoj takes milk and Lekha is left with tea. (bw: no Stage 7 objective covers assigning from clues; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Kavya juice, Lekha tea, Manoj tea. Let Lekha and Manoj share the tea, which breaks the rule that each drink is different, and left milk unchosen. Manoj takes milk."
+        },
+        {
+          "label": "D",
+          "text": "Chose Kavya tea, Lekha juice, Manoj milk. Swapped the drinks of Kavya and Lekha and so broke clue \\(1\\), which says Kavya chooses juice. Kavya keeps the juice."
+        }
+      ],
+      "retry_hint": "Draw a small grid of friends against drinks, mark what each clue fixes, and cross out what each clue rules out."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Rani lists every two-letter code from A, B and C. Order matters and a letter may repeat, so AB and BA are different codes. Which code is missing from her list? List: AA, AB, AC, BA, BB, BB, CA, CB, CC",
+      "options": [
+        {
+          "label": "A",
+          "text": "BB"
+        },
+        {
+          "label": "B",
+          "text": "CB"
+        },
+        {
+          "label": "C",
+          "text": "BC"
+        },
+        {
+          "label": "D",
+          "text": "CA"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose BB. Named the code written twice instead of the code never written. BB is in the list, so it cannot be missing; the codes starting with B are BA, BB and BB, so BC is absent."
+        },
+        {
+          "label": "B",
+          "text": "Chose CB. Swapped the letters of the missing code, but order matters and CB is already in the list. The code that never appears is BC."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The \\(9\\) entries equal the \\(3 × 3 = 9\\) codes needed, but BB appears twice, so one code must be absent. The codes starting with B are BA, BB and BB, so BC is missing. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose CA. Named the code that follows the gap in the list, not the code that is absent. CA is already written; the gap after BB is BC."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "\\(22\\) pupils visited the fort in all, \\(15\\) visited the museum in all, and \\(9\\) visited both. Every pupil visited at least one place. How many pupils visited exactly one place?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(37\\) pupils"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\) pupils. Took \\(22 + 15 = 37\\) and subtracted the \\(9\\) once, \\(37 − 9 = 28\\), which gives the pupils who visited at least one place. For exactly one the \\(9\\) must come off twice: \\(37 − 18 = 19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Only the fort is \\(22 − 9 = 13\\) and only the museum is \\(15 − 9 = 6\\), so \\(13 + 6 = 19\\) pupils visited exactly one place. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies to sorting pupils into cases that do not overlap.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) pupils. Found the pupils who visited only the fort, \\(22 − 9 = 13\\), and stopped before adding the pupils who visited only the museum. Those are \\(15 − 9 = 6\\), and \\(13 + 6 = 19\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(37\\) pupils. Added \\(22 + 15 = 37\\) and stopped, which counts each of the \\(9\\) who visited both places twice. Taking them off twice gives \\(37 − 9 − 9 = 19\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "A shop has \\(3\\) cotton kurtas and \\(2\\) silk kurtas. Each cotton kurta goes with \\(5\\) dupattas and each silk kurta with \\(3\\) dupattas. An outfit is one kurta with one dupatta. How many different outfits are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) outfits"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) outfits"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) outfits"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\) outfits"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) outfits. Gave all \\(5\\) kurtas the \\(5\\) dupattas that cotton kurtas have, \\(5 × 5 = 25\\), but silk kurtas have only \\(3\\), so the dupattas depend on the kind: \\(3 × 5 = 15\\) and \\(2 × 3 = 6\\), and \\(15 + 6 = 21\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) outfits. Worked out only the cotton kurtas, \\(3 × 5 = 15\\), and left out the silk kurtas, which add \\(2 × 3 = 6\\) more outfits: \\(15 + 6 = 21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) outfits. Added every count, \\(3 + 5 + 2 + 3 = 13\\), but each kurta goes with each of its own dupattas, so each kind multiplies first: \\(15 + 6 = 21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The dupattas depend on the kind of kurta, so count kind by kind: cotton \\(3 × 5 = 15\\) outfits, silk \\(2 × 3 = 6\\) outfits, and the kinds are separate cases, so \\(15 + 6 = 21\\) outfits. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Rani claims that if the sum of two different whole numbers is even, then both numbers are even. Which pair of numbers shows the claim is false?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) and \\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) and \\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) and \\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) and \\(3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3 + 5 = 8\\) is even, yet \\(3\\) and \\(5\\) are both odd, so the sum is even without both numbers being even. (bw: Chapter 1 of this grade for odd and even sums; TWM.\\(04\\) applies, one example that breaks a claim.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) and \\(8\\). Added \\(4 + 8 = 12\\), which is even, and both numbers are even, so the pair agrees with the claim. A pair that breaks it needs an even sum with a number that is odd."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) and \\(9\\). Spotted that \\(9\\) is odd and stopped there, forgetting the claim only applies when the sum is even. \\(2 + 9 = 11\\) is odd, so the claim says nothing about this pair."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) and \\(3\\). Multiplied \\(3 × 6 = 18\\), which is even with an odd number in the pair, but the claim is about the sum. \\(3 + 6 = 9\\) is odd, so the claim says nothing about this pair."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Four pupils, Tej, Sana, Rohan and Pooja, may serve on a committee of either \\(2\\) or \\(3\\) different pupils, and the same names in a different order are the same committee. How many committees are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) committees"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) committees"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\) committees"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) committees"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) committees. Counted the \\(2\\)-pupil committees as \\(6\\), but divided the ordered triples by \\(2\\) only, \\(4 × 3 × 2 = 24\\) and \\(24 ÷ 2 = 12\\), so \\(6 + 12 = 18\\). Each \\(3\\)-pupil committee is written in \\(6\\) orders: \\(24 ÷ 6 = 4\\), so \\(6 + 4 = 10\\) committees."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) committees. Listed the committees of \\(2\\) pupils only (TS, TR, TP, SR, SP, RP), so the case of \\(3\\) pupils was missed. Each \\(3\\)-pupil committee leaves one pupil out, so there are \\(4\\) of them: \\(6 + 4 = 10\\) committees."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Split by size. Size \\(2\\), so \\(4 × 3 = 12\\) ordered pairs, and \\(12 ÷ 2 = 6\\) committees. Size \\(3\\): leave one pupil out, \\(4\\) committees. The sizes cannot overlap, so \\(6 + 4 = 10\\) committees. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\) committees. Counted names in order: \\(4 × 3 = 12\\) pairs and \\(4 × 3 × 2 = 24\\) triples, so \\(12 + 24 = 36\\). The same names in another order are one committee: \\(6 + 4 = 10\\) committees."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "A card is picked at random from \\(18\\) cards numbered \\(1\\) to \\(18\\). What is the probability that the number on it is a perfect square?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{7}{9}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{1}{6}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2}{7}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{2}{9}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{7}{9}\\). Counted the \\(14\\) cards that are not squares as the favourable cards, \\(\\frac{14}{18} = \\frac{7}{9}\\), so it found the probability of a number that is not a square. The squares are \\(4\\) cards, so \\(\\frac{4}{18} = \\frac{2}{9}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{1}{6}\\). Listed the squares \\(1\\), \\(4\\) and \\(9\\) and stopped, so it counted \\(3\\) squares and missed \\(16\\). Then \\(\\frac{3}{18} = \\frac{1}{6}\\). With \\(4\\) squares the fraction is \\(\\frac{4}{18} = \\frac{2}{9}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2}{7}\\). Divided the \\(4\\) square cards by the \\(14\\) cards that are not squares, \\(\\frac{4}{14} = \\frac{2}{7}\\), which compares squares with the rest. All \\(18\\) cards are possible picks, so \\(\\frac{4}{18} = \\frac{2}{9}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The squares from \\(1\\) to \\(18\\) are \\(1 × 1 = 1\\), \\(2 × 2 = 4\\), \\(3 × 3 = 9\\) and \\(4 × 4 = 16\\), which is \\(4\\) cards. All \\(18\\) cards are possible, so \\(\\frac{4}{18} = \\frac{2}{9}\\) in lowest terms. (bw: Chapter 4 of this grade reduced a fraction to lowest terms.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "A beetle walks from the start to the finish along grid lines, moving only right or up, and cannot enter the blocked point. Points are named (across, up) from the start. How many different paths can it take? Grid (\\(2\\) across, \\(2\\) up): start bottom-left, finish top-right; blocked (\\(1\\), \\(1\\))",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) paths"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) paths"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) paths"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\) path"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Paths that pass through (\\(1\\), \\(1\\)) are RURU, RUUR, URRU and URUR, so they are out. The paths that go round the corner are RRUU and UURR, so \\(2\\) paths. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) paths. Counted every path from the start to the finish and ignored the blocked point (\\(1\\), \\(1\\)). Four of the \\(6\\) paths pass through (\\(1\\), \\(1\\)), so they are not allowed, and \\(6 − 4 = 2\\) paths."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) paths. Counted the paths that pass through the blocked point (\\(1\\), \\(1\\)) instead of the paths that avoid it. Four of the \\(6\\) paths use (\\(1\\), \\(1\\)), so \\(6 − 4 = 2\\) paths avoid it."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\) path. Found only RRUU, along the bottom and up the right side, and missed UURR, up the left side and along the top. Both of these avoid (\\(1\\), \\(1\\)), so \\(1 + 1 = 2\\) paths."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "A trekking group has \\(30\\) members. \\(12\\) do not carry a rope and \\(14\\) do not carry a torch. Each member may carry both, one or neither. What is the least possible number of members who carry both?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(0\\) members"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) members"
+        },
+        {
+          "label": "C",
+          "text": "\\(26\\) members"
+        },
+        {
+          "label": "D",
+          "text": "\\(16\\) members"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(0\\) members. Set the overlap to \\(0\\), as if the two groups can avoid each other, but \\(18\\) members carry a rope and \\(16\\) carry a torch, and \\(18 + 16 = 34\\) is more than the \\(30\\) members, so some carry both."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(30 − 12 = 18\\) carry a rope and \\(30 − 14 = 16\\) carry a torch, so the two groups hold \\(18 + 16 = 34\\) places for \\(30\\) members, and at least \\(34 − 30 = 4\\) carry both. (bw: no Stage 7 objective covers counting; TWM.\\(02\\) applies to explaining why some members must overlap.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(26\\) members. Added the two not-carrying counts, \\(12 + 14 = 26\\), which counts members who miss an item and not members who carry both. The carriers are \\(30 − 12 = 18\\) and \\(30 − 14 = 16\\), and \\(18 + 16 − 30 = 4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(16\\) members. Took the size of the smaller group, the \\(16\\) with a torch, as the overlap, but that is the greatest the overlap could be, not the least. The least comes from \\(18 + 16 − 30 = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "A scooter number plate has one digit from \\(1\\) to \\(6\\) followed by two different letters from A, B, C, D, in order. How many different plates are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(72\\) plates"
+        },
+        {
+          "label": "B",
+          "text": "\\(96\\) plates"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) plates"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) plates"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The digit has \\(6\\) choices, the first letter \\(4\\), and the second letter \\(3\\) because one letter is used, so \\(6 × 4 × 3 = 72\\) plates. (bw: no Stage 7 objective covers counting; TWM.\\(02\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(96\\) plates. Gave the second letter all \\(4\\) choices, \\(6 × 4 × 4 = 96\\), but the two letters must be different, so the second letter has only \\(3\\) choices: \\(6 × 4 × 3 = 72\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) plates. Added the choices, \\(6 + 4 + 3 = 13\\), but each choice opens all the later ones, so they multiply: \\(6 × 4 × 3 = 72\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\) plates. Multiplied the digit by the first letter, \\(6 × 4 = 24\\), and left out the second letter, which multiplies in as well: \\(24 × 3 = 72\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A bag holds \\(9\\) marbles, each red, blue or green. Exactly \\(4\\) are red and at least \\(3\\) are blue. Which statement must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly \\(2\\) marbles are green"
+        },
+        {
+          "label": "B",
+          "text": "At most \\(2\\) marbles are green"
+        },
+        {
+          "label": "C",
+          "text": "At least \\(2\\) marbles are green"
+        },
+        {
+          "label": "D",
+          "text": "At most \\(3\\) marbles are blue"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Exactly \\(2\\) marbles are green. Read \"at least \\(3\\) blue\" as \"exactly \\(3\\) blue\", which would leave \\(9 − 4 − 3 = 2\\) green. With \\(4\\) or \\(5\\) blue marbles there are fewer green ones, so exactly \\(2\\) need not hold."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Red leaves \\(9 − 4 = 5\\) marbles, and at least \\(3\\) of those are blue, so \\(5 − 3 = 2\\) or fewer are green. (bw: no Stage 7 objective covers at least and at most; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose At least \\(2\\) marbles are green. Worked out the \\(2\\) correctly but read it as \"at least\", the wrong direction. More blue marbles mean fewer green ones, so green is at most \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose At most \\(3\\) marbles are blue. Read \"at least \\(3\\) blue\" as \"at most \\(3\\) blue\", flipping the direction. A bag with \\(4\\) blue marbles fits the facts, and then at most \\(3\\) is false."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "A teacher writes every two-digit number, \\(10\\) to \\(99\\), and rubs out the multiples of \\(7\\). How many numbers are left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(76\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(78\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(77\\) numbers"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) numbers. Counted the multiples of \\(7\\) that have two digits, \\(14\\) to \\(98\\), and gave them as the answer instead of taking them from the \\(90\\) numbers. \\(90 − 13 = 77\\), so \\(77\\) numbers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(76\\) numbers. Counted the multiples of \\(7\\) as \\(98 ÷ 7 = 14\\), which includes \\(7\\) itself, then took \\(90 − 14 = 76\\). But \\(7\\) is not a two-digit number: \\(14 − 1 = 13\\), and \\(90 − 13 = 77\\), so \\(77\\) numbers."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(78\\) numbers. Divided \\(90\\) by \\(7\\) and kept the whole part, \\(12\\), as the number of multiples, then took \\(90 − 12 = 78\\). The two-digit multiples run from \\(14\\) to \\(98\\) and there are \\(13\\), so \\(90 − 13 = 77\\), so \\(77\\) numbers."
+        },
+        {
+          "label": "D",
+          "text": "Correct. There are \\(90\\) two-digit numbers. The multiples of \\(7\\) up to \\(98\\) number \\(98 ÷ 7 = 14\\), and \\(7\\) itself is not two-digit, so \\(14 − 1 = 13\\) are rubbed out. \\(90 − 13 = 77\\) numbers. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "A set is one sari and one dupatta, any sari with any dupatta. With \\(5\\) saris there are \\(35\\) different sets. Two new dupattas arrive. How many different sets are there now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(37\\) sets"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) sets"
+        },
+        {
+          "label": "C",
+          "text": "\\(45\\) sets"
+        },
+        {
+          "label": "D",
+          "text": "\\(63\\) sets"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(37\\) sets. Added the \\(2\\) new dupattas to the \\(35\\) sets, \\(35 + 2 = 37\\), but each new dupatta makes a set with every sari. Each of the \\(5\\) saris goes with \\(2\\) more dupattas, so \\(5 × 2 = 10\\) new sets and \\(35 + 10 = 45\\) sets."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) sets. Multiplied \\(5 × 2 = 10\\) to count only the sets with the \\(2\\) new dupattas, and left out the \\(35\\) sets already there. All the sets are \\(35 + 10 = 45\\) sets."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Work back: \\(35 ÷ 5 = 7\\) dupattas. Two more makes \\(7 + 2 = 9\\). Each of the \\(5\\) saris goes with each of them, so \\(5 × 9 = 45\\) sets. (bw: no Stage 7 objective covers counting; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(63\\) sets. Multiplied the old dupatta count by the new one, \\(7 × 9 = 63\\), but a set also has one sari. Multiply the \\(5\\) saris by the \\(9\\) dupattas: \\(5 × 9 = 45\\) sets."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Kabir lists each pair of two different players from A, B, C and D, where AB and BA are the same pair, and counts them. Which line contains the first mistake? List: A, B, C, D Line \\(1\\): New pairs with A: AB, AC, AD, which is \\(3\\) pairs. Line \\(2\\): New pairs with B: BA, BC, BD, which is \\(3\\) pairs. Line \\(3\\): New pairs with C: CA, CB, CD, which is \\(3\\) pairs. Line \\(4\\): \\(3 + 3 + 3 = 9\\) pairs.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (New pairs with A: AB, AC, AD, which is \\(3\\) pairs)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(4\\) (\\(3 + 3 + 3 = 9\\) pairs)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (New pairs with C: CA, CB, CD, which is \\(3\\) pairs)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(2\\) (New pairs with B: BA, BC, BD, which is \\(3\\) pairs)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (New pairs with A: AB, AC, AD, which is \\(3\\) pairs). Doubted the first line because A seems to pair with everyone, but AB, AC and AD are \\(3\\) different pairs and none repeats yet. The first repeated pair appears in Line \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(4\\) (\\(3 + 3 + 3 = 9\\) pairs). Blamed the total because \\(9\\) seemed too many pairs for four players, but \\(3 + 3 + 3 = 9\\) is true for the numbers on its lines. The mistake is earlier, where BA repeated the pair AB."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\) (New pairs with C: CA, CB, CD, which is \\(3\\) pairs). Spotted that CA and CB repeat pairs already counted, which is true, but Line \\(2\\) already repeated AB as BA. Line \\(3\\) is therefore not the first mistake."
+        },
+        {
+          "label": "D",
+          "text": "Correct. BA is the same pair as AB, already counted in Line \\(1\\): B adds only BC and BD, which is \\(2\\) pairs. Line \\(2\\) is the first mistake. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "A fair stall served \\(35\\) people. \\(21\\) had jalebi in all, \\(18\\) had samosa in all and \\(4\\) had neither. Each person had jalebi, samosa, both or neither. How many people had both?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) people"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) people"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) people"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) people"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) people. Took the people who did not have jalebi, \\(35 − 21 = 14\\), as the overlap, but those people are outside the jalebi group. The overlap needs \\(35 − 4 = 31\\), then \\(21 + 18 = 39\\) and \\(39 − 31 = 8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) people. Compared \\(21 + 18 = 39\\) with all \\(35\\) people instead of the \\(31\\) who had a snack, so \\(39 − 35 = 4\\) still contains the people who had neither. Against \\(31\\) the gap is \\(39 − 31 = 8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(35 − 4 = 31\\) people had at least one snack, \\(21 + 18 = 39\\), and \\(39 − 31 = 8\\), so \\(8\\) people had both. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies to recording the people who had a snack before comparing the totals.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\) people. Took the difference of the two snack counts, \\(21 − 18 = 3\\), which compares the snacks with each other and not with the \\(31\\) people who had one. Then \\(21 + 18 = 39\\) and \\(39 − 31 = 8\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Zoya counts the ways to give gold, silver and bronze to \\(3\\) of \\(5\\) runners, one prize each. Which line contains the first mistake? Line \\(1\\): gold: \\(5\\) runners Line \\(2\\): silver: \\(5\\) runners Line \\(3\\): bronze: \\(3\\) runners Line \\(4\\): ways: \\(5 × 5 × 3 = 75\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(2\\) (silver: \\(5\\) runners)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(1\\) (gold: \\(5\\) runners)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (bronze: \\(3\\) runners)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (ways: \\(5 × 5 × 3 = 75\\))"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Line \\(2\\) lets all \\(5\\) runners in again, but the gold winner cannot also win silver, so silver has \\(4\\) runners and the total should be \\(5 × 4 × 3 = 60\\). Lines \\(1\\), \\(3\\) and \\(4\\) follow correctly from the numbers given. (bw: no Stage 7 objective covers counting; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(1\\) (gold: \\(5\\) runners). Counted the runners, \\(5\\) of them, and found that any one can win gold, so Line \\(1\\) is right. The first wrong line is Line \\(2\\), which should say \\(4\\) runners."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\) (bronze: \\(3\\) runners). Doubted the \\(3\\) because Line \\(2\\) said \\(5\\), but after gold and silver go to two runners \\(5 − 2 = 3\\) runners remain, so Line \\(3\\) is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (ways: \\(5 × 5 × 3 = 75\\)). Expected \\(5 × 5 × 5 = 125\\) and doubted the product, but \\(5 × 5 × 3 = 75\\) is the correct product of the three lines above it; the error entered at Line \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Ananya had some cards. She gave \\(7\\) cards to Bhavna, then Charan doubled the cards Ananya had left. Ananya now has \\(18\\) cards. How many cards did Ananya have at the start?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) cards"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\) cards"
+        },
+        {
+          "label": "C",
+          "text": "\\(29\\) cards"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) cards"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) cards. Added \\(18 + 7 = 25\\), undoing the \\(7\\) cards given away but skipping the doubling. Charan doubled her cards, so that has to be undone first."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Undo the doubling first: \\(18 ÷ 2 = 9\\), so \\(9\\) cards. Then undo the \\(7\\) given away: \\(9 + 7 = 16\\), so \\(16\\) cards. (bw: Chapter 7 of this grade, undoing each operation in reverse order; TWM.\\(07\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(29\\) cards. Doubled \\(18 × 2 = 36\\) and then took away \\(7\\) to get \\(29\\), working forward again instead of undoing each event. The doubling is undone by halving, not by doubling again."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) cards. Halved \\(18 ÷ 2 = 9\\) to undo the doubling and stopped, forgetting the \\(7\\) cards Ananya gave to Bhavna. Those \\(7\\) must be added back."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "A three-digit number cannot start with \\(0\\). How many three-digit numbers have digits that add up to \\(5\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) numbers"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) numbers. Added the cases for hundreds digit \\(1\\) to \\(4\\), \\(5 + 4 + 3 + 2 = 14\\), so the case of hundreds digit \\(5\\) (the number \\(500\\)) was missed. Add it: \\(14 + 1 = 15\\), so \\(15\\) numbers."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(25\\) numbers. Multiplied \\(5 × 5 = 25\\), giving each of the \\(5\\) hundreds digits the \\(5\\) endings of the hundreds digit \\(1\\) case. Larger hundreds digits leave fewer endings: \\(5 + 4 + 3 + 2 + 1 = 15\\), so \\(15\\) numbers."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\) numbers. Counted hundreds digit \\(0\\) as a case too, \\(6 + 5 + 4 + 3 + 2 + 1 = 21\\), but a three-digit number cannot start with \\(0\\). Take that case away: \\(21 − 6 = 15\\), so \\(15\\) numbers."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Split by the hundreds digit. Hundreds digit \\(1\\) leaves a sum of \\(4\\) for the other two digits, which gives \\(5\\) numbers; hundreds digits \\(2\\), \\(3\\), \\(4\\), \\(5\\) give \\(4\\), \\(3\\), \\(2\\), \\(1\\). The cases do not overlap: \\(5 + 4 + 3 + 2 + 1 = 15\\) numbers. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A lunch set is either a curry and a bread, or a rice, a raita and a sweet, one item from each named group. The menu has \\(3\\) curries, \\(2\\) breads, \\(4\\) rices, \\(3\\) raitas and \\(2\\) sweets. How many different sets are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(144\\) sets"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\) sets"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) sets"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) sets"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(144\\) sets. Multiplied all five group sizes, \\(3 × 2 × 4 × 3 × 2 = 144\\), as if a set used a curry, a bread, a rice, a raita and a sweet together. A set is one pattern or the other: \\(3 × 2 = 6\\) sets and \\(4 × 3 × 2 = 24\\) sets, and \\(6 + 24 = 30\\) sets."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Case \\(1\\), curry and bread: \\(3 × 2 = 6\\) sets. Case \\(2\\), rice, raita and sweet: \\(4 × 3 × 2 = 24\\) sets. No set belongs to both cases, so \\(6 + 24 = 30\\) sets. (bw: no Stage 7 objective covers counting; TWM.\\(03\\) applies.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) sets. Added the five group sizes, \\(3 + 2 + 4 + 3 + 2 = 14\\), instead of multiplying the choices inside each case. Each case multiplies, giving \\(6\\) sets and \\(24\\) sets, so \\(6 + 24 = 30\\) sets."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) sets. Counted only the curry-and-bread case, \\(3 × 2 = 6\\), and left out the rice case. The rice case gives \\(4 × 3 × 2 = 24\\) sets, so \\(6 + 24 = 30\\) sets."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "These one-way bus legs between towns have lengths in km. What is the shortest total length of a route from A to E? Routes: A to B \\(3\\), A to C \\(2\\), B to D \\(2\\), C to D \\(5\\), C to E \\(9\\), D to E \\(3\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\) km in total"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) km in total"
+        },
+        {
+          "label": "C",
+          "text": "\\(10\\) km in total"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) km in total"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The routes are A, B, D, E at \\(3 + 2 + 3 = 8\\) km; A, C, D, E at \\(2 + 5 + 3 = 10\\) km; and A, C, E at \\(2 + 9 = 11\\) km. The smallest total is \\(8\\) km. (bw: no Stage 7 objective covers counting; TWM.\\(06\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\) km in total. Took the route with the fewest legs, A, C, E, which is \\(2 + 9 = 11\\) km, but the fewest legs is not the same as the shortest. Route A, B, D, E is \\(3 + 2 + 3 = 8\\) km."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10\\) km in total. At each town took the shortest leg out of it: A to C is \\(2\\), then C to D is \\(5\\), then D to E is \\(3\\), so \\(2 + 5 + 3 = 10\\) km. A short first leg does not make a short route; A, B, D, E is \\(3 + 2 + 3 = 8\\) km."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) km in total. Added only the first two legs, \\(3 + 2 = 5\\), and stopped at D without reaching E. The route needs the last leg D to E as well, so \\(5 + 3 = 8\\) km."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "A class has \\(50\\) students. \\(22\\) study Hindi in all, \\(19\\) study Telugu in all and \\(7\\) study both. Each student studies Hindi, Telugu, both or neither. How many students study neither?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(34\\) students"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) students"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\) students"
+        },
+        {
+          "label": "D",
+          "text": "\\(23\\) students"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(34\\) students. Found the students who study a language, \\(22 + 19 − 7 = 34\\), and stopped there. Those \\(34\\) study at least one language, so neither is \\(50 − 34 = 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\) students. Took the two groups from the class, \\(22 + 19 = 41\\) and \\(50 − 41 = 9\\), which counts the \\(7\\) who study both twice. Taking them off once gives \\(41 − 7 = 34\\), and \\(50 − 34 = 16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(22 + 19 = 41\\) counts the \\(7\\) who study both twice, \\(41 − 7 = 34\\) study a language, and \\(50 − 34 = 16\\), so \\(16\\) students study neither. (bw: from Chapter 12 of this grade, reading both, either and neither in a Venn display.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(23\\) students. Took the \\(7\\) off twice, \\(22 + 19 − 7 − 7 = 27\\), and then \\(50 − 27 = 23\\), but the \\(7\\) come off the sum only once. That gives \\(34\\) and \\(50 − 34 = 16\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "A monitor and \\(4\\) friends sit on \\(5\\) chairs in a row, one on each. The monitor takes an end chair. Two arrangements differ if any child sits on a different chair. How many arrangements are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) arrangements"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) arrangements"
+        },
+        {
+          "label": "C",
+          "text": "\\(8\\) arrangements"
+        },
+        {
+          "label": "D",
+          "text": "\\(48\\) arrangements"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\) arrangements. Multiplied \\(5 × 4 × 3 × 2 × 1 = 120\\), letting the monitor sit on any chair, but the monitor must take an end chair, so the first stage has \\(2\\) choices: \\(2 × 4 × 3 × 2 × 1 = 48\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) arrangements. Added the choices, \\(2 + 4 + 3 + 2 + 1 = 12\\), but each choice opens all the later ones, so they multiply: \\(2 × 4 × 3 × 2 × 1 = 48\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(8\\) arrangements. Multiplied \\(2 × 4 = 8\\), placing the monitor and only one friend, but the other \\(3\\) friends still have \\(3\\), \\(2\\) and \\(1\\) chairs to choose from: \\(8 × 3 × 2 × 1 = 48\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The monitor has \\(2\\) end chairs to choose from, then the \\(4\\) friends fill the other chairs in \\(4 × 3 × 2 × 1 = 24\\) ways, so \\(2 × 24 = 48\\) arrangements. (bw: no Stage 7 objective covers counting; TWM.\\(02\\) applies.)"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Four cousins all have different ages. Which statement must be true? Clues: \\(1\\). Isha is older than Jay. \\(2\\). Jay is older than Kiran. \\(3\\). Lata is older than Kiran.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Isha is older than Lata"
+        },
+        {
+          "label": "B",
+          "text": "Kiran is older than Isha"
+        },
+        {
+          "label": "C",
+          "text": "Isha is older than Kiran"
+        },
+        {
+          "label": "D",
+          "text": "Lata is the oldest of the four"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Isha is older than Lata. Took a statement that may be true for one that must be true. The clues never compare Isha with Lata, so Lata could be the older one."
+        },
+        {
+          "label": "B",
+          "text": "Chose Kiran is older than Isha. Read the chain of clues \\(1\\) and \\(2\\) backwards, building the order with each clue reversed. Isha is older than Jay and Jay is older than Kiran, so Isha is older than Kiran."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Clue \\(1\\) puts Isha above Jay and clue \\(2\\) puts Jay above Kiran, so Isha is older than Kiran. (bw: no Stage 7 objective covers deduction; TWM.\\(05\\) applies to must-be-true and may-be-true statements.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Lata is the oldest of the four. Added the extra assumption that nobody is older than Lata, but the clues allow Isha or Jay to be older than her."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Three pupils each choose one snack from samosa, vada and idli. Two pupils may choose the same snack, and who chooses what matters. In how many ways does at least one pupil choose a vada?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) ways"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) ways"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) ways"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\) ways"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. All ways: \\(3 × 3 × 3 = 27\\). No vada: each pupil has \\(2\\) other snacks, \\(2 × 2 × 2 = 8\\). At least one vada means all minus none: \\(27 − 8 = 19\\) ways. (bw: no Stage 7 objective covers counting; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) ways. Counted the ways with no vada, \\(2 × 2 × 2 = 8\\), and gave them as the answer without subtracting from all the ways. All ways are \\(3 × 3 × 3 = 27\\), so \\(27 − 8 = 19\\) ways."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) ways. Counted the no-vada ways as \\(2 × 2 × 3 = 12\\), restricting only two of the three pupils, then took \\(27 − 12 = 15\\). All three pupils must avoid vada: \\(2 × 2 × 2 = 8\\), and \\(27 − 8 = 19\\) ways."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\) ways. Read at least one as exactly one: \\(3 × 2 × 2 = 12\\), a vada for one pupil and no vada for the others. Two or three vadas also count. All ways \\(3 × 3 × 3 = 27\\), none \\(2 × 2 × 2 = 8\\), and \\(27 − 8 = 19\\) ways."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "One of the pupils in the Venn display is picked at random. What is the probability that the pupil is in art, alone or with drama? Venn: only drama \\(5\\), both \\(3\\), only art \\(4\\), neither \\(8\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{3}{20}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{7}{20}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{1}{5}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{7}{13}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{3}{20}\\). Took the pupils in the overlap, \\(3\\), as the art pupils, but art also has \\(4\\) pupils who are in art only. The art pupils are \\(4 + 3 = 7\\) and the total is \\(5 + 3 + 4 + 8 = 20\\), so \\(\\frac{7}{20}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Pupils in art: \\(4 + 3 = 7\\). All pupils: \\(5 + 3 + 4 + 8 = 20\\). So the probability is \\(\\frac{7}{20}\\), already in lowest terms. (bw: Chapter 12 of this grade read a Venn display for a count.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{1}{5}\\). Used the \\(4\\) pupils who are in art only, \\(\\frac{4}{20} = \\frac{1}{5}\\), and left out the \\(3\\) who are in art with drama. The art pupils are \\(4 + 3 = 7\\), so \\(\\frac{7}{20}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{7}{13}\\). Divided the \\(7\\) art pupils by the \\(13\\) pupils who are not in art, \\(5 + 8 = 13\\), instead of by all the pupils. The total is \\(5 + 3 + 4 + 8 = 20\\), so \\(\\frac{7}{20}\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Pooja lists every two-letter code from P, Q and R with no letter repeated, order mattering, and counts them. Which line contains the first mistake? List: P, Q, R Line \\(1\\): Codes starting with P: PQ, PR, which is \\(2\\) codes. Line \\(2\\): Codes starting with Q: QP, QR, which is \\(2\\) codes. Line \\(3\\): Codes starting with R: RP, RQ, RR, which is \\(3\\) codes. Line \\(4\\): \\(2 + 2 + 3 = 7\\) codes.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (Codes starting with P: PQ, PR, which is \\(2\\) codes)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(3\\) (Codes starting with R: RP, RQ, RR, which is \\(3\\) codes)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(2\\) (Codes starting with Q: QP, QR, which is \\(2\\) codes)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (\\(2 + 2 + 3 = 7\\) codes)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (Codes starting with P: PQ, PR, which is \\(2\\) codes). Thought the code PP was missing from Line \\(1\\), as if a letter could be repeated. The question says no letter is repeated, so P is followed only by Q or R, which is \\(2\\) codes, and Line \\(1\\) is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. RR repeats the letter R, and the codes allow no repeated letter, so R gives only RP and RQ, which is \\(2\\) codes. Line \\(3\\) is the first mistake. (bw: earlier in this chapter the same skill was used for finding the first mistake in a worked list of pairs.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(2\\) (Codes starting with Q: QP, QR, which is \\(2\\) codes). Treated QP as a repeat of PQ in Line \\(1\\), but order matters here, so QP is a different code from PQ. Line \\(2\\) lists Q followed by P or R, which is correct."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (\\(2 + 2 + 3 = 7\\) codes). Expected the list to hold \\(6\\) codes and blamed the total line for showing \\(7\\). The sum \\(2 + 2 + 3 = 7\\) adds its own lines correctly; the wrong number is the \\(3\\) on Line \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "\\(30\\) students were asked about two hobbies, and the table counts them. \\(4\\) students have both hobbies. How many students have exactly one of the two hobbies? Table: Reading — does \\(16\\), does not \\(14\\); Painting — does \\(13\\), does not \\(17\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) students"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) students"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\) students"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\) students"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) students. Added \\(16 + 13 = 29\\) and took the \\(4\\) off once, \\(29 − 4 = 25\\), which gives the students with at least one hobby. For exactly one the \\(4\\) must come off twice: \\(29 − 8 = 21\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\) students. Took the students with both hobbies off the whole group, \\(30 − 4 = 26\\), but that keeps the students who have neither hobby. The two hobbies give \\(16 + 13 − 4 − 4 = 21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31\\) students. Added the does-not cells, \\(14 + 17 = 31\\), which counts the students who lack each hobby. The does cells give \\(16 + 13 = 29\\), and \\(29 − 8 = 21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two hobbies hold \\(16 + 13 = 29\\) places, and each of the \\(4\\) students with both uses two of them, so \\(29 − 4 − 4 = 21\\) students have exactly one hobby. (bw: earlier in this chapter the same skill was used for correcting a double count.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Farhan counts the flags with \\(3\\) stripes, top to bottom, each a different colour from red, white, green and blue. Which line contains the first mistake? Line \\(1\\): top stripe: \\(4\\) colours Line \\(2\\): middle stripe: \\(3\\) colours Line \\(3\\): bottom stripe: \\(3\\) colours Line \\(4\\): flags: \\(4 × 3 × 3 = 36\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (top stripe: \\(4\\) colours)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) (middle stripe: \\(3\\) colours)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (bottom stripe: \\(3\\) colours)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (flags: \\(4 × 3 × 3 = 36\\))"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (top stripe: \\(4\\) colours). Counted the \\(3\\) stripes and wondered if the top stripe has only \\(3\\) choices, but the top stripe can take any of the \\(4\\) colours, so Line \\(1\\) is right. The first wrong line is Line \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\) (middle stripe: \\(3\\) colours). Thought the middle stripe must also differ from the bottom stripe, so only \\(2\\) colours remain, but only the top colour is used so far, so \\(4 − 1 = 3\\) colours remain and Line \\(2\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line \\(3\\) keeps \\(3\\) colours for the bottom stripe, but the top and middle stripes already use \\(2\\) colours, so \\(4 − 2 = 2\\) colours remain and the total should be \\(4 × 3 × 2 = 24\\). Lines \\(1\\), \\(2\\) and \\(4\\) follow correctly from the numbers given. (bw: earlier in this chapter the same skill was used for finding the first mistake in a worked product.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (flags: \\(4 × 3 × 3 = 36\\)). Took the lines to be added, \\(4 + 3 + 3 = 10\\), and doubted the product, but stripes are chosen one after another, so \\(4 × 3 × 3 = 36\\) is the correct product of the three lines above it; the error entered at Line \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Esha claims that every number in the List that is even and a multiple of \\(3\\) is also a multiple of \\(12\\). Which number shows the claim is false? List: \\(6\\), \\(9\\), \\(12\\), \\(16\\), \\(24\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(6\\) is even and \\(3 × 2 = 6\\) is a multiple of \\(3\\), yet \\(6\\) is not a multiple of \\(12\\). (bw: earlier in this chapter the same skill was used for finding one example that breaks a claim.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\). Saw that \\(12\\) is even and a multiple of \\(3\\), so it meets the condition, but \\(12\\) is also a multiple of \\(12\\). A number that breaks the claim must fail the ending as well."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Saw that \\(16\\) is even and not a multiple of \\(12\\), and stopped. The claim covers only multiples of \\(3\\) and \\(16\\) is not one, so it says nothing about \\(16\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\). Saw that \\(9\\) is a multiple of \\(3\\) and not a multiple of \\(12\\), and stopped. The claim covers only even numbers and \\(9\\) is odd, so it says nothing about \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Teams A, B and C each pick one practice slot on their own. A has \\(4\\) slots, B and C have \\(3\\) each, and every team has exactly one morning slot. How many schedules have at least one team in the morning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(29\\) schedules"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) schedules"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) schedules"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) schedules"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(29\\) schedules. Counted the no-morning schedules as \\(3 + 2 + 2 = 7\\) by adding the other slots, then took \\(36 − 7 = 29\\). Slots of different teams combine by multiplying: \\(3 × 2 × 2 = 12\\), and \\(36 − 12 = 24\\), so \\(24\\) schedules."
+        },
+        {
+          "label": "B",
+          "text": "Correct. All schedules: \\(4 × 3 × 3 = 36\\). No team in the morning: team A has \\(3\\) other slots, teams B and C have \\(2\\) each, so \\(3 × 2 × 2 = 12\\). All minus none: \\(36 − 12 = 24\\) schedules. (bw: earlier in this chapter the same skill was used for at least one as all minus none.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) schedules. Counted the schedules with no team in the morning, \\(3 × 2 × 2 = 12\\), and gave them as the answer without taking them from all \\(36\\). \\(36 − 12 = 24\\), so \\(24\\) schedules."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\) schedules. Took all as \\(3 × 3 × 3 = 27\\), giving team A \\(3\\) slots like the others, then \\(27 − 12 = 15\\). Team A has \\(4\\) slots, so all is \\(4 × 3 × 3 = 36\\), and \\(36 − 12 = 24\\), so \\(24\\) schedules."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "The table gives the one way each pupil gets to school, by whether the pupil swims. One pupil is picked at random. What is the probability that the pupil swims or cycles, or does both? Table: Swimmers — cycle \\(4\\), walk \\(3\\); Others — cycle \\(7\\), walk \\(6\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{7}{10}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{9}{10}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{11}{20}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{3}{10}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Swimmers: \\(4 + 3 = 7\\). Others who cycle: \\(7\\). Nobody is counted twice, so \\(7 + 7 = 14\\) pupils swim or cycle. All pupils: \\(4 + 3 + 7 + 6 = 20\\). The probability is \\(\\frac{14}{20} = \\frac{7}{10}\\) in lowest terms. (bw: earlier in this chapter the same skill was used for finding a probability from an overlap count.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{9}{10}\\). Added all the swimmers and all the cyclists, \\(7 + 11 = 18\\), which counts the \\(4\\) swimmers who cycle twice. Count each pupil once: \\(18 − 4 = 14\\), so \\(\\frac{14}{20} = \\frac{7}{10}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{11}{20}\\). Read \"swims or cycles\" as \"cycles\" and counted the cyclists only, \\(4 + 7 = 11\\). The \\(3\\) swimmers who walk also swim, so \\(14\\) pupils count and the probability is \\(\\frac{14}{20} = \\frac{7}{10}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(\\frac{3}{10}\\). Counted the \\(6\\) others who walk, \\(\\frac{6}{20} = \\frac{3}{10}\\), which is the group that neither swims nor cycles. Take them away from all the pupils: \\(20 − 6 = 14\\), so \\(\\frac{14}{20} = \\frac{7}{10}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "These one-way metro links join stations A to F, with travel times in minutes. What is the shortest total travel time from A to F? Routes: A to B \\(5\\), A to C \\(9\\), B to C \\(3\\), C to D \\(4\\), D to E \\(3\\), D to F \\(3\\), E to F \\(3\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) minutes in total"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\) minutes in total"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\) minutes in total"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) minutes in total"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) minutes in total. Took the route with the fewest links, A, C, D, F, which is \\(9 + 4 + 3 = 16\\) minutes, but the fewest links is not the same as the shortest time. Route A, B, C, D, F is \\(5 + 3 + 4 + 3 = 15\\) minutes."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(19\\) minutes in total. Added the times of the longest route, A, C, D, E, F, which is \\(9 + 4 + 3 + 3 = 19\\) minutes, as if the question asked for the longest. The shortest total is \\(5 + 3 + 4 + 3 = 15\\) minutes."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\) minutes in total. Added every time in the display, \\(9 + 5 + 3 + 4 + 3 + 3 + 3 = 30\\), although a route uses only some of the links. The best route uses A to B, B to C, C to D and D to F: \\(5 + 3 + 4 + 3 = 15\\) minutes."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The routes are A, B, C, D, F at \\(5 + 3 + 4 + 3 = 15\\); A, C, D, F at \\(9 + 4 + 3 = 16\\); A, B, C, D, E, F at \\(5 + 3 + 4 + 3 + 3 = 18\\); and A, C, D, E, F at \\(9 + 4 + 3 + 3 = 19\\). The smallest total is \\(15\\) minutes. (bw: earlier in this chapter the same skill was used for finding the shortest bus route.)"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Each of \\(36\\) children is asked about two games, and the table counts the players by girls and boys. A child may play both, one or neither. What is the least possible number of children who play both? Table: Girls — carrom \\(14\\), ludo \\(11\\); Boys — carrom \\(9\\), ludo \\(14\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) children"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) children"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) children"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) children"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) children. Took the difference of the two games, \\(25 − 23 = 2\\), which compares the games with each other and not with the \\(36\\) children. The overlap is \\(23 + 25 − 36 = 12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) children. Used only the girls' carrom cell with the ludo total, \\(14 + 25 = 39\\), and took \\(39 − 36 = 3\\), which leaves the \\(9\\) boys who play carrom out of the carrom group. Both rows count: \\(14 + 9 = 23\\), and \\(23 + 25 − 36 = 12\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(14 + 9 = 23\\) play carrom and \\(11 + 14 = 25\\) play ludo, so the games hold \\(23 + 25 = 48\\) places for \\(36\\) children, and at least \\(48 − 36 = 12\\) play both. (bw: earlier in this chapter the same skill was used for the least possible overlap.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) children. Read the girls' ludo cell, \\(11\\), as the overlap, but that cell counts the girls who play ludo and says nothing about carrom. The overlap is \\(23 + 25 − 36 = 12\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A meal is one curry and one sweet, and each curry goes with all the sweets of its own kind of meal. How many different meals are possible? Table: Rice meals — curries \\(2\\), sweets \\(5\\); Roti meals — curries \\(3\\), sweets \\(4\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) meals"
+        },
+        {
+          "label": "B",
+          "text": "\\(14\\) meals"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\) meals"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\) meals"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\) meals. Multiplied all four numbers, \\(2 × 5 × 3 × 4 = 120\\), as if curries and sweets from both kinds could be mixed, but a meal belongs to one kind, so the kinds are added: \\(2 × 5 = 10\\) and \\(3 × 4 = 12\\), and \\(10 + 12 = 22\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(14\\) meals. Added inside each kind, \\(2 + 5 = 7\\) and \\(3 + 4 = 7\\), then \\(7 + 7 = 14\\), but a curry and a sweet are chosen together, so inside a kind they multiply: \\(10 + 12 = 22\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\) meals. Gave all \\(5\\) curries the \\(5\\) sweets that rice meals have, \\(5 × 5 = 25\\), but roti meals have only \\(4\\) sweets, so each kind is worked out on its own: \\(10 + 12 = 22\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each kind has its own curries and sweets, so multiply inside each kind and add the kinds: rice \\(2 × 5 = 10\\) meals, roti \\(3 × 4 = 12\\) meals, and \\(10 + 12 = 22\\) meals. (bw: earlier in this chapter the same skill was used for a second stage whose size depends on the first choice.)"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A shelf holds \\(11\\) books, each a story book, a comic or a puzzle book. Which statement must be true? Clues: \\(1\\). At most \\(4\\) books are story books. \\(2\\). At most \\(3\\) of the books are comics.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Exactly \\(4\\) books are puzzle books"
+        },
+        {
+          "label": "B",
+          "text": "At most \\(7\\) books are puzzle books"
+        },
+        {
+          "label": "C",
+          "text": "At least \\(4\\) books are puzzle books"
+        },
+        {
+          "label": "D",
+          "text": "At least \\(7\\) books are puzzle books"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Exactly \\(4\\) books are puzzle books. Read \"at most\" as \"exactly\", taking \\(4\\) story books and \\(3\\) comics as fixed, which leaves \\(11 − 4 − 3 = 4\\). Fewer story books or comics leave more puzzle books, so exactly \\(4\\) need not hold."
+        },
+        {
+          "label": "B",
+          "text": "Chose At most \\(7\\) books are puzzle books. Added the two limits \\(4 + 3 = 7\\) and called the total an upper limit on puzzle books. The limits cap the other two kinds, so the puzzle books are at least \\(4\\), not at most \\(7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The story books and comics together are at most \\(4 + 3 = 7\\), so puzzle books are at least \\(11 − 7 = 4\\). (bw: no Stage 7 objective covers at least and at most; TWM.\\(05\\) applies.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose At least \\(7\\) books are puzzle books. Used only clue \\(1\\), \\(11 − 4 = 7\\), and ignored the comics. Up to \\(3\\) of the books can be comics, so only at least \\(4\\) puzzle books is certain."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A house number has three digits, all odd (\\(1\\), \\(3\\), \\(5\\), \\(7\\) or \\(9\\)), and a digit may repeat. How many house numbers have digits adding up to \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) numbers"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) numbers. Kept the hundreds digit odd but let the tens and units be any digits, \\(9 + 7 + 5 + 3 + 1 = 25\\). Those two digits must be odd as well: \\(4 + 3 + 2 + 1 = 10\\), so \\(10\\) numbers."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Split by the hundreds digit, keeping every digit odd. Hundreds \\(1\\) leaves \\(8\\) for two odd digits: \\(1 + 7\\), \\(3 + 5\\), \\(5 + 3\\), \\(7 + 1\\), so \\(4\\) numbers. Hundreds \\(3\\) leaves \\(6\\), which gives \\(3\\); hundreds \\(5\\) gives \\(2\\); hundreds \\(7\\) gives \\(1\\); hundreds \\(9\\) gives none. The cases do not overlap: \\(4 + 3 + 2 + 1 = 10\\) numbers. (bw: earlier in this chapter the same skill was used for numbers with a digit sum, counted by cases.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) numbers. Counted each pair of digits once, as if \\(1 + 7\\) and \\(7 + 1\\) gave the same number, so \\(2 + 2 + 1 + 1 = 6\\). The tens and units digits are in order, so \\(117\\) and \\(171\\) are different numbers: \\(4 + 3 + 2 + 1 = 10\\), so \\(10\\) numbers."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) numbers. Added the cases for hundreds \\(1\\), \\(3\\) and \\(5\\) only, \\(4 + 3 + 2 = 9\\), so the case of hundreds digit \\(7\\) (the number \\(711\\)) was missed. Add it: \\(9 + 1 = 10\\), so \\(10\\) numbers."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "A badge layout is one shape, one colour and one border, any shape with any colour and border. There are \\(4\\) shapes and \\(3\\) colours, and \\(36\\) different layouts. One border is withdrawn. How many different layouts are left?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) layouts"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) layouts"
+        },
+        {
+          "label": "C",
+          "text": "\\(35\\) layouts"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) layouts"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Work back: \\(4 × 3 = 12\\) and \\(36 ÷ 12 = 3\\) borders. One is withdrawn, so \\(2\\) remain. Then \\(4 × 3 × 2 = 24\\) layouts. (bw: earlier in this chapter the same skill was used for working back from a total to a missing number of choices.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) layouts. Multiplied \\(4 × 3 = 12\\) and stopped before the border stage, so it counted layouts with no border choice. The borders are \\(36 ÷ 12 = 3\\), one withdrawn leaves \\(2\\), and \\(12 × 2 = 24\\) layouts."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(35\\) layouts. Subtracted \\(1\\) from \\(36\\) as if one layout were removed, but withdrawing a border removes every layout that uses it. With \\(4\\) shapes and \\(3\\) colours that is \\(4 × 3 = 12\\) layouts, and \\(36 − 12 = 24\\) layouts."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) layouts. Divided \\(36\\) by \\(2\\), the number of borders left, but the \\(36\\) layouts came from \\(3\\) borders, not from \\(2\\). Each border gives \\(36 ÷ 3 = 12\\) layouts, so \\(2\\) borders give \\(24\\) layouts."
+        }
+      ]
+    }
+  ]
+}

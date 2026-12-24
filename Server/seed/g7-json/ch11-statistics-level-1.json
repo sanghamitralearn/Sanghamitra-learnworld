@@ -1,0 +1,1863 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Collecting data and sampling"
+    },
+    {
+      "id": "C2",
+      "name": "Organising data"
+    },
+    {
+      "id": "C3",
+      "name": "Averages and range"
+    },
+    {
+      "id": "C4",
+      "name": "Comparing two distributions"
+    },
+    {
+      "id": "C5",
+      "name": "Bar and pie charts"
+    },
+    {
+      "id": "C6",
+      "name": "Line graphs, scatter graphs and stem-and-leaf"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: collecting data and sampling, organising data, averages and range, comparing two distributions, bar and pie charts, and line graphs, scatter graphs and stem-and-leaf diagrams. Write your working on paper before you choose. In this chapter data are shown in several ways. A Data line lists the values of one group with the unit in brackets, such as Data (runs): 3, 7, 11; a blank ☐ stands for one missing value. A Table line gives each label with its number, such as Table: tea 12, coffee 8; a table with rows and columns writes each row as its name, a dash and its cells, with the rows separated by semicolons. A Tally line shows each stroke | as 1 and each struck bundle ||||/ as 5. A Stem-and-leaf line shows each stem, a bar and its leaves, such as 2 | 0 3 3 8, and the Key line says what one entry means, such as 2 | 3 means 23 kg. A Venn line and a Carroll line give the number in each part of the diagram. A Pie line gives each sector's angle, such as walk 90°; a degree sign is used in this chapter only for these angles. The mean is the total of the values divided by how many there are. The median is the middle value when the values are in order (the mean of the two middle values when there are two). The mode is the value or category that occurs most often. The range is the largest value minus the smallest. Some questions show a chart or a graph; a value that a question asks for is not printed on it. Where a rule is needed, the question gives it. Multiplication between numbers is written × and division ÷.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "D4_chart": "<!-- chart: kind=bar; orient=v; px_per_square=20; scale=2; top_squares=12; zero at py 304; categories=tea|coffee|milk|lassi|juice; values=14|10|8|?|18 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 336\" width=\"345\" height=\"336\" role=\"img\" aria-label=\"A vertical bar chart titled “Favourite drinks”, showing votes for tea, coffee, milk, lassi and juice; one square is 2 votes and the axis is numbered every 2 from 0 to 24; values: tea 14, coffee 10, milk 8, juice 18; the bar for lassi is drawn 11 squares high, for its value to be worked out with the scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar chart titled “Favourite drinks”, showing votes for tea, coffee, milk, lassi and juice; one square is 2 votes and the axis is numbered every 2 from 0 to 24; values: tea 14, coffee 10, milk 8, juice 18; the bar for lassi is drawn 11 squares high, for its value to be worked out with the scale.</title>\n<rect class=\"bg\" x=\"0\" y=\"0\" width=\"345\" height=\"336\" fill=\"#ffffff\"/>\n<text class=\"title\" x=\"172.04\" y=\"29\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1f2937\">Favourite drinks</text>\n<line class=\"grid\" x1=\"36.88\" y1=\"304\" x2=\"330.08\" y2=\"304\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"284\" x2=\"330.08\" y2=\"284\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"264\" x2=\"330.08\" y2=\"264\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"244\" x2=\"330.08\" y2=\"244\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"224\" x2=\"330.08\" y2=\"224\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"204\" x2=\"330.08\" y2=\"204\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"184\" x2=\"330.08\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"164\" x2=\"330.08\" y2=\"164\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"144\" x2=\"330.08\" y2=\"144\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"124\" x2=\"330.08\" y2=\"124\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"104\" x2=\"330.08\" y2=\"104\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"84\" x2=\"330.08\" y2=\"84\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"64\" x2=\"330.08\" y2=\"64\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<text class=\"axis-name\" x=\"14\" y=\"52\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"#1f2937\">votes</text>\n<text class=\"tick\" x=\"30.88\" y=\"308\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">0</text>\n<text class=\"tick\" x=\"30.88\" y=\"288\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">2</text>\n<text class=\"tick\" x=\"30.88\" y=\"268\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">4</text>\n<text class=\"tick\" x=\"30.88\" y=\"248\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">6</text>\n<text class=\"tick\" x=\"30.88\" y=\"228\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">8</text>\n<text class=\"tick\" x=\"30.88\" y=\"208\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">10</text>\n<text class=\"tick\" x=\"30.88\" y=\"188\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">12</text>\n<text class=\"tick\" x=\"30.88\" y=\"168\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">14</text>\n<text class=\"tick\" x=\"30.88\" y=\"148\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">16</text>\n<text class=\"tick\" x=\"30.88\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">18</text>\n<text class=\"tick\" x=\"30.88\" y=\"108\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">20</text>\n<text class=\"tick\" x=\"30.88\" y=\"88\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">22</text>\n<text class=\"tick\" x=\"30.88\" y=\"68\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">24</text>\n<text class=\"cat-label\" x=\"66.2\" y=\"320\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"tea\" fill=\"#1f2937\">tea</text>\n<text class=\"cat-label\" x=\"124.84\" y=\"320\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"coffee\" fill=\"#1f2937\">coffee</text>\n<text class=\"cat-label\" x=\"183.48\" y=\"320\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"milk\" fill=\"#1f2937\">milk</text>\n<text class=\"cat-label\" x=\"242.12\" y=\"320\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"lassi\" fill=\"#1f2937\">lassi</text>\n<text class=\"cat-label\" x=\"300.76\" y=\"320\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"juice\" fill=\"#1f2937\">juice</text>\n<rect class=\"bar\" data-cat=\"tea\" x=\"50.2\" y=\"164\" width=\"32\" height=\"140\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"coffee\" x=\"108.84\" y=\"204\" width=\"32\" height=\"100\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"milk\" x=\"167.48\" y=\"224\" width=\"32\" height=\"80\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"lassi\" x=\"226.12\" y=\"84\" width=\"32\" height=\"220\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"juice\" x=\"284.76\" y=\"124\" width=\"32\" height=\"180\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<line class=\"base\" x1=\"36.88\" y1=\"304\" x2=\"330.08\" y2=\"304\" stroke=\"#111827\" stroke-width=\"2\"/>\n<line class=\"vaxis\" x1=\"36.88\" y1=\"304\" x2=\"36.88\" y2=\"64\" stroke=\"#111827\" stroke-width=\"2\"/>\n</svg>",
+    "D18_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 10 at px 314; y = 10 at py 58, y = 0 at py 338 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 372\" width=\"348\" height=\"372\" role=\"img\" aria-label=\"A study hours and marks drawn on a coordinate grid with h from 0 to 10 and m from 0 to 50; one square across is 1 and one square up is 5; 10 points are plotted at (1, 12), (2, 15), (3, 22), (4, 20), (5, 28), (6, 33), (7, 31), (8, 40), (9, 44), (10, 48).\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A study hours and marks drawn on a coordinate grid with h from 0 to 10 and m from 0 to 50; one square across is 1 and one square up is 5; 10 points are plotted at (1, 12), (2, 15), (3, 22), (4, 20), (5, 28), (6, 33), (7, 31), (8, 40), (9, 44), (10, 48).</title>\n<text class=\"caption\" x=\"174.0\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6b7280\">study hours and marks</text>\n<line class=\"gx\" x1=\"34\" y1=\"58\" x2=\"34\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"58\" x2=\"62\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"58\" x2=\"90\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"58\" x2=\"118\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"58\" x2=\"146\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"58\" x2=\"174\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"58\" x2=\"202\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"230\" y1=\"58\" x2=\"230\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"258\" y1=\"58\" x2=\"258\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"286\" y1=\"58\" x2=\"286\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"314\" y1=\"58\" x2=\"314\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"338\" x2=\"314\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"310\" x2=\"314\" y2=\"310\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"282\" x2=\"314\" y2=\"282\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"254\" x2=\"314\" y2=\"254\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"226\" x2=\"314\" y2=\"226\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"198\" x2=\"314\" y2=\"198\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"170\" x2=\"314\" y2=\"170\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"142\" x2=\"314\" y2=\"142\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"114\" x2=\"314\" y2=\"114\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"86\" x2=\"314\" y2=\"86\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"58\" x2=\"314\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"338\" x2=\"326\" y2=\"338\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"332,338 323,333 323,343\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"348\" x2=\"34\" y2=\"46\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,40 29,49 39,49\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"330\" y=\"358\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">h</text>\n<text class=\"axis-name\" x=\"44\" y=\"46\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">m</text>\n<text class=\"xt\" x=\"62\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"xt\" x=\"230\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">7</text>\n<text class=\"xt\" x=\"258\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"xt\" x=\"286\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">9</text>\n<text class=\"xt\" x=\"314\" y=\"353\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"314\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"yt\" x=\"29\" y=\"286\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"258\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">15</text>\n<text class=\"yt\" x=\"29\" y=\"230\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">20</text>\n<text class=\"yt\" x=\"29\" y=\"202\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">25</text>\n<text class=\"yt\" x=\"29\" y=\"174\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">30</text>\n<text class=\"yt\" x=\"29\" y=\"146\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">35</text>\n<text class=\"yt\" x=\"29\" y=\"118\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">40</text>\n<text class=\"yt\" x=\"29\" y=\"90\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">45</text>\n<text class=\"yt\" x=\"29\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">50</text>\n<text class=\"origin\" x=\"29\" y=\"353\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<circle class=\"dot\" cx=\"62\" cy=\"270.8\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"90\" cy=\"254\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"118\" cy=\"214.8\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"146\" cy=\"226\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"174\" cy=\"181.2\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"202\" cy=\"153.2\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"230\" cy=\"164.4\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"258\" cy=\"114\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"286\" cy=\"91.6\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n<circle class=\"dot\" cx=\"314\" cy=\"69.2\" r=\"4\" fill=\"#1d4ed8\" stroke=\"white\" stroke-width=\"1.5\"/>\n</svg>",
+    "D22_chart": "<!-- chart: kind=bar; orient=h; px_per_square=20; scale=2; top_squares=9; zero at px 74.08; categories=Telugu|Hindi|English|Urdu; values=10|16|?|10 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 276 246\" width=\"276\" height=\"246\" role=\"img\" aria-label=\"A horizontal bar chart titled “Library books”, showing books for Telugu, Hindi, English and Urdu; one square is 2 books and the axis is numbered every 2 from 0 to 18; values: Telugu 10, Hindi 16, Urdu 10; the bar for English is drawn 3 squares long, for its value to be worked out with the scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal bar chart titled “Library books”, showing books for Telugu, Hindi, English and Urdu; one square is 2 books and the axis is numbered every 2 from 0 to 18; values: Telugu 10, Hindi 16, Urdu 10; the bar for English is drawn 3 squares long, for its value to be worked out with the scale.</title>\n<rect class=\"bg\" x=\"0\" y=\"0\" width=\"276\" height=\"246\" fill=\"#ffffff\"/>\n<text class=\"title\" x=\"137.76\" y=\"29\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1f2937\">Library books</text>\n<line class=\"grid\" x1=\"74.08\" y1=\"44\" x2=\"74.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"94.08\" y1=\"44\" x2=\"94.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"114.08\" y1=\"44\" x2=\"114.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"134.08\" y1=\"44\" x2=\"134.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"154.08\" y1=\"44\" x2=\"154.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"174.08\" y1=\"44\" x2=\"174.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"194.08\" y1=\"44\" x2=\"194.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"214.08\" y1=\"44\" x2=\"214.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"234.08\" y1=\"44\" x2=\"234.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"254.08\" y1=\"44\" x2=\"254.08\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<text class=\"tick\" x=\"74.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">0</text>\n<text class=\"tick\" x=\"94.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">2</text>\n<text class=\"tick\" x=\"114.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">4</text>\n<text class=\"tick\" x=\"134.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">6</text>\n<text class=\"tick\" x=\"154.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">8</text>\n<text class=\"tick\" x=\"174.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">10</text>\n<text class=\"tick\" x=\"194.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">12</text>\n<text class=\"tick\" x=\"214.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">14</text>\n<text class=\"tick\" x=\"234.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">16</text>\n<text class=\"tick\" x=\"254.08\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">18</text>\n<text class=\"cat-label\" x=\"66.08\" y=\"67\" font-size=\"12\" text-anchor=\"end\" data-cat=\"Telugu\" fill=\"#1f2937\">Telugu</text>\n<text class=\"cat-label\" x=\"66.08\" y=\"105\" font-size=\"12\" text-anchor=\"end\" data-cat=\"Hindi\" fill=\"#1f2937\">Hindi</text>\n<text class=\"cat-label\" x=\"66.08\" y=\"143\" font-size=\"12\" text-anchor=\"end\" data-cat=\"English\" fill=\"#1f2937\">English</text>\n<text class=\"cat-label\" x=\"66.08\" y=\"181\" font-size=\"12\" text-anchor=\"end\" data-cat=\"Urdu\" fill=\"#1f2937\">Urdu</text>\n<rect class=\"bar\" data-cat=\"Telugu\" x=\"74.08\" y=\"51\" width=\"100\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"Hindi\" x=\"74.08\" y=\"89\" width=\"160\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"English\" x=\"74.08\" y=\"127\" width=\"60\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"Urdu\" x=\"74.08\" y=\"165\" width=\"100\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<line class=\"base\" x1=\"74.08\" y1=\"44\" x2=\"74.08\" y2=\"196\" stroke=\"#111827\" stroke-width=\"2\"/>\n<line class=\"vaxis\" x1=\"74.08\" y1=\"196\" x2=\"254.08\" y2=\"196\" stroke=\"#111827\" stroke-width=\"2\"/>\n<text class=\"axis-name\" x=\"164.08\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#1f2937\">books</text>\n</svg>",
+    "D24_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 6 at px 202; y = 20 at py 58, y = 0 at py 618 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 298 652\" width=\"298\" height=\"652\" role=\"img\" aria-label=\"A plant height graph drawn on a coordinate grid with w from 0 to 6 and h from 0 to 40; one square across is 1 week and one square up is 2 cm; a graph is drawn in straight sections through (0, 2), (1, 6), (2, 10), (3, 14), (4, 18), the point at w = 5, (6, 34); the h value at w = 5 is to be read from the graph.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A plant height graph drawn on a coordinate grid with w from 0 to 6 and h from 0 to 40; one square across is 1 week and one square up is 2 cm; a graph is drawn in straight sections through (0, 2), (1, 6), (2, 10), (3, 14), (4, 18), the point at w = 5, (6, 34); the h value at w = 5 is to be read from the graph.</title>\n<text class=\"caption\" x=\"149.0\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6b7280\">plant height graph</text>\n<line class=\"gx\" x1=\"34\" y1=\"58\" x2=\"34\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"58\" x2=\"62\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"58\" x2=\"90\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"58\" x2=\"118\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"58\" x2=\"146\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"58\" x2=\"174\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"58\" x2=\"202\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"618\" x2=\"202\" y2=\"618\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"590\" x2=\"202\" y2=\"590\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"562\" x2=\"202\" y2=\"562\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"534\" x2=\"202\" y2=\"534\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"506\" x2=\"202\" y2=\"506\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"478\" x2=\"202\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"450\" x2=\"202\" y2=\"450\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"422\" x2=\"202\" y2=\"422\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"394\" x2=\"202\" y2=\"394\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"366\" x2=\"202\" y2=\"366\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"338\" x2=\"202\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"310\" x2=\"202\" y2=\"310\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"282\" x2=\"202\" y2=\"282\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"254\" x2=\"202\" y2=\"254\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"226\" x2=\"202\" y2=\"226\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"198\" x2=\"202\" y2=\"198\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"170\" x2=\"202\" y2=\"170\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"142\" x2=\"202\" y2=\"142\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"114\" x2=\"202\" y2=\"114\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"86\" x2=\"202\" y2=\"86\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"58\" x2=\"202\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"618\" x2=\"214\" y2=\"618\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"220,618 211,613 211,623\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"628\" x2=\"34\" y2=\"46\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,40 29,49 39,49\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"218\" y=\"638\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">w (week)</text>\n<text class=\"axis-name\" x=\"44\" y=\"46\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">h (cm)</text>\n<text class=\"xt\" x=\"62\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"633\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"594\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"566\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"538\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"510\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"482\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"454\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"426\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">14</text>\n<text class=\"yt\" x=\"29\" y=\"398\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">16</text>\n<text class=\"yt\" x=\"29\" y=\"370\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">18</text>\n<text class=\"yt\" x=\"29\" y=\"342\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">20</text>\n<text class=\"yt\" x=\"29\" y=\"314\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">22</text>\n<text class=\"yt\" x=\"29\" y=\"286\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">24</text>\n<text class=\"yt\" x=\"29\" y=\"258\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">26</text>\n<text class=\"yt\" x=\"29\" y=\"230\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">28</text>\n<text class=\"yt\" x=\"29\" y=\"202\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">30</text>\n<text class=\"yt\" x=\"29\" y=\"174\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">32</text>\n<text class=\"yt\" x=\"29\" y=\"146\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">34</text>\n<text class=\"yt\" x=\"29\" y=\"118\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">36</text>\n<text class=\"yt\" x=\"29\" y=\"90\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">38</text>\n<text class=\"yt\" x=\"29\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">40</text>\n<text class=\"origin\" x=\"29\" y=\"633\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<polyline class=\"graph\" points=\"34,590 62,534 90,478 118,422 146,366 174,226 202,142\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle class=\"gvert\" cx=\"34\" cy=\"590\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"62\" cy=\"534\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"90\" cy=\"478\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"118\" cy=\"422\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"146\" cy=\"366\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"174\" cy=\"226\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"202\" cy=\"142\" r=\"3\" fill=\"#1d4ed8\"/>\n</svg>",
+    "R4_chart": "<!-- chart: kind=bar; orient=v; px_per_square=20; scale=2; top_squares=10; zero at py 264; categories=Ravi|Anil|Sana|Meena; values=18|12|?|8 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 296\" width=\"275\" height=\"296\" role=\"img\" aria-label=\"A vertical bar chart titled “Runs scored”, showing runs for Ravi, Anil, Sana and Meena; one square is 2 runs and the axis is numbered every 2 from 0 to 20; values: Ravi 18, Anil 12, Meena 8; the bar for Sana is drawn 7 squares high, for its value to be worked out with the scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A vertical bar chart titled “Runs scored”, showing runs for Ravi, Anil, Sana and Meena; one square is 2 runs and the axis is numbered every 2 from 0 to 20; values: Ravi 18, Anil 12, Meena 8; the bar for Sana is drawn 7 squares high, for its value to be worked out with the scale.</title>\n<rect class=\"bg\" x=\"0\" y=\"0\" width=\"275\" height=\"296\" fill=\"#ffffff\"/>\n<text class=\"title\" x=\"137.44\" y=\"29\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1f2937\">Runs scored</text>\n<line class=\"grid\" x1=\"36.88\" y1=\"264\" x2=\"260.88\" y2=\"264\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"244\" x2=\"260.88\" y2=\"244\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"224\" x2=\"260.88\" y2=\"224\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"204\" x2=\"260.88\" y2=\"204\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"184\" x2=\"260.88\" y2=\"184\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"164\" x2=\"260.88\" y2=\"164\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"144\" x2=\"260.88\" y2=\"144\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"124\" x2=\"260.88\" y2=\"124\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"104\" x2=\"260.88\" y2=\"104\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"84\" x2=\"260.88\" y2=\"84\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"36.88\" y1=\"64\" x2=\"260.88\" y2=\"64\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<text class=\"axis-name\" x=\"14\" y=\"52\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"#1f2937\">runs</text>\n<text class=\"tick\" x=\"30.88\" y=\"268\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">0</text>\n<text class=\"tick\" x=\"30.88\" y=\"248\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">2</text>\n<text class=\"tick\" x=\"30.88\" y=\"228\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">4</text>\n<text class=\"tick\" x=\"30.88\" y=\"208\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">6</text>\n<text class=\"tick\" x=\"30.88\" y=\"188\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">8</text>\n<text class=\"tick\" x=\"30.88\" y=\"168\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">10</text>\n<text class=\"tick\" x=\"30.88\" y=\"148\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">12</text>\n<text class=\"tick\" x=\"30.88\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">14</text>\n<text class=\"tick\" x=\"30.88\" y=\"108\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">16</text>\n<text class=\"tick\" x=\"30.88\" y=\"88\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">18</text>\n<text class=\"tick\" x=\"30.88\" y=\"68\" font-size=\"12\" text-anchor=\"end\" fill=\"#1f2937\">20</text>\n<text class=\"cat-label\" x=\"64.88\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"Ravi\" fill=\"#1f2937\">Ravi</text>\n<text class=\"cat-label\" x=\"120.88\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"Anil\" fill=\"#1f2937\">Anil</text>\n<text class=\"cat-label\" x=\"176.88\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"Sana\" fill=\"#1f2937\">Sana</text>\n<text class=\"cat-label\" x=\"232.88\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" data-cat=\"Meena\" fill=\"#1f2937\">Meena</text>\n<rect class=\"bar\" data-cat=\"Ravi\" x=\"48.88\" y=\"84\" width=\"32\" height=\"180\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"Anil\" x=\"104.88\" y=\"144\" width=\"32\" height=\"120\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"Sana\" x=\"160.88\" y=\"124\" width=\"32\" height=\"140\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"Meena\" x=\"216.88\" y=\"184\" width=\"32\" height=\"80\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<line class=\"base\" x1=\"36.88\" y1=\"264\" x2=\"260.88\" y2=\"264\" stroke=\"#111827\" stroke-width=\"2\"/>\n<line class=\"vaxis\" x1=\"36.88\" y1=\"264\" x2=\"36.88\" y2=\"64\" stroke=\"#111827\" stroke-width=\"2\"/>\n</svg>",
+    "R6_coordinateGrid": "<!-- grid: 28 px per unit; x = 0 at px 34, x = 6 at px 202; y = 15 at py 58, y = 0 at py 478 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 289 512\" width=\"289\" height=\"512\" role=\"img\" aria-label=\"A rainfall graph drawn on a coordinate grid with d from 0 to 6 and r from 0 to 30; one square across is 1 day and one square up is 2 mm; a graph is drawn in straight sections through (0, 4), (1, 8), (2, 6), (3, 12), the point at d = 4, (5, 14), (6, 10); the r value at d = 4 is to be read from the graph.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A rainfall graph drawn on a coordinate grid with d from 0 to 6 and r from 0 to 30; one square across is 1 day and one square up is 2 mm; a graph is drawn in straight sections through (0, 4), (1, 8), (2, 6), (3, 12), the point at d = 4, (5, 14), (6, 10); the r value at d = 4 is to be read from the graph.</title>\n<text class=\"caption\" x=\"144.5\" y=\"30\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#6b7280\">rainfall graph</text>\n<line class=\"gx\" x1=\"34\" y1=\"58\" x2=\"34\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"62\" y1=\"58\" x2=\"62\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"90\" y1=\"58\" x2=\"90\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"118\" y1=\"58\" x2=\"118\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"146\" y1=\"58\" x2=\"146\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"174\" y1=\"58\" x2=\"174\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gx\" x1=\"202\" y1=\"58\" x2=\"202\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"478\" x2=\"202\" y2=\"478\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"450\" x2=\"202\" y2=\"450\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"422\" x2=\"202\" y2=\"422\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"394\" x2=\"202\" y2=\"394\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"366\" x2=\"202\" y2=\"366\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"338\" x2=\"202\" y2=\"338\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"310\" x2=\"202\" y2=\"310\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"282\" x2=\"202\" y2=\"282\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"254\" x2=\"202\" y2=\"254\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"226\" x2=\"202\" y2=\"226\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"198\" x2=\"202\" y2=\"198\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"170\" x2=\"202\" y2=\"170\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"142\" x2=\"202\" y2=\"142\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"114\" x2=\"202\" y2=\"114\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"86\" x2=\"202\" y2=\"86\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"gy\" x1=\"34\" y1=\"58\" x2=\"202\" y2=\"58\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"axis-x\" x1=\"24\" y1=\"478\" x2=\"214\" y2=\"478\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"220,478 211,473 211,483\" fill=\"#111827\"/>\n<line class=\"axis-y\" x1=\"34\" y1=\"488\" x2=\"34\" y2=\"46\" stroke=\"#111827\" stroke-width=\"2\"/>\n<polygon points=\"34,40 29,49 39,49\" fill=\"#111827\"/>\n<text class=\"axis-name\" x=\"218\" y=\"498\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">d (day)</text>\n<text class=\"axis-name\" x=\"44\" y=\"46\" font-size=\"16\" font-style=\"italic\" fill=\"#1f2937\">r (mm)</text>\n<text class=\"xt\" x=\"62\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">1</text>\n<text class=\"xt\" x=\"90\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"xt\" x=\"118\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">3</text>\n<text class=\"xt\" x=\"146\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"xt\" x=\"174\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">5</text>\n<text class=\"xt\" x=\"202\" y=\"493\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"454\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">2</text>\n<text class=\"yt\" x=\"29\" y=\"426\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">4</text>\n<text class=\"yt\" x=\"29\" y=\"398\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">6</text>\n<text class=\"yt\" x=\"29\" y=\"370\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">8</text>\n<text class=\"yt\" x=\"29\" y=\"342\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">10</text>\n<text class=\"yt\" x=\"29\" y=\"314\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">12</text>\n<text class=\"yt\" x=\"29\" y=\"286\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">14</text>\n<text class=\"yt\" x=\"29\" y=\"258\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">16</text>\n<text class=\"yt\" x=\"29\" y=\"230\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">18</text>\n<text class=\"yt\" x=\"29\" y=\"202\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">20</text>\n<text class=\"yt\" x=\"29\" y=\"174\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">22</text>\n<text class=\"yt\" x=\"29\" y=\"146\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">24</text>\n<text class=\"yt\" x=\"29\" y=\"118\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">26</text>\n<text class=\"yt\" x=\"29\" y=\"90\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">28</text>\n<text class=\"yt\" x=\"29\" y=\"62\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">30</text>\n<text class=\"origin\" x=\"29\" y=\"493\" text-anchor=\"end\" font-size=\"11\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"white\" stroke-width=\"3\">0</text>\n<polyline class=\"graph\" points=\"34,422 62,366 90,394 118,310 146,226 174,282 202,338\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle class=\"gvert\" cx=\"34\" cy=\"422\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"62\" cy=\"366\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"90\" cy=\"394\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"118\" cy=\"310\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"146\" cy=\"226\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"174\" cy=\"282\" r=\"3\" fill=\"#1d4ed8\"/>\n<circle class=\"gvert\" cx=\"202\" cy=\"338\" r=\"3\" fill=\"#1d4ed8\"/>\n</svg>",
+    "R10_chart": "<!-- chart: kind=bar; orient=h; px_per_square=20; scale=2; top_squares=11; zero at px 66.64; categories=mango|banana|guava|papaya; values=16|8|?|20 -->\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 309 246\" width=\"309\" height=\"246\" role=\"img\" aria-label=\"A horizontal bar chart titled “Fruit sold”, showing kg for mango, banana, guava and papaya; one square is 2 kg and the axis is numbered every 2 from 0 to 22; values: mango 16, banana 8, papaya 20; the bar for guava is drawn 6 squares long, for its value to be worked out with the scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal bar chart titled “Fruit sold”, showing kg for mango, banana, guava and papaya; one square is 2 kg and the axis is numbered every 2 from 0 to 22; values: mango 16, banana 8, papaya 20; the bar for guava is drawn 6 squares long, for its value to be worked out with the scale.</title>\n<rect class=\"bg\" x=\"0\" y=\"0\" width=\"309\" height=\"246\" fill=\"#ffffff\"/>\n<text class=\"title\" x=\"154.04\" y=\"29\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1f2937\">Fruit sold</text>\n<line class=\"grid\" x1=\"66.64\" y1=\"44\" x2=\"66.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"86.64\" y1=\"44\" x2=\"86.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"106.64\" y1=\"44\" x2=\"106.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"126.64\" y1=\"44\" x2=\"126.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"146.64\" y1=\"44\" x2=\"146.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"166.64\" y1=\"44\" x2=\"166.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"186.64\" y1=\"44\" x2=\"186.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"206.64\" y1=\"44\" x2=\"206.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"226.64\" y1=\"44\" x2=\"226.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"246.64\" y1=\"44\" x2=\"246.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"266.64\" y1=\"44\" x2=\"266.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<line class=\"grid\" x1=\"286.64\" y1=\"44\" x2=\"286.64\" y2=\"196\" stroke=\"#d1d5db\" stroke-width=\"1\"/>\n<text class=\"tick\" x=\"66.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">0</text>\n<text class=\"tick\" x=\"86.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">2</text>\n<text class=\"tick\" x=\"106.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">4</text>\n<text class=\"tick\" x=\"126.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">6</text>\n<text class=\"tick\" x=\"146.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">8</text>\n<text class=\"tick\" x=\"166.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">10</text>\n<text class=\"tick\" x=\"186.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">12</text>\n<text class=\"tick\" x=\"206.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">14</text>\n<text class=\"tick\" x=\"226.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">16</text>\n<text class=\"tick\" x=\"246.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">18</text>\n<text class=\"tick\" x=\"266.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">20</text>\n<text class=\"tick\" x=\"286.64\" y=\"212\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1f2937\">22</text>\n<text class=\"cat-label\" x=\"58.64\" y=\"67\" font-size=\"12\" text-anchor=\"end\" data-cat=\"mango\" fill=\"#1f2937\">mango</text>\n<text class=\"cat-label\" x=\"58.64\" y=\"105\" font-size=\"12\" text-anchor=\"end\" data-cat=\"banana\" fill=\"#1f2937\">banana</text>\n<text class=\"cat-label\" x=\"58.64\" y=\"143\" font-size=\"12\" text-anchor=\"end\" data-cat=\"guava\" fill=\"#1f2937\">guava</text>\n<text class=\"cat-label\" x=\"58.64\" y=\"181\" font-size=\"12\" text-anchor=\"end\" data-cat=\"papaya\" fill=\"#1f2937\">papaya</text>\n<rect class=\"bar\" data-cat=\"mango\" x=\"66.64\" y=\"51\" width=\"160\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"banana\" x=\"66.64\" y=\"89\" width=\"80\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"guava\" x=\"66.64\" y=\"127\" width=\"120\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<rect class=\"bar\" data-cat=\"papaya\" x=\"66.64\" y=\"165\" width=\"200\" height=\"24\" fill=\"#5a82b3\" stroke=\"#1f2937\" stroke-width=\"1\"/>\n<line class=\"base\" x1=\"66.64\" y1=\"44\" x2=\"66.64\" y2=\"196\" stroke=\"#111827\" stroke-width=\"2\"/>\n<line class=\"vaxis\" x1=\"66.64\" y1=\"196\" x2=\"286.64\" y2=\"196\" stroke=\"#111827\" stroke-width=\"2\"/>\n<text class=\"axis-name\" x=\"176.64\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#1f2937\">kg</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which one is counted, not measured?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the mass of a book"
+        },
+        {
+          "label": "B",
+          "text": "the length of a shelf"
+        },
+        {
+          "label": "C",
+          "text": "the number of books on a shelf"
+        },
+        {
+          "label": "D",
+          "text": "the time to read a book"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the mass of a book. Mass is found by weighing, which is measuring; nothing is counted."
+        },
+        {
+          "label": "B",
+          "text": "Chose the length of a shelf. Length is found with a ruler, which is measuring; nothing is counted."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Books on a shelf are counted one by one, so the number is a count. (bw: no Stage 7 source covers counted and measured data; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the time to read a book. Time is found with a clock, which is measuring; nothing is counted."
+        }
+      ],
+      "retry_hint": "Ask whether you would count it one by one or measure it with a tool."
+    },
+    {
+      "id": "W2",
+      "stem": "Find the median. Data (runs): \\(11\\), \\(4\\), \\(16\\), \\(9\\), \\(6\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) runs"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) runs"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) runs"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) runs"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) runs. Took the middle value of the list as it is printed; put the values in order first, \\(4\\), \\(6\\), \\(9\\), \\(11\\), \\(16\\), and the middle one is \\(9\\) runs."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In order the list is \\(4\\), \\(6\\), \\(9\\), \\(11\\), \\(16\\), and the middle value is \\(9\\) runs."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\) runs. Took the smallest from the largest \\((16 − 4 = 12)\\), which gives the range; the median is the middle value in order, \\(9\\) runs."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(11\\) runs. Counted to the fourth value in order; the middle of five values is the third, \\(9\\) runs."
+        }
+      ],
+      "retry_hint": "Once the list is in order, look for the value with two values on each side of it."
+    },
+    {
+      "id": "W3",
+      "stem": "\\(3\\) bundles of \\(5\\) pencils and \\(1\\) more. How many pencils?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) pencils"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) pencils"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) pencils"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) pencils"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3\\) bundles of \\(5\\) pencils are \\(15\\) pencils, and \\(1\\) more pencil makes \\(15 + 1 = 16\\) pencils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) pencils. Counted the \\(3\\) bundles of \\(5\\) pencils and left out the \\(1\\) more pencil. \\(15 + 1 = 16\\) pencils."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) pencils. Added the numbers in the sentence, \\(3 + 5 + 1 = 9\\), instead of counting the bundles in fives. Each bundle holds \\(5\\) pencils, so \\(3\\) bundles are \\(15\\) pencils and \\(1\\) more makes \\(16\\) pencils."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) pencils. Counted each bundle as \\(1\\) pencil, \\(3 + 1 = 4\\). A bundle holds \\(5\\) pencils, so \\(3\\) bundles are \\(15\\) pencils and \\(15 + 1 = 16\\) pencils."
+        }
+      ],
+      "retry_hint": "Count the bundles in fives first, then add the pencils that are on their own."
+    },
+    {
+      "id": "W4",
+      "stem": "How many pupils chose a drink in all? Table: tea \\(12\\), coffee \\(8\\), milk \\(7\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(15\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\) pupils"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) pupils. Added tea and coffee, \\(12 + 8 = 20\\), and left milk out; every drink counts: \\(12 + 8 + 7 = 27\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) pupils. Took the biggest count, tea, and did not add the others; the total is \\(12 + 8 + 7 = 27\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(15\\) pupils. Added coffee and milk, \\(8 + 7 = 15\\), and left tea out; every drink counts: \\(12 + 8 + 7 = 27\\) pupils."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Every drink counts, so the total is \\(12 + 8 + 7 = 27\\) pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        }
+      ],
+      "retry_hint": "Add the counts of all three drinks."
+    },
+    {
+      "id": "W5",
+      "stem": "Find the mode. Data (goals): \\(2\\), \\(5\\), \\(3\\), \\(5\\), \\(1\\), \\(5\\), \\(4\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) goals"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) goals"
+        },
+        {
+          "label": "C",
+          "text": "\\(25\\) goals"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) goals"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) goals. Gave how many times \\(5\\) appears (\\(3\\) times) and not the value; the mode is the value itself, \\(5\\) goals."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The value \\(5\\) appears \\(3\\) times, more than any other value, so the mode is \\(5\\) goals."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25\\) goals. Added all the values \\((2 + 5 + 3 + 5 + 1 + 5 + 4 = 25)\\); the mode is the value that appears most often, \\(5\\) goals."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) goals. Gave the middle value of the sorted list (\\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(5\\), \\(5\\)); the mode is the value that appears most often, \\(5\\) goals."
+        }
+      ],
+      "retry_hint": "Tally how many times each value is written."
+    },
+    {
+      "id": "W6",
+      "stem": "A mark has \\(3\\) tens and \\(8\\) ones. Find the mark.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(83\\) marks"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) marks"
+        },
+        {
+          "label": "C",
+          "text": "\\(38\\) marks"
+        },
+        {
+          "label": "D",
+          "text": "\\(308\\) marks"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(83\\) marks. Wrote the ones digit first; the tens digit comes first, so \\(3\\) tens and \\(8\\) ones is \\(38\\) marks."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\) marks. Added the two digits, \\(3 + 8 = 11\\), instead of writing them side by side; \\(3\\) tens and \\(8\\) ones is \\(38\\) marks."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The \\(3\\) tens are written first and the \\(8\\) ones second, so the mark is \\(38\\) marks."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(308\\) marks. Put a zero between the digits as if the \\(3\\) were hundreds; \\(3\\) tens is \\(30\\), and \\(30 + 8 = 38\\) marks."
+        }
+      ],
+      "retry_hint": "Write the tens digit first and the ones digit after it."
+    },
+    {
+      "id": "W7",
+      "stem": "Which way of collecting data asks people questions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a database, stored records"
+        },
+        {
+          "label": "B",
+          "text": "an observation, watching and counting"
+        },
+        {
+          "label": "C",
+          "text": "an experiment, changing one thing"
+        },
+        {
+          "label": "D",
+          "text": "a survey, asking people"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a database, stored records. A database already holds records; nobody is asked anything new."
+        },
+        {
+          "label": "B",
+          "text": "Chose an observation, watching and counting. An observer watches and counts; nobody is asked anything."
+        },
+        {
+          "label": "C",
+          "text": "Chose an experiment, changing one thing. An experiment changes one thing and records what happens; it does not ask questions."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A survey collects data by asking each person the same questions. (bw: no Stage 7 source covers ways of collecting data; new at Stage 8.)"
+        }
+      ],
+      "retry_hint": "Pick the way where the people give the answers."
+    },
+    {
+      "id": "W8",
+      "stem": "Find the range. Data (kg): \\(18\\), \\(7\\), \\(41\\), \\(12\\), \\(21\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(34\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(48\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(41\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) kg"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The largest value is \\(41\\) kg and the smallest is \\(7\\) kg, so the range is \\(41 − 7 = 34\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(48\\) kg. Added the largest and smallest values \\((41 + 7 = 48)\\); the range takes the smallest away, \\(41 − 7 = 34\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(41\\) kg. Gave the largest value; the range also uses the smallest value, \\(41 − 7 = 34\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\) kg. Took the last value in the list away from the largest \\((41 − 21 = 20)\\); the smallest value is \\(7\\) kg, so \\(41 − 7 = 34\\) kg."
+        }
+      ],
+      "retry_hint": "Find the two values in the list that are furthest apart."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Shoe sizes come in whole sizes. Which type of data?",
+      "options": [
+        {
+          "label": "A",
+          "text": "shoe size: categorical data"
+        },
+        {
+          "label": "B",
+          "text": "shoe size: discrete data"
+        },
+        {
+          "label": "C",
+          "text": "shoe size: continuous data"
+        },
+        {
+          "label": "D",
+          "text": "shoe size: ranked data"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose shoe size: categorical data. Took sizes for labels like colours; a size is a number that is counted in whole steps, so it is discrete."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Shoe sizes come in whole steps that are counted, with no sizes between, so the data are discrete. (bw: no Stage 7 source covers the type of data; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose shoe size: continuous data. Treated sizes as measured on a smooth scale; sizes come in whole steps that are counted, so they are discrete."
+        },
+        {
+          "label": "D",
+          "text": "Chose shoe size: ranked data. Used the order of the sizes as the type; the type here is decided by counting or measuring, and whole sizes are counted, so discrete."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Which group has the greater median? Data A (runs): \\(14\\), \\(8\\), \\(20\\), \\(11\\), \\(6\\) Data B (runs): \\(9\\), \\(15\\), \\(7\\), \\(18\\), \\(12\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "A has the greater median (\\(20\\) runs to \\(7\\) runs)"
+        },
+        {
+          "label": "B",
+          "text": "A has the greater median (\\(20\\) runs to \\(18\\) runs)"
+        },
+        {
+          "label": "C",
+          "text": "B has the greater median (\\(15\\) runs to \\(14\\) runs)"
+        },
+        {
+          "label": "D",
+          "text": "B has the greater median (\\(12\\) runs to \\(11\\) runs)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the answer with medians \\(20\\) runs and \\(7\\) runs. Took the middle value of each list as it is printed; in order A is \\(6\\), \\(8\\), \\(11\\), \\(14\\), \\(20\\) and B is \\(7\\), \\(9\\), \\(12\\), \\(15\\), \\(18\\), so the medians are \\(11\\) runs and \\(12\\) runs."
+        },
+        {
+          "label": "B",
+          "text": "Chose the answer with medians \\(20\\) runs and \\(18\\) runs. Compared the largest values; the median is the middle value in order, \\(11\\) runs for A and \\(12\\) runs for B."
+        },
+        {
+          "label": "C",
+          "text": "Chose the answer with medians \\(15\\) runs and \\(14\\) runs. Took the second-largest value of each list; the middle of five values is the third in order, \\(12\\) runs for B and \\(11\\) runs for A."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In order A is \\(6\\), \\(8\\), \\(11\\), \\(14\\), \\(20\\), so its median is \\(11\\) runs; B is \\(7\\), \\(9\\), \\(12\\), \\(15\\), \\(18\\), so its median is \\(12\\) runs; B is greater. (bw: no Stage 7 source covers comparing two distributions; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Pupils chose a drink. How many pupils in all? Table: tea \\(12\\), coffee \\(8\\), milk \\(26\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(46\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(26\\) pupils"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(38\\) pupils. Added tea and milk, \\(12 + 26 = 38\\), and left out the coffee row. All three rows count: \\(12 + 8 + 26 = 46\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(34\\) pupils. Added coffee and milk, \\(8 + 26 = 34\\), and left out the tea row. All three rows count: \\(12 + 8 + 26 = 46\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Every pupil is in one row, so add all three counts: \\(12 + 8 + 26 = 46\\) pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(26\\) pupils. Gave the largest count, the milk row, as if it were the total. The total adds every row: \\(12 + 8 + 26 = 46\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "diagram": "D4_chart",
+      "stem": "How many votes did lassi get?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22\\) votes"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) votes"
+        },
+        {
+          "label": "C",
+          "text": "\\(24\\) votes"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) votes"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The lassi bar is \\(11\\) squares high and each square is \\(2\\) votes, so \\(11 × 2 = 22\\) votes. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(11\\) votes. Counted the \\(11\\) squares and gave the number of squares; each square is \\(2\\) votes, so \\(11 × 2 = 22\\) votes."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24\\) votes. Read the gridline one square above the end of the bar, \\(12\\) squares; the bar ends at \\(11\\) squares, so \\(22\\) votes."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(18\\) votes. Read the juice bar beside lassi; the question asks about the lassi bar, which is \\(22\\) votes."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Find the median. Data (runs): \\(4\\), \\(8\\), \\(10\\), \\(15\\), \\(28\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(13\\) runs"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) runs"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) runs"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) runs"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(13\\) runs. Found the mean (\\(4 + 8 + 10 + 15 + 28 = 65\\), then \\(65 ÷ 5 = 13\\)); the median is the middle value of the list, \\(10\\) runs."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) runs. Halved \\(5\\) and stopped at \\(2\\), taking the 2nd value; with \\(5\\) values the middle is the 3rd, \\(10\\) runs."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) runs. Gave the place of the middle value (the 3rd) and not the value; the 3rd value is \\(10\\) runs."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The list is in order and has \\(5\\) values, so the middle one is the 3rd value, \\(10\\) runs. (bw: mode, median, mean and range, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Find the greatest mass of a parcel. Stem-and-leaf: \\(1\\) | \\(3\\) \\(6\\); \\(2\\) | \\(1\\) \\(4\\) \\(4\\) \\(8\\); \\(3\\) | \\(2\\) \\(5\\) \\(8\\) Key: \\(2\\) | \\(1\\) means \\(21\\) kg",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(38\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(35\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\) kg"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\) kg. Took the last leaf alone and ignored its stem; the last row has stem \\(3\\), so the leaf \\(8\\) stands for \\(38\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The last row has the greatest stem, \\(3\\), and its greatest leaf is \\(8\\), so the greatest mass is \\(38\\) kg. (bw: no Stage 7 source covers reading a value from a stem-and-leaf diagram; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(35\\) kg. Took the middle value of the last row; the greatest value is the last leaf of that row, so the mass is \\(38\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(32\\) kg. Took the first value of the last row; the leaves rise along the row, so the greatest is the last one, \\(8\\), and the mass is \\(38\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Which question pushes people to one answer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Everyone loves cricket, so do you play it?"
+        },
+        {
+          "label": "B",
+          "text": "How many days a week do you play sport?"
+        },
+        {
+          "label": "C",
+          "text": "Which sport do you like best?"
+        },
+        {
+          "label": "D",
+          "text": "Which games do you play at lunch?"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Saying everyone loves cricket pushes the pupil to answer yes, so the question is leading. (bw: no Stage 7 source covers leading questions; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the days-a-week question. This asks for a number and hints at nothing; the leading question tells the pupil what to say."
+        },
+        {
+          "label": "C",
+          "text": "Chose the best-liked sport question. This lets the pupil name any sport, so it does not push; the leading question is the one that says everyone loves cricket."
+        },
+        {
+          "label": "D",
+          "text": "Chose the lunch games question. This is open and plain; the question that pushes is the one that says everyone loves cricket."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Which group has the greater range? Data A (marks): \\(30\\), \\(18\\), \\(25\\), \\(12\\), \\(20\\) Data B (marks): \\(31\\), \\(27\\), \\(24\\), \\(29\\), \\(26\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "B has the greater range (\\(31\\) marks to \\(30\\) marks)"
+        },
+        {
+          "label": "B",
+          "text": "B has the greater range (\\(27\\) marks to \\(20\\) marks)"
+        },
+        {
+          "label": "C",
+          "text": "A has the greater range (\\(18\\) marks to \\(7\\) marks)"
+        },
+        {
+          "label": "D",
+          "text": "B has the greater range (\\(137\\) marks to \\(105\\) marks)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the answer with values \\(31\\) marks and \\(30\\) marks. Compared the largest value of each group; the range is the largest minus the smallest, \\(30 − 12 = 18\\) marks for A and \\(31 − 24 = 7\\) marks for B."
+        },
+        {
+          "label": "B",
+          "text": "Chose the answer with values \\(27\\) marks and \\(20\\) marks. Compared the medians, which are the middle values; the ranges are \\(18\\) marks and \\(7\\) marks."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The range of A is \\(30 − 12 = 18\\) marks and the range of B is \\(31 − 24 = 7\\) marks, so A has the greater range. (bw: no Stage 7 source covers comparing two distributions; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the answer with values \\(137\\) marks and \\(105\\) marks. Compared the totals of the two groups; the range is the largest minus the smallest, so A has \\(18\\) marks and B has \\(7\\) marks."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Pupils chose a colour. How many chose blue? Tally: red ||||/ |||, blue ||||/ ||||/ |, green ||||/ ||",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(11\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) pupils"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(9\\) pupils. Counted each struck bundle as \\(4\\), so \\(4 + 4 + 1 = 9\\). A struck bundle is \\(5\\) strokes, so blue is \\(5 + 5 + 1 = 11\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\) pupils. Counted the two bundles, \\(5 + 5 = 10\\), and left out the single stroke after them. Blue is \\(5 + 5 + 1 = 11\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Blue has two struck bundles of \\(5\\) and \\(1\\) more stroke: \\(5 + 5 + 1 = 11\\) pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) pupils. Read the red tally, \\(5 + 3 = 8\\), instead of the blue tally. Blue is \\(5 + 5 + 1 = 11\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "What fraction of the pupils chose tea? Pie (\\(24\\) pupils): tea \\(120\\)°, milk \\(60\\)°, juice \\(180\\)°",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(\\frac{1}{6}\\) of the pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\frac{1}{2}\\) of the pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(\\frac{2}{3}\\) of the pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(\\frac{1}{3}\\) of the pupils"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(\\frac{1}{6}\\) of the pupils. Used the milk sector, \\(60\\)° out of \\(360\\)°; tea is \\(120\\)°, and \\(120 ÷ 360 = \\frac{1}{3}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\frac{1}{2}\\) of the pupils. Used the juice sector, \\(180\\)° out of \\(360\\)°; tea is \\(120\\)°, and \\(120 ÷ 360 = \\frac{1}{3}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(\\frac{2}{3}\\) of the pupils. Added the milk and juice sectors, \\(60 + 180 = 240\\)°, and wrote \\(240 ÷ 360 = \\frac{2}{3}\\), which is the other two drinks; tea is \\(120\\)°, and \\(120 ÷ 360 = \\frac{1}{3}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The whole pie is \\(360\\)° and tea is \\(120\\)° of it, so tea is \\(120 ÷ 360 = \\frac{1}{3}\\) of the pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Find the mean. Data (marks): \\(11\\), \\(14\\), \\(17\\), \\(18\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\) marks"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) marks"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) marks"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) marks"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(60\\) marks. Stopped at the total \\((11 + 14 + 17 + 18 = 60)\\); the mean shares the total between the \\(4\\) values, \\(60 ÷ 4 = 15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The total is \\(11 + 14 + 17 + 18 = 60\\) and there are \\(4\\) values, so \\(60 ÷ 4 = 15\\) marks. (bw: mode, median, mean and range, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) marks. Divided the total by \\(3\\) \\((60 ÷ 3 = 20)\\), one fewer than the number of values; there are \\(4\\) values, so \\(60 ÷ 4 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) marks. Found the range \\((18 − 11 = 7)\\); the mean is the total shared between the values, \\(60 ÷ 4 = 15\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Which display best shows a river's depth over a month?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a line graph of the river's depth each day"
+        },
+        {
+          "label": "B",
+          "text": "a stem-and-leaf diagram of the river's depth each day"
+        },
+        {
+          "label": "C",
+          "text": "an infographic with the deepest day only"
+        },
+        {
+          "label": "D",
+          "text": "a pie chart of the river's depth each day"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A line graph joins the readings in time order, so it shows how the depth rises and falls from day to day. (bw: no Stage 7 source covers choosing a display for change over time; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose a stem-and-leaf diagram of the river's depth each day. A stem-and-leaf diagram lists the values in order of size and loses which day each came on; a line graph keeps the days in order."
+        },
+        {
+          "label": "C",
+          "text": "Chose an infographic with the deepest day only. An infographic with one fact hides every other day; to follow the depth day by day, draw a line graph."
+        },
+        {
+          "label": "D",
+          "text": "Chose a pie chart of the river's depth each day. A pie chart splits one whole into parts; it cannot follow a depth from one day to the next, so a line graph is the display for change over time."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Every 10th name on a class list is chosen. Which sampling method?",
+      "options": [
+        {
+          "label": "A",
+          "text": "every 10th name on a class list: random sample"
+        },
+        {
+          "label": "B",
+          "text": "every 10th name on a class list: stratified sample"
+        },
+        {
+          "label": "C",
+          "text": "every 10th name on a class list: convenience sample"
+        },
+        {
+          "label": "D",
+          "text": "every 10th name on a class list: systematic sample"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose every 10th name on a class list: random sample. A random sample gives every name an equal chance by chance; taking every 10th name follows a fixed pattern, so it is systematic."
+        },
+        {
+          "label": "B",
+          "text": "Chose every 10th name on a class list: stratified sample. A stratified sample takes some from each group; the list is not split into groups, so it is systematic."
+        },
+        {
+          "label": "C",
+          "text": "Chose every 10th name on a class list: convenience sample. A convenience sample takes whoever is easy to reach; here a fixed rule picks the names, so it is systematic."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Choosing names at a fixed gap from a list is a systematic sample. (bw: no Stage 7 source covers sampling methods; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Which group has the greater range? Data A (cm): \\(21\\), \\(43\\), \\(30\\), \\(27\\), \\(39\\) Data B (cm): \\(32\\), \\(35\\), \\(29\\), \\(37\\), \\(33\\), \\(31\\), \\(34\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "B has the greater range (\\(231\\) cm to \\(160\\) cm)"
+        },
+        {
+          "label": "B",
+          "text": "A has the greater range (\\(22\\) cm to \\(8\\) cm)"
+        },
+        {
+          "label": "C",
+          "text": "A has the greater range (\\(43\\) cm to \\(37\\) cm)"
+        },
+        {
+          "label": "D",
+          "text": "B has the greater range (\\(33\\) cm to \\(30\\) cm)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the answer with values \\(231\\) cm and \\(160\\) cm. Compared the totals, and B has more values to add up; the range is the largest minus the smallest, \\(43 − 21 = 22\\) cm for A and \\(37 − 29 = 8\\) cm for B."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The range of A is \\(43 − 21 = 22\\) cm and the range of B is \\(37 − 29 = 8\\) cm, so A has the greater range even though B has more values. (bw: no Stage 7 source covers comparing two distributions; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the answer with values \\(43\\) cm and \\(37\\) cm. Compared only the largest values; the smallest values matter too: the ranges are \\(22\\) cm and \\(8\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose the answer with values \\(33\\) cm and \\(30\\) cm. Compared the medians, the middle values in order; the ranges are \\(22\\) cm and \\(8\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Pupils chose tea or coffee. How many chose coffee? Table: tea \\(13\\), coffee ☐, total \\(29\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(29\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\) pupils"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The total is tea and coffee together, so coffee is the total take away tea: \\(29 − 13 = 16\\) pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(29\\) pupils. Gave the total as the number for coffee. The total is tea and coffee together, so coffee is \\(29 − 13 = 16\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(42\\) pupils. Added the tea count and the total, \\(13 + 29 = 42\\). The total already includes tea, so coffee is the rest: \\(29 − 13 = 16\\) pupils."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(13\\) pupils. Read the tea count instead of the missing coffee count. Coffee is the rest of the total: \\(29 − 13 = 16\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "How many pupils chose tea? Pie (\\(24\\) pupils): tea \\(180\\)°, milk \\(90\\)°, juice \\(90\\)°",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) pupils"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8\\) pupils. Shared the \\(24\\) pupils equally among the three sectors, \\(24 ÷ 3 = 8\\); the sectors are not equal, and tea is \\(180\\)° of \\(360\\)°, half the pie: \\(24 ÷ 2 = 12\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) pupils. Used a \\(90\\)° sector, a quarter of the pie, \\(24 ÷ 4 = 6\\); tea is \\(180\\)°, half the pie: \\(24 ÷ 2 = 12\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Tea is \\(180\\)° of \\(360\\)°, half the pie, so \\(24 ÷ 2 = 12\\) pupils. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(24\\) pupils. Gave the number of pupils in the whole pie; tea is only half of it: \\(24 ÷ 2 = 12\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Find the mode. Data (kg): \\(15\\), \\(6\\), \\(8\\), \\(15\\), \\(4\\), \\(8\\), \\(15\\), \\(2\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) kg"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) kg. Gave how many times \\(15\\) appears (\\(3\\) times) and not the value; the mode is the value itself, \\(15\\) kg."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) kg. Picked a value that repeats, but \\(8\\) appears \\(2\\) times and \\(15\\) appears \\(3\\) times; the mode is \\(15\\) kg."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) kg. Found the range \\((15 − 2 = 13)\\); the mode is the value that appears most often, \\(15\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The value \\(15\\) appears \\(3\\) times and \\(8\\) appears \\(2\\) times; no other value repeats, so the mode is \\(15\\) kg. (bw: mode, median, mean and range, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "diagram": "D18_coordinateGrid",
+      "stem": "The scatter graph shows study hours and marks. Which statement fits?",
+      "options": [
+        {
+          "label": "A",
+          "text": "negative relationship: more study hours, fewer marks"
+        },
+        {
+          "label": "B",
+          "text": "no relationship: study hours do not change the marks"
+        },
+        {
+          "label": "C",
+          "text": "positive relationship: more study hours, more marks"
+        },
+        {
+          "label": "D",
+          "text": "negative relationship: fewer study hours, more marks"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose negative relationship: more study hours, fewer marks. Read the dots as falling; they climb from the lower left to the upper right, so marks rise with study hours."
+        },
+        {
+          "label": "B",
+          "text": "Chose no relationship: study hours do not change the marks. The dots are not spread about with no pattern; they run steadily up to the right, so the marks do depend on the study hours."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The dots climb from the lower left to the upper right, so more study hours go with more marks. (bw: no Stage 7 source covers the relationship shown by a scatter graph; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose negative relationship: fewer study hours, more marks. Turned the pattern round; the pupils with the fewest study hours have the lowest marks, so the relationship is positive."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Which collects data on the favourite lunch of a class?",
+      "options": [
+        {
+          "label": "A",
+          "text": "an observation: count the pupils wearing a cap"
+        },
+        {
+          "label": "B",
+          "text": "a survey: ask each pupil to name a favourite lunch"
+        },
+        {
+          "label": "C",
+          "text": "a database: look up the school's cricket results"
+        },
+        {
+          "label": "D",
+          "text": "an experiment: weigh each pupil's lunch box"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose an observation: count the pupils wearing a cap. This collects data on caps; lunch is not part of it, so asking each pupil is needed."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Favourite lunch is an opinion, so the pupils must be asked, which is a survey. (bw: no Stage 7 source covers choosing a way to collect data; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose a database: look up the school's cricket results. Cricket results hold no data on lunch, so they cannot answer the question."
+        },
+        {
+          "label": "D",
+          "text": "Chose an experiment: weigh each pupil's lunch box. Weighing gives masses, not what a pupil likes best, so it does not answer the question."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Which group has the greater median? Data A (runs): \\(15\\), \\(6\\), \\(20\\), \\(9\\), \\(4\\), \\(17\\) Data B (runs): \\(17\\), \\(9\\), \\(15\\), \\(6\\), \\(13\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "B has the greater median (\\(13\\) runs to \\(12\\) runs)"
+        },
+        {
+          "label": "B",
+          "text": "A has the greater median (\\(15\\) runs to \\(13\\) runs)"
+        },
+        {
+          "label": "C",
+          "text": "A has the greater median (\\(20\\) runs to \\(17\\) runs)"
+        },
+        {
+          "label": "D",
+          "text": "A has the greater median (\\(71\\) runs to \\(60\\) runs)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In order A is \\(4\\), \\(6\\), \\(9\\), \\(15\\), \\(17\\), \\(20\\) with median \\((9 + 15) ÷ 2 = 12\\) runs, and B is \\(6\\), \\(9\\), \\(13\\), \\(15\\), \\(17\\) with median \\(13\\) runs, so B is greater. (bw: no Stage 7 source covers comparing two distributions; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the answer with medians \\(15\\) runs and \\(13\\) runs. Took the larger of the two middle values of A; with six values the median is the mean of the two middle ones, \\((9 + 15) ÷ 2 = 12\\) runs."
+        },
+        {
+          "label": "C",
+          "text": "Chose the answer with values \\(20\\) runs and \\(17\\) runs. Compared the largest values; the medians are \\(12\\) runs and \\(13\\) runs."
+        },
+        {
+          "label": "D",
+          "text": "Chose the answer with values \\(71\\) runs and \\(60\\) runs. Compared the totals of the groups; the median is the middle value in order, \\(12\\) runs for A and \\(13\\) runs for B."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Pupils chose a sport. How many boys are there? Table: Boys — cricket \\(12\\), kabaddi \\(9\\), total \\(21\\); Girls — cricket \\(8\\), kabaddi \\(10\\), total \\(18\\); total — cricket \\(20\\), kabaddi \\(19\\), total \\(39\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) boys"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\) boys"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\) boys"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\) boys"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) boys. Read the cricket column total, which counts the girls who chose cricket as well. The boys are one row, and the row total for boys is \\(21\\) boys."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\) boys. Read the row total for the girls instead of the boys. The row total for the boys is \\(21\\) boys."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The boys are one row, so their row total is the number to read: \\(21\\) boys. (bw: no Stage 7 source covers reading a row total of a two-way table; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\) boys. Read only the first cell of the boys row, the boys who chose cricket. The row total counts both cells: \\(12 + 9 = 21\\) boys."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "diagram": "D22_chart",
+      "stem": "How many books are there in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(36\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(39\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(42\\) books"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(36\\) books. Added the three bars that show their values, \\(10 + 16 + 10 = 36\\), and left the English bar out; it is \\(3\\) squares of \\(2\\) books, so the total is \\(42\\) books."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(16\\) books. Gave the tallest bar, Hindi, and did not add the others; the total is \\(10 + 16 + 6 + 10 = 42\\) books."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(39\\) books. Added \\(3\\), the number of squares of the English bar, instead of its books; \\(3 × 2 = 6\\) books, so the total is \\(42\\) books."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The English bar is \\(3\\) squares and each square is \\(2\\) books, so it is \\(6\\) books; the total is \\(10 + 16 + 6 + 10 = 42\\) books. (bw: tally and frequency tables, bar charts, double bar charts and pie charts, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Find the range. Data (cm): \\(24\\), \\(9\\), \\(39\\), \\(18\\), \\(31\\), \\(14\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(39\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(25\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The largest value is \\(39\\) cm and the smallest is \\(9\\) cm, so the range is \\(39 − 9 = 30\\) cm. (bw: mode, median, mean and range, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(39\\) cm. Gave the largest value; the range is the largest minus the smallest, \\(39 − 9 = 30\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) cm. Added the largest and smallest values \\((39 + 9 = 48)\\); the range is their difference, \\(39 − 9 = 30\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(25\\) cm. Took the last value as the smallest \\((39 − 14 = 25)\\); the smallest value in the list is \\(9\\) cm, so the range is \\(39 − 9 = 30\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "diagram": "D24_coordinateGrid",
+      "stem": "The graph shows a plant's height. Find the height at week \\(5\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(34\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) cm. Counted the squares up to the corner, \\(14\\), but each square is \\(2\\) cm; \\(14 × 2 = 28\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The corner at week \\(5\\) is \\(14\\) squares up and each square is \\(2\\) cm, so the height is \\(14 × 2 = 28\\) cm. (bw: no Stage 7 source covers reading a value from a line graph; new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(18\\) cm. Read the corner at week \\(4\\), the one before; the corner at week \\(5\\) is higher, at \\(28\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(34\\) cm. Read the corner at week \\(6\\), the one after; the corner at week \\(5\\) is lower, at \\(28\\) cm."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Which collects data on the cars passing the gate this hour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a survey: ask each pupil how they travel"
+        },
+        {
+          "label": "B",
+          "text": "a database: look up last year's gate records"
+        },
+        {
+          "label": "C",
+          "text": "an experiment: change the gate timing for a week"
+        },
+        {
+          "label": "D",
+          "text": "an observation: count the cars at the gate for an hour"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a survey: ask each pupil how they travel. Pupils report their own travel, not the cars that pass the gate, so counting at the gate is needed."
+        },
+        {
+          "label": "B",
+          "text": "Chose a database: look up last year's gate records. These records are old and show other days, not the cars passing this hour, so counting at the gate is needed."
+        },
+        {
+          "label": "C",
+          "text": "Chose an experiment: change the gate timing for a week. Changing the timing alters what happens and does not count the cars in an hour."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The cars can be seen and counted as they pass, so watching the gate is an observation. (bw: earlier in this chapter the same skill was used for choosing a way to collect data.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Which group has the greater median? Data Boys (marks): \\(36\\), \\(10\\), \\(31\\), \\(40\\), \\(18\\), \\(25\\) Data Girls (marks): \\(33\\), \\(15\\), \\(38\\), \\(29\\), \\(24\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Girls have the greater median (\\(38\\) marks to \\(28\\) marks)"
+        },
+        {
+          "label": "B",
+          "text": "Girls have the greater median (\\(29\\) marks to \\(28\\) marks)"
+        },
+        {
+          "label": "C",
+          "text": "Boys have the greater median (\\(31\\) marks to \\(29\\) marks)"
+        },
+        {
+          "label": "D",
+          "text": "Boys have the greater median (\\(30\\) marks to \\(23\\) marks)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the answer with medians \\(38\\) marks and \\(28\\) marks. Took the middle value of the Girls list as it is printed \\((38)\\); in order it is \\(15\\), \\(24\\), \\(29\\), \\(33\\), \\(38\\) and the median is \\(29\\) marks."
+        },
+        {
+          "label": "B",
+          "text": "Correct. In order Boys is \\(10\\), \\(18\\), \\(25\\), \\(31\\), \\(36\\), \\(40\\) with median \\((25 + 31) ÷ 2 = 28\\) marks, and Girls is \\(15\\), \\(24\\), \\(29\\), \\(33\\), \\(38\\) with median \\(29\\) marks, so Girls are greater. (bw: earlier in this chapter the same skill was used for comparing two distributions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose the answer with medians \\(31\\) marks and \\(29\\) marks. Took the larger of the two middle values of Boys; with six values the median is the mean of the two middle ones, \\((25 + 31) ÷ 2 = 28\\) marks."
+        },
+        {
+          "label": "D",
+          "text": "Chose the answer with values \\(30\\) marks and \\(23\\) marks. Gave the range of each group (\\(40 − 10 = 30\\) and \\(38 − 15 = 23\\)), which measures spread, not the middle value."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Fruits were sold. How many were sold in the morning? Table: Morning — apples \\(9\\), mangoes \\(7\\), total \\(16\\); Evening — apples \\(8\\), mangoes \\(4\\), total \\(12\\); total — apples \\(17\\), mangoes \\(11\\), total \\(28\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) fruits"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) fruits"
+        },
+        {
+          "label": "C",
+          "text": "\\(33\\) fruits"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\) fruits"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The morning is one row, so its row total is the number to read: \\(16\\) fruits. (bw: earlier in this chapter the same skill was used for reading a row total of a two-way table.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\) fruits. Read the grand total, which counts the evening fruits as well. The morning is one row, and its row total is \\(16\\) fruits."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(33\\) fruits. Added the morning row total \\(16\\) to the apples column total \\(17\\), \\(16 + 17 = 33\\). Only the morning row is asked for: \\(16\\) fruits."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\) fruits. Read the row total for the evening instead of the morning. The row total for the morning is \\(16\\) fruits."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "diagram": "R4_chart",
+      "stem": "How many runs were scored in all?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(54\\) runs"
+        },
+        {
+          "label": "B",
+          "text": "\\(38\\) runs"
+        },
+        {
+          "label": "C",
+          "text": "\\(52\\) runs"
+        },
+        {
+          "label": "D",
+          "text": "\\(50\\) runs"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(54\\) runs. Read the Sana bar one square too high, \\(8\\) squares or \\(16\\) runs; it ends at \\(7\\) squares, \\(14\\) runs, so the total is \\(52\\) runs."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(38\\) runs. Added the three bars that show their values, \\(18 + 12 + 8 = 38\\), and left the Sana bar out; the bar is \\(7\\) squares, \\(14\\) runs, so the total is \\(52\\) runs."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The Sana bar is \\(7\\) squares of \\(2\\) runs, so \\(14\\) runs; the total is \\(18 + 12 + 14 + 8 = 52\\) runs. (bw: earlier in this chapter the same skill was used for the total of a bar chart with one bar read against the scale.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(50\\) runs. Copied the Anil bar, \\(12\\) runs, for the Sana bar; the Sana bar is \\(7\\) squares, \\(14\\) runs, so the total is \\(52\\) runs."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Find the range. Data (marks): \\(27\\), \\(6\\), \\(41\\), \\(14\\), \\(20\\), \\(11\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(41\\) marks"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\) marks"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) marks"
+        },
+        {
+          "label": "D",
+          "text": "\\(17\\) marks"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(41\\) marks. Gave the largest mark; the range is the largest minus the smallest, \\(41 − 6 = 35\\) marks."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The largest mark is \\(41\\) and the smallest is \\(6\\), so the range is \\(41 − 6 = 35\\) marks. (bw: earlier in this chapter the same skill was used for the range of a list.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\) marks. Took the gap between the two largest marks \\((41 − 27 = 14)\\); the range uses the largest and the smallest marks, \\(41 − 6 = 35\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(17\\) marks. Found the median of the sorted list \\(((14 + 20) ÷ 2 = 17)\\); the range is the largest minus the smallest, \\(41 − 6 = 35\\) marks."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "diagram": "R6_coordinateGrid",
+      "stem": "A village's rainfall is graphed. Find the rainfall on day \\(4\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14\\) mm"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\) mm"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) mm"
+        },
+        {
+          "label": "D",
+          "text": "\\(18\\) mm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(14\\) mm. Read the corner on day \\(5\\) instead of day \\(4\\); the corner on day \\(4\\) is \\(9\\) squares up, which is \\(18\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\) mm. Read the top line of the grid; the corner on day \\(4\\) is lower, at \\(18\\) mm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) mm. Counted the squares up to the corner, \\(9\\), but each square is \\(2\\) mm; \\(9 × 2 = 18\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The corner on day \\(4\\) is \\(9\\) squares up and each square is \\(2\\) mm, so the rainfall is \\(9 × 2 = 18\\) mm. (bw: earlier in this chapter the same skill was used for reading a value from a line graph.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Time to run \\(100\\) m is measured. Which type of data is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "time to run \\(100\\) m: discrete data"
+        },
+        {
+          "label": "B",
+          "text": "time to run \\(100\\) m: categorical data"
+        },
+        {
+          "label": "C",
+          "text": "time to run \\(100\\) m: continuous data"
+        },
+        {
+          "label": "D",
+          "text": "time to run \\(100\\) m: time data"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose time to run \\(100\\) m: discrete data. Read the times on a clock to a whole second and called them counted; a time is measured and can be any value between, so it is continuous."
+        },
+        {
+          "label": "B",
+          "text": "Chose time to run \\(100\\) m: categorical data. Took the times for labels; each time is a number found by measuring, so it is continuous."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Time is measured on a smooth scale and can take any value between two readings, so the data are continuous. (bw: earlier in this chapter the same skill was used for naming the type of data.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose time to run \\(100\\) m: time data. Named the data after the thing measured; that is not a type, and a time is measured on a smooth scale, so the data are continuous."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Which player has the greater median? Data Anil (runs): \\(30\\), \\(9\\), \\(21\\), \\(16\\), \\(14\\) Data Sana (runs): \\(19\\), \\(12\\), \\(25\\), \\(8\\), \\(21\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sana has the greater median (\\(19\\) runs to \\(16\\) runs)"
+        },
+        {
+          "label": "B",
+          "text": "Sana has the greater median (\\(25\\) runs to \\(21\\) runs)"
+        },
+        {
+          "label": "C",
+          "text": "Anil has the greater median (\\(21\\) runs to \\(17\\) runs)"
+        },
+        {
+          "label": "D",
+          "text": "Anil has the greater median (\\(18\\) runs to \\(17\\) runs)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In order Anil is \\(9\\), \\(14\\), \\(16\\), \\(21\\), \\(30\\) with median \\(16\\) runs, and Sana is \\(8\\), \\(12\\), \\(19\\), \\(21\\), \\(25\\) with median \\(19\\) runs, so Sana is greater. (bw: earlier in this chapter the same skill was used for comparing two distributions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose the answer with medians \\(25\\) runs and \\(21\\) runs. Took the middle value of each list as it is printed; in order Anil is \\(9\\), \\(14\\), \\(16\\), \\(21\\), \\(30\\) and Sana is \\(8\\), \\(12\\), \\(19\\), \\(21\\), \\(25\\), so the medians are \\(16\\) runs and \\(19\\) runs."
+        },
+        {
+          "label": "C",
+          "text": "Chose the answer with values \\(21\\) runs and \\(17\\) runs. Gave the range of each list (\\(30 − 9 = 21\\) and \\(25 − 8 = 17\\)), which measures spread, not the middle value."
+        },
+        {
+          "label": "D",
+          "text": "Chose the answer with values \\(18\\) runs and \\(17\\) runs. Found the means (\\(90 ÷ 5 = 18\\) and \\(85 ÷ 5 = 17\\)); the question asks for the medians, \\(16\\) runs for Anil and \\(19\\) runs for Sana."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Pupils came to school. How many pupils in all? Table: bus \\(15\\), walk \\(10\\), cycle \\(6\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) pupils"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(25\\) pupils. Added bus and walk, \\(15 + 10 = 25\\), and left out the cycle row. All three rows count: \\(15 + 10 + 6 = 31\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) pupils. Multiplied the largest count by the \\(3\\) rows, \\(3 × 15 = 45\\). The total adds each row once: \\(15 + 10 + 6 = 31\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Every pupil is in one row, so add all three counts: \\(15 + 10 + 6 = 31\\) pupils. (bw: earlier in this chapter the same skill was used for the total of a frequency table.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) pupils. Took the smallest count from the largest, \\(15 − 6 = 9\\). The total adds every row: \\(15 + 10 + 6 = 31\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "diagram": "R10_chart",
+      "stem": "How many kg of guava were sold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) kg"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) kg"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) kg"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) kg"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) kg. Treated every square as \\(1\\) kg, so the \\(6\\) squares gave \\(6\\) kg; the scale says \\(2\\) kg a square, and \\(12\\) kg is the answer."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The guava bar is \\(6\\) squares long and each square is \\(2\\) kg, so \\(6 × 2 = 12\\) kg. (bw: earlier in this chapter the same skill was used for reading a hidden bar against the scale.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\) kg. Divided the squares by the scale, \\(6 ÷ 2 = 3\\), instead of multiplying; \\(6 × 2 = 12\\) kg."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) kg. Read the bar one square short, \\(5\\) squares, \\(5 × 2 = 10\\); the guava bar is \\(6\\) squares, and \\(6 × 2 = 12\\) kg."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Find the median. Data (marks): \\(8\\), \\(12\\), \\(20\\), \\(26\\), \\(44\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22\\) marks"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) marks"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) marks"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) marks"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(22\\) marks. Found the mean (\\(8 + 12 + 20 + 26 + 44 = 110\\), then \\(110 ÷ 5 = 22\\)); the median is the middle mark, \\(20\\) marks."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\) marks. Went halfway between the smallest and largest marks \\(((8 + 44) ÷ 2 = 26)\\); the median is the middle mark of the list, \\(20\\) marks."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\) marks. Found the range \\((44 − 8 = 36)\\); the median is the middle mark of the list, \\(20\\) marks."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The marks are in order and there are \\(5\\) of them, so the middle one is the 3rd mark, \\(20\\) marks. (bw: earlier in this chapter the same skill was used for the median of a list.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Find the longest jump. Stem-and-leaf: \\(2\\) | \\(1\\) \\(7\\) \\(9\\); \\(3\\) | \\(0\\) \\(4\\) \\(4\\); \\(4\\) | \\(3\\) Key: \\(2\\) | \\(1\\) means \\(21\\) cm",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(43\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(29\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The last row has the greatest stem, \\(4\\), and its leaf is \\(3\\), so the longest jump is \\(43\\) cm. (bw: earlier in this chapter the same skill was used for reading a value from a stem-and-leaf diagram.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(34\\) cm. Wrote the digits the wrong way round; the stem \\(4\\) is the tens digit and the leaf \\(3\\) the ones digit, so the jump is \\(43\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(29\\) cm. Took the greatest value of the first row; the greatest value is in the last row, the one with the greatest stem, so the jump is \\(43\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\) cm. Wrote the greatest stem as a number of tens and dropped its leaf; the leaf \\(3\\) is the ones digit, so the jump is \\(43\\) cm."
+        }
+      ]
+    }
+  ]
+}

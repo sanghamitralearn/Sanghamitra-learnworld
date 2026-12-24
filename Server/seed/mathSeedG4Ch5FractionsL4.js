@@ -1,6 +1,6 @@
 // Fractions — Grade 4, Level 4 (Speed & Strategy).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch05-fractions-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch05-level-4.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch5FractionsL4.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -30,7 +30,7 @@ const warmupItems = [
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
     "tier": "S",
-    "question": "A narrow paper strip is divided into \\(8\\) equal parts. Rekha draws a star on \\(5\\) of the parts. What fraction of the strip has no star on it?",
+    "question": "The strip shown is a narrow paper strip. Rekha puts a star on some of its parts, and the parts with a star are shaded. What fraction of the strip has no star on it?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip; it is divided into equal parts, with some of the parts shaded violet, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip; it is divided into equal parts, with some of the parts shaded violet, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"-\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{3}{8}\\) of the strip",
@@ -46,17 +46,17 @@ const warmupItems = [
       {
         "text": "\\(\\frac{3}{5}\\) of the strip",
         "correct": false,
-        "feedback": "Chose \\(\\frac{3}{5}\\) of the strip. Wrote the \\(3\\) parts with no star over the \\(5\\) starred parts, setting one group of parts against the other instead of against the whole strip. The strip holds \\(8\\) equal parts, and \\(3\\) of them carry no star: \\(\\frac{3}{8}\\) of the strip.",
+        "feedback": "Chose \\(\\frac{3}{5}\\) of the strip. Wrote the \\(3\\) unshaded parts over the \\(5\\) shaded parts, setting one group of parts against the other instead of against the whole strip. The strip holds \\(8\\) equal parts, and \\(3\\) of them carry no star: \\(\\frac{3}{8}\\) of the strip.",
         "misconceptionId": "G4-FRACWHOLE:w1-C"
       },
       {
         "text": "\\(\\frac{4}{8}\\) of the strip",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{8}\\) of the strip. Split the strip's \\(8\\) equal parts into two equal groups, \\(8 ÷ 2 = 4\\), reading a strip with some parts starred and some blank as half and half. A star sits on \\(5\\) of the parts, so \\(8\\) - \\(5 = 3\\) parts have none, or \\(\\frac{3}{8}\\) of the strip.",
+        "feedback": "Chose \\(\\frac{4}{8}\\) of the strip. Split the strip's \\(8\\) equal parts into two equal groups, \\(8 ÷ 2 = 4\\), reading a strip with some parts starred and some not as half and half. A star sits on \\(5\\) of the parts, so \\(8\\) - \\(5 = 3\\) parts have none, or \\(\\frac{3}{8}\\) of the strip.",
         "misconceptionId": "G4-FRACQTY:w1-D"
       }
     ],
-    "retryHint": "Count the parts with no star on them, then write that count over the number of equal parts in the whole strip.",
+    "retryHint": "Count the parts with no star on them, which are the unshaded ones, then write that count over the number of equal parts in the whole strip.",
     "backward": "Naming a fraction, from Stage 4.",
     "forward": "",
     "misconceptions": [
@@ -69,13 +69,13 @@ const warmupItems = [
       {
         "misconceptionId": "G4-FRACWHOLE:w1-C",
         "description": "Chose \\(\\frac{3}{5}\\) of the strip",
-        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(3\\) parts with no star over the \\(5\\) starred parts, setting one group of parts against the other instead of against the whole strip.",
+        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(3\\) unshaded parts over the \\(5\\) shaded parts, setting one group of parts against the other instead of against the whole strip.",
         "remediation": "The strip holds \\(8\\) equal parts, and \\(3\\) of them carry no star: \\(\\frac{3}{8}\\) of the strip."
       },
       {
         "misconceptionId": "G4-FRACQTY:w1-D",
         "description": "Chose \\(\\frac{4}{8}\\) of the strip",
-        "rootCause": "Fraction of an Amount Found Wrongly (Equal Groups) — Split the strip's \\(8\\) equal parts into two equal groups, \\(8 ÷ 2 = 4\\), reading a strip with some parts starred and some blank as half and half.",
+        "rootCause": "Fraction of an Amount Found Wrongly (Equal Groups) — Split the strip's \\(8\\) equal parts into two equal groups, \\(8 ÷ 2 = 4\\), reading a strip with some parts starred and some not as half and half.",
         "remediation": "A star sits on \\(5\\) of the parts, so \\(8\\) - \\(5 = 3\\) parts have none, or \\(\\frac{3}{8}\\) of the strip."
       }
     ]
@@ -422,19 +422,19 @@ const warmupItems = [
     "cluster": "C3",
     "clusterName": "Comparing, adding and subtracting with the same denominator",
     "tier": "S",
-    "question": "Ravi's water bottle is marked in \\(8\\) equal parts. Water fills it to \\(\\frac{5}{8}\\). How much more water will fill the bottle to the top?",
+    "question": "The strip shown is Ravi's water bottle laid on its side, and the shaded part is the water in it. How much more water will fill the bottle to the top?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip labelled A; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip labelled A; it is divided into equal parts, with some of the parts shaded teal, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"A\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<text class=\"label\" x=\"26\" y=\"51\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#111314\">A</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{3}{4}\\) of the bottle",
         "correct": false,
-        "feedback": "Chose \\(\\frac{3}{4}\\) of the bottle. Halved the denominator, counting the \\(8\\) marks in pairs as \\(4\\), while leaving the \\(3\\) empty parts as they were. The bottle is cut into \\(8\\) parts, so the empty amount is \\(\\frac{3}{8}\\) of the bottle.",
-        "misconceptionId": "G4-FRACLINE:w8-A"
+        "feedback": "Chose \\(\\frac{3}{4}\\) of the bottle. Halved the number of parts, counting the \\(8\\) parts in pairs as \\(4\\), while leaving the \\(3\\) empty parts as they were. The bottle is cut into \\(8\\) parts, so the empty amount is \\(\\frac{3}{8}\\) of the bottle.",
+        "misconceptionId": "G4-COUNT:w8-A"
       },
       {
         "text": "\\(\\frac{4}{8}\\) of the bottle",
         "correct": false,
-        "feedback": "Chose \\(\\frac{4}{8}\\) of the bottle. Counted the marks \\(5\\), \\(6\\), \\(7\\) and \\(8\\) as four empty parts in place of the three spaces above the 5th mark. \\(8 − 5 = 3\\) parts are empty, so the answer is \\(\\frac{3}{8}\\) of the bottle.",
-        "misconceptionId": "G4-FRACLINE:w8-B"
+        "feedback": "Chose \\(\\frac{4}{8}\\) of the bottle. Counted the parts numbered \\(5\\), \\(6\\), \\(7\\) and \\(8\\) as four empty parts, although the 5th part holds water and only \\(3\\) parts are empty. \\(8 − 5 = 3\\) parts are empty, so the answer is \\(\\frac{3}{8}\\) of the bottle.",
+        "misconceptionId": "G4-INCOMPLETE:w8-B"
       },
       {
         "text": "\\(\\frac{3}{8}\\) of the bottle",
@@ -453,15 +453,15 @@ const warmupItems = [
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-FRACLINE:w8-A",
+        "misconceptionId": "G4-COUNT:w8-A",
         "description": "Chose \\(\\frac{3}{4}\\) of the bottle",
-        "rootCause": "Number Line Steps Miscounted — Halved the denominator, counting the \\(8\\) marks in pairs as \\(4\\), while leaving the \\(3\\) empty parts as they were.",
+        "rootCause": "Counting Off-By-One — Halved the number of parts, counting the \\(8\\) parts in pairs as \\(4\\), while leaving the \\(3\\) empty parts as they were.",
         "remediation": "The bottle is cut into \\(8\\) parts, so the empty amount is \\(\\frac{3}{8}\\) of the bottle."
       },
       {
-        "misconceptionId": "G4-FRACLINE:w8-B",
+        "misconceptionId": "G4-INCOMPLETE:w8-B",
         "description": "Chose \\(\\frac{4}{8}\\) of the bottle",
-        "rootCause": "Number Line Steps Miscounted — Counted the marks \\(5\\), \\(6\\), \\(7\\) and \\(8\\) as four empty parts in place of the three spaces above the 5th mark.",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — Counted the parts numbered \\(5\\), \\(6\\), \\(7\\) and \\(8\\) as four empty parts, although the 5th part holds water and only \\(3\\) parts are empty.",
         "remediation": "\\(8 − 5 = 3\\) parts are empty, so the answer is \\(\\frac{3}{8}\\) of the bottle."
       },
       {
@@ -481,52 +481,52 @@ const diagnosticItems = [
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
     "tier": "S",
-    "question": "The border of a rangoli is made of \\(12\\) equal squares. Ravi fills \\(5\\) squares with red powder and then fills \\(3\\) more squares with white powder. What fraction of the border has Ravi filled?",
+    "question": "The strip shown is the border of a rangoli, made of equal squares. Ravi fills some squares with powder in a first step, and then fills more squares in a second step. The two shadings show the two steps. What fraction of the border has Ravi filled?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip; it is divided into equal parts, with some of the parts shaded violet and some shaded light orange, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip; it is divided into equal parts, with some of the parts shaded violet and some shaded light orange, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"-\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"40\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"90\" y=\"16\" width=\"40\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"130\" y=\"16\" width=\"40\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"170\" y=\"16\" width=\"40\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"210\" y=\"16\" width=\"40\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"250\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"290\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"330\" y=\"16\" width=\"40\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"370\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"410\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"450\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"490\" y=\"16\" width=\"40\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"90\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"130\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"170\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"210\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h2\" x=\"250\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"290\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"330\" y=\"16\" width=\"40\" height=\"56\" fill=\"url(#h2)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{2}{12}\\) of the border",
         "correct": false,
-        "feedback": "Chose \\(\\frac{2}{12}\\) of the border. Subtracted the \\(3\\) white squares from the \\(5\\) red ones, \\(5\\) - \\(3 = 2\\), rather than putting the two fillings together. Both fillings have powder in them: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border.",
-        "misconceptionId": "G4-WRONGQ:d1-A"
+        "feedback": "Chose \\(\\frac{2}{12}\\) of the border. Subtracted the \\(3\\) squares of the second step from the \\(5\\) squares of the first, \\(5\\) - \\(3 = 2\\), rather than putting the two steps together. Both steps fill squares: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border.",
+        "misconceptionId": "G4-FRACLINE:d1-A"
       },
       {
         "text": "\\(\\frac{5}{12}\\) of the border",
         "correct": false,
-        "feedback": "Chose \\(\\frac{5}{12}\\) of the border. Named the \\(5\\) squares of red powder and stopped before the white powder was counted in as well. The white squares are filled too: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border.",
-        "misconceptionId": "G4-COUNT:d1-B"
+        "feedback": "Chose \\(\\frac{5}{12}\\) of the border. Named the \\(5\\) squares of the first step and stopped before the second step was counted in as well. The squares of the second step are filled too: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border.",
+        "misconceptionId": "G4-FRACLINE:d1-B"
       },
       {
         "text": "\\(\\frac{5}{8}\\) of the border",
         "correct": false,
-        "feedback": "Chose \\(\\frac{5}{8}\\) of the border. Wrote the \\(5\\) red squares over the \\(5 + 3 = 8\\) squares that now hold powder, using the filled part as the whole border. The whole border is \\(12\\) squares, and \\(8\\) of them hold powder, so it is \\(\\frac{8}{12}\\) of the border.",
-        "misconceptionId": "G4-FRACWHOLE:d1-C"
+        "feedback": "Chose \\(\\frac{5}{8}\\) of the border. Wrote the \\(5\\) squares of the first step over the \\(5 + 3 = 8\\) squares that are now filled, using the filled part as the whole border. The whole border is \\(12\\) squares, and \\(8\\) of them are filled, so it is \\(\\frac{8}{12}\\) of the border.",
+        "misconceptionId": "G4-FRACLINE:d1-C"
       },
       {
         "text": "\\(\\frac{8}{12}\\) of the border",
         "correct": true,
-        "feedback": "Correct. \\(5 + 3 = 8\\) of the border's \\(12\\) equal squares hold powder, so Ravi has filled \\(\\frac{8}{12}\\) of the border."
+        "feedback": "Correct. \\(5 + 3 = 8\\) of the border's \\(12\\) equal squares are filled, so Ravi has filled \\(\\frac{8}{12}\\) of the border."
       }
     ],
     "backward": "The dozen, from Chapter 3.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:d1-A",
+        "misconceptionId": "G4-FRACLINE:d1-A",
         "description": "Chose \\(\\frac{2}{12}\\) of the border",
-        "rootCause": "Wrong Value Reported — Subtracted the \\(3\\) white squares from the \\(5\\) red ones, \\(5\\) - \\(3 = 2\\), rather than putting the two fillings together.",
-        "remediation": "Both fillings have powder in them: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border."
+        "rootCause": "Number Line Steps Miscounted — Subtracted the \\(3\\) squares of the second step from the \\(5\\) squares of the first, \\(5\\) - \\(3 = 2\\), rather than putting the two steps together.",
+        "remediation": "Both steps fill squares: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border."
       },
       {
-        "misconceptionId": "G4-COUNT:d1-B",
+        "misconceptionId": "G4-FRACLINE:d1-B",
         "description": "Chose \\(\\frac{5}{12}\\) of the border",
-        "rootCause": "Counting Off-By-One — Named the \\(5\\) squares of red powder and stopped before the white powder was counted in as well.",
-        "remediation": "The white squares are filled too: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border."
+        "rootCause": "Number Line Steps Miscounted — Named the \\(5\\) squares of the first step and stopped before the second step was counted in as well.",
+        "remediation": "The squares of the second step are filled too: \\(5 + 3 = 8\\) squares, or \\(\\frac{8}{12}\\) of the border."
       },
       {
-        "misconceptionId": "G4-FRACWHOLE:d1-C",
+        "misconceptionId": "G4-FRACLINE:d1-C",
         "description": "Chose \\(\\frac{5}{8}\\) of the border",
-        "rootCause": "Fraction Written Over the Wrong Whole (Denominator) — Wrote the \\(5\\) red squares over the \\(5 + 3 = 8\\) squares that now hold powder, using the filled part as the whole border.",
-        "remediation": "The whole border is \\(12\\) squares, and \\(8\\) of them hold powder, so it is \\(\\frac{8}{12}\\) of the border."
+        "rootCause": "Number Line Steps Miscounted — Wrote the \\(5\\) squares of the first step over the \\(5 + 3 = 8\\) squares that are now filled, using the filled part as the whole border.",
+        "remediation": "The whole border is \\(12\\) squares, and \\(8\\) of them are filled, so it is \\(\\frac{8}{12}\\) of the border."
       }
     ]
   },
@@ -591,7 +591,7 @@ const diagnosticItems = [
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
     "tier": "T",
-    "question": "A ribbon \\(2\\) m long has numbers only at its two ends, \\(0\\) m and \\(2\\) m. Nine marks are then added, cutting the ribbon into \\(10\\) equal steps. A bead sits on the 4th mark from the \\(0\\) m end. How far from \\(0\\) m is the bead, in metres?",
+    "question": "The number line shown is a ribbon \\(2\\) m long, marked with \\(0\\) m at one end and \\(2\\) m at the other, and cut into equal steps. A bead sits on the mark labelled B. How far from \\(0\\) m is the bead, in metres?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 2 with equally spaced marks; point B is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 2 with equally spaced marks; point B is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"88.00\" y1=\"57\" x2=\"88.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"184.00\" y1=\"57\" x2=\"184.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"280.00\" y1=\"53\" x2=\"280.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"376.00\" y1=\"57\" x2=\"376.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"472.00\" y1=\"57\" x2=\"472.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"280.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">2</text>\n<circle class=\"point\" cx=\"232.00\" cy=\"62\" r=\"7\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"232.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">B</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{4}{10}\\)",
@@ -811,17 +811,17 @@ const diagnosticItems = [
     "cluster": "C1",
     "clusterName": "Equal parts and naming a fraction",
     "tier": "S",
-    "question": "A chapati is rolled out as a square and cut into \\(8\\) equal strips. Meera takes the \\(2\\) strips along one edge and Ravi takes the \\(4\\) strips along the opposite edge, so \\(6\\) strips have been taken. What fraction of the chapati has been taken?",
+    "question": "The strip shown is a chapati rolled out as a square and cut into equal strips. Meera takes the strips along one edge and Ravi takes the strips along the opposite edge. The two shadings show what each of them took. What fraction of the chapati has been taken?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 550 88\" width=\"550\" height=\"88\" role=\"img\" aria-label=\"A horizontal strip; it is divided into equal parts, with some of the parts shaded violet and some shaded light orange, and any remaining parts white\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A horizontal strip; it is divided into equal parts, with some of the parts shaded violet and some shaded light orange, and any remaining parts white</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"550\" height=\"88\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-bar\" data-fig=\"-\">\n<rect class=\"part t1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"#66629c\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"170\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t0\" x=\"230\" y=\"16\" width=\"60\" height=\"56\" fill=\"#ffffff\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"part t2\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"#fdc57e\" stroke=\"#111314\" stroke-width=\"2\"/>\n<rect class=\"hatch h1\" x=\"50\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h1\" x=\"110\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h1)\"/>\n<rect class=\"hatch h2\" x=\"290\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"350\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"410\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n<rect class=\"hatch h2\" x=\"470\" y=\"16\" width=\"60\" height=\"56\" fill=\"url(#h2)\"/>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{6}{8}\\) of the chapati",
         "correct": true,
-        "feedback": "Correct. \\(6\\) of the chapati's \\(8\\) equal strips have been taken, so \\(\\frac{6}{8}\\) of the chapati has been taken."
+        "feedback": "Correct. \\(2 + 4 = 6\\) of the chapati's \\(8\\) equal strips have been taken, so \\(\\frac{6}{8}\\) of the chapati has been taken."
       },
       {
         "text": "\\(\\frac{2}{8}\\) of the chapati",
         "correct": false,
-        "feedback": "Chose \\(\\frac{2}{8}\\) of the chapati. Counted the \\(2\\) strips still on the board, which name the part of the chapati nobody took. The strips taken were asked for: \\(6\\) out of \\(8\\), or \\(\\frac{6}{8}\\) of the chapati.",
+        "feedback": "Chose \\(\\frac{2}{8}\\) of the chapati. Counted the \\(2\\) unshaded strips still on the board, which name the part of the chapati nobody took. The strips taken were asked for: \\(6\\) out of \\(8\\), or \\(\\frac{6}{8}\\) of the chapati.",
         "misconceptionId": "G4-COUNT:d7-B"
       },
       {
@@ -843,7 +843,7 @@ const diagnosticItems = [
       {
         "misconceptionId": "G4-COUNT:d7-B",
         "description": "Chose \\(\\frac{2}{8}\\) of the chapati",
-        "rootCause": "Counting Off-By-One — Counted the \\(2\\) strips still on the board, which name the part of the chapati nobody took.",
+        "rootCause": "Counting Off-By-One — Counted the \\(2\\) unshaded strips still on the board, which name the part of the chapati nobody took.",
         "remediation": "The strips taken were asked for: \\(6\\) out of \\(8\\), or \\(\\frac{6}{8}\\) of the chapati."
       },
       {
@@ -921,7 +921,7 @@ const diagnosticItems = [
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
     "tier": "H",
-    "question": "Only two numbers are printed on a measuring jug: \\(0\\) litres at the bottom and \\(2\\) litres at the top. Nine marks between them cut the jug into \\(10\\) equal steps, all the same size. Water is poured to the 7th mark above \\(0\\). How much water is in the jug?",
+    "question": "The number line shown is the scale of a measuring jug, with \\(0\\) litres at the bottom and \\(2\\) litres at the top, and equal steps between. Water is poured to the mark labelled W. How much water is in the jug?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 2 with equally spaced marks; point W is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 2 with equally spaced marks; point W is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"88.00\" y1=\"57\" x2=\"88.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"184.00\" y1=\"57\" x2=\"184.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"280.00\" y1=\"53\" x2=\"280.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"376.00\" y1=\"57\" x2=\"376.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"472.00\" y1=\"57\" x2=\"472.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"280.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">2</text>\n<circle class=\"point\" cx=\"376.00\" cy=\"62\" r=\"7\" fill=\"#c55347\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"376.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">W</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(1\\frac{1}{5}\\)",
@@ -1745,12 +1745,12 @@ const recheckItems = [
     "order": 4,
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
-    "question": "A long-jump sandpit measures \\(2\\) m from its \\(0\\) m line to its \\(2\\) m line, and no other number is written beside it. Twenty equal steps are marked along the sandpit, so \\(19\\) marks stand between the two lines. A jump lands on the 9th mark from the \\(0\\) m line. How far from the \\(0\\) m line did the jump land, in metres?",
+    "question": "The number line shown is a long-jump sandpit measuring \\(2\\) m from its \\(0\\) m line to its \\(2\\) m line, cut into equal steps. A jump lands on the mark labelled J. How far from the \\(0\\) m line did the jump land, in metres?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 2 with equally spaced marks; point J is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 2 with equally spaced marks; point J is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"64.00\" y1=\"57\" x2=\"64.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"88.00\" y1=\"57\" x2=\"88.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"112.00\" y1=\"57\" x2=\"112.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"160.00\" y1=\"57\" x2=\"160.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"184.00\" y1=\"57\" x2=\"184.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"208.00\" y1=\"57\" x2=\"208.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"256.00\" y1=\"57\" x2=\"256.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"280.00\" y1=\"53\" x2=\"280.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"304.00\" y1=\"57\" x2=\"304.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"352.00\" y1=\"57\" x2=\"352.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"376.00\" y1=\"57\" x2=\"376.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"400.00\" y1=\"57\" x2=\"400.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"448.00\" y1=\"57\" x2=\"448.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"472.00\" y1=\"57\" x2=\"472.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"496.00\" y1=\"57\" x2=\"496.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"280.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">2</text>\n<circle class=\"point\" cx=\"256.00\" cy=\"62\" r=\"7\" fill=\"#00908a\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"256.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">J</text>\n</g>\n</svg></div>",
     "options": [
       {
         "text": "\\(\\frac{11}{10}\\)",
         "correct": false,
-        "feedback": "Chose \\(\\frac{11}{10}\\). Counted the \\(9\\) steps down from the \\(2\\) m line instead of up from the \\(0\\) m line, reaching the mark \\(20 − 9 = 11\\) steps along. The jump lands \\(9\\) steps from the \\(0\\) m line.",
+        "feedback": "Chose \\(\\frac{11}{10}\\). Counted the \\(9\\) steps from the \\(2\\) m line instead of from the \\(0\\) m line, so the jump seemed to land \\(20 − 9 = 11\\) steps from \\(0\\) m. J is \\(9\\) steps from the \\(0\\) m line, so the jump is \\(\\frac{9}{10}\\) m.",
         "misconceptionId": "G4-FRACLINE:r4-A"
       },
       {
@@ -1777,8 +1777,8 @@ const recheckItems = [
       {
         "misconceptionId": "G4-FRACLINE:r4-A",
         "description": "Chose \\(\\frac{11}{10}\\)",
-        "rootCause": "Number Line Steps Miscounted — Counted the \\(9\\) steps down from the \\(2\\) m line instead of up from the \\(0\\) m line, reaching the mark \\(20 − 9 = 11\\) steps along.",
-        "remediation": "The jump lands \\(9\\) steps from the \\(0\\) m line."
+        "rootCause": "Number Line Steps Miscounted — Counted the \\(9\\) steps from the \\(2\\) m line instead of from the \\(0\\) m line, so the jump seemed to land \\(20 − 9 = 11\\) steps from \\(0\\) m.",
+        "remediation": "J is \\(9\\) steps from the \\(0\\) m line, so the jump is \\(\\frac{9}{10}\\) m."
       },
       {
         "misconceptionId": "G4-FRACLINE:r4-C",
@@ -1907,29 +1907,29 @@ const recheckItems = [
     "order": 7,
     "cluster": "C2",
     "clusterName": "Fractions on a number line",
-    "question": "A \\(4\\) m ribbon is pinned along a wall, with \\(0\\) m written at one end and \\(4\\) m at the other. Marks divide the ribbon into \\(20\\) equal steps, all the same size. A bead is clipped on the 11th mark from the \\(0\\) m end. How far along the ribbon is the bead?",
+    "question": "The number line shown is a ribbon hung up the wall, with \\(0\\) m at the floor end and \\(2\\) m at the top end, and equal steps between. A bead is clipped on the mark labelled \\(V\\), which stands \\(2\\) steps below the \\(2\\) m mark. How far up the ribbon is the bead, in metres?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 100\" width=\"560\" height=\"100\" role=\"img\" aria-label=\"A number line from 0 to 2 with equally spaced marks; point V is marked on the line\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A number line from 0 to 2 with equally spaced marks; point V is marked on the line</title>\n<defs>\n<pattern id=\"h1\" patternUnits=\"userSpaceOnUse\" width=\"8\" height=\"8\"><line x1=\"0\" y1=\"8\" x2=\"8\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1.4\"/></pattern>\n<pattern id=\"h2\" patternUnits=\"userSpaceOnUse\" width=\"10\" height=\"10\"><line x1=\"0\" y1=\"10\" x2=\"10\" y2=\"0\" stroke=\"#111314\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"10\" y2=\"10\" stroke=\"#111314\" stroke-width=\"1\"/></pattern>\n</defs>\n<rect width=\"560\" height=\"100\" rx=\"10\" fill=\"#ffffff\"/>\n<g class=\"fig fig-line\" data-fig=\"-\">\n<line class=\"axis\" x1=\"40\" y1=\"62\" x2=\"520\" y2=\"62\" stroke=\"#111314\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n<line class=\"tick-whole\" x1=\"40.00\" y1=\"53\" x2=\"40.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"88.00\" y1=\"57\" x2=\"88.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"136.00\" y1=\"57\" x2=\"136.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"184.00\" y1=\"57\" x2=\"184.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.00\" y1=\"57\" x2=\"232.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"280.00\" y1=\"53\" x2=\"280.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<line class=\"tick\" x1=\"328.00\" y1=\"57\" x2=\"328.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"376.00\" y1=\"57\" x2=\"376.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"424.00\" y1=\"57\" x2=\"424.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"472.00\" y1=\"57\" x2=\"472.00\" y2=\"67\" stroke=\"#111314\" stroke-width=\"2\"/>\n<line class=\"tick-whole\" x1=\"520.00\" y1=\"53\" x2=\"520.00\" y2=\"71\" stroke=\"#111314\" stroke-width=\"3\"/>\n<text class=\"whole\" x=\"40.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">0</text>\n<text class=\"whole\" x=\"280.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">1</text>\n<text class=\"whole\" x=\"520.00\" y=\"96\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"#111314\">2</text>\n<circle class=\"point\" cx=\"424.00\" cy=\"62\" r=\"7\" fill=\"#c55347\" stroke=\"#111314\" stroke-width=\"2\"/>\n<text class=\"plabel\" x=\"424.00\" y=\"42\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#111314\">V</text>\n</g>\n</svg></div>",
     "options": [
       {
-        "text": "\\(2\\frac{1}{5}\\)",
+        "text": "\\(1\\frac{3}{5}\\)",
         "correct": true,
-        "feedback": "Correct. \\(20\\) equal steps cover \\(4\\) m, so one step is \\(\\frac{1}{5}\\) m, and \\(11\\) steps are \\(11\\) fifths, which is \\(2\\frac{1}{5}\\) m."
+        "feedback": "Correct. \\(5\\) equal steps make \\(1\\) m, so the ribbon has \\(10\\) steps, and \\(V\\) is \\(10 − 2 = 8\\) steps up, which is \\(8\\) fifths, or \\(1\\frac{3}{5}\\) m."
       },
       {
-        "text": "\\(2\\frac{3}{4}\\)",
+        "text": "\\(1\\frac{3}{4}\\)",
         "correct": false,
-        "feedback": "Chose \\(2\\frac{3}{4}\\). Took each step as \\(\\frac{1}{4}\\) m, reading the ribbon's \\(4\\) m as \\(4\\) equal steps, and counted \\(11\\) of them as \\(\\frac{11}{4}\\) m. The \\(20\\) steps cover \\(4\\) m, so one step is \\(\\frac{1}{5}\\) m.",
+        "feedback": "Chose \\(1\\frac{3}{4}\\). Counted the \\(4\\) marks inside each metre as the number of equal steps, reading quarters, although \\(4\\) marks cut a metre into \\(5\\) equal steps. With fifths, \\(3\\) steps past the \\(1\\) m mark make \\(\\frac{3}{5}\\).",
         "misconceptionId": "G4-FRACLINE:r7-B"
+      },
+      {
+        "text": "\\(1\\frac{2}{5}\\)",
+        "correct": false,
+        "feedback": "Chose \\(1\\frac{2}{5}\\). Wrote the \\(2\\) given steps as the fraction part and put the \\(1\\) whole metre in front, although those \\(2\\) steps were counted down from the \\(2\\) m mark. Counting up from the \\(0\\) m end, \\(V\\) is \\(10 − 2 = 8\\) steps along.",
+        "misconceptionId": "G4-FRACLINE:r7-C"
       },
       {
         "text": "\\(1\\frac{4}{5}\\)",
         "correct": false,
-        "feedback": "Chose \\(1\\frac{4}{5}\\). Counted the \\(9\\) steps left above the bead instead of the \\(11\\) steps below it, giving \\(9\\) fifths. A distance along the ribbon counts the steps from the \\(0\\) m end.",
-        "misconceptionId": "G4-FRACLINE:r7-C"
-      },
-      {
-        "text": "\\(3\\frac{1}{5}\\)",
-        "correct": false,
-        "feedback": "Chose \\(3\\frac{1}{5}\\). Rounded the whole-number part up to \\(3\\) m on seeing the bead stand past the \\(2\\) m mark, and kept the single left-over step as \\(\\frac{1}{5}\\). Only \\(2\\) whole metres are complete.",
+        "feedback": "Chose \\(1\\frac{4}{5}\\). Counted the \\(2\\) m mark itself as the first of the steps below it, so only \\(1\\) step came off the \\(10\\) and \\(V\\) landed at \\(9\\) steps. Two steps below the \\(2\\) m mark leave \\(V\\) at \\(8\\) steps.",
         "misconceptionId": "G4-FRACLINE:r7-D"
       }
     ],
@@ -1938,21 +1938,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-FRACLINE:r7-B",
-        "description": "Chose \\(2\\frac{3}{4}\\)",
-        "rootCause": "Number Line Steps Miscounted — Took each step as \\(\\frac{1}{4}\\) m, reading the ribbon's \\(4\\) m as \\(4\\) equal steps, and counted \\(11\\) of them as \\(\\frac{11}{4}\\) m.",
-        "remediation": "The \\(20\\) steps cover \\(4\\) m, so one step is \\(\\frac{1}{5}\\) m."
+        "description": "Chose \\(1\\frac{3}{4}\\)",
+        "rootCause": "Number Line Steps Miscounted — Counted the \\(4\\) marks inside each metre as the number of equal steps, reading quarters, although \\(4\\) marks cut a metre into \\(5\\) equal steps.",
+        "remediation": "With fifths, \\(3\\) steps past the \\(1\\) m mark make \\(\\frac{3}{5}\\)."
       },
       {
         "misconceptionId": "G4-FRACLINE:r7-C",
-        "description": "Chose \\(1\\frac{4}{5}\\)",
-        "rootCause": "Number Line Steps Miscounted — Counted the \\(9\\) steps left above the bead instead of the \\(11\\) steps below it, giving \\(9\\) fifths.",
-        "remediation": "A distance along the ribbon counts the steps from the \\(0\\) m end."
+        "description": "Chose \\(1\\frac{2}{5}\\)",
+        "rootCause": "Number Line Steps Miscounted — Wrote the \\(2\\) given steps as the fraction part and put the \\(1\\) whole metre in front, although those \\(2\\) steps were counted down from the \\(2\\) m mark.",
+        "remediation": "Counting up from the \\(0\\) m end, \\(V\\) is \\(10 − 2 = 8\\) steps along."
       },
       {
         "misconceptionId": "G4-FRACLINE:r7-D",
-        "description": "Chose \\(3\\frac{1}{5}\\)",
-        "rootCause": "Number Line Steps Miscounted — Rounded the whole-number part up to \\(3\\) m on seeing the bead stand past the \\(2\\) m mark, and kept the single left-over step as \\(\\frac{1}{5}\\).",
-        "remediation": "Only \\(2\\) whole metres are complete."
+        "description": "Chose \\(1\\frac{4}{5}\\)",
+        "rootCause": "Number Line Steps Miscounted — Counted the \\(2\\) m mark itself as the first of the steps below it, so only \\(1\\) step came off the \\(10\\) and \\(V\\) landed at \\(9\\) steps.",
+        "remediation": "Two steps below the \\(2\\) m mark leave \\(V\\) at \\(8\\) steps."
       }
     ]
   },

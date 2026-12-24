@@ -1,0 +1,1867 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Points, lines and the language of angles"
+    },
+    {
+      "id": "C2",
+      "name": "Measuring and classifying angles"
+    },
+    {
+      "id": "C3",
+      "name": "Angles at a point, on a line, in a triangle and in a quadrilateral"
+    },
+    {
+      "id": "C4",
+      "name": "Intersecting, perpendicular and parallel lines"
+    },
+    {
+      "id": "C5",
+      "name": "Constructions and drawing"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: points, lines and angles, measuring and classifying angles, angles at a point, on a line, in a triangle and in a quadrilateral, angles at crossing and parallel lines, constructions, and problems that need several of these at once. Write your working on paper before you choose. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "D2_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275.707 241.659\" width=\"275.707\" height=\"241.659\" role=\"img\" aria-label=\"2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: 34° between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: 34° between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"137.854\" y1=\"120.83\" x2=\"215.707\" y2=\"99.969\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"137.854\" y1=\"120.83\" x2=\"190.732\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"137.854\" y1=\"120.83\" x2=\"60\" y2=\"141.69\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"137.854\" y1=\"120.83\" x2=\"84.975\" y2=\"181.659\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"228.264\" y=\"96.604\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"199.261\" y=\"50.189\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"47.443\" y=\"145.055\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"76.446\" y=\"191.47\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">D</text>\n<text class=\"point-name\" x=\"143.64\" y=\"130.09\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 164.223 113.764 A 27.3 27.3 0 0 0 155.764 100.226\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"178.691\" y=\"95.312\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">34°</text>\n</svg>",
+    "D7_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275.115 221.76\" width=\"275.115\" height=\"221.76\" role=\"img\" aria-label=\"3 rays from the point O, drawn in order round it and named OA, OB, OC; marked: x between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>3 rays from the point O, drawn in order round it and named OA, OB, OC; marked: x between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"135.739\" y1=\"134.193\" x2=\"215.115\" y2=\"120.197\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"134.193\" x2=\"167.232\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"134.193\" x2=\"60\" y2=\"161.76\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"227.917\" y=\"117.939\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"172.312\" y=\"48.033\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"47.784\" y=\"166.206\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"138.566\" y=\"144.741\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 162.624 129.452 A 27.3 27.3 0 0 0 146.406 109.063\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"168.753\" y=\"107.932\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">x</text>\n</svg>",
+    "D8_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 281.2 281.2\" width=\"281.2\" height=\"281.2\" role=\"img\" aria-label=\"2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: a right-angle square between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: a right-angle square between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"140.6\" y1=\"140.6\" x2=\"221.2\" y2=\"140.6\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.6\" y1=\"140.6\" x2=\"140.6\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.6\" y1=\"140.6\" x2=\"60\" y2=\"140.6\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.6\" y1=\"140.6\" x2=\"140.6\" y2=\"221.2\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"234.2\" y=\"140.6\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"140.6\" y=\"47\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"47\" y=\"140.6\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"140.6\" y=\"234.2\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">D</text>\n<text class=\"point-name\" x=\"148.322\" y=\"148.322\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"right-angle\" d=\"M 152.56 140.6 L 152.56 128.64 L 140.6 128.64\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n</svg>",
+    "D11_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 267.112 250.647\" width=\"267.112\" height=\"250.647\" role=\"img\" aria-label=\"3 rays from the point O, drawn in order round it and named OA, OB, OC; marked: 140° between the first and second rays; 118° between the second and third rays; a between the last ray and the first. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>3 rays from the point O, drawn in order round it and named OA, OB, OC; marked: 140° between the first and second rays; 118° between the second and third rays; a between the last ray and the first. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"126.512\" y1=\"111.809\" x2=\"207.112\" y2=\"111.809\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"126.512\" y1=\"111.809\" x2=\"64.769\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"126.512\" y1=\"111.809\" x2=\"109.754\" y2=\"190.647\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"220.112\" y=\"111.809\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"54.81\" y=\"51.644\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"107.051\" y=\"203.363\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"130.247\" y=\"101.547\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 153.812 111.809 A 27.3 27.3 0 0 0 105.599 94.261\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"142.011\" y=\"69.225\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">140°</text>\n<path class=\"angle-arc\" d=\"M 105.599 94.261 A 27.3 27.3 0 0 0 120.836 138.512\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"77.1\" y=\"128.823\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">118°</text>\n<path class=\"angle-arc\" d=\"M 120.836 138.512 A 27.3 27.3 0 0 0 153.812 111.809\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"153.045\" y=\"144.574\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">a</text>\n</svg>",
+    "D14_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 271.478 280.807\" width=\"271.478\" height=\"280.807\" role=\"img\" aria-label=\"2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: 74° between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: 74° between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"135.739\" y1=\"140.404\" x2=\"211.478\" y2=\"112.837\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"140.404\" x2=\"130.117\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"140.404\" x2=\"60\" y2=\"167.97\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"140.404\" x2=\"141.362\" y2=\"220.807\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"223.694\" y=\"108.391\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"129.21\" y=\"47.032\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"47.784\" y=\"172.417\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"142.268\" y=\"233.776\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">D</text>\n<text class=\"point-name\" x=\"144.898\" y=\"146.351\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 161.393 131.067 A 27.3 27.3 0 0 0 133.835 113.17\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"160.759\" y=\"101.876\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">74°</text>\n</svg>",
+    "D17_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 281.2 196.655\" width=\"281.2\" height=\"196.655\" role=\"img\" aria-label=\"3 rays from the point O, drawn in order round it and named OA, OC, OB; marked: 72° between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>3 rays from the point O, drawn in order round it and named OA, OC, OB; marked: 72° between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"140.6\" y1=\"136.655\" x2=\"221.2\" y2=\"136.655\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.6\" y1=\"136.655\" x2=\"165.507\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.6\" y1=\"136.655\" x2=\"60\" y2=\"136.655\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"234.2\" y=\"136.655\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"169.524\" y=\"47.636\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"47\" y=\"136.655\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"140.6\" y=\"147.575\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 167.9 136.655 A 27.3 27.3 0 0 0 149.036 110.691\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"179.408\" y=\"108.46\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">72°</text>\n</svg>",
+    "R2_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 259.603 278.751\" width=\"259.603\" height=\"278.751\" role=\"img\" aria-label=\"2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: a between the first and second rays; b between the second and third rays; c between the third and fourth rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 straight lines through the point O, so 4 rays in all, named OA, OC, OB, OD; marked: a between the first and second rays; b between the second and third rays; c between the third and fourth rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"129.802\" y1=\"139.376\" x2=\"199.603\" y2=\"99.076\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"129.802\" y1=\"139.376\" x2=\"115.806\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"129.802\" y1=\"139.376\" x2=\"60\" y2=\"179.676\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"129.802\" y1=\"139.376\" x2=\"143.798\" y2=\"218.751\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"210.862\" y=\"92.576\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"113.548\" y=\"47.197\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"48.742\" y=\"186.176\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"146.055\" y=\"231.554\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">D</text>\n<text class=\"point-name\" x=\"139.699\" y=\"143.99\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 153.444 125.726 A 27.3 27.3 0 0 0 125.061 112.49\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"147.422\" y=\"101.588\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">a</text>\n<path class=\"angle-arc\" d=\"M 125.061 112.49 A 27.3 27.3 0 0 0 106.159 153.026\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"91.927\" y=\"121.714\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">b</text>\n<path class=\"angle-arc\" d=\"M 106.159 153.026 A 27.3 27.3 0 0 0 134.542 166.261\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"112.181\" y=\"177.163\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">c</text>\n</svg>",
+    "R6_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250.222 192.443\" width=\"250.222\" height=\"192.443\" role=\"img\" aria-label=\"3 rays from the point O, drawn in order round it and named OA, OC, OB; marked: x between the first and second rays; x between the second and third rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>3 rays from the point O, drawn in order round it and named OA, OC, OB; marked: x between the first and second rays; x between the second and third rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"109.622\" y1=\"132.443\" x2=\"190.222\" y2=\"132.443\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"109.622\" y1=\"132.443\" x2=\"144.955\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"109.622\" y1=\"132.443\" x2=\"60\" y2=\"68.929\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"203.222\" y=\"132.443\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"150.654\" y=\"48.316\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">C</text>\n<text class=\"point-name\" x=\"51.996\" y=\"58.685\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"104.835\" y=\"142.258\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"angle-arc\" d=\"M 136.922 132.443 A 27.3 27.3 0 0 0 121.59 107.906\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"145.281\" y=\"110.161\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">x</text>\n<path class=\"angle-arc\" d=\"M 121.59 107.906 A 27.3 27.3 0 0 0 92.815 110.93\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"105.274\" y=\"91.071\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">x</text>\n</svg>",
+    "R8_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 271.478 271.478\" width=\"271.478\" height=\"271.478\" role=\"img\" aria-label=\"2 straight lines through the point O, so 4 rays in all, named OP, OA, OQ, OB; marked: a right-angle square between the first and second rays. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>2 straight lines through the point O, so 4 rays in all, named OP, OA, OQ, OB; marked: a right-angle square between the first and second rays. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"135.739\" y1=\"135.739\" x2=\"211.478\" y2=\"108.172\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"135.739\" x2=\"108.172\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"135.739\" x2=\"60\" y2=\"163.306\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"135.739\" y1=\"135.739\" x2=\"163.306\" y2=\"211.478\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<text class=\"point-name\" x=\"223.694\" y=\"103.726\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">P</text>\n<text class=\"point-name\" x=\"103.726\" y=\"47.784\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">A</text>\n<text class=\"point-name\" x=\"47.784\" y=\"167.752\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">Q</text>\n<text class=\"point-name\" x=\"167.752\" y=\"223.694\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">B</text>\n<text class=\"point-name\" x=\"145.636\" y=\"140.354\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"17\" font-weight=\"bold\" fill=\"#1f2937\">O</text>\n<path class=\"right-angle\" d=\"M 146.978 131.649 L 142.887 120.41 L 131.649 124.501\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "How many end points does the line segment AB have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "One end point"
+        },
+        {
+          "label": "B",
+          "text": "No end points"
+        },
+        {
+          "label": "C",
+          "text": "Two end points"
+        },
+        {
+          "label": "D",
+          "text": "Many end points"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose One end point. Treated AB as a ray, which starts at one point and goes on forever; AB stops at both of its ends."
+        },
+        {
+          "label": "B",
+          "text": "Chose No end points. Treated AB as a line, which goes on forever both ways; AB stops at each end."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A segment stops at both of its ends, so AB has two end points."
+        },
+        {
+          "label": "D",
+          "text": "Chose Many end points. Counted every point along AB as an end point, though only its two ends stop it."
+        }
+      ],
+      "retry_hint": "Say where AB starts and where it stops, then count those places."
+    },
+    {
+      "id": "W2",
+      "stem": "Which turn is \\(180\\)°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A quarter turn"
+        },
+        {
+          "label": "B",
+          "text": "A half turn"
+        },
+        {
+          "label": "C",
+          "text": "A three-quarter turn"
+        },
+        {
+          "label": "D",
+          "text": "A complete turn"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A quarter turn. Took a quarter of \\(360\\)° as the turn: \\(360\\)° ÷ \\(4 = 90\\)°, but \\(180\\)° is two quarter turns."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A complete turn is \\(360\\)°, so a half turn is \\(360\\)° ÷ \\(2 = 180\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose A three-quarter turn. Took three quarters of \\(360\\)° as the turn: \\(3 × 90\\)° = \\(270\\)°, but \\(180\\)° is only two quarter turns."
+        },
+        {
+          "label": "D",
+          "text": "Chose A complete turn. Took the whole \\(360\\)° as the turn, but \\(180\\)° is half of it: \\(360\\)° ÷ \\(2 = 180\\)°."
+        }
+      ],
+      "retry_hint": "A complete turn is \\(360\\)°; \\(180\\)° is half of that."
+    },
+    {
+      "id": "W3",
+      "stem": "How many quarter turns make a complete turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) quarter turns"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) quarter turns"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) quarter turns"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) quarter turns"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A quarter turn is \\(90\\)° and \\(360\\)° ÷ \\(90\\)° = \\(4\\), so \\(4\\) quarter turns fill a complete turn."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) quarter turns. Stopped at three quarters, which is only \\(3 × 90\\)° = \\(270\\)°, short of the complete turn."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) quarter turns. Divided the complete turn by a half turn, so counted halves instead of quarters: \\(360\\)° ÷ \\(180\\)° = \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) quarter turns. Took a quarter turn as \\(45\\)° and divided: \\(360\\)° ÷ \\(45\\)° = \\(8\\)."
+        }
+      ],
+      "retry_hint": "Count the quarter turns one after another until the hand is back where it started."
+    },
+    {
+      "id": "W4",
+      "stem": "Which part of a compass stays fixed at a circle's centre?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither leg"
+        },
+        {
+          "label": "B",
+          "text": "The pencil leg"
+        },
+        {
+          "label": "C",
+          "text": "Both legs"
+        },
+        {
+          "label": "D",
+          "text": "The pointed leg"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Neither leg. Let both legs move, but the circle needs one fixed centre."
+        },
+        {
+          "label": "B",
+          "text": "Chose The pencil leg. Took the moving leg as the fixed one, but the pencil leg is the one that makes the arc."
+        },
+        {
+          "label": "C",
+          "text": "Chose Both legs. Kept both legs still, but then no arc could be made at all."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The pointed leg stays on the centre while the pencil leg moves round it. (bw: new in this chapter; no Stage 6 source covers compass constructions.)"
+        }
+      ],
+      "retry_hint": "Ask which end must not slip while the other end goes round."
+    },
+    {
+      "id": "W5",
+      "stem": "Work out \\(360\\)° − \\(150\\)° − \\(68\\)°.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(218\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(142\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(278\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(210\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(218\\)°. Added the two subtracted angles, \\(150\\)° + \\(68\\)° = \\(218\\)°, instead of taking each away from \\(360\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Take away one angle at a time: \\(360\\)° − \\(150\\)° = \\(210\\)°, then \\(210\\)° − \\(68\\)° = \\(142\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(278\\)°. Subtracted \\(150\\)° but then added \\(68\\)°, so \\(360\\)° − \\(150\\)° + \\(68\\)° = \\(278\\)°, not \\(360\\)° − \\(150\\)° − \\(68\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(210\\)°. Subtracted only \\(150\\)° from \\(360\\)°, so \\(360\\)° − \\(150\\)° = \\(210\\)°, and stopped before taking away \\(68\\)°."
+        }
+      ],
+      "retry_hint": "Subtract the first angle from \\(360\\)°, then subtract the second from what is left."
+    },
+    {
+      "id": "W6",
+      "stem": "Find \\(180 − 63\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(243\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(123\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(117\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(297\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(243\\). Added \\(63\\) to \\(180\\) instead of subtracting: \\(180 + 63 = 243\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(123\\). Subtracted digit by digit, taking the smaller digit from the larger in each place: \\(1 − 0 = 1\\), \\(8 − 6 = 2\\), \\(3 − 0 = 3\\), which reads \\(123\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Take \\(63\\) from \\(180\\): \\(180 − 63 = 117\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(297\\). Subtracted from \\(360\\) instead of \\(180\\): \\(360 − 63 = 297\\)."
+        }
+      ],
+      "retry_hint": "Split \\(180\\) into \\(100\\) and \\(80\\), and take \\(63\\) from the \\(100\\) first."
+    },
+    {
+      "id": "W7",
+      "stem": "A segment runs from \\(3\\) cm to \\(9\\) cm. Its length?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) cm. Added the two marks, \\(3 + 9 = 12\\), instead of finding the gap between them."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\) cm. Read off the end mark and ignored where the segment starts."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\) cm. Counted the marks from \\(3\\) to \\(9\\) including both ends, \\(9 − 3 + 1 = 7\\), but the length is the gap."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The length is the gap between the marks: \\(9 − 3 = 6\\) cm."
+        }
+      ],
+      "retry_hint": "Find how far the end mark is from the start mark."
+    },
+    {
+      "id": "W8",
+      "stem": "A right angle splits: \\(x + 36\\)° = \\(90\\)°. Find \\(x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(54\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(126\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(144\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(x = 90\\)° − \\(36\\)° = \\(54\\)°. (bw: from Chapter 7, solving \\(x + 36\\)° = \\(90\\)° for a letter; new in this chapter; no Stage 6 source covers splitting a right angle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(126\\)°. Added the two numbers: \\(90\\)° + \\(36\\)° = \\(126\\)°, instead of taking \\(36\\)° away from \\(90\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(144\\)°. Subtracted \\(36\\)° from \\(180\\)° instead of \\(90\\)°: \\(180\\)° − \\(36\\)° = \\(144\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\)°. Repeated the given angle, but \\(x = 36\\)° would make \\(x + 36\\)° = \\(72\\)°, not \\(90\\)°."
+        }
+      ],
+      "retry_hint": "Ask what must be added to \\(36\\)° to reach the right angle, then subtract."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Which of these goes on forever in one direction only?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A line segment"
+        },
+        {
+          "label": "B",
+          "text": "A ray"
+        },
+        {
+          "label": "C",
+          "text": "A point"
+        },
+        {
+          "label": "D",
+          "text": "A line"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A line segment. Took a segment for a ray, but a segment stops at both of its ends."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A ray starts at one point and goes on forever in one direction only. (bw: new in this chapter; no Stage 6 source covers the ray.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose A point. Took a point for a ray, but a point has no length, so nothing goes on from it."
+        },
+        {
+          "label": "D",
+          "text": "Chose A line. Took a line for a ray, but a line goes on forever both ways, not one."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "diagram": "D2_angleFigure",
+      "stem": "The figure shows lines AB and CD crossing at O. Find ∠BOD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(146\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(68\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(56\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(34\\)°"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(146\\)°. Subtracted from a straight line: \\(180\\)° − \\(34\\)° = \\(146\\)°, treating opposite angles as summing to \\(180\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(68\\)°. Added ∠AOC to the equal angle opposite it: \\(34\\)° + \\(34\\)° = \\(68\\)°, which is the two angles together, not ∠BOD on its own."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(56\\)°. Subtracted from a right angle: \\(90\\)° − \\(34\\)° = \\(56\\)°, but crossing lines need not be perpendicular."
+        },
+        {
+          "label": "D",
+          "text": "Correct. ∠BOD is opposite ∠AOC, and opposite angles are equal, so ∠BOD = \\(34\\)°. (bw: new in this chapter; no Stage 6 source covers opposite angles.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Which of these angles is obtuse?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(125\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(180\\)°"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(35\\)°. Picked an acute angle, which is under a right angle: \\(35\\)° is an acute angle and \\(90\\)° − \\(35\\)° = \\(55\\)° short of \\(90\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\)°. Took the right angle for an obtuse one: \\(90\\)° is a right angle, and obtuse angles are bigger than that."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(125\\)° is more than \\(90\\)° and less than \\(180\\)°, so it is obtuse. (bw: 6Gs5 from earlier years covers recognising acute and obtuse angles.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(180\\)°. Took the straight angle for an obtuse one: \\(180\\)° is a straight angle, and obtuse angles are smaller than that."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Which instrument makes a circle of radius \\(5\\) cm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Compass"
+        },
+        {
+          "label": "B",
+          "text": "Ruler"
+        },
+        {
+          "label": "C",
+          "text": "Protractor"
+        },
+        {
+          "label": "D",
+          "text": "Divider"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A compass is opened to \\(5\\) cm between its point and its pencil and swings round the centre, so it makes a circle of radius \\(5\\) cm. (bw: new in this chapter; no Stage 6 source covers compass constructions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Ruler. Used a straight edge, but a ruler only rules straight lines and cannot swing round a centre."
+        },
+        {
+          "label": "C",
+          "text": "Chose Protractor. Traced round its curved edge, but that makes a curve only as big as the protractor, and a protractor cannot be set to a \\(5\\) cm radius."
+        },
+        {
+          "label": "D",
+          "text": "Chose Divider. Picked the instrument shaped like a compass, whose two legs also open to \\(5\\) cm, but both legs of a divider end in points, so it can mark \\(5\\) cm but cannot make the circle."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Angles on a straight line: \\(a + 118\\)° = \\(180\\)°. Find a.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a = 118\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(a = 72\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(a = 90\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(a = 62\\)°"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(a = 118\\)°. Repeated the given angle as the answer, but \\(118\\)° + \\(118\\)° = \\(236\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(a = 72\\)°. Borrowed in the ones column of \\(180\\)° − \\(118\\)° but did not reduce the tens: \\(10 − 8 = 2\\), then \\(8 − 1 = 7\\) and \\(1 − 1 = 0\\). After the borrow the tens digit is \\(7\\), so \\(7 − 1 = 6\\) and \\(a = 180\\)° − \\(118\\)° = \\(62\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a = 90\\)°. Halved the straight-line total, \\(180\\)° ÷ \\(2 = 90\\)°, but \\(90\\)° + \\(118\\)° = \\(208\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The angles on a straight line sum to \\(180\\)°, so \\(a = 180\\)° − \\(118\\)° = \\(62\\)°. (bw: new in this chapter; no Stage 6 source covers a straight line's \\(180\\)°.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Straight line: \\(a + b = 360\\)°. Which fixes it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Change \\(360\\)° to \\(90\\)°"
+        },
+        {
+          "label": "B",
+          "text": "Change \\(360\\)° to \\(180\\)°"
+        },
+        {
+          "label": "C",
+          "text": "It is already true"
+        },
+        {
+          "label": "D",
+          "text": "Change \\(360\\)° to \\(270\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Change \\(360\\)° to \\(90\\)°. Took one right angle for the whole line: a straight line is two right angles, \\(90\\)° + \\(90\\)° = \\(180\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A straight line is a half turn, so its angles add to \\(360\\)° ÷ \\(2 = 180\\)°. (bw: new in this chapter; no Stage 6 source covers a straight line's \\(180\\)°.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose It is already true. Used the full-turn total for a line: a line is half a turn, \\(360\\)° ÷ \\(2 = 180\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose Change \\(360\\)° to \\(270\\)°. Subtracted a right angle from the full turn: \\(360\\)° − \\(90\\)° = \\(270\\)°, which is three quarters of a turn, not a line."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "diagram": "D7_angleFigure",
+      "stem": "Name the marked angle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠AOB"
+        },
+        {
+          "label": "B",
+          "text": "∠ABO"
+        },
+        {
+          "label": "C",
+          "text": "∠BOC"
+        },
+        {
+          "label": "D",
+          "text": "∠OAB"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The vertex is O, where both arms start, so it goes in the middle: ∠AOB. (bw: new in this chapter; no Stage 6 source covers the notation ∠AOB.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠ABO. Sorted the letters A, B, O in alphabetical order, which puts the vertex at B instead of O."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠BOC. Used the arm OC in place of OA, so named the angle between OB and OC, but \\(x\\) sits between OA and OB."
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠OAB. Wrote the letters in the order O, A, B, which puts the vertex at A, not at O."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "diagram": "D8_angleFigure",
+      "stem": "In the figure, lines AB and CD are perpendicular. Find ∠BOC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠BOC = \\(180\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠BOC = \\(45\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠BOC = \\(90\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠BOC = \\(120\\)°"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠BOC = \\(180\\)°. Doubled the right angle: \\(2 × 90\\)° = \\(180\\)°, which is a straight line, not one angle at O."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠BOC = \\(45\\)°. Took ∠BOC to be a share of the one marked right angle and halved it: \\(90\\)° ÷ \\(2 = 45\\)°. ∠BOC is the unmarked angle on the other side of OC, and it is a right angle too."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Perpendicular lines make four right angles where they cross, so ∠BOC = \\(90\\)°. (bw: new in this chapter; no Stage 6 source covers perpendicular lines.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠BOC = \\(120\\)°. Shared the complete turn among three angles instead of four: \\(360\\)° ÷ \\(3 = 120\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "How many degrees are in a half turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(90\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(270\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(180\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(360\\)°"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(90\\)°. Took a quarter of a turn instead of a half: \\(360\\)° ÷ \\(4 = 90\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(270\\)°. Counted three quarter turns instead of two: \\(3 × 90\\)° = \\(270\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A complete turn is \\(360\\)°, so a half turn is \\(360\\)° ÷ \\(2 = 180\\)°. (bw: new in this chapter; no Stage 6 source covers turns measured in degrees.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(360\\)°. Used the complete turn without halving it: \\(360\\)° is the complete turn, and half of it is \\(360\\)° ÷ \\(2 = 180\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Compass set to \\(4\\) cm. The arc stays \\(4\\) cm from what?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The start of the arc"
+        },
+        {
+          "label": "B",
+          "text": "The pencil end"
+        },
+        {
+          "label": "C",
+          "text": "The hinge of the compass"
+        },
+        {
+          "label": "D",
+          "text": "The compass point"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The start of the arc. Measured along the arc from where it begins, treating the arc like a straight line, but the setting is a distance from the centre."
+        },
+        {
+          "label": "B",
+          "text": "Chose The pencil end. Took the moving end as the fixed one, but the pencil makes the arc and is never \\(4\\) cm from itself."
+        },
+        {
+          "label": "C",
+          "text": "Chose The hinge of the compass. Read the top pivot as the fixed end, but the setting is taken between the point and the pencil."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The setting is the distance from the compass point to the pencil, so every point of the arc is \\(4\\) cm from the compass point. (bw: new in this chapter; no Stage 6 source covers compass constructions.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "diagram": "D11_angleFigure",
+      "stem": "The three angles at O fill a full turn. Find a.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a = 258\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(a = 102\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(a = 220\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(a = 62\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(a = 258\\)°. Added the two given angles, \\(140\\)° + \\(118\\)° = \\(258\\)°, instead of subtracting them from \\(360\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The angles around a point sum to \\(360\\)°, so \\(a = 360\\)° − \\(140\\)° − \\(118\\)° = \\(102\\)°. (bw: 6Gs6 from earlier years covers calculating angles around a point.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a = 220\\)°. Subtracted only \\(140\\)° from \\(360\\)°, so \\(360\\)° − \\(140\\)° = \\(220\\)°, and stopped before taking away \\(118\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(a = 62\\)°. Subtracted from \\(180\\)° instead of \\(360\\)°: \\(180\\)° − \\(118\\)° = \\(62\\)°, but angles around a point make \\(360\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Compasses make ∠AOB = \\(60\\)°. AOC is a straight line. Find ∠BOC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠BOC = \\(120\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠BOC = \\(60\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠BOC = \\(150\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠BOC = \\(30\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ∠AOB and ∠BOC together make the straight line AOC, so ∠BOC = \\(180\\)° − \\(60\\)° = \\(120\\)°. (bw: new in this chapter; no Stage 6 source covers a compass construction or a straight line's \\(180\\)°.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠BOC = \\(60\\)°. Copied the compass angle across the ray OB, as if ∠BOC matched ∠AOB: the two angles share the straight line, so ∠BOC = \\(180\\)° − \\(60\\)° = \\(120\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠BOC = \\(150\\)°. Took the compass arcs as bisecting the \\(60\\)° and used the half: \\(60\\)° ÷ \\(2 = 30\\)° and \\(180\\)° − \\(30\\)° = \\(150\\)°. The arcs make ∠AOB = \\(60\\)° itself, so ∠BOC = \\(180\\)° − \\(60\\)° = \\(120\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠BOC = \\(30\\)°. Used a right angle for the straight line: \\(90\\)° − \\(60\\)° = \\(30\\)°, but a line is two right angles, so ∠BOC = \\(180\\)° − \\(60\\)° = \\(120\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Two lines never meet, however far they go. What are they called?",
+      "options": [
+        {
+          "label": "A",
+          "text": "perpendicular"
+        },
+        {
+          "label": "B",
+          "text": "line segments"
+        },
+        {
+          "label": "C",
+          "text": "intersecting"
+        },
+        {
+          "label": "D",
+          "text": "parallel"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose perpendicular. Took lines that cross at a right angle for lines that never meet, but perpendicular lines do meet."
+        },
+        {
+          "label": "B",
+          "text": "Chose line segments. Thought two lines could only stay apart if they stopped short, as segments do, but these lines go on however far and still never meet."
+        },
+        {
+          "label": "C",
+          "text": "Chose intersecting. Took lines that cross at a point for lines that never meet, which is the opposite idea."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Lines in one plane that never meet are parallel, written AB ∥ CD. (bw: new in this chapter; no Stage 6 source covers parallel and perpendicular lines.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "diagram": "D14_angleFigure",
+      "stem": "The figure shows lines AB and CD crossing at O. Find ∠AOD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(74\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(106\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(114\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(74\\)°. Repeated the given angle, treating the two angles on line CD as equal, but \\(74\\)° + \\(74\\)° = \\(148\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. ∠AOC and ∠AOD are on the straight line CD, so ∠AOD = \\(180\\)° − \\(74\\)° = \\(106\\)°. (bw: new in this chapter; no Stage 6 source covers angles on a straight line.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\)°. Subtracted from a right angle: \\(90\\)° − \\(74\\)° = \\(16\\)°, but angles on a straight line total \\(180\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(114\\)°. Took the smaller digit from the larger in each column of \\(180\\)° − \\(74\\)°: \\(4 − 0 = 4\\) and \\(8 − 7 = 1\\), giving \\(114\\)°. The ones column needs a borrow, so \\(180\\)° − \\(74\\)° = \\(106\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Which angle is closest to a right angle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(85\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(105\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(350\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(170\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(85\\)° is only \\(90\\)° − \\(85\\)° = \\(5\\)° from a right angle, the smallest gap. (bw: 6Gs5 from earlier years covers estimating the size of an angle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(105\\)°. Preferred an obtuse angle just over \\(90\\)°: \\(105\\)° is an obtuse angle and \\(105\\)° − \\(90\\)° = \\(15\\)° away, farther than \\(5\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(350\\)°. Took a right angle to be a complete angle of \\(360\\)° and picked the angle nearest that: \\(360\\)° − \\(350\\)° = \\(10\\)°. A right angle is \\(90\\)°, and \\(350\\)° is a reflex angle, far past it."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(170\\)°. Took a right angle to be a straight angle of \\(180\\)° and picked the angle nearest that: \\(180\\)° − \\(170\\)° = \\(10\\)°. A right angle is \\(90\\)°, and \\(170\\)° − \\(90\\)° = \\(80\\)° away."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A protractor marks \\(90\\)° at A on AB. Its centre goes where?",
+      "options": [
+        {
+          "label": "A",
+          "text": "On B"
+        },
+        {
+          "label": "B",
+          "text": "At the mid-point of AB"
+        },
+        {
+          "label": "C",
+          "text": "On A"
+        },
+        {
+          "label": "D",
+          "text": "With the end of its straight edge on A"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose On B. Took the other end letter as the vertex, but the angle is wanted at A, so the centre goes on A."
+        },
+        {
+          "label": "B",
+          "text": "Chose At the mid-point of AB. Placed the centre halfway along the line to be neat, but then the angle would be made at the middle, not at A."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The centre of the protractor sits on the vertex, which is A, with its base line along AB. (bw: 6Gs5 from earlier years covers using a protractor to draw an angle to the nearest degree.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose With the end of its straight edge on A. Lined up the end of the protractor's edge with A, as a ruler's end goes at the start of a line, but the angle is made at the centre mark, which then sits away from A."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "diagram": "D17_angleFigure",
+      "stem": "In the figure, AOB is a straight line. Find ∠BOC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠BOC = \\(72\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠BOC = \\(18\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠BOC = \\(90\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠BOC = \\(108\\)°"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠BOC = \\(72\\)°. Repeated the given angle as the answer, but \\(72\\)° + \\(72\\)° = \\(144\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠BOC = \\(18\\)°. Subtracted from a right angle, \\(90\\)° − \\(72\\)° = \\(18\\)°, instead of from the \\(180\\)° on a line."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠BOC = \\(90\\)°. Took OC as perpendicular to AB because it looks nearly upright, but the figure is not drawn to scale and \\(90\\)° + \\(72\\)° = \\(162\\)°, not \\(180\\)°. The line gives ∠BOC = \\(180\\)° − \\(72\\)° = \\(108\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Correct. ∠AOC and ∠BOC are on a straight line, so ∠BOC = \\(180\\)° − \\(72\\)° = \\(108\\)°. (bw: new in this chapter; no Stage 6 source covers a straight line's \\(180\\)°.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "OD bisects ∠POQ. ∠POD = \\(37\\)°. Find ∠POQ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠POQ = \\(143\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠POQ = \\(37\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠POQ = \\(74\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠POQ = \\(53\\)°"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠POQ = \\(143\\)°. Subtracted from a straight line: \\(180\\)° − \\(37\\)° = \\(143\\)°, but ∠POQ is double the half."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠POQ = \\(37\\)°. Repeated the half as the whole angle: \\(37\\)° is ∠POD, and ∠POQ = \\(37\\)° × \\(2 = 74\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Correct. OD halves ∠POQ, so work back by doubling the half: \\(37\\)° × \\(2 = 74\\)°. (bw: new in this chapter; no Stage 6 source covers a bisector.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠POQ = \\(53\\)°. Subtracted from a right angle: \\(90\\)° − \\(37\\)° = \\(53\\)°, but ∠POQ is double the half."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A ruler reads \\(1.8\\) cm. How many mm is that?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(108\\) mm"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\) mm"
+        },
+        {
+          "label": "C",
+          "text": "\\(180\\) mm"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) mm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(108\\) mm. Read \\(1\\) cm \\(8\\) mm as one hundred and eight: \\(1 × 100 + 8 = 108\\), but \\(1\\) cm is only \\(10\\) mm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(1\\) cm is \\(10\\) mm, so \\(1.8\\) cm is \\(1.8 × 10 = 18\\) mm. (bw: from Chapter 5, a decimal times \\(10\\); 6Ml4 from earlier years covers a ruler reading such as \\(1.8\\) cm.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(180\\) mm. Multiplied by \\(100\\) instead of \\(10\\): \\(1.8 × 100 = 180\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) mm. Converted only the \\(1\\) whole centimetre, \\(1 × 10 = 10\\), and dropped the \\(0.8\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Two lines cross. Which angles always sum to \\(180\\)°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Two angles on a straight line"
+        },
+        {
+          "label": "B",
+          "text": "All four angles around a point"
+        },
+        {
+          "label": "C",
+          "text": "Two opposite angles"
+        },
+        {
+          "label": "D",
+          "text": "Any two of the four angles"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Two angles on a straight line fill a half turn, so they always sum to \\(180\\)°. (bw: new in this chapter; no Stage 6 source covers the straight line's \\(180\\)°.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose All four angles around a point. Added every angle at the crossing, which makes a complete turn of \\(360\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose Two opposite angles. Added a pair of equal angles, but opposite angles are equal, so \\(64\\)° + \\(64\\)° = \\(128\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose Any two of the four angles. Assumed every pair makes \\(180\\)°, yet an opposite pair of \\(50\\)° and \\(50\\)° gives \\(50\\)° + \\(50\\)° = \\(100\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "A right angle is folded in half. How big is each part?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(45\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(180\\)°"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(30\\)°. Divided the right angle into thirds, not halves: \\(90\\)° ÷ \\(3 = 30\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\)°. Took the right angle to be a straight angle and halved that: \\(180\\)° ÷ \\(2 = 90\\)°. A right angle is \\(90\\)°, so each part is \\(90\\)° ÷ \\(2 = 45\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Folding in half halves the right angle: \\(90\\)° ÷ \\(2 = 45\\)°. (bw: new in this chapter; no Stage 6 source covers paper folding of angles.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(180\\)°. Doubled the right angle instead of halving it: \\(90\\)° × \\(2 = 180\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Which step comes first when bisecting ∠AOB with a compass?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Measure ∠AOB with a protractor"
+        },
+        {
+          "label": "B",
+          "text": "Join O to the point where two arcs cross"
+        },
+        {
+          "label": "C",
+          "text": "Put the compass point on A and mark an arc through O"
+        },
+        {
+          "label": "D",
+          "text": "Put the compass point on O and mark an arc across both arms"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Measure ∠AOB with a protractor. Used a protractor where a compass is named, but this construction needs no measuring."
+        },
+        {
+          "label": "B",
+          "text": "Chose Join O to the point where two arcs cross. Joined the last step first, but the crossing point does not exist until the arcs are made."
+        },
+        {
+          "label": "C",
+          "text": "Chose Put the compass point on A and mark an arc through O. Centred the arc on an end letter instead of the vertex, but the arcs must be centred on O."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The first step centres the compass on the vertex O and cuts both arms with one arc. (bw: new in this chapter; no Stage 6 source covers compass constructions.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Angles of a triangle: \\(a + 47\\)° + \\(85\\)° = \\(180\\)°. Find a.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a = 48\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(a = 132\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(a = 142\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(a = 95\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The angles of a triangle sum to \\(180\\)°, so \\(a = 180\\)° − \\(47\\)° − \\(85\\)° = \\(48\\)°. (bw: the \\(180\\)° angle sum of a triangle is new in this chapter, as the Class VI book does not teach it, so it is declared an extension, not taken from 6Gs6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(a = 132\\)°. Added the two given angles, \\(47\\)° + \\(85\\)° = \\(132\\)°, instead of subtracting them from \\(180\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a = 142\\)°. Took away \\(85\\)° but then added \\(47\\)° back: \\(180\\)° − \\(85\\)° = \\(95\\)°, then \\(95\\)° + \\(47\\)° = \\(142\\)°. Both given angles come off the \\(180\\)°, so \\(a = 180\\)° − \\(47\\)° − \\(85\\)° = \\(48\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(a = 95\\)°. Subtracted only \\(85\\)° from \\(180\\)°, so \\(180\\)° − \\(85\\)° = \\(95\\)°, and stopped before taking away \\(47\\)°."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "OD bisects ∠POQ = \\(134\\)°. Find ∠POD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(134\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(67\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(46\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(44\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(134\\)°. Read the bisector as the whole angle: ∠POD is only half of it, \\(134\\)° ÷ \\(2 = 67\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A bisector halves the angle: \\(134\\)° ÷ \\(2 = 67\\)°. (bw: new in this chapter; no Stage 6 source covers a bisector.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(46\\)°. Subtracted from a straight line: \\(180\\)° − \\(134\\)° = \\(46\\)°, which is the angle left on the line, not half of ∠POQ."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(44\\)°. Took a right angle away: \\(134\\)° − \\(90\\)° = \\(44\\)°, but a bisector halves the angle."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "An eraser is \\(6.4\\) cm long. Which length is the same?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6.4\\) mm"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\) mm"
+        },
+        {
+          "label": "C",
+          "text": "\\(100\\) mm"
+        },
+        {
+          "label": "D",
+          "text": "\\(64\\) mm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6.4\\) mm. Kept the number \\(6.4\\) and only swapped the unit for mm, but each cm holds \\(10\\) mm, so the number must grow."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(60\\) mm. Changed the \\(6\\) cm to \\(6 × 10 = 60\\) mm and left out the \\(4\\) mm that come after the point."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(100\\) mm. Read the \\(0.4\\) cm as \\(40\\) mm, as if the \\(4\\) stood for forty: \\(6 × 10 = 60\\) and \\(60 + 40 = 100\\), but \\(0.4\\) cm is only \\(4\\) mm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\) cm is \\(10\\) mm, so \\(6.4\\) cm is \\(6.4 × 10 = 64\\) mm. (bw: earlier in this chapter the same skill was used for changing a length in cm with a decimal into mm.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "diagram": "R2_angleFigure",
+      "stem": "In the figure, two lines cross. Which equation must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(a + c = 180\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(a + b = 180\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(a = b\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(a + b = 360\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(a + c = 180\\)°. Paired a with c, the angle opposite it, but opposite angles are equal, so with \\(a = 50\\)° the pair gives \\(50\\)° + \\(50\\)° = \\(100\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Correct. a and b sit side by side on the straight line AB, so \\(a + b = 180\\)° for any crossing. (bw: earlier in this chapter the same skill was used for finding which angles sum to \\(180\\)°.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(a = b\\). Took the neighbouring angles a and b as equal, but they share a straight line, so \\(a = 50\\)° makes \\(b = 180\\)° − \\(50\\)° = \\(130\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(a + b = 360\\)°. Used the complete turn for two angles, but a and b together fill only a straight line, a half turn of \\(180\\)°."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Fold a card's \\(130\\)° corner so its edges meet. Find each angle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(65\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(130\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Folding so the edges meet halves the corner: \\(130\\)° ÷ \\(2 = 65\\)°. (bw: earlier in this chapter the same skill was used for folding a right angle in half.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\)°. Gave the angle from folding a square's right-angle corner, \\(90\\)° ÷ \\(2 = 45\\)°, instead of halving this \\(130\\)° corner."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\)°. Took the crease to make a right angle with an edge and cut that off the corner: \\(130\\)° − \\(90\\)° = \\(40\\)°. The crease halves the corner, so each angle is \\(130\\)° ÷ \\(2 = 65\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(130\\)°. Gave the whole corner as if the fold left it in one piece, but the crease splits \\(130\\)° into two equal angles."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "To halve ∠APB with compass arcs, what is done first?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mark two equal arcs that cross, centred where an arc cuts the arms"
+        },
+        {
+          "label": "B",
+          "text": "Join A to B and mark the mid-point of AB"
+        },
+        {
+          "label": "C",
+          "text": "Put the compass point on P and mark one arc across both arms"
+        },
+        {
+          "label": "D",
+          "text": "Rule a line from P through the middle of the angle by eye"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Mark two equal arcs that cross, centred where an arc cuts the arms. Did the second step first: those arcs are centred on the points that the first arc makes, so they cannot come before it."
+        },
+        {
+          "label": "B",
+          "text": "Chose Join A to B and mark the mid-point of AB. Halved the segment between the arm ends, as when bisecting a segment, but A and B can be any distance from P, so that mid-point lies on the bisector only when PA = PB."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first step centres the compass on the vertex P and cuts both arms with one arc; the crossing arcs come after it. (bw: earlier in this chapter the same skill was used for the first step of bisecting an angle.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Rule a line from P through the middle of the angle by eye. Judged the halfway direction by eye, but a bisector runs through the point where two equal arcs cross, which the eye cannot fix."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "Triangle ABC: ∠A + ∠B + ∠C = \\(180\\)°, ∠\\(A = 64\\)°, ∠\\(B = 74\\)°. Find ∠C.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠C = \\(60\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠C = \\(42\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠C = \\(64\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠C = \\(116\\)°"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠C = \\(60\\)°. Shared \\(180\\)° equally among the three angles, \\(180\\)° ÷ \\(3 = 60\\)°, as if every triangle had three equal angles; here \\(64\\)° and \\(74\\)° are not equal."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The angles of a triangle sum to \\(180\\)°, so ∠C = \\(180\\)° − \\(64\\)° − \\(74\\)° = \\(42\\)°. (bw: earlier in this chapter the same skill was used for finding the third angle of a triangle.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠C = \\(64\\)°. Took ∠C to equal ∠A, as if the triangle had two equal angles, but \\(64\\)° + \\(74\\)° + \\(64\\)° = \\(202\\)°, not \\(180\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠C = \\(116\\)°. Took away only ∠A, \\(180\\)° − \\(64\\)° = \\(116\\)°, and stopped before taking away ∠B; both given angles come off the \\(180\\)°."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "diagram": "R6_angleFigure",
+      "stem": "In the figure, ∠AOB = \\(152\\)°. Find \\(x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x = 152\\)°"
+        },
+        {
+          "label": "B",
+          "text": "\\(x = 38\\)°"
+        },
+        {
+          "label": "C",
+          "text": "\\(x = 104\\)°"
+        },
+        {
+          "label": "D",
+          "text": "\\(x = 76\\)°"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x = 152\\)°. Gave the whole of ∠AOB to one mark: the two angles marked \\(x\\) share \\(152\\)° between them, so \\(x = 152\\)° ÷ \\(2 = 76\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x = 38\\)°. Halved twice, splitting each marked angle again: \\(152\\)° ÷ \\(2 = 76\\)° and \\(76\\)° ÷ \\(2 = 38\\)°, but two equal marks need only one halving."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x = 104\\)°. Halved the reflex angle outside the arms: \\(360\\)° − \\(152\\)° = \\(208\\)° and \\(208\\)° ÷ \\(2 = 104\\)°, but the marks sit inside ∠AOB, so \\(x = 76\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two angles marked \\(x\\) are equal and together fill ∠AOB, so \\(x = 152\\)° ÷ \\(2 = 76\\)°. (bw: earlier in this chapter the same skill was used for halving a bisected angle.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Rays BQ and BD start at B. Name the angle between them.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠BDQ"
+        },
+        {
+          "label": "B",
+          "text": "∠QDB"
+        },
+        {
+          "label": "C",
+          "text": "∠QBD"
+        },
+        {
+          "label": "D",
+          "text": "∠BQD"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠BDQ. Sorted the letters B, D, Q into alphabetical order, which puts D in the middle instead of the vertex B."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠QDB. Wrote the two arm ends first and the vertex B last, so D became the middle letter."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Both rays start at B, so B is the vertex and goes in the middle: ∠QBD. (bw: earlier in this chapter the same skill was used for naming an angle from its vertex and arms.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠BQD. Copied the ray name BQ as it is and added D after it, which puts Q, an arm end, in the middle."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "diagram": "R8_angleFigure",
+      "stem": "The figure shows perpendicular lines PQ and AB. How many right angles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Four right angles"
+        },
+        {
+          "label": "B",
+          "text": "Two right angles"
+        },
+        {
+          "label": "C",
+          "text": "Three right angles"
+        },
+        {
+          "label": "D",
+          "text": "One right angle"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ∠POA = \\(90\\)°; the two angles beside it on the straight lines are \\(180\\)° − \\(90\\)° = \\(90\\)°, and the angle opposite it is \\(90\\)°, so all four angles at O are right angles. (bw: earlier in this chapter the same skill was used for the angles at perpendicular lines.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Two right angles. Used opposite angles only: the marked angle and the one opposite it, missing the two beside it, each \\(180\\)° − \\(90\\)° = \\(90\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose Three right angles. Counted round from OP to OA, OA to OQ and OQ to OB, and stopped at the last ray, missing the angle between OB and OP that closes the turn."
+        },
+        {
+          "label": "D",
+          "text": "Chose One right angle. Counted only the angle with the square mark, but perpendicular lines make a right angle in every corner where they cross."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A wheel makes a half turn. Through what angle does it turn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "a \\(45\\)° turn"
+        },
+        {
+          "label": "B",
+          "text": "a \\(90\\)° turn"
+        },
+        {
+          "label": "C",
+          "text": "a \\(180\\)° turn"
+        },
+        {
+          "label": "D",
+          "text": "a \\(360\\)° turn"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose a \\(45\\)° turn. Halved a right angle instead of a complete turn: \\(90\\)° ÷ \\(2 = 45\\)°, but a half turn is half of \\(360\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose a \\(90\\)° turn. Took the complete turn as a straight angle of \\(180\\)° and halved that: \\(180\\)° ÷ \\(2 = 90\\)°, but a complete turn is \\(360\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A complete turn is \\(360\\)°, so a half turn is \\(360\\)° ÷ \\(2 = 180\\)°. (bw: earlier in this chapter the same skill was used for the degrees in a half turn.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose a \\(360\\)° turn. Gave the whole turn and never halved it, though the wheel goes only half way round: \\(360\\)° ÷ \\(2 = 180\\)°."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Compass point on O, arc through Q. Which length equals the setting?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The width across the full circle through Q"
+        },
+        {
+          "label": "B",
+          "text": "The length OQ"
+        },
+        {
+          "label": "C",
+          "text": "The curved length of the arc"
+        },
+        {
+          "label": "D",
+          "text": "The straight gap between the two ends of the arc"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The width across the full circle through Q. Doubled the setting by taking it as the width across, but that width is twice OQ; the setting is the distance from O."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Every point the pencil marks is one setting away from the compass point on O; Q is on the arc, so OQ equals the setting. (bw: earlier in this chapter the same skill was used for the compass setting as a distance from the centre.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The curved length of the arc. Measured along the curve, treating the arc like a straight segment, but the setting is a straight distance from the centre O."
+        },
+        {
+          "label": "D",
+          "text": "Chose The straight gap between the two ends of the arc. Took the gap across the ends of the arc as the setting, but that gap changes with how long the arc is, while the setting stays OQ."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Angles around O: ∠AOB = \\(125\\)°, ∠BOC = \\(147\\)° and ∠COA. Find ∠COA.",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠COA = \\(112\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠COA = \\(213\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠COA = \\(120\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠COA = \\(88\\)°"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠COA = \\(112\\)°. Took the smaller digit from the larger in each column of \\(360\\)° − \\(272\\)°, where \\(125\\)° + \\(147\\)° = \\(272\\)°: \\(2 − 0 = 2\\), \\(7 − 6 = 1\\) and \\(3 − 2 = 1\\), giving \\(112\\)°. The ones column needs a borrow, so \\(360\\)° − \\(272\\)° = \\(88\\)°."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠COA = \\(213\\)°. Took away only ∠BOC, \\(360\\)° − \\(147\\)° = \\(213\\)°, and stopped before taking away ∠AOB; both given angles come off the \\(360\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠COA = \\(120\\)°. Shared the full turn equally, \\(360\\)° ÷ \\(3 = 120\\)°, as if the three angles around O were equal, though \\(125\\)° and \\(147\\)° are not."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The angles around a point sum to \\(360\\)°, so ∠COA = \\(360\\)° − \\(125\\)° − \\(147\\)° = \\(88\\)°. (bw: earlier in this chapter the same skill was used for finding the missing angle around a point.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "∠COB = \\(46\\)° and OC bisects ∠AOB. What is ∠AOB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠AOB = \\(92\\)°"
+        },
+        {
+          "label": "B",
+          "text": "∠AOB = \\(268\\)°"
+        },
+        {
+          "label": "C",
+          "text": "∠AOB = \\(46\\)°"
+        },
+        {
+          "label": "D",
+          "text": "∠AOB = \\(23\\)°"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. OC bisects ∠AOB, so ∠AOC = ∠COB = \\(46\\)°; work back by doubling the half: \\(46\\)° × \\(2 = 92\\)°. (bw: earlier in this chapter the same skill was used for working back from a half to the whole angle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠AOB = \\(268\\)°. Gave the reflex angle on the far side of the two arms: \\(360\\)° − \\(92\\)° = \\(268\\)°, but ∠AOB is the angle that OC bisects, \\(46\\)° × \\(2 = 92\\)°."
+        },
+        {
+          "label": "C",
+          "text": "Chose ∠AOB = \\(46\\)°. Took the half next to OB for the whole angle: \\(46\\)° is ∠COB alone, and the whole is \\(46\\)° + \\(46\\)° = \\(92\\)°."
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠AOB = \\(23\\)°. Halved \\(46\\)° because OC bisects, but \\(46\\)° is already one of the two halves, so ∠AOB = \\(46\\)° × \\(2 = 92\\)°."
+        }
+      ]
+    }
+  ]
+}

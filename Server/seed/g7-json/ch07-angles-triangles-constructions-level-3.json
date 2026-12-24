@@ -1,0 +1,1875 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Angle pairs and angles on a line"
+    },
+    {
+      "id": "C2",
+      "name": "Parallel lines and a transversal"
+    },
+    {
+      "id": "C3",
+      "name": "Angles in a triangle"
+    },
+    {
+      "id": "C4",
+      "name": "Sides, altitudes and medians"
+    },
+    {
+      "id": "C5",
+      "name": "Congruent triangles"
+    },
+    {
+      "id": "C6",
+      "name": "Constructions"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together: working back from an output to the input it came from, working back from a result, joining two ideas in one question, judging whether a statement is true, and finding the first wrong step in someone's working. Many join two, so write your working before you choose. It is untimed. In this chapter points and lines are named with capital letters, an angle is written with three letters or the sign ∠ and its size in degrees, a length is written in centimetres, and the letter x stands for a number. Some questions show a picture of lines, angles or triangles. A picture marked as not drawn to scale must not be measured. Multiplication between numbers is written × and division ÷.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "D3_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 313.246 256.562\" width=\"313.246\" height=\"256.562\" role=\"img\" aria-label=\"Two straight lines, with no mark on either saying whether they are parallel, are cut by a straight line at P on the first and Q on the second; marked: (x + 20)° upper left at P; (2x + 10)° lower left at P; 70° upper left at Q. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two straight lines, with no mark on either saying whether they are parallel, are cut by a straight line at P on the first and Q on the second; marked: (x + 20)° upper left at P; (2x + 10)° lower left at P; 70° upper left at Q. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"80.819\" y1=\"102.714\" x2=\"252.419\" y2=\"102.714\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"60\" y1=\"159.914\" x2=\"231.6\" y2=\"159.914\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"132.461\" y1=\"196.562\" x2=\"179.958\" y2=\"66.066\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 193.919 102.714 A 27.3 27.3 0 0 0 175.956 77.06\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"219.766\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(x + 20)°</text>\n<path class=\"angle-arc\" d=\"M 157.282 128.367 A 27.3 27.3 0 0 0 193.919 102.714\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"201.273\" y=\"152.205\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 10)°</text>\n<path class=\"angle-arc\" d=\"M 173.1 159.914 A 27.3 27.3 0 0 0 155.137 134.26\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"185.137\" y=\"132.369\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">70°</text>\n</svg>",
+    "D4_triFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 426.565 309.471\" width=\"426.565\" height=\"309.471\" role=\"img\" aria-label=\"Two triangles side by side, the first on the left: triangle ABC; AB each marked with one tick; BC each marked with two ticks; the second on the right: triangle PQR; PQ each marked with one tick; QR each marked with two ticks.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two triangles side by side, the first on the left: triangle ABC; AB each marked with one tick; BC each marked with two ticks; the second on the right: triangle PQR; PQ each marked with one tick; QR each marked with two ticks.</title>\n<polygon class=\"tri\" data-names=\"ABC\" points=\"76.544,232.89 193.544,232.89 159.419,100.725\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<polygon class=\"tri\" data-names=\"PQR\" points=\"354.067,232.89 248.029,183.444 334.813,78.083\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"tick\" x1=\"135.044\" y1=\"228.73\" x2=\"135.044\" y2=\"237.05\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"173.103\" y1=\"170.365\" x2=\"181.159\" y2=\"168.285\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"171.803\" y1=\"165.33\" x2=\"179.859\" y2=\"163.25\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"299.29\" y1=\"211.937\" x2=\"302.807\" y2=\"204.397\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"286.557\" y1=\"130.126\" x2=\"292.979\" y2=\"135.415\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"289.863\" y1=\"126.112\" x2=\"296.285\" y2=\"131.401\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<text class=\"vertex\" x=\"65.7\" y=\"240.061\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">A</text>\n<text class=\"vertex\" x=\"203.329\" y=\"241.448\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">B</text>\n<text class=\"vertex\" x=\"161.777\" y=\"87.94\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">C</text>\n<text class=\"vertex\" x=\"360.865\" y=\"243.971\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">P</text>\n<text class=\"vertex\" x=\"235.544\" y=\"187.064\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">Q</text>\n<text class=\"vertex\" x=\"338.079\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">R</text>\n</svg>",
+    "D5_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325.722 193.069\" width=\"325.722\" height=\"193.069\" role=\"img\" aria-label=\"A triangle ABC, with A at the left, B at the right and C at the top, and its base extended beyond B; marked: (x + 9)° at A; (4x − 6)° outside the triangle on the right. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A triangle ABC, with A at the left, B at the right and C at the top, and its base extended beyond B; marked: (x + 9)° at A; (4x − 6)° outside the triangle on the right. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"60\" y1=\"133.069\" x2=\"169.2\" y2=\"133.069\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"169.2\" y1=\"133.069\" x2=\"250.351\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"250.351\" y1=\"60\" x2=\"60\" y2=\"133.069\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"169.2\" y1=\"133.069\" x2=\"213.4\" y2=\"133.069\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 87.3 133.069 A 27.3 27.3 0 0 0 85.487 123.286\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"123.019\" y=\"121.389\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(x + 9)°</text>\n<path class=\"angle-arc\" d=\"M 196.5 133.069 A 27.3 27.3 0 0 0 189.488 114.802\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"232.242\" y=\"108.869\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(4x − 6)°</text>\n</svg>",
+    "D8_triFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 251.903 275.582\" width=\"251.903\" height=\"275.582\" role=\"img\" aria-label=\"A triangle ABC; a dashed line from A to D on the opposite side, with one tick on each half of that side; a dashed line from B to E on the opposite side, with one tick on each half of that side.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A triangle ABC; a dashed line from A to D on the opposite side, with one tick on each half of that side; a dashed line from B to E on the opposite side, with one tick on each half of that side.</title>\n<polygon class=\"tri\" data-names=\"ABC\" points=\"74.88,200.172 175.166,200.172 78.594,77.656\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"cevian\" x1=\"74.88\" y1=\"200.172\" x2=\"126.88\" y2=\"138.914\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"cevian\" x1=\"175.166\" y1=\"200.172\" x2=\"76.737\" y2=\"138.914\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"mid-tick\" x1=\"147.756\" y1=\"172.118\" x2=\"154.29\" y2=\"166.967\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"mid-tick\" x1=\"99.47\" y1=\"110.86\" x2=\"106.004\" y2=\"105.71\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"mid-tick\" x1=\"81.824\" y1=\"108.411\" x2=\"73.508\" y2=\"108.159\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"mid-tick\" x1=\"79.967\" y1=\"169.669\" x2=\"71.65\" y2=\"169.417\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<text class=\"vertex\" x=\"135.293\" y=\"129.003\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">D</text>\n<text class=\"vertex\" x=\"65.7\" y=\"132.045\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">E</text>\n<text class=\"vertex\" x=\"66.467\" y=\"210.082\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">A</text>\n<text class=\"vertex\" x=\"186.203\" y=\"207.04\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">B</text>\n<text class=\"vertex\" x=\"73.987\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">C</text>\n</svg>",
+    "D11_triFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308.914 324.663\" width=\"308.914\" height=\"324.663\" role=\"img\" aria-label=\"A triangle ABC; angles marked: 78° at A; AB and CA each marked with one tick; side BC is produced beyond C with the outside angle marked x. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A triangle ABC; angles marked: 78° at A; AB and CA each marked with one tick; side BC is produced beyond C with the outside angle marked x. The figure is not drawn to scale.</title>\n<polygon class=\"tri\" data-names=\"ABC\" points=\"75.803,250.982 231.803,250.982 108.237,98.391\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"produce\" x1=\"108.237\" y1=\"98.391\" x2=\"77.149\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"tick\" x1=\"153.803\" y1=\"246.822\" x2=\"153.803\" y2=\"255.142\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"96.089\" y1=\"175.551\" x2=\"87.951\" y2=\"173.822\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<path class=\"angle-arc\" d=\"M 103.103 250.982 A 27.3 27.3 0 0 0 81.479 224.279\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"angle-label\" x=\"112.94\" y=\"220.909\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">78°</text>\n<path class=\"angle-arc\" d=\"M 91.057 77.175 A 27.3 27.3 0 0 0 102.561 125.094\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"67.787\" y=\"108.102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">x</text>\n<text class=\"vertex\" x=\"65.7\" y=\"259.163\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">A</text>\n<text class=\"vertex\" x=\"243.214\" y=\"257.21\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">B</text>\n<text class=\"vertex\" x=\"104.517\" y=\"85.935\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">C</text>\n</svg>",
+    "D15_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342.874 250.586\" width=\"342.874\" height=\"250.586\" role=\"img\" aria-label=\"Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (3x − 4)° upper left at P; (x + 36)° lower right at Q. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (3x − 4)° upper left at P; (x + 36)° lower right at Q. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"104.928\" y1=\"96.693\" x2=\"276.528\" y2=\"96.693\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"66.346\" y1=\"153.893\" x2=\"237.946\" y2=\"153.893\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"130.337\" y1=\"186.226\" x2=\"212.536\" y2=\"64.361\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"par-mark\" d=\"M 184.113 92.56 L 190.728 96.693 L 184.113 100.827\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"par-mark\" d=\"M 145.531 149.76 L 152.146 153.893 L 145.531 158.027\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"angle-arc\" d=\"M 218.028 96.693 A 27.3 27.3 0 0 0 205.994 74.06\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"249.394\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x − 4)°</text>\n<path class=\"angle-arc\" d=\"M 124.846 153.893 A 27.3 27.3 0 0 0 136.88 176.526\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"93.48\" y=\"185.086\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(x + 36)°</text>\n</svg>",
+    "D16_triFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 491.748 301.02\" width=\"491.748\" height=\"301.02\" role=\"img\" aria-label=\"Two triangles side by side, the first on the left: triangle ABC; sides labelled: AB is (2x + 1) cm; the second on the right: triangle QRP; sides labelled: QR is (x + 5) cm; PQ is (3x − 4) cm; RP is 7 cm. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two triangles side by side, the first on the left: triangle ABC; sides labelled: AB is (2x + 1) cm; the second on the right: triangle QRP; sides labelled: QR is (x + 5) cm; PQ is (3x − 4) cm; RP is 7 cm. The figure is not drawn to scale.</title>\n<polygon class=\"tri\" data-names=\"ABC\" points=\"77.703,215.72 233.703,215.72 170.147,112.364\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<polygon class=\"tri\" data-names=\"QRP\" points=\"309.918,215.72 410.193,96.217 290.165,78.468\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text class=\"side-label\" x=\"155.703\" y=\"235.52\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 1) cm</text>\n<text class=\"vertex\" x=\"65.7\" y=\"220.713\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">A</text>\n<text class=\"vertex\" x=\"245.465\" y=\"221.257\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">B</text>\n<text class=\"vertex\" x=\"171.947\" y=\"99.489\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">C</text>\n<text class=\"side-label\" x=\"395.178\" y=\"185.44\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(x + 5) cm</text>\n<text class=\"side-label\" x=\"245.169\" y=\"154.991\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x − 4) cm</text>\n<text class=\"side-label\" x=\"353.409\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">7 cm</text>\n<text class=\"vertex\" x=\"306.028\" y=\"228.124\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">Q</text>\n<text class=\"vertex\" x=\"421.995\" y=\"90.766\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">R</text>\n<text class=\"vertex\" x=\"281.459\" y=\"68.813\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">P</text>\n</svg>",
+    "D19_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 289.315 266.097\" width=\"289.315\" height=\"266.097\" role=\"img\" aria-label=\"Two straight lines cross at one point, the second sloping up to the right; marked: (x + 15)° to the right of the crossing; (2x + 15)° above the crossing. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two straight lines cross at one point, the second sloping up to the right; marked: (x + 15)° to the right of the crossing; (2x + 15)° above the crossing. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"60\" y1=\"133.048\" x2=\"221.2\" y2=\"133.048\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"106.537\" y1=\"206.097\" x2=\"174.663\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 167.9 133.048 A 27.3 27.3 0 0 0 152.137 108.306\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"195.835\" y=\"97.86\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(x + 15)°</text>\n<path class=\"angle-arc\" d=\"M 152.137 108.306 A 27.3 27.3 0 0 0 113.3 133.048\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"108.8\" y=\"83.133\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 15)°</text>\n</svg>",
+    "D21_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 299.639 266.917\" width=\"299.639\" height=\"266.917\" role=\"img\" aria-label=\"Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (3x + 2)° upper right at P; (2x + 18)° upper left at Q. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (3x + 2)° upper right at P; (2x + 18)° upper left at Q. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"68.039\" y1=\"111.096\" x2=\"239.639\" y2=\"111.096\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"60\" y1=\"168.296\" x2=\"231.6\" y2=\"168.296\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"140.372\" y1=\"206.917\" x2=\"159.267\" y2=\"72.476\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"par-mark\" d=\"M 147.224 106.963 L 153.839 111.096 L 147.224 115.23\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"par-mark\" d=\"M 139.185 164.163 L 145.8 168.296 L 139.185 172.43\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"angle-arc\" d=\"M 157.638 84.062 A 27.3 27.3 0 0 0 126.539 111.096\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"114.203\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x + 2)°</text>\n<path class=\"angle-arc\" d=\"M 173.1 168.296 A 27.3 27.3 0 0 0 149.599 141.262\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"195.872\" y=\"124.77\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 18)°</text>\n</svg>",
+    "R1_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288.352 279.631\" width=\"288.352\" height=\"279.631\" role=\"img\" aria-label=\"Two straight lines cross at one point, the second sloping up to the left; marked: (3x + 5)° to the left of the crossing; (2x + 20)° below the crossing. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two straight lines cross at one point, the second sloping up to the left; marked: (3x + 5)° to the left of the crossing; (2x + 20)° below the crossing. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"60\" y1=\"139.816\" x2=\"221.2\" y2=\"139.816\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"151.817\" y1=\"219.631\" x2=\"129.383\" y2=\"60\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 113.3 139.816 A 27.3 27.3 0 0 0 144.399 166.85\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"100.964\" y=\"185.412\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x + 5)°</text>\n<path class=\"angle-arc\" d=\"M 144.399 166.85 A 27.3 27.3 0 0 0 167.9 139.816\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"190.672\" y=\"183.342\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 20)°</text>\n</svg>",
+    "R3_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 327.801 250.277\" width=\"327.801\" height=\"250.277\" role=\"img\" aria-label=\"Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (2x − 9)° upper left at P; (3x + 14)° upper right at Q. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (2x − 9)° upper left at P; (3x + 14)° upper right at Q. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"91.706\" y1=\"98.966\" x2=\"263.306\" y2=\"98.966\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"60\" y1=\"156.166\" x2=\"231.6\" y2=\"156.166\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"126.892\" y1=\"190.277\" x2=\"196.414\" y2=\"64.856\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"par-mark\" d=\"M 170.892 94.833 L 177.506 98.966 L 170.892 103.1\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"par-mark\" d=\"M 139.185 152.033 L 145.8 156.166 L 139.185 160.3\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"angle-arc\" d=\"M 204.806 98.966 A 27.3 27.3 0 0 0 190.742 75.089\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"234.321\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x − 9)°</text>\n<path class=\"angle-arc\" d=\"M 159.035 132.289 A 27.3 27.3 0 0 0 118.5 156.166\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"116.28\" y=\"106.052\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x + 14)°</text>\n</svg>",
+    "R9_angleFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 336.29 286.781\" width=\"336.29\" height=\"286.781\" role=\"img\" aria-label=\"Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (5x − 2)° upper right at P; (4x + 24)° lower left at Q. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two parallel lines, each marked with a single arrow, are cut by a straight line at P on the upper parallel and Q on the lower; marked: (5x − 2)° upper right at P; (4x + 24)° lower left at Q. The figure is not drawn to scale.</title>\n<line class=\"ray\" x1=\"60\" y1=\"113.963\" x2=\"231.6\" y2=\"113.963\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"104.69\" y1=\"171.163\" x2=\"276.29\" y2=\"171.163\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<line class=\"ray\" x1=\"214.5\" y1=\"201.895\" x2=\"121.789\" y2=\"83.231\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n<path class=\"par-mark\" d=\"M 139.185 109.83 L 145.8 113.963 L 139.185 118.096\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"par-mark\" d=\"M 183.875 167.03 L 190.49 171.163 L 183.875 175.296\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"angle-arc\" d=\"M 173.1 113.963 A 27.3 27.3 0 0 0 128.992 92.45\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"169.437\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(5x − 2)°</text>\n<path class=\"angle-arc\" d=\"M 163.19 171.163 A 27.3 27.3 0 0 0 207.297 192.676\" fill=\"none\" stroke=\"#051230\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/>\n<text class=\"angle-label\" x=\"166.045\" y=\"221.281\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(4x + 24)°</text>\n</svg>",
+    "R10_triFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 535.234 262.091\" width=\"535.234\" height=\"262.091\" role=\"img\" aria-label=\"Two triangles side by side, the first on the left: triangle ABC; sides labelled: AB is (4x − 3) cm; CA is (3x − 1) cm; the second on the right: triangle PQR; sides labelled: RP is (2x + 3) cm; PQ is 6 cm. The figure is not drawn to scale.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>Two triangles side by side, the first on the left: triangle ABC; sides labelled: AB is (4x − 3) cm; CA is (3x − 1) cm; the second on the right: triangle PQR; sides labelled: RP is (2x + 3) cm; PQ is 6 cm. The figure is not drawn to scale.</title>\n<polygon class=\"tri\" data-names=\"ABC\" points=\"77.981,176.791 233.981,176.791 182.944,86.175\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<polygon class=\"tri\" data-names=\"PQR\" points=\"437.742,74.371 419.683,176.791 290.59,126.16\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text class=\"side-label\" x=\"155.981\" y=\"196.591\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(4x − 3) cm</text>\n<text class=\"side-label\" x=\"100.987\" y=\"97.34\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(3x − 1) cm</text>\n<text class=\"vertex\" x=\"65.7\" y=\"181.055\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">A</text>\n<text class=\"vertex\" x=\"245.89\" y=\"182.003\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">B</text>\n<text class=\"vertex\" x=\"186.651\" y=\"73.715\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">C</text>\n<text class=\"side-label\" x=\"353.203\" y=\"69.115\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">(2x + 3) cm</text>\n<text class=\"side-label\" x=\"459.244\" y=\"130.964\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">6 cm</text>\n<text class=\"vertex\" x=\"447.246\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">P</text>\n<text class=\"vertex\" x=\"427.317\" y=\"187.313\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">Q</text>\n<text class=\"vertex\" x=\"277.59\" y=\"126.215\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\">R</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "On straight line PT, ∠PQR is \\(80^{\\circ}\\) and ∠RQS is \\(75^{\\circ}\\). Find ∠SQT.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(155^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100^{\\circ}\\). Took only the \\(80^{\\circ}\\) angle from the straight angle \\((180 − 80 = 100)\\) and left out ∠RQS; both known angles must go, \\(100 − 75 = 25\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(155^{\\circ}\\). Added the two known angles \\((80 + 75 = 155)\\) and stopped; ∠SQT is what remains of the straight angle, \\(180 − 155 = 25\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The three angles make \\(180^{\\circ}\\): \\(80 + 75 = 155\\), and \\(180 − 155 = 25^{\\circ}\\). (bw: no Stage 7 source covers angles that fill a straight line; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30^{\\circ}\\). Took away the \\(80^{\\circ}\\) and then only the \\(70\\) of \\(75\\) (\\(180 − 80 = 100\\) and \\(100 − 70 = 30\\)), leaving the \\(5\\) behind; the full \\(75\\) must go, \\(100 − 75 = 25\\)."
+        }
+      ],
+      "retry_hint": "Add the two known angles first, then see how much of the straight line is left."
+    },
+    {
+      "id": "W2",
+      "stem": "Two sides are \\(6\\) cm and \\(11\\) cm. Which length can the third side be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(66\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) cm. Subtracted the sides \\((11 − 6 = 5)\\) and picked that lower limit itself; with \\(5\\) cm the sides total \\(6 + 5 = 11\\), which only lies flat, so the third side must be longer than \\(5\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17\\) cm. Added the sides \\((6 + 11 = 17)\\) and picked that upper limit itself; with \\(17\\) cm the sides lie flat, so the third side must be shorter than \\(17\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(66\\) cm. Multiplied the two sides \\((6 × 11 = 66)\\) instead of adding them; the third side must be shorter than \\(6 + 11 = 17\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The third side lies between \\(11 − 6 = 5\\) and \\(6 + 11 = 17\\), and \\(8\\) is between them; \\(6 + 8 = 14\\) is greater than \\(11\\)."
+        }
+      ],
+      "retry_hint": "Find the sum and the difference of the two given sides; the third side lies strictly between them."
+    },
+    {
+      "id": "W3",
+      "stem": "A transversal cuts AB ∥ CD. Co-interior angles: one is \\(70^{\\circ}\\). Find the other.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(110^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(70^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(90^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Co-interior angles on parallel lines add to \\(180^{\\circ}\\), so the other is \\(180 − 70 = 110^{\\circ}\\). (bw: angles on parallel lines, transversals and intersecting lines, from Stage 7.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20^{\\circ}\\). Subtracted from a right angle, \\(90 − 70 = 20^{\\circ}\\), using the complement. Co-interior angles add to \\(180^{\\circ}\\), so the other is \\(180 − 70 = 110^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(70^{\\circ}\\). Took co-interior angles as equal, so repeated the given angle. Co-interior angles add to \\(180^{\\circ}\\), so the other is \\(180 − 70 = 110^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(90^{\\circ}\\). Split \\(180^{\\circ}\\) into two equal halves, \\(180 ÷ 2 = 90^{\\circ}\\), and ignored the given \\(70^{\\circ}\\). Co-interior angles add to \\(180^{\\circ}\\) but need not be equal; the other is \\(180 − 70 = 110^{\\circ}\\)."
+        }
+      ],
+      "retry_hint": "Say which side of the transversal each angle is on and whether it is between the lines, then decide how the pair compares."
+    },
+    {
+      "id": "W4",
+      "stem": "triangle KLM ≅ triangle STU. KL equals ST, LM equals TU, ∠KLM equals ∠STU. Which criterion?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AAA: ∠KLM equals ∠STU, ∠LKM equals ∠TSU and ∠KML equals ∠TUS"
+        },
+        {
+          "label": "B",
+          "text": "SAS: KL equals ST, LM equals TU and ∠KLM equals ∠STU"
+        },
+        {
+          "label": "C",
+          "text": "SSS: KL equals ST, LM equals TU and KM equals SU"
+        },
+        {
+          "label": "D",
+          "text": "ASA: ∠KLM equals ∠STU, KL equals ST and ∠LKM equals ∠TSU"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose AAA: ∠KLM equals ∠STU, ∠LKM equals ∠TSU and ∠KML equals ∠TUS. Listed three equal angles and called AAA a criterion, but only one angle is given, and AAA is not a criterion at all."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Two sides KL and LM are equal, and ∠KLM lies between them, so SAS applies. (bw: extended here beyond Stage 8: choosing the criterion from a list of equalities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose SSS: KL equals ST, LM equals TU and KM equals SU. Added KM equals SU, a third side that is not given, and used SSS; only two sides are given."
+        },
+        {
+          "label": "D",
+          "text": "Chose ASA: ∠KLM equals ∠STU, KL equals ST and ∠LKM equals ∠TSU. Added ∠LKM equals ∠TSU, a second angle that is not given, and used ASA; only one angle is given."
+        }
+      ],
+      "retry_hint": "Mark each given equality on a sketch, then ask which parts sit next to the given angle."
+    },
+    {
+      "id": "W5",
+      "stem": "In triangle ABC, AB equals AC and ∠ABC is \\(39^{\\circ}\\). Find ∠BAC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(78^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(141^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(102^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(39^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(78^{\\circ}\\). Added the two equal base angles \\((39 + 39 = 78)\\) and stopped; ∠BAC is what is left of \\(180\\): \\(180 − 78 = 102\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(141^{\\circ}\\). Subtracted only one base angle from \\(180^{\\circ}\\) \\((180 − 39 = 141)\\); both base angles come off: \\(180 − 78 = 102\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. AB equals AC, so ∠ACB and ∠ABC are both \\(39^{\\circ}\\), and ∠BAC is \\(180 − 39 − 39 = 102^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(39^{\\circ}\\). Took ∠BAC equal to ∠ABC \\((39^{\\circ})\\) as if all three angles were equal; only the base angles are equal here, and ∠BAC is \\(180 − 78 = 102\\)."
+        }
+      ],
+      "retry_hint": "AB equals AC makes two equal base angles; write both, add them, then see what is left of \\(180^{\\circ}\\)."
+    },
+    {
+      "id": "W6",
+      "stem": "\\(MN = 7\\) cm is drawn. \\(NP = 9\\) cm and \\(PM = 11\\) cm. Where is the \\(11\\) cm arc centred?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Point N, the end of \\(NP = 9\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "Point P, the third vertex"
+        },
+        {
+          "label": "C",
+          "text": "The middle of MN"
+        },
+        {
+          "label": "D",
+          "text": "Point M, the end of \\(PM = 11\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Point N, the end of \\(NP = 9\\) cm. Centred the arc on the end of the side already drawn from point N; the \\(11\\) cm arc is for PM, so it is centred where PM starts, point M."
+        },
+        {
+          "label": "B",
+          "text": "Chose Point P, the third vertex. Centred the arc on the vertex still to be found; the arc is what finds point P, so it needs a centre already drawn."
+        },
+        {
+          "label": "C",
+          "text": "Chose The middle of MN. Used the middle of the base \\(MN = 7\\) cm as the centre; each arc is centred at an end of the base, not its middle."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(PM = 11\\) cm joins point P to point M, so the \\(11\\) cm arc is centred at point M, and the \\(9\\) cm arc at point N."
+        }
+      ],
+      "retry_hint": "Name the side the arc measures, then ask which end of the base that side starts from."
+    },
+    {
+      "id": "W7",
+      "stem": "Triangle ABC is equilateral. D is on BC and ∠ADC is \\(93^{\\circ}\\). Find ∠BAD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(33^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(87^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(153^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ∠ABD is \\(60^{\\circ}\\), and ∠ADC is exterior to triangle ABD, so ∠BAD is \\(93 − 60 = 33^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(87^{\\circ}\\). Found ∠ADB, the angle on the line BC with ∠ADC \\((180 − 93 = 87)\\), instead of ∠BAD; ∠BAD is \\(180 − 87 − 60 = 33\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(153^{\\circ}\\). Added the \\(60^{\\circ}\\) angle to ∠ADC \\((93 + 60 = 153)\\) instead of taking it away; the exterior angle is the larger one, so ∠BAD is \\(93 − 60 = 33\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27^{\\circ}\\). Subtracted \\(60\\) from ∠ADB \\((87 − 60 = 27)\\) without using the angle sum of \\(180^{\\circ}\\); ∠BAD is \\(180 − 87 − 60 = 33\\)."
+        }
+      ],
+      "retry_hint": "Write down the angle at B, then decide whether the given angle at D is inside the small triangle or outside it."
+    },
+    {
+      "id": "W8",
+      "stem": "Arcs of \\(8\\) cm from both ends of \\(PQ = 20\\) cm. Do they meet, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes: \\(8\\) cm is less than \\(20\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "No: \\(8\\) cm is less than half of \\(20\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "No: \\(8\\) cm is not equal to \\(20\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "Yes: both arcs have the same width \\(8\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Yes: \\(8\\) cm is less than \\(20\\) cm. Compared the width with the whole length \\(20\\) cm only; the arcs meet only if the width is more than half, \\(20 ÷ 2 = 10\\), and \\(8\\) is less."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Half of \\(20\\) cm is \\(10\\) cm, and \\(8\\) cm is less than \\(10\\) cm, so the two arcs fall short of each other and do not meet."
+        },
+        {
+          "label": "C",
+          "text": "Chose No: \\(8\\) cm is not equal to \\(20\\) cm. Thought the width must equal the length \\(20\\) cm; the right test is against half the length, \\(10\\) cm, and \\(8\\) is below it."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes: both arcs have the same width \\(8\\) cm. Took equal widths as enough; equal widths cross only when each is more than half the length, \\(10\\) cm, and \\(8\\) is not."
+        }
+      ],
+      "retry_hint": "Find half of PQ and compare the compass width with it."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "AB and CD cross at O. ∠AOC is \\((3x + 11)\\)°, ∠BOD is \\((4x − 13)\\)°. Find ∠AOD.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(83^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(97^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(24^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(91^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(83^{\\circ}\\). Found \\(x = 24\\) and gave ∠AOC, \\(3 × 24 + 11 = 83\\); but ∠AOD lies next to ∠AOC on line CD, so it is \\(180 − 83 = 97^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Vertically opposite angles are equal: \\(3x + 11 = 4x − 13\\), so \\(x = 24\\) and \\(\\angle AOC = 3 × 24 + 11 = 83^{\\circ}\\); ∠AOD is next to it on line CD, so \\(\\angle AOD = 180 − 83 = 97^{\\circ}\\). (bw: angles on parallel lines, transversals and intersecting lines, from Stage 7. fw: Level 3 D19 reverses the order, a line-sum equation first and then the vertically opposite angle.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(24^{\\circ}\\). Set the opposite angles equal and solved \\(3x + 11 = 4x − 13\\) to get \\(x = 24\\), but gave \\(x\\) as the answer; ∠AOD is an angle, \\(180 − (3 × 24 + 11) = 97^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(91^{\\circ}\\). Added the two given angles to \\(180^{\\circ}\\) (\\(7x − 2 = 180\\), so \\(x = 26\\)) as if they were neighbours, then took \\(180 − 89 = 91\\); ∠AOC and ∠BOD are vertically opposite, so they are equal and \\(x = 24\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "\\(AB = AC = 14\\) cm and the perimeter is \\(48\\) cm. AD is the altitude. Which is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(BD = 10\\) cm and \\(\\angle ADB = 90^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(BD = 10\\) cm, but ∠ADB is not \\(90^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(BD = 17\\) cm and \\(\\angle ADB = 90^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(BD = 20\\) cm and \\(\\angle ADB = 90^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The perimeter gives \\(BC = 48 − 14 − 14 = 20\\); \\(AB = AC\\), so the altitude AD meets BC at its midpoint, \\(BD = 20 ÷ 2 = 10\\) cm, and \\(\\angle ADB = 90^{\\circ}\\). (bw: extended here beyond Stage 8: the altitude of an isosceles triangle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(BD = 10\\) cm, but ∠ADB is not \\(90^{\\circ}\\). Treated AD as only a median, which need not be perpendicular; AD is the altitude, so it is perpendicular to BC and \\(\\angle ADB = 90^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(BD = 17\\) cm and \\(\\angle ADB = 90^{\\circ}\\). Took away only one equal side \\((48 − 14 = 34)\\) and halved that \\((34 ÷ 2 = 17)\\); both equal sides come off, so \\(BC = 48 − 14 − 14 = 20\\) and \\(BD = 20 ÷ 2 = 10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(BD = 20\\) cm and \\(\\angle ADB = 90^{\\circ}\\). Found \\(BC = 48 − 14 − 14 = 20\\) and took BD as the whole base; in an isosceles triangle the altitude lands at the midpoint, so \\(BD = 20 ÷ 2 = 10\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "diagram": "D3_angleFigure",
+      "stem": "Are the two lines parallel, and why?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No: \\(x = 10\\), and the co-interior angles \\(30^{\\circ}\\) and \\(70^{\\circ}\\) do not add to \\(180^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "Yes: \\(x = 50\\), and the two angles at P are a linear pair, adding to \\(180^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "No: \\(x = 20\\), and the co-interior angles \\(50^{\\circ}\\) and \\(70^{\\circ}\\) do not add to \\(180^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "Yes: \\(x = 50\\), and the co-interior angles are \\(110^{\\circ}\\) and \\(70^{\\circ}\\), adding to \\(180^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No: \\(x = 10\\), and the co-interior angles \\(30^{\\circ}\\) and \\(70^{\\circ}\\) do not add to \\(180^{\\circ}\\). Set the two angles at P equal, \\(x + 20 = 2x + 10\\), so \\(x = 10\\) and \\(2x + 10 = 30\\). They lie on a straight line, so they add to \\(180^{\\circ}\\): \\(3x + 30 = 180\\), \\(x = 50\\), and the co-interior angles are \\(110^{\\circ}\\) and \\(70^{\\circ}\\), which add to \\(180^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes: \\(x = 50\\), and the two angles at P are a linear pair, adding to \\(180^{\\circ}\\). Accepted the straight-line sum \\(70 + 110 = 180^{\\circ}\\) as the proof, but that sum holds for any two lines. The test is the co-interior pair: \\(110^{\\circ}\\) and \\(70^{\\circ}\\) add to \\(180^{\\circ}\\), so the lines are parallel."
+        },
+        {
+          "label": "C",
+          "text": "Chose No: \\(x = 20\\), and the co-interior angles \\(50^{\\circ}\\) and \\(70^{\\circ}\\) do not add to \\(180^{\\circ}\\). Set the line sum to \\(90^{\\circ}\\) instead of \\(180^{\\circ}\\): \\(3x + 30 = 90\\) gives \\(x = 20\\) and \\(2x + 10 = 50\\). A straight line is \\(180^{\\circ}\\): \\(3x + 30 = 180\\), \\(x = 50\\), and the co-interior angles \\(110^{\\circ}\\) and \\(70^{\\circ}\\) add to \\(180^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The two angles at P lie on a straight line: \\((x + 20) + (2x + 10) = 3x + 30 = 180\\), so \\(x = 50\\). Then \\(2x + 10 = 110^{\\circ}\\), which is co-interior with \\(70^{\\circ}\\), and \\(110 + 70 = 180^{\\circ}\\), so the lines are parallel. (bw: no Stage 7 source covers testing for parallel lines after finding \\(x\\) from a line sum; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "diagram": "D4_triFigure",
+      "stem": "Which extra fact makes triangle ABC ≅ triangle PQR?",
+      "options": [
+        {
+          "label": "A",
+          "text": "∠BAC equals ∠QPR"
+        },
+        {
+          "label": "B",
+          "text": "∠BAC equals ∠QRP"
+        },
+        {
+          "label": "C",
+          "text": "∠ABC equals ∠PQR"
+        },
+        {
+          "label": "D",
+          "text": "∠BCA equals ∠QRP"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose ∠BAC equals ∠QPR. Took the angle at A, but it is not between the marked sides AB and BC; two sides and a non-included angle prove nothing."
+        },
+        {
+          "label": "B",
+          "text": "Chose ∠BAC equals ∠QRP. Paired the angle at A with the angle at R, crossing the letters; A pairs with P, and even then ∠BAC is not between AB and BC."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The marked sides are AB and BC, and ∠ABC lies between them, so ∠ABC equals ∠PQR gives SAS. (bw: extended here beyond Stage 8: choosing the extra fact that completes a criterion. fw: Level 4 D4 asks which extra fact completes ASA.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠BCA equals ∠QRP. Took the angle at C, which lies at the end of BC but not between AB and BC, so it gives only SSA and proves nothing."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "diagram": "D5_angleFigure",
+      "stem": "\\(AB = BC\\). Find ∠ABC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(144^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(138^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(159^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(144^{\\circ}\\). Dropped the \\(−6\\) when solving (\\(4x = 2x + 18\\), so \\(x = 9\\)), giving base angles \\(9 + 9 = 18\\) and \\(\\angle ABC = 180 − 18 − 18 = 144\\); the \\(−6\\) stays: \\(4x − 6 = 2x + 18\\), so \\(x = 12\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42^{\\circ}\\). Gave the exterior angle at B \\((4 × 12 − 6 = 42)\\) instead of ∠ABC; the exterior angle lies outside, and ∠ABC is \\(180 − 42 = 138\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(AB = BC\\) makes \\(\\angle BAC = \\angle ACB\\), and the exterior angle at B is their sum: \\(4x − 6 = (x + 9) + (x + 9)\\), so \\(2x = 24\\) and \\(x = 12\\). Each base angle is \\(21^{\\circ}\\), so \\(\\angle ABC = 180 − 21 − 21 = 138^{\\circ}\\). (bw: no Stage 7 source covers an isosceles triangle joined to an exterior angle in \\(x\\); new at Stage 8. fw: Level 4 D5 asks for an angle from an exterior angle and a difference of \\(24^{\\circ}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(159^{\\circ}\\). Took away only one base angle \\((180 − 21 = 159)\\) and forgot that ∠ACB is also \\(21^{\\circ}\\); ∠ABC is \\(180 − 21 − 21 = 138\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Which data gives exactly one triangle?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(AB = 7\\) cm, \\(BC = 5\\) cm, \\(\\angle ABC = 40^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(\\angle ABC = 40^{\\circ}\\), \\(\\angle BCA = 60^{\\circ}\\), \\(\\angle CAB = 80^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(AB = 7\\) cm, \\(AC = 5\\) cm, \\(\\angle ABC = 40^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(AB = 4\\) cm, \\(BC = 5\\) cm, \\(CA = 11\\) cm"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(\\angle ABC = 40^{\\circ}\\) is between \\(AB = 7\\) cm and \\(BC = 5\\) cm, which is SAS, and SAS fixes exactly one triangle. (bw: extended here beyond Stage 8: telling which data fixes exactly one triangle. fw: Level 4 D18 asks whether two angles and a side give a triangle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(\\angle ABC = 40^{\\circ}\\), \\(\\angle BCA = 60^{\\circ}\\), \\(\\angle CAB = 80^{\\circ}\\). Counted three angles as enough because \\(40 + 60 + 80 = 180\\); angles fix only the shape, so triangles of many sizes fit."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(AB = 7\\) cm, \\(AC = 5\\) cm, \\(\\angle ABC = 40^{\\circ}\\). Read the angle as lying between the two sides (SAS); ∠ABC is at point B, not between AB and AC, so this is SSA and the \\(5\\) cm arc can cut the ray twice."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(AB = 4\\) cm, \\(BC = 5\\) cm, \\(CA = 11\\) cm. Took any three lengths as enough for SSS without testing \\(4 + 5 = 9\\) against \\(11\\); \\(9\\) is less than \\(11\\), so the arcs cannot meet and there is no triangle."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "AB, CD cross at O. ∠AOC is \\((2x + 20)\\)°, ∠BOC is \\((x + 40)\\)°. First wrong step? Step 1: ∠AOC equals ∠BOC, as the lines cross at O. Step 2: \\(2x + 20 = x + 40\\), so \\(x = 20\\). Step 3: ∠AOC is \\(2 × 20 + 20 = 60^{\\circ}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: \\(2x + 20 = x + 40\\), so \\(x = 20\\)"
+        },
+        {
+          "label": "B",
+          "text": "Step 1: ∠AOC equals ∠BOC, as the lines cross at O"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: ∠AOC is \\(2 × 20 + 20 = 60^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 2: \\(2x + 20 = x + 40\\), so \\(x = 20\\). Moved the terms with the wrong sign \\((2x − x = 40 + 20)\\), got \\(x = 60\\) and called Step 2 wrong; subtracting \\(x\\) and \\(20\\) from both sides gives \\(x = 40 − 20 = 20\\), so Step 2 follows from Step 1."
+        },
+        {
+          "label": "B",
+          "text": "Correct. ∠AOC and ∠BOC are neighbours on line AB, so they add to \\(180^{\\circ}\\) and are not equal: \\(2x + 20 + x + 40 = 180\\), so \\(3x = 120\\) and \\(x = 40\\). (bw: angles on parallel lines, transversals and intersecting lines, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: ∠AOC is \\(2 × 20 + 20 = 60^{\\circ}\\). Read \\(x = 20\\) as the size of the angle, so expected ∠AOC is \\(20^{\\circ}\\); but ∠AOC is \\((2x + 20)\\)°, so with \\(x = 20\\) it is \\(2 × 20 + 20 = 60^{\\circ}\\), and Step 3 follows from Step 2."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong. Checked that each line follows from the one before and did not test Step 1; ∠AOC and ∠BOC are neighbours on line AB, so the working should start \\(2x + 20 + x + 40 = 180\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "diagram": "D8_triFigure",
+      "stem": "Medians AD and BE meet at point G. \\(BC = 14\\) cm. Which is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(CD = 14\\) cm, and the median from C passes through G"
+        },
+        {
+          "label": "B",
+          "text": "\\(CD = 7\\) cm, and G is the midpoint of AD"
+        },
+        {
+          "label": "C",
+          "text": "\\(CD = 7\\) cm, and the median from C is perpendicular to AB"
+        },
+        {
+          "label": "D",
+          "text": "\\(CD = 7\\) cm, and the median from C passes through G"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(CD = 14\\) cm, and the median from C passes through G. Took CD as the whole side \\(BC = 14\\) cm; D is the midpoint of BC, so \\(CD = 14 ÷ 2 = 7\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(CD = 7\\) cm, and G is the midpoint of AD. Took the centroid G as the midpoint of the median AD; G is only where the medians cross, and it is not the midpoint of AD."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(CD = 7\\) cm, and the median from C is perpendicular to AB. Took the median as perpendicular to the side it reaches; a median goes to the midpoint and need not meet AB at \\(90^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. D is the midpoint of BC, so \\(CD = 14 ÷ 2 = 7\\) cm; the three medians meet at one point, so the median from C also passes through G. (bw: extended here beyond Stage 8: the median and the centroid.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "In triangle ABC, PQ ∥ BC through A, P nearer B. \\(\\angle PAB = 56^{\\circ}\\), \\(\\angle BAC = 41^{\\circ}\\). Find ∠ACB.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(56^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(97^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(83^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(56^{\\circ}\\). Found \\(\\angle ABC = 56^{\\circ}\\) from the alternate angles and gave it as ∠ACB. That is the angle at B; the angle sum gives \\(\\angle ACB = 180 − 56 − 41 = 83^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15^{\\circ}\\). Took ∠PAB and ∠ABC as co-interior, so \\(\\angle ABC = 180 − 56 = 124^{\\circ}\\), and then \\(180 − 124 − 41 = 15^{\\circ}\\). They are alternate angles, so \\(\\angle ABC = 56^{\\circ}\\) and \\(\\angle ACB = 180 − 56 − 41 = 83^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(97^{\\circ}\\). Added the two given angles, \\(56 + 41 = 97\\), and stopped. The angle sum of the triangle is \\(180^{\\circ}\\), so \\(\\angle ACB = 180 − 56 − 41 = 83^{\\circ}\\), with \\(\\angle ABC = 56^{\\circ}\\) from the alternate angles."
+        },
+        {
+          "label": "D",
+          "text": "Correct. PQ ∥ BC, so \\(\\angle ABC = \\angle PAB = 56^{\\circ}\\) (alternate angles); the angle sum of triangle ABC gives \\(\\angle ACB = 180 − 56 − 41 = 83^{\\circ}\\). (bw: no Stage 7 source covers a chase from alternate angles to a triangle angle sum; new at Stage 8.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Which data does not prove triangle ABC ≅ triangle PQR?",
+      "options": [
+        {
+          "label": "A",
+          "text": "AB and PQ are \\(5\\) cm, BC and QR are \\(7\\) cm, AC and PR are \\(8\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "AB and PQ are \\(5\\) cm, BC and QR are \\(7\\) cm, ∠ABC and ∠PQR are \\(40^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "∠BAC and ∠QPR are \\(60^{\\circ}\\), AC and PR are \\(8\\) cm, BC and QR are \\(7\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "∠BAC and ∠QPR are \\(60^{\\circ}\\), AB and PQ are \\(5\\) cm, ∠ABC and ∠PQR are \\(70^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose AB and PQ are \\(5\\) cm, BC and QR are \\(7\\) cm, AC and PR are \\(8\\) cm. Doubted three equal sides, but SSS always proves congruence, so this data is enough."
+        },
+        {
+          "label": "B",
+          "text": "Chose AB and PQ are \\(5\\) cm, BC and QR are \\(7\\) cm, ∠ABC and ∠PQR are \\(40^{\\circ}\\). Read ∠ABC as not between AB and BC, but the angle at B sits between them, so this is SAS and it proves congruence."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The \\(60^{\\circ}\\) angle at A is not between AC and BC, so this is SSA: two sides and an angle that is not between them do not fix the triangle, so the data does not prove congruence. (bw: extended here beyond Stage 8: finding data that does not prove congruence.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose ∠BAC and ∠QPR are \\(60^{\\circ}\\), AB and PQ are \\(5\\) cm, ∠ABC and ∠PQR are \\(70^{\\circ}\\). Doubted ASA because the side AB seemed not to touch both angles, but AB joins A and B, so this is ASA and it proves congruence."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "diagram": "D11_triFigure",
+      "stem": "Find the angle marked \\(x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(129^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(51^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(141^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(102^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The ticks give AB equals AC, so ∠ACB is \\((180 − 78) ÷ 2 = 51^{\\circ}\\), and the marked angle is on a straight line with it: \\(180 − 51 = 129\\). (bw: no Stage 7 source covers an isosceles base angle joined to an exterior angle; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(51^{\\circ}\\). Found the base angle at C \\(((180 − 78) ÷ 2 = 51)\\) and stopped; the marked angle is outside the triangle, and \\(180 − 51 = 129\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(141^{\\circ}\\). Halved the apex \\((78 ÷ 2 = 39)\\) as the base angle and subtracted it from \\(180^{\\circ}\\) \\((180 − 39 = 141)\\); the base angle is \\((180 − 78) ÷ 2 = 51\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(102^{\\circ}\\). Subtracted the apex from \\(180^{\\circ}\\) \\((180 − 78 = 102)\\) and stopped, without sharing it between the two base angles or finding the outside angle; the outside angle is \\(129^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Dev says any three lengths build a triangle. Which data disproves this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(CA = 12\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(AB = 9\\) cm, \\(BC = 4\\) cm, \\(CA = 16\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(AB = 5\\) cm, \\(BC = 12\\) cm, \\(CA = 13\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(AB = 9\\) cm, \\(BC = 9\\) cm, \\(CA = 9\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(CA = 12\\) cm. Compared \\(6 + 7 = 13\\) with \\(12\\) the wrong way round; the two shorter sides must be MORE than the longest, and \\(13\\) is more than \\(12\\), so a triangle exists."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two shorter sides give \\(9 + 4 = 13\\), which is less than \\(16\\), so the arcs cannot meet and no triangle exists. (bw: extended here beyond Stage 8: a counterexample to every three lengths forming a triangle.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(AB = 5\\) cm, \\(BC = 12\\) cm, \\(CA = 13\\) cm. Judged the sides too different, \\(12 − 5 = 7\\); the test is the sum, and \\(5 + 12 = 17\\) is more than \\(13\\), so a triangle exists."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(AB = 9\\) cm, \\(BC = 9\\) cm, \\(CA = 9\\) cm. Doubted equal lengths; \\(9 + 9 = 18\\) is more than \\(9\\), so the arcs meet and an equilateral triangle exists."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "An angle is \\(20^{\\circ}\\) more than its complement. Find the angle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(100^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(55^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(45^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(35^{\\circ}\\). Found the complement \\((90 − 55 = 35)\\) and gave it instead of the angle itself; the angle is \\(20\\) more than its complement, \\(35 + 20 = 55\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(100^{\\circ}\\). Made the angle and its complement add to \\(180^{\\circ}\\) \\((2 × 100 = 180 + 20)\\), as for a supplement; a complement pair adds to \\(90^{\\circ}\\), so \\(2 × 55 = 90 + 20\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Call the complement \\(x\\)°, so the angle is \\((x + 20)\\)° and \\(x + (x + 20) = 90\\), giving \\(2x = 70\\) and \\(x = 35\\); the angle is \\(35 + 20 = 55^{\\circ}\\). (bw: no Stage 7 source covers finding an angle from its comparison with its complement; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(45^{\\circ}\\). Halved the total \\((90 ÷ 2 = 45)\\) and ignored the \\(20\\); the two angles differ by \\(20\\), so the larger sits half of that, \\(10\\), above \\(45\\), and \\(45 + 10 = 55\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "An isosceles triangle has two sides \\(3\\) cm and \\(10\\) cm. Find the third side.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(13\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) cm. Repeated the short side (\\(3\\) cm, \\(3\\) cm, \\(10\\) cm) without testing it; \\(3 + 3 = 6\\) is not greater than \\(10\\), so those sides cannot meet."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The third side is \\(3\\) cm or \\(10\\) cm; \\(3 + 3 = 6\\) is not greater than \\(10\\), so \\(3\\) fails, and \\(3 + 10 = 13\\) is greater than \\(10\\), so \\(10\\) works. (bw: extended here beyond Stage 8: the range of the third side. fw: Level 4 D2 uses the same sum test again.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(13\\) cm. Added the two sides \\((3 + 10 = 13)\\) and used the total as the third side; an isosceles triangle needs the third side to equal \\(3\\) cm or \\(10\\) cm, and \\(13\\) equals neither."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) cm. Subtracted the sides \\((10 − 3 = 7)\\) and used the difference as the third side; \\(7\\) equals neither given side, so the triangle would not be isosceles."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "diagram": "D15_angleFigure",
+      "stem": "AB ∥ CD. Find the size of each marked angle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(56^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(20^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(52^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(107^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The angle vertically opposite \\(3x − 4\\) corresponds to \\(x + 36\\), so the two are equal: \\(3x − 4 = x + 36\\), \\(2x = 40\\), \\(x = 20\\), and each angle is \\(20 + 36 = 56^{\\circ}\\). (bw: no Stage 7 source covers a chase through vertically opposite and corresponding angles with an equation in \\(x\\); new at Stage 8. fw: Level 4 D19 chases two linked angles through the same facts.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(20^{\\circ}\\). Found \\(x = 20\\) and gave it as the angle. \\(x\\) is only the letter; each marked angle is \\(3 × 20 − 4 = 56^{\\circ}\\), and \\(20 + 36 = 56^{\\circ}\\) too."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(52^{\\circ}\\). Moved the \\(−4\\) across with the wrong sign, \\(3x = x + 32\\), so \\(x = 16\\) and \\(x + 36 = 52\\). Adding \\(4\\) to both sides gives \\(3x = x + 40\\), so \\(x = 20\\) and each angle is \\(56^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(107^{\\circ}\\). Took the two marked angles as adding to \\(180^{\\circ}\\): \\(4x + 32 = 180\\), so \\(x = 37\\) and \\(3x − 4 = 107\\). The angle opposite one marked angle corresponds to the other, so they are equal: \\(3x − 4 = x + 36\\) gives \\(x = 20\\) and \\(56^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "diagram": "D16_triFigure",
+      "stem": "triangle ABC ≅ triangle QRP. Find the perimeter of triangle ABC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(27\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(24\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\) cm. Equated AB with PQ, \\(2x + 1 = 3x − 4\\), so \\(x = 5\\); then AB is \\(11\\), CA is \\(10\\) and BC is \\(7\\), which add to \\(28\\), but AB pairs with QR, not PQ."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(27\\) cm. Found that AB is \\(9\\) and tripled it, \\(3 × 9 = 27\\), treating the triangle as equilateral, but the sides are \\(9\\), \\(7\\) and \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\) cm. Added only AB and BC, \\(9 + 7 = 16\\), leaving out the side CA; a perimeter needs all three sides."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A pairs with Q and B with R, so AB equals QR: \\(2x + 1 = x + 5\\) gives \\(x = 4\\); AB is \\(9\\), CA is \\(3x − 4\\), which is \\(8\\), BC is \\(7\\), and \\(9 + 8 + 7 = 24\\) cm. (bw: congruent shapes have equal corresponding sides and angles, from Stage 7.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "DE ∥ BC, D on AB, E on AC. ∠ADE is \\(63^{\\circ}\\), ∠ACB is \\(66^{\\circ}\\). Find ∠BAC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(51^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(63^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(129^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(114^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. DE ∥ BC, so ∠ABC and ∠ADE are equal corresponding angles, both \\(63^{\\circ}\\), and ∠BAC is \\(180 − 63 − 66 = 51^{\\circ}\\). (bw: no Stage 7 source covers corresponding angles joined to the angle sum; new at Stage 8.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(63^{\\circ}\\). Gave ∠ADE \\((63^{\\circ})\\) as the answer; ∠ADE is not at A, it only equals ∠ABC (corresponding angles), and ∠BAC is \\(180 − 63 − 66 = 51\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(129^{\\circ}\\). Added ∠ABC (equal to ∠ADE, \\(63^{\\circ}\\)) and ∠ACB \\((66^{\\circ})\\) and stopped; ∠BAC is what is left of \\(180^{\\circ}\\): \\(180 − 129 = 51\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(114^{\\circ}\\). Used ∠ACB only \\((180 − 66 = 114)\\) and never used ∠ADE; the \\(63^{\\circ}\\) angle ∠ABC also comes off, \\(180 − 63 − 66 = 51\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "\\(AB = 9\\) cm, \\(BC = 5\\) cm. Arcs for \\(CA = x\\) cm meet when \\(x\\) is",
+      "options": [
+        {
+          "label": "A",
+          "text": "more than \\(5\\) cm and less than \\(9\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "more than \\(14\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "less than \\(4\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "more than \\(4\\) cm and less than \\(14\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose more than \\(5\\) cm and less than \\(9\\) cm. Used the two given lengths as the limits; the limits come from their sum and difference, not from the lengths themselves."
+        },
+        {
+          "label": "B",
+          "text": "Chose more than \\(14\\) cm. Added the two sides, \\(9 + 5 = 14\\), and made \\(14\\) the smallest value; \\(14\\) is the largest, because CA must be less than \\(9 + 5\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose less than \\(4\\) cm. Subtracted the sides, \\(9 − 5 = 4\\), and made \\(4\\) the largest value; \\(4\\) is the smallest, because CA must be more than \\(9 − 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. CA must be more than \\(9 − 5 = 4\\) and less than \\(9 + 5 = 14\\), or the arcs miss or only touch. (bw: extended here beyond Stage 8: the range of the third side for an SSS construction.)"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "diagram": "D19_angleFigure",
+      "stem": "Find the angle opposite the one marked \\((2x + 15)\\)°.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(65^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(115^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(135^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(55^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(65^{\\circ}\\). Found \\(x = 50\\) but gave the other marked angle, \\(x + 15 = 65\\), which lies next to the one marked \\((2x + 15)\\)°; the angle opposite is equal to the marked one, \\(2 × 50 + 15 = 115\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The marked angles lie on a line: \\(x + 15 + 2x + 15 = 180\\), so \\(3x = 150\\) and \\(x = 50\\). The marked angle is \\(2 × 50 + 15 = 115^{\\circ}\\), and the angle opposite it is equal. (bw: angles on parallel lines, transversals and intersecting lines, from Stage 7.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(135^{\\circ}\\). Dropped the constants when adding the angles (\\(x + 2x = 180\\), so \\(x = 60\\)) and put \\(x = 60\\) into \\(2x + 15 = 135\\); the constants add to \\(15 + 15 = 30\\), so \\(3x + 30 = 180\\) and \\(x = 50\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(55^{\\circ}\\). Made the marked angles add to \\(90^{\\circ}\\) (\\(3x + 30 = 90\\), so \\(x = 20\\)) instead of \\(180^{\\circ}\\), and put \\(x = 20\\) into \\(2x + 15 = 55\\); neighbours on a line add to \\(180^{\\circ}\\), so \\(3x + 30 = 180\\) and \\(x = 50\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Can \\(5\\) cm, \\(8\\) cm and \\(14\\) cm form a triangle? Which step is first wrong? Step 1: The longest side is \\(14\\) cm. Step 2: The other two sides add to \\(5 + 8 = 13\\). Step 3: \\(13\\) is less than \\(14\\), so a triangle can be formed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: the longest side is \\(14\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "Step 2: \\(5 + 8 = 13\\)"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: \\(13\\) is less than \\(14\\), so a triangle can be formed"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong: \\(13\\) is less than \\(14\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: the longest side is \\(14\\) cm. Treated the first side listed (\\(5\\) cm) as the one to beat; the side to beat is the longest, \\(14\\) cm, so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 2: \\(5 + 8 = 13\\). Re-added with the longest side included \\((5 + 8 + 14 = 27)\\); the test uses only the two shorter sides, so \\(5 + 8 = 13\\) is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(13\\) is less than \\(14\\), so the two shorter sides cannot meet and no triangle can be formed; Step 3 reaches the opposite verdict. (bw: extended here beyond Stage 8: the first wrong step in a triangle test.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong: \\(13\\) is less than \\(14\\). Accepted the rule that the two shorter sides may total LESS than the longest; they must total more than \\(14\\), and \\(13\\) does not, so Step 3 is wrong."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "diagram": "D21_angleFigure",
+      "stem": "AB ∥ CD. Find the larger marked angle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(110^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(98^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(82^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(50^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(110^{\\circ}\\). Left out the constants when adding: \\(5x = 180\\), so \\(x = 36\\) and \\(3x + 2 = 110\\). With them, \\(3x + 2 + 2x + 18 = 5x + 20 = 180\\), so \\(x = 32\\) and the larger angle is \\(3 × 32 + 2 = 98^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The angle opposite \\(3x + 2\\) is co-interior with \\(2x + 18\\), so \\(5x + 20 = 180\\), \\(x = 32\\), and the larger angle is \\(3 × 32 + 2 = 98^{\\circ}\\). (bw: no Stage 7 source covers finding an angle from co-interior angles written in \\(x\\); new at Stage 8.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(82^{\\circ}\\). Found \\(x = 32\\) correctly but gave the smaller angle, \\(2 × 32 + 18 = 82\\), not the larger. The larger is \\(3 × 32 + 2 = 98^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(50^{\\circ}\\). Took the two angles as equal: \\(3x + 2 = 2x + 18\\), so \\(x = 16\\) and \\(3x + 2 = 50\\). They are co-interior through the opposite angle, so they add to \\(180^{\\circ}\\): \\(x = 32\\) and the larger angle is \\(98^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Which step is first wrong in this proof that triangle ABC ≅ triangle PQR? Step 1: Given AB equals PQ, BC equals QR and ∠BAC equals ∠QPR. Step 2: ∠BAC lies between AB and BC. Step 3: SAS needs two sides and the angle between them. Step 4: So triangle ABC ≅ triangle PQR.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: ∠BAC lies between AB and BC"
+        },
+        {
+          "label": "B",
+          "text": "No step is wrong"
+        },
+        {
+          "label": "C",
+          "text": "Step 3: SAS needs two sides and the angle between them"
+        },
+        {
+          "label": "D",
+          "text": "Step 4: So triangle ABC ≅ triangle PQR"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ∠BAC is at A, between AB and AC, not between AB and BC; the angle between AB and BC is ∠ABC, so step two is the first wrong claim. (bw: extended here beyond Stage 8: finding the first wrong step in a congruence argument.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No step is wrong. Accepted every step, reading ∠BAC as the angle between AB and BC; it lies at A, between AB and AC."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 3: SAS needs two sides and the angle between them. Doubted the statement of SAS, but that is correct: the angle must lie between the two sides; the wrong claim comes earlier."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 4: So triangle ABC ≅ triangle PQR. Blamed the conclusion, which is false; but the conclusion only follows the earlier wrong claim, so it is not the first wrong step."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "In triangle ABC, AB equals AC, ∠ABC is \\((3x − 12)\\)° and ∠ACB is \\((2x + 13)\\)°. Find ∠BAC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(63^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(126^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(54^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(25^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(63^{\\circ}\\). Solved \\(x = 25\\) and found ∠ABC is \\(3 × 25 − 12 = 63\\) but stopped there; the question asks for the apex ∠BAC, not a base angle."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(126^{\\circ}\\). Added the two base angles \\((63 + 63 = 126)\\) and stopped; ∠BAC is what is left of \\(180^{\\circ}\\): \\(180 − 126 = 54\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. AB equals AC makes the base angles equal: \\(3x − 12 = 2x + 13\\), so \\(x = 25\\) and each base angle is \\(63^{\\circ}\\); ∠BAC is \\(180 − 63 − 63 = 54\\). (bw: no Stage 7 source covers an equation in \\(x\\) from the equal base angles of an isosceles triangle; new at Stage 8.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(25^{\\circ}\\). Gave \\(x = 25\\) as the angle; \\(x\\) is only the letter in the base-angle expressions, and ∠BAC is \\(180 − 63 − 63 = 54\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "\\(\\angle ABC = 35^{\\circ}\\), \\(\\angle ACB = 75^{\\circ}\\), \\(AB = 8\\) cm. Which method builds it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Find \\(\\angle BAC = 110^{\\circ}\\); draw \\(AB = 8\\) cm; \\(110^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B"
+        },
+        {
+          "label": "B",
+          "text": "Find \\(\\angle BAC = 105^{\\circ}\\); draw \\(AB = 8\\) cm; \\(105^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B"
+        },
+        {
+          "label": "C",
+          "text": "Draw \\(AB = 8\\) cm; \\(75^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B"
+        },
+        {
+          "label": "D",
+          "text": "Find \\(\\angle BAC = 70^{\\circ}\\); draw \\(AB = 8\\) cm; \\(70^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Find \\(\\angle BAC = 110^{\\circ}\\); draw \\(AB = 8\\) cm; \\(110^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B. Added the two given angles, \\(35 + 75 = 110\\), and used the sum as the third angle; the third angle is \\(180 − 110 = 70\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose Find \\(\\angle BAC = 105^{\\circ}\\); draw \\(AB = 8\\) cm; \\(105^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B. Subtracted only one angle, \\(180 − 75 = 105\\), and forgot \\(35^{\\circ}\\); the third angle is \\(180 − 35 − 75 = 70\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Draw \\(AB = 8\\) cm; \\(75^{\\circ}\\) at point A, \\(35^{\\circ}\\) at point B. Used \\(75^{\\circ}\\) at point A by position; \\(75^{\\circ}\\) belongs to ∠ACB at point C, and the angle at point A must be found first."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(\\angle BAC = 180 − 35 − 75 = 70^{\\circ}\\), so \\(AB = 8\\) cm lies between ∠BAC and ∠ABC, which is ASA: \\(70^{\\circ}\\) at point A and \\(35^{\\circ}\\) at point B. (bw: extended here beyond Stage 8: choosing ASA after finding the third angle.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "diagram": "R1_angleFigure",
+      "stem": "How big is the angle vertically opposite the one marked \\((2x + 20)\\)°?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(50^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(98^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(31^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(82^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(50^{\\circ}\\). Set the two marked angles equal (\\(3x + 5 = 2x + 20\\), so \\(x = 15\\)), as if they were opposite each other, then found \\(2 × 15 + 20 = 50\\); they are neighbours on a line, so \\(3x + 5 + 2x + 20 = 180\\) and \\(x = 31\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(98^{\\circ}\\). Found \\(x = 31\\) but gave the other marked angle, \\(3 × 31 + 5 = 98\\), which lies next to the one marked \\((2x + 20)\\)°; the angle opposite is \\(2 × 31 + 20 = 82\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31^{\\circ}\\). Solved \\(5x + 25 = 180\\) to get \\(x = 31\\) but gave \\(x\\) itself as the angle; the angle is the expression \\(2x + 20 = 2 × 31 + 20 = 82\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The marked angles lie on a line: \\(3x + 5 + 2x + 20 = 180\\), so \\(5x = 155\\) and \\(x = 31\\). The marked angle is \\(2 × 31 + 20 = 82^{\\circ}\\), and the angle opposite it is equal. (bw: earlier in this chapter the same skill was used for finding the angle opposite one given by an expression.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Can poles \\(6\\) cm, \\(6\\) cm and \\(12\\) cm form a frame? Which step is first wrong? Step 1: The longest pole is \\(12\\) cm. Step 2: The other two poles add to \\(6 + 6 = 12\\). Step 3: \\(12\\) is equal to \\(12\\), so the poles can form a triangle.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 1: the longest pole is \\(12\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: \\(12\\) is equal to \\(12\\), so the poles can form a triangle"
+        },
+        {
+          "label": "C",
+          "text": "Step 2: \\(6 + 6 = 12\\)"
+        },
+        {
+          "label": "D",
+          "text": "No step is wrong: \\(12\\) is equal to \\(12\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Step 1: the longest pole is \\(12\\) cm. Took \\(6\\) cm as the longest pole because it appears twice; the longest pole is \\(12\\) cm, so Step 1 is right."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The two shorter poles total \\(6 + 6 = 12\\), which is equal to the longest pole, not greater, so they lie flat and no triangle forms; Step 3 gives the wrong verdict. (bw: earlier in this chapter the same skill was used for the first wrong step in a triangle test.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 2: \\(6 + 6 = 12\\). Multiplied the two poles \\((6 × 6 = 36)\\) in place of adding them; the other two poles add to \\(6 + 6 = 12\\), so Step 2 is right."
+        },
+        {
+          "label": "D",
+          "text": "Chose No step is wrong: \\(12\\) is equal to \\(12\\). Accepted a total equal to the longest pole as enough because the ends just meet; the total must be greater than \\(12\\), so Step 3 is wrong."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "diagram": "R3_angleFigure",
+      "stem": "The marked angles are on AB ∥ CD. What is the larger one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(122^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(65^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(119^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(35^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(122^{\\circ}\\). Left out the constants when adding: \\(5x = 180\\), so \\(x = 36\\) and \\(3x + 14 = 122\\). With them, \\(2x − 9 + 3x + 14 = 5x + 5 = 180\\), so \\(x = 35\\) and the larger angle is \\(3 × 35 + 14 = 119^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(65^{\\circ}\\). Set the sum to \\(90^{\\circ}\\) instead of \\(180^{\\circ}\\): \\(5x + 5 = 90\\), so \\(x = 17\\) and \\(3x + 14 = 65\\). The angles add to \\(180^{\\circ}\\), so \\(5x + 5 = 180\\), \\(x = 35\\) and the larger angle is \\(119^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The angle opposite \\(2x − 9\\) is co-interior with \\(3x + 14\\), so \\(5x + 5 = 180\\), \\(x = 35\\), and the larger angle is \\(3 × 35 + 14 = 119^{\\circ}\\). (bw: earlier in this chapter the same skill was used for finding an angle from co-interior angles written in \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(35^{\\circ}\\). Found \\(x = 35\\) and gave it as the angle. \\(x\\) is only the letter; the larger angle is \\(3 × 35 + 14 = 119^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Which step is first wrong in this proof that triangle HJK ≅ triangle VWX? Step 1: Given HJ equals VW, HK equals VX and ∠HJK equals ∠VWX. Step 2: ∠HJK lies between HJ and HK. Step 3: So two sides and the angle between them are equal. Step 4: So SAS proves triangle HJK ≅ triangle VWX.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Step 2: ∠HJK lies between HJ and HK"
+        },
+        {
+          "label": "B",
+          "text": "Step 3: So two sides and the angle between them are equal"
+        },
+        {
+          "label": "C",
+          "text": "Step 1: Given HJ equals VW, HK equals VX and ∠HJK equals ∠VWX"
+        },
+        {
+          "label": "D",
+          "text": "Step 4: So SAS proves triangle HJK ≅ triangle VWX"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. ∠HJK is at J, between JH and JK, not between HJ and HK; the angle between HJ and HK is ∠JHK, so step two is the first wrong claim. (bw: earlier in this chapter the same skill was used for finding the first wrong step in a congruence argument.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Step 3: So two sides and the angle between them are equal. Read two equal sides as HJ equals HK, an isosceles claim; but the sides are equal in pairs, HJ to VW and HK to VX, so the step is fine."
+        },
+        {
+          "label": "C",
+          "text": "Chose Step 1: Given HJ equals VW, HK equals VX and ∠HJK equals ∠VWX. Doubted the givens, expecting equal angles to share a letter name; but ∠HJK and ∠VWX match because J and W are both second in the statement."
+        },
+        {
+          "label": "D",
+          "text": "Chose Step 4: So SAS proves triangle HJK ≅ triangle VWX. Read the data as two sides and a non-included angle, SSA, so SAS looked misnamed; the conclusion only repeats the misplaced angle from Step 2, so the fault begins earlier."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "In triangle PQR, PQ equals PR, ∠PQR is \\((2x + 6)\\)° and ∠PRQ is \\((4x − 24)\\)°. Find ∠QPR.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(108^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(132^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(144^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. PQ equals PR makes the base angles equal: \\(2x + 6 = 4x − 24\\), so \\(2x = 30\\) and \\(x = 15\\), each base angle is \\(36^{\\circ}\\), and ∠QPR is \\(180 − 36 − 36 = 108\\). (bw: earlier in this chapter the same skill was used for an equation in \\(x\\) from the equal base angles of an isosceles triangle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(132^{\\circ}\\). Took \\(24 − 6 = 18\\) instead of \\(24 + 6 = 30\\) when collecting terms, so \\(x = 9\\) and the base angle is \\(2 × 9 + 6 = 24\\); that gives \\(180 − 24 − 24 = 132\\), while \\(x = 15\\) gives \\(108\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36^{\\circ}\\). Stopped at a base angle \\((2 × 15 + 6 = 36)\\); the question asks for the apex ∠QPR, not a base angle."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(144^{\\circ}\\). Subtracted one base angle from \\(180^{\\circ}\\) \\((180 − 36 = 144)\\) and left the other on; both come off: \\(180 − 36 − 36 = 108\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "\\(\\angle PQR = 40^{\\circ}\\), \\(\\angle PRQ = 65^{\\circ}\\), \\(PR = 6\\) cm. Which method builds it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Find \\(\\angle QPR = 25^{\\circ}\\); draw \\(PR = 6\\) cm; \\(25^{\\circ}\\) at point P, \\(65^{\\circ}\\) at point R"
+        },
+        {
+          "label": "B",
+          "text": "Find \\(\\angle QPR = 75^{\\circ}\\); draw \\(PR = 6\\) cm; \\(75^{\\circ}\\) at point P, \\(65^{\\circ}\\) at point R"
+        },
+        {
+          "label": "C",
+          "text": "Find \\(\\angle QPR = 105^{\\circ}\\); draw \\(PR = 6\\) cm; \\(105^{\\circ}\\) at point P, \\(65^{\\circ}\\) at point R"
+        },
+        {
+          "label": "D",
+          "text": "Find \\(\\angle QPR = 75^{\\circ}\\); draw \\(PR = 6\\) cm; \\(75^{\\circ}\\) at point P, \\(40^{\\circ}\\) at point R"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Find \\(\\angle QPR = 25^{\\circ}\\); draw \\(PR = 6\\) cm; \\(25^{\\circ}\\) at point P, \\(65^{\\circ}\\) at point R. Subtracted the two given angles, \\(65 − 40 = 25\\), to get the third; the third angle is \\(180 − 40 − 65 = 75\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(\\angle QPR = 180 − 40 − 65 = 75^{\\circ}\\), and \\(PR = 6\\) cm lies between ∠QPR and ∠PRQ, so draw \\(75^{\\circ}\\) at point P and \\(65^{\\circ}\\) at point R. (bw: earlier in this chapter the same skill was used for choosing ASA after finding the third angle.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Find \\(\\angle QPR = 105^{\\circ}\\); draw \\(PR = 6\\) cm; \\(105^{\\circ}\\) at point P, \\(65^{\\circ}\\) at point R. Added the two given angles, \\(40 + 65 = 105\\), and used it as the third angle; the third angle is \\(180 − 105 = 75\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Find \\(\\angle QPR = 75^{\\circ}\\); draw \\(PR = 6\\) cm; \\(75^{\\circ}\\) at point P, \\(40^{\\circ}\\) at point R. Placed \\(40^{\\circ}\\) at point R; \\(40^{\\circ}\\) is ∠PQR at point Q, and the angle at point R is the given \\(65^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Two angles add to \\(90^{\\circ}\\); the larger exceeds the smaller by \\(26^{\\circ}\\). Find the larger.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(32^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(116^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(58^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(64^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(32^{\\circ}\\). Found the smaller angle \\((90 − 58 = 32)\\) and gave the smaller angle instead of the larger; the larger is \\(26\\) more, \\(32 + 26 = 58\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(116^{\\circ}\\). Added the \\(26\\) to the \\(90\\) \\((90 + 26 = 116)\\) and stopped; \\(116\\) is twice the angle, so the larger angle is \\(116 ÷ 2 = 58\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Call the smaller angle \\(x\\)°, so the larger is \\((x + 26)\\)° and \\(x + (x + 26) = 90\\), giving \\(2x = 64\\) and \\(x = 32\\); the larger angle is \\(32 + 26 = 58^{\\circ}\\). (bw: earlier in this chapter the same skill was used for finding an angle from its comparison with its complement.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(64^{\\circ}\\). Took the \\(26\\) off the \\(90\\) \\((90 − 26 = 64)\\) and stopped; \\(64\\) is twice the smaller angle, so the smaller is \\(64 ÷ 2 = 32\\) and the larger is \\(32 + 26 = 58\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "An isosceles flag has two sides \\(5\\) cm and \\(11\\) cm. Find its third side.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(27\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(11\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) cm. Repeated the short side (\\(5\\) cm, \\(5\\) cm, \\(11\\) cm) without testing it; \\(5 + 5 = 10\\) is not greater than \\(11\\), so those sides cannot meet."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\) cm. Averaged the two given sides \\(((5 + 11) ÷ 2 = 8)\\) to get a middle length; \\(8\\) equals neither given side, so the triangle would not be isosceles."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(27\\) cm. Added the sides \\(11 + 11 + 5 = 27\\) to get the perimeter and gave that as the answer; the question asks for the third side alone, which is \\(11\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The third side is \\(5\\) cm or \\(11\\) cm; \\(5 + 5 = 10\\) is not greater than \\(11\\), so \\(5\\) fails, and \\(5 + 11 = 16\\) is greater than \\(11\\), so \\(11\\) works. (bw: earlier in this chapter the same skill was used for an isosceles third side.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "diagram": "R9_angleFigure",
+      "stem": "What is the size of each marked angle on AB ∥ CD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(128^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(52^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(112^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(90^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The angle vertically opposite \\(5x − 2\\) corresponds to \\(4x + 24\\), so \\(5x − 2 = 4x + 24\\), \\(x = 26\\), and each angle is \\(4 × 26 + 24 = 128^{\\circ}\\). (bw: earlier in this chapter the same skill was used for a chase through vertically opposite and corresponding angles.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(52^{\\circ}\\). Found each marked angle to be \\(128^{\\circ}\\) but reported the angle next to it on the line, \\(180 − 128 = 52^{\\circ}\\). The question asks for the marked angle itself, which is \\(128^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(112^{\\circ}\\). Moved the \\(−2\\) across with the wrong sign: \\(5x = 4x + 24 − 2\\), so \\(x = 22\\) and \\(4 × 22 + 24 = 112\\). Adding \\(2\\) to both sides gives \\(5x = 4x + 26\\), so \\(x = 26\\) and each angle is \\(128^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(90^{\\circ}\\). Took the two equal angles as the halves of a straight angle, \\(180 ÷ 2 = 90^{\\circ}\\), and ignored the expressions. The marked angles are equal: \\(5x − 2 = 4x + 24\\), so \\(x = 26\\) and each angle is \\(128^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "diagram": "R10_triFigure",
+      "stem": "triangle ABC ≅ triangle RPQ. Find the perimeter of triangle ABC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(46\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(23\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\) cm. Added AB, RP and CA, \\(9 + 9 + 8 = 26\\), counting AB and RP as two sides, but they are the same side of the two triangles."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(46\\) cm. Found the perimeter of triangle ABC, \\(23\\) cm, then doubled it, \\(23 × 2 = 46\\), to include triangle RPQ, but only one triangle was asked for."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A pairs with R and B with P, so AB equals RP: \\(4x − 3 = 2x + 3\\) gives \\(x = 3\\); AB is \\(9\\), CA is \\(3x − 1\\), which is \\(8\\), BC is PQ, which is \\(6\\), and \\(9 + 8 + 6 = 23\\) cm. (bw: earlier in this chapter the same skill was used for finding a perimeter from congruent triangles with an unknown \\(x\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(30\\) cm. Equated CA with RP, \\(3x − 1 = 2x + 3\\), so \\(x = 4\\); then AB is \\(13\\), CA is \\(11\\) and BC is \\(6\\), which add to \\(30\\), but CA pairs with QR, not RP."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "MN ∥ YZ, M on XY, N on XZ. ∠XNM is \\(89^{\\circ}\\), ∠XYZ is \\(52^{\\circ}\\). Find ∠YXZ.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(37^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(39^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(76^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(141^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(37^{\\circ}\\). Took ∠XNM and ∠XZY as co-interior angles adding to \\(180^{\\circ}\\), so \\(\\angle XZY = 180 − 89 = 91\\) and \\(180 − 91 − 52 = 37\\); they are equal corresponding angles, so \\(\\angle XZY = 89\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. MN ∥ YZ, so ∠XNM and ∠XZY are equal corresponding angles, both \\(89^{\\circ}\\), and ∠YXZ is \\(180 − 89 − 52 = 39^{\\circ}\\). (bw: earlier in this chapter the same skill was used for corresponding angles on parallel lines joined to the angle sum.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(76^{\\circ}\\). Assumed ∠XZY equals ∠XYZ \\((52^{\\circ})\\) and ignored ∠XNM; \\(180 − 52 − 52 = 76\\), but ∠XZY is \\(89\\) by corresponding angles, so ∠YXZ is \\(180 − 89 − 52 = 39\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(141^{\\circ}\\). Added the two given angles \\((89 + 52 = 141)\\) and stopped; ∠YXZ is what is left of \\(180^{\\circ}\\): \\(180 − 141 = 39\\)."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Arcs of \\(11\\) cm and \\(4\\) cm from the ends of \\(PQ = x\\) cm cross when \\(x\\) is",
+      "options": [
+        {
+          "label": "A",
+          "text": "more than \\(15\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "more than \\(4\\) cm and less than \\(15\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "more than \\(7\\) cm and less than \\(11\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "more than \\(7\\) cm and less than \\(15\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose more than \\(15\\) cm. Added the two arcs, \\(11 + 4 = 15\\), and made \\(15\\) the smallest value; \\(15\\) is the largest, because the base must be less than \\(11 + 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose more than \\(4\\) cm and less than \\(15\\) cm. Took the shorter arc \\(4\\) cm as the lower limit; the lower limit is the difference \\(11 − 4 = 7\\), because a base of \\(5\\) cm leaves the arcs apart."
+        },
+        {
+          "label": "C",
+          "text": "Chose more than \\(7\\) cm and less than \\(11\\) cm. Capped the base at the longer arc \\(11\\) cm; the base may be longer than \\(11\\) cm, up to \\(11 + 4 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The arcs cross when \\(x\\) is more than \\(11 − 4 = 7\\) and less than \\(11 + 4 = 15\\); outside that range they miss or only touch. (bw: earlier in this chapter the same skill was used for the range of the third side for an SSS construction.)"
+        }
+      ]
+    }
+  ]
+}

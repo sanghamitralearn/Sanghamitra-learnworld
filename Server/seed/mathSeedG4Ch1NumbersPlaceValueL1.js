@@ -1,6 +1,6 @@
 // Numbers and Place Value — Grade 4, Level 1 (Core Fluency).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch01-numbers-place-value-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch01-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch1NumbersPlaceValueL1.js
 const path = require('path');
 const mongoose = require('mongoose');
@@ -56,7 +56,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Name the places from the right: ones, tens, hundreds, thousands; then read the digit that stands in the place asked for.",
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Reading the tens digit of a four-digit number by counting places leftwards from the ones place, from earlier years.",
     "forward": "In a later chapter place value is used to add and subtract larger numbers.",
     "misconceptions": [
       {
@@ -111,7 +111,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Find how far apart the marks are, then count the marks from the nearest labelled number.",
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Reading an unlabelled mark on a number line by counting tens from zero between labelled hundreds, from earlier years.",
     "forward": "In a later chapter counting in steps continues across zero in number sequences.",
     "misconceptions": [
       {
@@ -166,7 +166,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Say the value of each digit: hundreds, tens and ones, then join them with plus signs.",
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Splitting a four-digit number into thousands and hundreds and tens and ones when one place holds zero, from earlier years.",
     "forward": "In a later chapter place value is used to add and subtract larger numbers.",
     "misconceptions": [
       {
@@ -221,7 +221,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Check whether the level is above or below zero, then count the marks from zero.",
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Counting in fives along a thermometer scale from zero up to the level shown, from earlier years.",
     "forward": "In a later chapter temperatures are drawn on graphs.",
     "misconceptions": [
       {
@@ -276,7 +276,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Look at the ones digit: \\(5\\) or more rounds up, less than \\(5\\) rounds down.",
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding a four-digit number to the nearest \\(10\\) by looking at the ones digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -331,7 +331,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Find where the digit stands in each number and work out its value.",
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Finding which number has a digit worth thousands by reading the thousands place of a four-digit number, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -386,7 +386,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Add one step at a time, or multiply the step by the number of steps and add.",
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Adding \\(100\\) again and again to a four-digit number by counting on in hundreds, from earlier years.",
     "forward": "In a later chapter counting in steps continues across zero in number sequences.",
     "misconceptions": [
       {
@@ -441,7 +441,7 @@ const warmupItems = [
       }
     ],
     "retryHint": "Numbers to the left of zero are negative; count the marks from zero and say how much each mark is worth.",
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Reading a negative number on a number line by counting marks to the left of zero, from earlier years.",
     "forward": "In a later chapter temperatures are drawn on graphs.",
     "misconceptions": [
       {
@@ -498,7 +498,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NUMLINE:d1-D"
       }
     ],
-    "backward": "Reading marks on a number line, from earlier years.",
+    "backward": "Finding \\(250\\) on a number line marked every \\(50\\) by counting on in fifties from zero, from earlier years.",
     "forward": "In a later chapter counting in steps continues across zero in number sequences.",
     "misconceptions": [
       {
@@ -552,7 +552,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ORDER:d2-D"
       }
     ],
-    "backward": "Comparing numbers and putting them in order, from earlier years.",
+    "backward": "Comparing two four-digit numbers by looking at the hundreds digit when the thousands digits match, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -606,7 +606,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NEGATIVE:d3-D"
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Ordering positive and negative whole numbers on a number line with zero in the middle, from earlier years.",
     "forward": "In a later chapter temperatures are drawn on graphs.",
     "misconceptions": [
       {
@@ -660,7 +660,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-DIGITORDER:d4-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Building a three-digit number when the hundreds and tens and ones are all given, from earlier years.",
     "forward": "In a later chapter place value is used to add and subtract larger numbers.",
     "misconceptions": [
       {
@@ -714,7 +714,7 @@ const diagnosticItems = [
         "feedback": "Correct. The digit \\(6\\) is in the hundreds place, so it stands for \\(6\\) hundreds, which is \\(600\\)."
       }
     ],
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Finding the value of a digit in a four-digit number from the place it sits in, from earlier years.",
     "forward": "In a later chapter place value is used to add and subtract larger numbers.",
     "misconceptions": [
       {
@@ -768,7 +768,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ORDER:d6-D"
       }
     ],
-    "backward": "Comparing and ordering numbers, from earlier years.",
+    "backward": "Finding a number between two four-digit numbers by comparing thousands then hundreds digits, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -822,7 +822,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d7-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Reading place-value blocks of thousands and hundreds and tens and ones to find the number they make, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -876,7 +876,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ORDER:d8-D"
       }
     ],
-    "backward": "Reading numbers from a table, from earlier years.",
+    "backward": "Comparing four-digit numbers read from a table to pick the greatest, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -930,7 +930,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d9-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Naming the place of a digit in a four-digit number by counting places from the ones, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -984,7 +984,7 @@ const diagnosticItems = [
         "feedback": "Correct. Compare digit counts, then digits from the left: \\(485\\) is the greatest."
       }
     ],
-    "backward": "Comparing numbers and putting them in order, from earlier years.",
+    "backward": "Comparing three-digit numbers with the same hundreds digit by looking at the tens digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1038,7 +1038,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d11-D"
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Placing a three-digit number between two neighbouring hundreds by counting in hundreds, from earlier years.",
     "forward": "In a later chapter counting in steps continues across zero in number sequences.",
     "misconceptions": [
       {
@@ -1092,7 +1092,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NEGATIVE:d12-D"
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Comparing a negative number with positive numbers and zero by their places on a number line, from earlier years.",
     "forward": "In a later chapter temperatures are drawn on graphs.",
     "misconceptions": [
       {
@@ -1146,7 +1146,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ORDER:d13-D"
       }
     ],
-    "backward": "Comparing numbers and putting them in order, from earlier years.",
+    "backward": "Ordering four three-digit numbers smallest first by comparing hundreds then tens, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1200,7 +1200,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d14-D"
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Counting back in tens from a three-digit number by lowering the tens digit each time, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1254,7 +1254,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-COMPARE:d15-D"
       }
     ],
-    "backward": "Comparing and ordering numbers, from earlier years.",
+    "backward": "Comparing a four-digit number with a three-digit number by how many digits each has, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1308,7 +1308,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d16-D"
       }
     ],
-    "backward": "Saying and writing numbers in words and digits, from earlier years.",
+    "backward": "Writing a three-digit number with a zero in the tens place in words, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1362,7 +1362,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-NUMLINE:d17-D"
       }
     ],
-    "backward": "Counting back through zero, from earlier years.",
+    "backward": "Finding a negative number among lettered marks by counting one-mark steps left from zero, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1416,7 +1416,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-PLACEVALUE:d18-D"
       }
     ],
-    "backward": "Writing a number as hundreds, tens and ones, from earlier years.",
+    "backward": "Finding a missing hundreds part in the expanded form of a four-digit number with a zero in the tens place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1470,7 +1470,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-MONEY:d19-D"
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Adding notes of hundred and ten and coins of one to make a three-digit total using place value, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1524,7 +1524,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-STEPCOUNT:d20-D"
       }
     ],
-    "backward": "Counting on and back in tens and hundreds, from earlier years.",
+    "backward": "Finding a missing term in a pattern that goes up in tens by adding ten to the term before, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1578,7 +1578,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-WRONGQ:d21-D"
       }
     ],
-    "backward": "Rounding a number to the nearest \\(10\\), from earlier years.",
+    "backward": "Rounding a three-digit number to the nearest \\(100\\) by looking at the tens digit, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1632,7 +1632,7 @@ const diagnosticItems = [
         "misconceptionId": "G4-ROUND:d22-D"
       }
     ],
-    "backward": "Making numbers from digits, from earlier years.",
+    "backward": "Making the largest number from three digits by putting the biggest digit in the hundreds place, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1686,7 +1686,7 @@ const diagnosticItems = [
         "feedback": "Correct. The number is \\(8532\\) and its tens digit is \\(3\\)."
       }
     ],
-    "backward": "Reading the value of a digit in a number, from earlier years.",
+    "backward": "Reading the tens digit of a four-digit amount of money picked out from a list of amounts, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1740,7 +1740,7 @@ const diagnosticItems = [
         "feedback": "Correct. The numbers go \\(13\\), \\(8\\), \\(3\\), \\(−2\\); the first negative number is \\(−2\\)."
       }
     ],
-    "backward": "Reading a thermometer, from earlier years.",
+    "backward": "Counting back in fives from a two-digit number past zero into negative numbers, from earlier years.",
     "forward": "",
     "misconceptions": [
       {
@@ -1771,29 +1771,29 @@ const recheckItems = [
     "order": 1,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "A counting pattern goes \\(3733\\), \\(3833\\), □, \\(4033\\), \\(4133\\). What is the missing number?",
+    "question": "Ticket numbers at a village mela go up in a pattern: \\(2415\\), \\(2515\\), □, \\(2715\\), \\(2815\\). What is the missing number?",
     "options": [
       {
-        "text": "\\(3843\\)",
+        "text": "\\(2525\\)",
         "correct": false,
-        "feedback": "Chose \\(3843\\). The step used is only \\(10\\), which is too small; the pattern goes up by \\(100\\) each time.",
+        "feedback": "Chose \\(2525\\). The step used is only \\(10\\), which is too small; the pattern goes up by \\(100\\) each time.",
         "misconceptionId": "G4-STEPCOUNT:r1-A"
       },
       {
-        "text": "\\(4033\\)",
+        "text": "\\(2515\\)",
         "correct": false,
-        "feedback": "Chose \\(4033\\). That is one step too far; the missing term comes just after the term before it.",
+        "feedback": "Chose \\(2515\\). That repeats the term before the box; the missing term is one step on from it.",
         "misconceptionId": "G4-STEPCOUNT:r1-B"
       },
       {
-        "text": "\\(3933\\)",
+        "text": "\\(2615\\)",
         "correct": true,
-        "feedback": "Correct. The pattern goes up by \\(100\\) each time, so the missing term is \\(3833 + 100 = 3933\\)."
+        "feedback": "Correct. The pattern goes up by \\(100\\) each time, so the missing term is \\(2515 + 100 = 2615\\)."
       },
       {
-        "text": "\\(3733\\)",
+        "text": "\\(3515\\)",
         "correct": false,
-        "feedback": "Chose \\(3733\\). It counts back instead of on; the pattern goes up.",
+        "feedback": "Chose \\(3515\\). The step used is \\(1000\\), which is too big; the pattern goes up by \\(100\\) each time.",
         "misconceptionId": "G4-STEPCOUNT:r1-D"
       }
     ],
@@ -1802,20 +1802,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-STEPCOUNT:r1-A",
-        "description": "Chose \\(3843\\)",
+        "description": "Chose \\(2525\\)",
         "rootCause": "Counting Pattern Step Misapplied — The step used is only \\(10\\), which is too small; the pattern goes up by \\(100\\) each time.",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r1-B",
-        "description": "Chose \\(4033\\)",
-        "rootCause": "Counting Pattern Step Misapplied — That is one step too far; the missing term comes just after the term before it.",
+        "description": "Chose \\(2515\\)",
+        "rootCause": "Counting Pattern Step Misapplied — That repeats the term before the box; the missing term is one step on from it.",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r1-D",
-        "description": "Chose \\(3733\\)",
-        "rootCause": "Counting Pattern Step Misapplied — It counts back instead of on; the pattern goes up.",
+        "description": "Chose \\(3515\\)",
+        "rootCause": "Counting Pattern Step Misapplied — The step used is \\(1000\\), which is too big; the pattern goes up by \\(100\\) each time.",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       }
     ]
@@ -1825,30 +1825,30 @@ const recheckItems = [
     "order": 2,
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
-    "question": "The parts \\(9000 + 700\\) + □ + \\(2\\) should add up to \\(9762\\). Which number fits in the box?",
+    "question": "A stadium has \\(8037\\) seats. The number is split into parts: \\(8037 = 8000\\) + □ + \\(7\\). What number goes in the box?",
     "options": [
       {
-        "text": "\\(6\\)",
+        "text": "\\(3\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). That is the digit; the part is the digit times its place value, \\(60\\).",
+        "feedback": "Chose \\(3\\). That is the digit; the part is the digit times its place value, \\(30\\).",
         "misconceptionId": "G4-PLACEVALUE:r2-A"
       },
       {
-        "text": "\\(60\\)",
+        "text": "\\(30\\)",
         "correct": true,
-        "feedback": "Correct. The digit in the tens place is \\(6\\), so the missing part is \\(60\\)."
+        "feedback": "Correct. The digit in the tens place is \\(3\\), so the missing part is \\(30\\)."
       },
       {
-        "text": "\\(700\\)",
+        "text": "\\(37\\)",
         "correct": false,
-        "feedback": "Chose \\(700\\). That is the part in the hundreds place, which is already shown.",
-        "misconceptionId": "G4-PLACEVALUE:r2-C"
+        "feedback": "Chose \\(37\\). That joins the tens and the ones; the \\(7\\) is already shown as its own part, so the missing part is the tens part alone.",
+        "misconceptionId": "G4-MISSINGPART:r2-C"
       },
       {
-        "text": "\\(9702\\)",
+        "text": "\\(8030\\)",
         "correct": false,
-        "feedback": "Chose \\(9702\\). That adds the parts shown; the missing part is \\(9762\\) minus the parts shown.",
-        "misconceptionId": "G4-MISSINGPART:r2-D"
+        "feedback": "Chose \\(8030\\). That takes away only the ones part; the thousands part is shown too, so it must also be taken away from \\(8037\\).",
+        "misconceptionId": "G4-INCOMPLETE:r2-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the missing part of a split number.",
@@ -1856,21 +1856,21 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-PLACEVALUE:r2-A",
-        "description": "Chose \\(6\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is the digit; the part is the digit times its place value, \\(60\\).",
+        "description": "Chose \\(3\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is the digit; the part is the digit times its place value, \\(30\\).",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:r2-C",
-        "description": "Chose \\(700\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is the part in the hundreds place, which is already shown.",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
-      },
-      {
-        "misconceptionId": "G4-MISSINGPART:r2-D",
-        "description": "Chose \\(9702\\)",
-        "rootCause": "Missing Part Found With the Wrong Operation — That adds the parts shown; the missing part is \\(9762\\) minus the parts shown.",
+        "misconceptionId": "G4-MISSINGPART:r2-C",
+        "description": "Chose \\(37\\)",
+        "rootCause": "Missing Part Found With the Wrong Operation — That joins the tens and the ones; the \\(7\\) is already shown as its own part, so the missing part is the tens part alone.",
         "remediation": "The missing part is the total take away the part you know; check by adding it back."
+      },
+      {
+        "misconceptionId": "G4-INCOMPLETE:r2-D",
+        "description": "Chose \\(8030\\)",
+        "rootCause": "Multi-Step Process Abandoned (Missing Final Step) — That takes away only the ones part; the thousands part is shown too, so it must also be taken away from \\(8037\\).",
+        "remediation": "Write the steps as a short plan and tick each off; reread the question before giving the answer."
       }
     ]
   },
@@ -1987,30 +1987,30 @@ const recheckItems = [
     "order": 5,
     "cluster": "C5",
     "clusterName": "Negative numbers and temperature",
-    "question": "Adding \\(5\\) each time from \\(−6\\), which is the first number greater than zero?",
+    "question": "Start at \\(17\\) and count back in steps of \\(6\\). Which is the first negative number?",
     "options": [
       {
-        "text": "\\(−1\\)",
+        "text": "\\(−7\\)",
         "correct": false,
-        "feedback": "Chose \\(−1\\). That is one step away from the first positive number.",
+        "feedback": "Chose \\(−7\\). That is one step too far; the first negative number comes just after the last positive number.",
         "misconceptionId": "G4-NEGATIVE:r5-A"
       },
       {
-        "text": "\\(6\\)",
+        "text": "\\(−3\\)",
         "correct": false,
-        "feedback": "Chose \\(6\\). It uses steps of \\(6\\); the steps are \\(5\\).",
+        "feedback": "Chose \\(−3\\). It uses steps of \\(5\\); the steps are \\(6\\).",
         "misconceptionId": "G4-STEPCOUNT:r5-B"
       },
       {
-        "text": "\\(0\\)",
+        "text": "\\(5\\)",
         "correct": false,
-        "feedback": "Chose \\(0\\). Zero is neither negative nor positive, so it cannot be the first positive number; look for the first number above zero.",
+        "feedback": "Chose \\(5\\). That is the last positive number, one step before the first negative number.",
         "misconceptionId": "G4-NEGATIVE:r5-C"
       },
       {
-        "text": "\\(4\\)",
+        "text": "\\(−1\\)",
         "correct": true,
-        "feedback": "Correct. The numbers go \\(−6\\), \\(−1\\), \\(4\\); the first positive number is \\(4\\)."
+        "feedback": "Correct. The numbers go \\(17\\), \\(11\\), \\(5\\), \\(−1\\); the first negative number is \\(−1\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting through zero.",
@@ -2018,20 +2018,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-NEGATIVE:r5-A",
-        "description": "Chose \\(−1\\)",
-        "rootCause": "Negative Number Error (Temperature) — That is one step away from the first positive number.",
+        "description": "Chose \\(−7\\)",
+        "rootCause": "Negative Number Error (Temperature) — That is one step too far; the first negative number comes just after the last positive number.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r5-B",
-        "description": "Chose \\(6\\)",
-        "rootCause": "Counting Pattern Step Misapplied — It uses steps of \\(6\\); the steps are \\(5\\).",
+        "description": "Chose \\(−3\\)",
+        "rootCause": "Counting Pattern Step Misapplied — It uses steps of \\(5\\); the steps are \\(6\\).",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
         "misconceptionId": "G4-NEGATIVE:r5-C",
-        "description": "Chose \\(0\\)",
-        "rootCause": "Negative Number Error (Temperature) — Zero is neither negative nor positive, so it cannot be the first positive number; look for the first number above zero.",
+        "description": "Chose \\(5\\)",
+        "rootCause": "Negative Number Error (Temperature) — That is the last positive number, one step before the first negative number.",
         "remediation": "Numbers below zero are negative; to cross zero, count to zero first, then on, and a difference in degrees is never negative."
       }
     ]
@@ -2041,29 +2041,29 @@ const recheckItems = [
     "order": 6,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "A shopkeeper counts \\(6\\) notes of ₹\\(100\\), \\(5\\) notes of ₹\\(10\\) and \\(2\\) coins of ₹\\(1\\). How much money is that, in rupees?",
+    "question": "A cashier's tray in the picture holds notes of ₹\\(100\\), notes of ₹\\(10\\) and coins of ₹\\(1\\). What is the total amount in rupees?<div class=\"mb-diagram\" style=\"margin:14px 0;\"><svg style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 930 154\" width=\"930\" height=\"154\" role=\"img\" aria-label=\"rupees: 4 notes of 100, 7 notes of 10, 5 coins of 1\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>rupees: 4 notes of 100, 7 notes of 10, 5 coins of 1</title>\n<g class=\"note100\"><rect x=\"10\" y=\"8\" width=\"84\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"52.0\" y=\"34.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹100</text></g>\n<g class=\"note100\"><rect x=\"102\" y=\"8\" width=\"84\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"144.0\" y=\"34.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹100</text></g>\n<g class=\"note100\"><rect x=\"194\" y=\"8\" width=\"84\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"236.0\" y=\"34.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹100</text></g>\n<g class=\"note100\"><rect x=\"286\" y=\"8\" width=\"84\" height=\"40\" rx=\"4\" fill=\"#fecaca\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"328.0\" y=\"34.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹100</text></g>\n<g class=\"note10\"><rect x=\"10\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"43.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"84\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"117.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"158\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"191.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"232\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"265.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"306\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"339.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"380\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"413.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"note10\"><rect x=\"454\" y=\"62\" width=\"66\" height=\"32\" rx=\"4\" fill=\"#bbf7d0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"487.0\" y=\"84.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#1f2937\">₹10</text></g>\n<g class=\"coin1\"><circle cx=\"24.0\" cy=\"122.0\" r=\"14.0\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"24.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1f2937\">₹1</text></g>\n<g class=\"coin1\"><circle cx=\"60.0\" cy=\"122.0\" r=\"14.0\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"60.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1f2937\">₹1</text></g>\n<g class=\"coin1\"><circle cx=\"96.0\" cy=\"122.0\" r=\"14.0\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"96.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1f2937\">₹1</text></g>\n<g class=\"coin1\"><circle cx=\"132.0\" cy=\"122.0\" r=\"14.0\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"132.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1f2937\">₹1</text></g>\n<g class=\"coin1\"><circle cx=\"168.0\" cy=\"122.0\" r=\"14.0\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"168.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1f2937\">₹1</text></g>\n</svg></div>",
     "options": [
       {
-        "text": "\\(13\\)",
+        "text": "\\(16\\)",
         "correct": false,
-        "feedback": "Chose \\(13\\). That adds the number of notes and coins \\((6 + 5 + 2)\\); each note or coin is worth its own amount: ₹\\(100\\), ₹\\(10\\) or ₹\\(1\\).",
+        "feedback": "Chose \\(16\\). That adds the number of notes and coins \\((4 + 7 + 5)\\); each note or coin is worth its own amount: ₹\\(100\\), ₹\\(10\\) or ₹\\(1\\).",
         "misconceptionId": "G4-PLACEVALUE:r6-A"
       },
       {
-        "text": "\\(652\\)",
+        "text": "\\(475\\)",
         "correct": true,
-        "feedback": "Correct. \\(6\\) notes of ₹\\(100\\) are ₹\\(600\\), \\(5\\) notes of ₹\\(10\\) are ₹\\(50\\), and the \\(2\\) coins are ₹\\(2\\): ₹\\(652\\) in all."
+        "feedback": "Correct. \\(4\\) notes of ₹\\(100\\) are ₹\\(400\\), \\(7\\) notes of ₹\\(10\\) are ₹\\(70\\), and the \\(5\\) coins are ₹\\(5\\): ₹\\(475\\) in all."
       },
       {
-        "text": "\\(112\\)",
+        "text": "\\(520\\)",
         "correct": false,
-        "feedback": "Chose \\(112\\). It counts each ₹\\(100\\) note as ₹\\(10\\); \\(6\\) notes of ₹\\(100\\) are ₹\\(600\\).",
+        "feedback": "Chose \\(520\\). It counts each ₹\\(1\\) coin as ₹\\(10\\); \\(5\\) coins of ₹\\(1\\) are ₹\\(5\\).",
         "misconceptionId": "G4-MONEY:r6-C"
       },
       {
-        "text": "\\(607\\)",
+        "text": "\\(1105\\)",
         "correct": false,
-        "feedback": "Chose \\(607\\). It counts each ₹\\(10\\) note as ₹\\(1\\); \\(5\\) notes of ₹\\(10\\) are ₹\\(50\\).",
+        "feedback": "Chose \\(1105\\). It counts each ₹\\(10\\) note as ₹\\(100\\); \\(7\\) notes of ₹\\(10\\) are ₹\\(70\\).",
         "misconceptionId": "G4-MONEY:r6-D"
       }
     ],
@@ -2072,20 +2072,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-PLACEVALUE:r6-A",
-        "description": "Chose \\(13\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That adds the number of notes and coins \\((6 + 5 + 2)\\); each note or coin is worth its own amount: ₹\\(100\\), ₹\\(10\\) or ₹\\(1\\).",
+        "description": "Chose \\(16\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That adds the number of notes and coins \\((4 + 7 + 5)\\); each note or coin is worth its own amount: ₹\\(100\\), ₹\\(10\\) or ₹\\(1\\).",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
         "misconceptionId": "G4-MONEY:r6-C",
-        "description": "Chose \\(112\\)",
-        "rootCause": "Money Value Miscounted (Notes and Coins) — It counts each ₹\\(100\\) note as ₹\\(10\\); \\(6\\) notes of ₹\\(100\\) are ₹\\(600\\).",
+        "description": "Chose \\(520\\)",
+        "rootCause": "Money Value Miscounted (Notes and Coins) — It counts each ₹\\(1\\) coin as ₹\\(10\\); \\(5\\) coins of ₹\\(1\\) are ₹\\(5\\).",
         "remediation": "Multiply the number of notes or coins by the value of each one, then add the amounts."
       },
       {
         "misconceptionId": "G4-MONEY:r6-D",
-        "description": "Chose \\(607\\)",
-        "rootCause": "Money Value Miscounted (Notes and Coins) — It counts each ₹\\(10\\) note as ₹\\(1\\); \\(5\\) notes of ₹\\(10\\) are ₹\\(50\\).",
+        "description": "Chose \\(1105\\)",
+        "rootCause": "Money Value Miscounted (Notes and Coins) — It counts each ₹\\(10\\) note as ₹\\(100\\); \\(7\\) notes of ₹\\(10\\) are ₹\\(70\\).",
         "remediation": "Multiply the number of notes or coins by the value of each one, then add the amounts."
       }
     ]
@@ -2095,52 +2095,52 @@ const recheckItems = [
     "order": 7,
     "cluster": "C4",
     "clusterName": "The number line and counting in steps",
-    "question": "Starting at \\(4311\\), take away \\(100\\) a total of \\(4\\) times. What number is left?",
+    "question": "A counter shows \\(642\\). It is turned back by \\(10\\) each time, \\(4\\) times. What number does it show now?",
     "options": [
       {
-        "text": "\\(4711\\)",
+        "text": "\\(242\\)",
         "correct": false,
-        "feedback": "Chose \\(4711\\). It counts forward; the question asks to count back.",
-        "misconceptionId": "G4-WRONGQ:r7-A"
+        "feedback": "Chose \\(242\\). It uses steps of \\(100\\), one place to the left of \\(10\\).",
+        "misconceptionId": "G4-PLACEVALUE:r7-A"
       },
       {
-        "text": "\\(3911\\)",
+        "text": "\\(602\\)",
         "correct": true,
-        "feedback": "Correct. \\(4\\) steps of \\(100\\) is \\(400\\); \\(4311 − 400 = 3911\\)."
+        "feedback": "Correct. \\(4\\) steps of \\(10\\) is \\(40\\); \\(642 − 40 = 602\\)."
       },
       {
-        "text": "\\(3811\\)",
+        "text": "\\(592\\)",
         "correct": false,
-        "feedback": "Chose \\(3811\\). That is \\(5\\) steps back; only \\(4\\) are needed.",
+        "feedback": "Chose \\(592\\). That is \\(5\\) steps back; only \\(4\\) are needed.",
         "misconceptionId": "G4-STEPCOUNT:r7-C"
       },
       {
-        "text": "\\(4271\\)",
+        "text": "\\(682\\)",
         "correct": false,
-        "feedback": "Chose \\(4271\\). It uses steps of \\(10\\), one place to the right of \\(100\\).",
-        "misconceptionId": "G4-PLACEVALUE:r7-D"
+        "feedback": "Chose \\(682\\). It counts forward; the question asks to count back.",
+        "misconceptionId": "G4-WRONGQ:r7-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for counting back in steps.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:r7-A",
-        "description": "Chose \\(4711\\)",
-        "rootCause": "Wrong Value Reported — It counts forward; the question asks to count back.",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
+        "misconceptionId": "G4-PLACEVALUE:r7-A",
+        "description": "Chose \\(242\\)",
+        "rootCause": "Place Value Confused (Digit Value) — It uses steps of \\(100\\), one place to the left of \\(10\\).",
+        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
         "misconceptionId": "G4-STEPCOUNT:r7-C",
-        "description": "Chose \\(3811\\)",
+        "description": "Chose \\(592\\)",
         "rootCause": "Counting Pattern Step Misapplied — That is \\(5\\) steps back; only \\(4\\) are needed.",
         "remediation": "Find the size of one step, check the direction (up or down), and count the steps one at a time."
       },
       {
-        "misconceptionId": "G4-PLACEVALUE:r7-D",
-        "description": "Chose \\(4271\\)",
-        "rootCause": "Place Value Confused (Digit Value) — It uses steps of \\(10\\), one place to the right of \\(100\\).",
-        "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
+        "misconceptionId": "G4-WRONGQ:r7-D",
+        "description": "Chose \\(682\\)",
+        "rootCause": "Wrong Value Reported — It counts forward; the question asks to count back.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
       }
     ]
   },
@@ -2203,29 +2203,29 @@ const recheckItems = [
     "order": 9,
     "cluster": "C2",
     "clusterName": "Partitioning and building numbers",
-    "question": "Make the largest four-digit number from the digits \\(3\\), \\(1\\), \\(2\\) and \\(6\\), using each once.",
+    "question": "A lock code uses the digits \\(4\\), \\(9\\) and \\(6\\), each once. What is the largest three-digit code you can make?",
     "options": [
       {
-        "text": "\\(6321\\)",
+        "text": "\\(964\\)",
         "correct": true,
-        "feedback": "Correct. Put the digits in order from largest to smallest: \\(6321\\)."
+        "feedback": "Correct. Put the digits in order from largest to smallest: \\(964\\)."
       },
       {
-        "text": "\\(3621\\)",
+        "text": "\\(694\\)",
         "correct": false,
-        "feedback": "Chose \\(3621\\). The first two digits are the wrong way round: the largest digit belongs in the greatest place.",
+        "feedback": "Chose \\(694\\). The first two digits are the wrong way round: the largest digit belongs in the greatest place.",
         "misconceptionId": "G4-ROUND:r9-B"
       },
       {
-        "text": "\\(1236\\)",
+        "text": "\\(496\\)",
         "correct": false,
-        "feedback": "Chose \\(1236\\). The digits are written smallest first, which makes the smallest number; the largest number starts with the largest digit.",
+        "feedback": "Chose \\(496\\). The digits are written in the order they are given; the largest number needs them in order from largest to smallest.",
         "misconceptionId": "G4-DIGITORDER:r9-C"
       },
       {
-        "text": "\\(6312\\)",
+        "text": "\\(946\\)",
         "correct": false,
-        "feedback": "Chose \\(6312\\). The last two digits are the wrong way round: the larger one comes first.",
+        "feedback": "Chose \\(946\\). The last two digits are the wrong way round: the larger one comes first.",
         "misconceptionId": "G4-ROUND:r9-D"
       }
     ],
@@ -2234,19 +2234,19 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-ROUND:r9-B",
-        "description": "Chose \\(3621\\)",
+        "description": "Chose \\(694\\)",
         "rootCause": "Rounding or Significant Figures Error — The first two digits are the wrong way round: the largest digit belongs in the greatest place.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       },
       {
         "misconceptionId": "G4-DIGITORDER:r9-C",
-        "description": "Chose \\(1236\\)",
-        "rootCause": "Digits Arranged in the Wrong Order — The digits are written smallest first, which makes the smallest number; the largest number starts with the largest digit.",
+        "description": "Chose \\(496\\)",
+        "rootCause": "Digits Arranged in the Wrong Order — The digits are written in the order they are given; the largest number needs them in order from largest to smallest.",
         "remediation": "For the largest number put the largest digit in the greatest place; for the smallest, the smallest non-zero digit goes first."
       },
       {
         "misconceptionId": "G4-ROUND:r9-D",
-        "description": "Chose \\(6312\\)",
+        "description": "Chose \\(946\\)",
         "rootCause": "Rounding or Significant Figures Error — The last two digits are the wrong way round: the larger one comes first.",
         "remediation": "Circle the last digit to keep, look only at the next digit, and round every number before estimating."
       }
@@ -2257,51 +2257,51 @@ const recheckItems = [
     "order": 10,
     "cluster": "C6",
     "clusterName": "Number puzzles and mixed problems",
-    "question": "Sweets sold at a festival: Monday: \\(7916\\); Tuesday: \\(3362\\); Wednesday: \\(3561\\); Thursday: \\(5930\\). What is the digit in the hundreds place for Monday?",
+    "question": "Bags of rice sold by four shops in a month: shop A: \\(6274\\); shop B: \\(3951\\); shop C: \\(7408\\); shop D: \\(2186\\). What is the digit in the hundreds place for shop C?",
     "options": [
-      {
-        "text": "\\(900\\)",
-        "correct": false,
-        "feedback": "Chose \\(900\\). That is the value of the digit; the question asks for the digit itself.",
-        "misconceptionId": "G4-WRONGQ:r10-A"
-      },
       {
         "text": "\\(7\\)",
         "correct": false,
         "feedback": "Chose \\(7\\). That is the digit one place to the left of the hundreds place.",
-        "misconceptionId": "G4-PLACEVALUE:r10-B"
+        "misconceptionId": "G4-PLACEVALUE:r10-A"
       },
       {
-        "text": "\\(1\\)",
+        "text": "\\(400\\)",
         "correct": false,
-        "feedback": "Chose \\(1\\). That is the digit one place to the right of the hundreds place.",
+        "feedback": "Chose \\(400\\). That is the value of the digit; the question asks for the digit itself.",
+        "misconceptionId": "G4-WRONGQ:r10-B"
+      },
+      {
+        "text": "\\(8\\)",
+        "correct": false,
+        "feedback": "Chose \\(8\\). That is the digit in the ones place; the hundreds place is two places to the left of it.",
         "misconceptionId": "G4-PLACEVALUE:r10-C"
       },
       {
-        "text": "\\(9\\)",
+        "text": "\\(4\\)",
         "correct": true,
-        "feedback": "Correct. The number is \\(7916\\) and its hundreds digit is \\(9\\)."
+        "feedback": "Correct. The number is \\(7408\\) and its hundreds digit is \\(4\\)."
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for reading a digit from a table.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:r10-A",
-        "description": "Chose \\(900\\)",
-        "rootCause": "Wrong Value Reported — That is the value of the digit; the question asks for the digit itself.",
-        "remediation": "Underline what the question asks for and check the final answer matches it."
-      },
-      {
-        "misconceptionId": "G4-PLACEVALUE:r10-B",
+        "misconceptionId": "G4-PLACEVALUE:r10-A",
         "description": "Chose \\(7\\)",
         "rootCause": "Place Value Confused (Digit Value) — That is the digit one place to the left of the hundreds place.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
+        "misconceptionId": "G4-WRONGQ:r10-B",
+        "description": "Chose \\(400\\)",
+        "rootCause": "Wrong Value Reported — That is the value of the digit; the question asks for the digit itself.",
+        "remediation": "Underline what the question asks for and check the final answer matches it."
+      },
+      {
         "misconceptionId": "G4-PLACEVALUE:r10-C",
-        "description": "Chose \\(1\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is the digit one place to the right of the hundreds place.",
+        "description": "Chose \\(8\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That is the digit in the ones place; the hundreds place is two places to the left of it.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       }
     ]
@@ -2311,52 +2311,52 @@ const recheckItems = [
     "order": 11,
     "cluster": "C3",
     "clusterName": "Comparing, ordering and rounding",
-    "question": "Pick out the greatest number among \\(8463\\), \\(8010\\), \\(8374\\) and \\(8218\\).",
+    "question": "Four shops sold \\(589\\), \\(742\\), \\(435\\) and \\(748\\) notebooks. Which of these numbers is the greatest?",
     "options": [
       {
-        "text": "\\(8010\\)",
+        "text": "\\(742\\)",
         "correct": false,
-        "feedback": "Chose \\(8010\\). That is the smallest of the four; the question asks for the greatest.",
-        "misconceptionId": "G4-WRONGQ:r11-A"
+        "feedback": "Chose \\(742\\). It matches \\(748\\) in the hundreds and the tens, but \\(2\\) ones is fewer than \\(8\\) ones, so \\(748\\) is greater.",
+        "misconceptionId": "G4-OTHER:r11-A"
       },
       {
-        "text": "\\(8218\\)",
+        "text": "\\(589\\)",
         "correct": false,
-        "feedback": "Chose \\(8218\\). It has the largest ones digit, but the greatest number is found by comparing the greatest places first.",
-        "misconceptionId": "G4-COMPARE:r11-B"
+        "feedback": "Chose \\(589\\). It has the largest digit sum, but the digit sum does not decide which number is greater; compare the greatest places first.",
+        "misconceptionId": "G4-ORDER:r11-B"
       },
       {
-        "text": "\\(8463\\)",
+        "text": "\\(748\\)",
         "correct": true,
-        "feedback": "Correct. Compare digit counts, then digits from the left: \\(8463\\) is the greatest."
+        "feedback": "Correct. Compare digit counts, then digits from the left: \\(748\\) is the greatest."
       },
       {
-        "text": "\\(8374\\)",
+        "text": "\\(435\\)",
         "correct": false,
-        "feedback": "Chose \\(8374\\). It has the largest digit sum, but the digit sum does not decide which number is greater.",
-        "misconceptionId": "G4-ORDER:r11-D"
+        "feedback": "Chose \\(435\\). That is the smallest of the four; the question asks for the greatest.",
+        "misconceptionId": "G4-WRONGQ:r11-D"
       }
     ],
     "backward": "Earlier in this chapter the same skill was used for finding the greatest of four numbers.",
     "forward": "",
     "misconceptions": [
       {
-        "misconceptionId": "G4-WRONGQ:r11-A",
-        "description": "Chose \\(8010\\)",
+        "misconceptionId": "G4-OTHER:r11-A",
+        "description": "Chose \\(742\\)",
+        "rootCause": "Not Yet Grouped (Grade 4) — It matches \\(748\\) in the hundreds and the tens, but \\(2\\) ones is fewer than \\(8\\) ones, so \\(748\\) is greater.",
+        "remediation": "Compare your working with the worked solution to find the step that went wrong."
+      },
+      {
+        "misconceptionId": "G4-ORDER:r11-B",
+        "description": "Chose \\(589\\)",
+        "rootCause": "Numbers Compared or Ordered Incorrectly — It has the largest digit sum, but the digit sum does not decide which number is greater; compare the greatest places first.",
+        "remediation": "Compare the number of digits first, then the digits place by place from the left."
+      },
+      {
+        "misconceptionId": "G4-WRONGQ:r11-D",
+        "description": "Chose \\(435\\)",
         "rootCause": "Wrong Value Reported — That is the smallest of the four; the question asks for the greatest.",
         "remediation": "Underline what the question asks for and check the final answer matches it."
-      },
-      {
-        "misconceptionId": "G4-COMPARE:r11-B",
-        "description": "Chose \\(8218\\)",
-        "rootCause": "Values Not Actually Compared — It has the largest ones digit, but the greatest number is found by comparing the greatest places first.",
-        "remediation": "Work out each value before comparing; do not judge by how a number looks."
-      },
-      {
-        "misconceptionId": "G4-ORDER:r11-D",
-        "description": "Chose \\(8374\\)",
-        "rootCause": "Numbers Compared or Ordered Incorrectly — It has the largest digit sum, but the digit sum does not decide which number is greater.",
-        "remediation": "Compare the number of digits first, then the digits place by place from the left."
       }
     ]
   },
@@ -2365,29 +2365,29 @@ const recheckItems = [
     "order": 12,
     "cluster": "C1",
     "clusterName": "Reading, writing and place value",
-    "question": "A railway station sold \\(788\\) tickets in one month. What is the value of the digit \\(7\\) in this number?",
+    "question": "A library has \\(4273\\) books. What is the value of the digit \\(2\\) in this number?",
     "options": [
       {
-        "text": "\\(7000\\)",
+        "text": "\\(2\\)",
         "correct": false,
-        "feedback": "Chose \\(7000\\). That has one zero too many: the \\(7\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
+        "feedback": "Chose \\(2\\). \\(2\\) is the digit itself; the digit \\(2\\) is in the hundreds place, so it stands for \\(2\\) hundreds, not \\(2\\).",
         "misconceptionId": "G4-PLACEVALUE:r12-A"
       },
       {
-        "text": "\\(80\\)",
+        "text": "\\(2000\\)",
         "correct": false,
-        "feedback": "Chose \\(80\\). That is the value of the digit next to the \\(7\\), not of the \\(7\\) itself.",
+        "feedback": "Chose \\(2000\\). That has one zero too many: the \\(2\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
         "misconceptionId": "G4-PLACEVALUE:r12-B"
       },
       {
-        "text": "\\(700\\)",
+        "text": "\\(200\\)",
         "correct": true,
-        "feedback": "Correct. The digit \\(7\\) is in the hundreds place, so it stands for \\(7\\) hundreds, which is \\(700\\)."
+        "feedback": "Correct. The digit \\(2\\) is in the hundreds place, so it stands for \\(2\\) hundreds, which is \\(200\\)."
       },
       {
-        "text": "\\(7\\)",
+        "text": "\\(20\\)",
         "correct": false,
-        "feedback": "Chose \\(7\\). \\(7\\) is the digit itself; the digit \\(7\\) is in the hundreds place, so it stands for \\(7\\) hundreds, not \\(7\\).",
+        "feedback": "Chose \\(20\\). That has one zero too few: the \\(2\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
         "misconceptionId": "G4-PLACEVALUE:r12-D"
       }
     ],
@@ -2396,20 +2396,20 @@ const recheckItems = [
     "misconceptions": [
       {
         "misconceptionId": "G4-PLACEVALUE:r12-A",
-        "description": "Chose \\(7000\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That has one zero too many: the \\(7\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
+        "description": "Chose \\(2\\)",
+        "rootCause": "Place Value Confused (Digit Value) — \\(2\\) is the digit itself; the digit \\(2\\) is in the hundreds place, so it stands for \\(2\\) hundreds, not \\(2\\).",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
         "misconceptionId": "G4-PLACEVALUE:r12-B",
-        "description": "Chose \\(80\\)",
-        "rootCause": "Place Value Confused (Digit Value) — That is the value of the digit next to the \\(7\\), not of the \\(7\\) itself.",
+        "description": "Chose \\(2000\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That has one zero too many: the \\(2\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       },
       {
         "misconceptionId": "G4-PLACEVALUE:r12-D",
-        "description": "Chose \\(7\\)",
-        "rootCause": "Place Value Confused (Digit Value) — \\(7\\) is the digit itself; the digit \\(7\\) is in the hundreds place, so it stands for \\(7\\) hundreds, not \\(7\\).",
+        "description": "Chose \\(20\\)",
+        "rootCause": "Place Value Confused (Digit Value) — That has one zero too few: the \\(2\\) is in the hundreds place, so it has \\(2\\) zeros after it.",
         "remediation": "Name each digit's place (ones, tens, hundreds, thousands, lakhs); its value is the digit times that place, with a 0 in any empty place."
       }
     ]

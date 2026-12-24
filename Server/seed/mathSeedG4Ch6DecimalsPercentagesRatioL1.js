@@ -1,6 +1,6 @@
 // Decimals, Percentages and Ratio — Grade 4, Level 1 (Core Fluency).
 // Warm-up, diagnostic and spaced recheck items, converted from
-// ch06-decimals-percentages-ratio-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
+// g4ch06-level-1.json (v4 text bank) by seed/tools/convertG4Json.js.
 // Run with: node seed/mathSeedG4Ch6DecimalsPercentagesRatioL1.js
 const path = require('path');
 const mongoose = require('mongoose');
