@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Square numbers"
+    },
+    {
+      "id": "C2",
+      "name": "Square roots"
+    },
+    {
+      "id": "C3",
+      "name": "Cubes and cube roots"
+    },
+    {
+      "id": "C4",
+      "name": "Numbers in general form"
+    },
+    {
+      "id": "C5",
+      "name": "Divisibility by reasoning"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 25 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. You will also meet working back from a cube. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "Multiply \\(735\\) by the smallest number to give a perfect square divisible by \\(4\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(60\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(105\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(30\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(3 × 5 × 7 × 7 = 735\\), so the single primes \\(3\\) and \\(5\\) need partners: \\(15\\) makes a square. A square divisible by \\(4\\) also needs \\(2 × 2\\), so multiply by \\(3 × 5 × 2 × 2 = 60\\). (bw: prime factors, from Stage 8, 8Ni.03; making a perfect square from them is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(105\\). Multiplied by every prime, \\(3 × 5 × 7 = 105\\), including the \\(7\\) that is already paired. \\(735 × 105 = 77\\,175\\) lies between \\(277 × 277 = 76\\,729\\) and \\(278 × 278 = 77\\,284\\), so it is not a square."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(30\\). Multiplied by \\(15 × 2 = 30\\) to bring in a \\(2\\), but the \\(2\\) then stands single. \\(735 × 30 = 22\\,050\\) lies between \\(148 × 148 = 21\\,904\\) and \\(149 × 149 = 22\\,201\\), so it is not a square."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\). Multiplied by \\(3 × 5 = 15\\) and stopped. \\(735 × 15 = 11\\,025 = 105 × 105\\) is a square, but it is odd, so it is not divisible by \\(4\\)."
+        }
+      ],
+      "retry_hint": "Write \\(735\\) as a product of prime numbers first."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "A two-digit number exceeds its reverse by a multiple of \\(5\\). Find the difference.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(55\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(90\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(55\\). Took the difference to be a multiple of \\(11\\) and used \\(5 × 11 = 55\\). The difference of a number and its reverse is not built from \\(11\\), and \\(55\\) cannot be \\(9\\) times a digit difference."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The difference is \\(9(a − b)\\), a multiple of \\(9\\) up to \\(81\\), and it is also a multiple of \\(5\\). Among \\(9\\), \\(18\\), \\(27\\), \\(36\\), \\(45\\), \\(54\\), \\(63\\), \\(72\\) and \\(81\\) only \\(45\\) is a multiple of \\(5\\); for example \\(61 − 16 = 45\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(90\\). Wrote the difference as \\(9(a + b)\\) with \\(a + b = 10\\), so \\(9 × 10 = 90\\). The difference is \\(9(a − b)\\) with \\(a − b\\) at most \\(9\\), so it is at most \\(81\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\). Took the smallest two-digit multiple of \\(5\\) and ignored that the difference must be a multiple of \\(9\\). \\(10 ÷ 9\\) is not a whole number."
+        }
+      ],
+      "retry_hint": "Try one or two numbers with their reverses and look at what each difference has in common."
+    },
+    {
+      "id": "W3",
+      "tier": "H",
+      "stem": "How many whole numbers are larger than \\(\\sqrt{182.25}\\) but smaller than \\(182.25\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(168\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(170\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(169\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(181\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(168\\). Subtracted \\(182 − 14 = 168\\) and forgot to count both ends, so one whole number was missed."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(170\\). Started the count at \\(13\\), which is below \\(13.5\\), so \\(182 − 13 + 1 = 170\\) includes one number too many."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(13.5 × 13.5 = 182.25\\), so \\(\\sqrt{182.25} = 13.5\\). The whole numbers from \\(14\\) to \\(182\\) number \\(182 − 14 + 1 = 169\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(181\\). Read the root as \\(1.35\\), with the decimal point misplaced, and counted from \\(2\\) to \\(182\\): \\(182 − 2 + 1 = 181\\). The root is \\(13.5\\)."
+        }
+      ],
+      "retry_hint": "Find the root of \\(182.25\\) first, then list the first and last whole numbers that fit between the two values."
+    },
+    {
+      "id": "W4",
+      "tier": "S",
+      "stem": "What remainder does \\(1\\,000\\) leave when divided by \\(8\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "remainder \\(1\\)"
+        },
+        {
+          "label": "B",
+          "text": "remainder \\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "remainder \\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "remainder \\(0\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose remainder \\(1\\). Carried over the pattern for \\(9\\), where \\(1\\,000\\) leaves remainder \\(1\\); but \\(8 × 125 = 1\\,000\\), so nothing is left over on division by \\(8\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose remainder \\(8\\). Gave the divisor as the remainder; a remainder on division by \\(8\\) is less than \\(8\\), and \\(8 × 125 = 1\\,000\\) leaves nothing."
+        },
+        {
+          "label": "C",
+          "text": "Chose remainder \\(4\\). Found the remainder for \\(100\\) instead of \\(1\\,000\\), since \\(8 × 12 = 96\\) and \\(100 − 96 = 4\\); for \\(1\\,000\\) the working is \\(8 × 125 = 1\\,000\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(8 × 125 = 1\\,000\\), so \\(1\\,000\\) divides exactly by \\(8\\) and the remainder is \\(0\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        }
+      ],
+      "retry_hint": "Work out how many 8s fit into \\(1\\,000\\), and see whether anything is left."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "Find the cube that equals the sum of the odd numbers from \\(183\\) to \\(209\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(196\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\,926\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\,744\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(196\\). Averaged \\(183 + 209 = 392\\) and \\(392 ÷ 2 = 196\\), which is the middle number, not the sum of all of them."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\,926\\). Multiplied \\(14 × 209 = 2\\,926\\), using the last number for every term. The numbers start at \\(183\\), so the average \\(196\\) is the right size: \\(14 × 196 = 2\\,744\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(14\\). Counted the \\(14\\) numbers and stopped there. That is the cube root, since \\(14 × 14 × 14 = 2\\,744\\) is the cube itself."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(209 − 183 = 26\\), and \\(26 ÷ 2 = 13\\) gaps, so there are \\(14\\) numbers, and they add to \\(14 × 14 × 14 = 2\\,744\\)."
+        }
+      ],
+      "retry_hint": "Count how many odd numbers the list holds, counting both the first and the last."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "Which of these is a perfect cube that \\(121\\) divides?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,000\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\,331\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\,267\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\,641\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\,000\\). Checked only the cube, \\(10 × 10 × 10 = 1\\,000\\), but \\(121 × 8 = 968\\) and \\(121 × 9 = 1\\,089\\), so \\(121\\) does not divide it."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(11 × 11 × 11 = 1\\,331\\) is a cube, and \\(1\\,331 ÷ 121 = 11\\), so \\(121\\) divides it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\,267\\). Checked only the division, \\(121 × 27 = 3\\,267\\), but \\(3\\,267 = 3 × 3 × 3 × 11 × 11\\) has only two 11s, so it is not a cube."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\,641\\). Checked only the division, \\(121 × 121 = 14\\,641\\), but \\(14\\,641 = 11 × 11 × 11 × 11\\) has four 11s, so it is not a cube."
+        }
+      ],
+      "retry_hint": "Write \\(121\\) as a product of primes and see how many of each prime a cube needs."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "A perfect square between \\(11\\,500\\) and \\(11\\,900\\) ends in \\(4\\). Find its square root.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(108\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(107\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(112\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(109\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The roots between \\(11\\,500\\) and \\(11\\,900\\) are \\(108\\) and \\(109\\), since \\(107 × 107 = 11\\,449\\) and \\(110 × 110 = 12\\,100\\). Of these only \\(108\\) gives a square ending in \\(4\\): \\(108 × 108 = 11\\,664\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(107\\). Rounded the root of \\(11\\,500\\) to \\(107\\) and ignored the last digit \\(4\\). But \\(107 × 107 = 11\\,449\\) ends in \\(9\\) and is below \\(11\\,500\\). The root is \\(108\\), and \\(108 × 108 = 11\\,664\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(112\\). Took a root whose square ends in \\(4\\), but \\(112 × 112 = 12\\,544\\) is above \\(11\\,900\\), outside the range. The root in range is \\(108\\), and \\(108 × 108 = 11\\,664\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(109\\). Rounded the root of \\(11\\,900\\) to \\(109\\) and ignored the last digit \\(4\\). But \\(109 × 109 = 11\\,881\\) ends in \\(1\\). The root is \\(108\\), and \\(108 × 108 = 11\\,664\\)."
+        }
+      ],
+      "retry_hint": "Find roughly where the roots of \\(11\\,500\\) and \\(11\\,900\\) lie, then square the whole numbers between them."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "A two-digit multiple of \\(13\\) is written twice. Which always divides the result?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(143\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(114\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\,313\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,001\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(143\\). Multiplied \\(13\\) by \\(11\\), a rule from reversing digits. Writing \\(26\\) twice gives \\(2\\,626\\), and \\(143 × 18 = 2\\,574\\) while \\(143 × 19 = 2\\,717\\), so \\(143\\) does not divide it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(114\\). Added \\(13\\) and \\(101\\) instead of multiplying them. Writing \\(26\\) twice gives \\(2\\,626\\), and \\(114 × 23 = 2\\,622\\), so \\(114\\) does not divide it."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A two-digit number ab written twice is \\(101 × ab\\). With ab a multiple of \\(13\\), \\(101 × 13 = 1\\,313\\) always divides it: \\(2\\,626 = 1\\,313 × 2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\,001\\). Used \\(1\\,001\\), the factor for a three-digit number written twice. Writing \\(26\\) twice gives \\(2\\,626\\), which is not a multiple of \\(1\\,001\\), since \\(1\\,001 × 2 = 2\\,002\\)."
+        }
+      ],
+      "retry_hint": "Write the doubled-up number as a sum of two place-value parts."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "Exactly one of these numbers is a perfect square. Which is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\,185\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\,121\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\,176\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\,184\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\,185\\). Looked only at the last digit \\(5\\), which a square can end in, and accepted it. But \\(72 × 72 = 5\\,184\\) and \\(73 × 73 = 5\\,329\\), so \\(5\\,185\\) falls between two squares."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5\\,121\\). Looked only at the last digit \\(1\\), which a square can end in, and accepted it. But \\(71 × 71 = 5\\,041\\) and \\(72 × 72 = 5\\,184\\), so \\(5\\,121\\) falls between two squares."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\,176\\). Looked only at the last digit \\(6\\), which a square can end in, and accepted it. But \\(71 × 71 = 5\\,041\\) and \\(72 × 72 = 5\\,184\\), so \\(5\\,176\\) falls between two squares."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(72 × 72 = 5\\,184\\), so \\(5\\,184\\) is a perfect square. (bw: squares and square roots of numbers, from Stage 8, 8Ni.06; four-digit squares are extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "C",
+      "stem": "Find \\(100a + 10b + c\\) when \\(a = 5\\), \\(b = 0\\) and \\(a + b + c = 12\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(507\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(570\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(512\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(705\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. From \\(a + b + c = 12\\) we get \\(c = 12 − 5 − 0 = 7\\), so \\(100a + 10b + c = 100 × 5 + 10 × 0 + 7 = 500 + 0 + 7 = 507\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(570\\). Put c in the tens place and b in the units place. The \\(c = 7\\) is the units digit: \\(100 × 5 + 10 × 0 + 7 = 507\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(512\\). Used the total \\(12\\) as the value of c instead of finding c. Since \\(5 + 0 + c = 12\\), \\(c = 7\\), and \\(100 × 5 + 10 × 0 + 7 = 507\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(705\\). Wrote the digits in reverse order, with c in the hundreds place and a in the units place. The hundreds digit is \\(a = 5\\): \\(100 × 5 + 10 × 0 + 7 = 507\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "C",
+      "stem": "\\(625\\) is the product of four equal prime numbers. What is its square root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(125\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(125\\). Divided once, \\(625 ÷ 5 = 125\\), and stopped, but \\(125\\) is not the root. Use all four 5s, then keep half of them."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The prime is \\(5\\), because \\(5 × 5 × 5 × 5 = 625\\). Keep one \\(5\\) from each pair: \\(5 × 5 = 25\\), so \\(\\sqrt{625} = 25\\). (bw: 8Ni.06 covers squares and square roots of numbers, from Stage 8; taking the root through prime factors is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\). Added the four 5s, \\(5 + 5 + 5 + 5 = 20\\), instead of multiplying the two that are kept. The right working is \\(5 × 5 = 25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(15\\). Totalled three of the 5s, \\(5 + 5 + 5 = 15\\), rather than multiplying a pair of them, which gives \\(5 × 5 = 25\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "S",
+      "stem": "Which of these numbers is divisible by \\(11\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(43\\,078\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(32\\,260\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(41\\,932\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(37\\,182\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(43\\,078\\). Added all the digits, \\(4 + 3 + 0 + 7 + 8 = 22\\), a multiple of \\(11\\); but \\(11\\) needs alternate digits, and these give \\(8 + 0 + 4 = 12\\) against \\(7 + 3 = 10\\), a difference of \\(2\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(32\\,260\\). Saw the repeated 2s and linked them to \\(11\\), as in \\(22\\) and \\(33\\); the alternate digits give \\(0 + 2 + 3 = 5\\) and \\(6 + 2 = 8\\), a difference of \\(3\\), not \\(0\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The alternate digits give \\(2 + 9 + 4 = 15\\) and \\(3 + 1 = 4\\), and \\(15 − 4 = 11\\), so \\(11\\) divides it; indeed \\(41\\,932 = 11 × 3\\,812\\). (bw: 7Ni.05 for applying a test to a number above \\(100\\); the test for \\(11\\) is extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(37\\,182\\). Compared the first two digits with the last two, \\(3 + 7 = 10\\) and \\(8 + 2 = 10\\), and ignored the middle digit; the alternate digits give \\(2 + 1 + 3 = 6\\) and \\(8 + 7 = 15\\), a difference of \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "S",
+      "stem": "Exactly one of these numbers is a perfect cube. Which is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(87\\,025\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(85\\,184\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(85\\,185\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(80\\,000\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(87\\,025\\). Multiplied \\(295 × 295 = 87\\,025\\), which uses two equal factors, so it is a square and not a cube. A cube needs three equal factors."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(4 × 4 × 4 = 64\\) ends in \\(4\\), so a root ending in \\(4\\) fits, and \\(44 × 44 × 44 = 85\\,184\\). (bw: 8Ni.07, a cube number and its cube root; the last-digit test is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(85\\,185\\). Added the digits \\(8 + 5 + 1 + 8 + 5 = 27\\) and took a multiple of \\(9\\) as the sign of a cube. A digit sum proves nothing, and \\(85\\,185\\) is one more than \\(44 × 44 × 44 = 85\\,184\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(80\\,000\\). Counted the zeros and took them as the mark of a cube. But \\(80\\,000 = 8 × 10\\,000\\) and \\(10\\,000\\) is not a cube, and \\(43 × 43 × 43 = 79\\,507\\) and \\(44 × 44 × 44 = 85\\,184\\) sit either side."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "H",
+      "stem": "The smallest cube ending in \\(5\\) and divisible by \\(7\\) has what cube root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(42\\,875\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(35\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\). Stopped at the first cube ending in \\(5\\), \\(5 × 5 × 5 = 125\\), but \\(7 × 17 = 119\\) and \\(7 × 18 = 126\\), so \\(125\\) is not divisible by \\(7\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(42\\,875\\). Gave the cube itself instead of undoing it. \\(35 × 35 × 35 = 42\\,875\\), so the cube root is \\(35\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\). Tripled \\(7\\) to get \\(21\\), as if the cube root were three times \\(7\\). But \\(21 × 21 × 21 = 9\\,261\\), which ends in \\(1\\), not \\(5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A cube ends in \\(5\\) only if its root ends in \\(5\\), and \\(7\\) divides a cube only if \\(7\\) divides the root. The smallest root that ends in \\(5\\) and is a multiple of \\(7\\) is \\(7 × 5 = 35\\). Check: \\(35 × 35 × 35 = 42\\,875\\) and \\(42\\,875 ÷ 7 = 6\\,125\\). (bw: 8Ni.07 covers cubes and cube roots; working back from the last digit is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "C",
+      "stem": "What is the last digit of the square of \\(187\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "last digit \\(9\\)"
+        },
+        {
+          "label": "B",
+          "text": "last digit \\(4\\)"
+        },
+        {
+          "label": "C",
+          "text": "last digit \\(1\\)"
+        },
+        {
+          "label": "D",
+          "text": "last digit \\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Only the last digit of \\(187\\) matters, and \\(7 × 7 = 49\\), so the square ends in \\(9\\). Check: \\(187 × 187 = 34\\,969\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose last digit \\(4\\). Squared the \\(7\\) to get \\(49\\) and then took the tens digit \\(4\\) instead of the units digit. \\(7 × 7 = 49\\) ends in \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose last digit \\(1\\). Squared the first digit instead of the last, \\(1 × 1 = 1\\). The last digit of \\(187\\) is \\(7\\), and \\(7 × 7 = 49\\) ends in \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose last digit \\(7\\). Gave the last digit of \\(187\\) itself, \\(7\\), without squaring it. Squaring gives \\(7 × 7 = 49\\), which ends in \\(9\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "T",
+      "stem": "Which of these could be the sum of a two-digit number and its reverse?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(126\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(153\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(165\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(170\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(126\\). Applied the rule for the difference, a multiple of \\(9\\), to the sum, since \\(126 = 9 × 14\\). The sum is \\(11(a + b)\\), and \\(126 ÷ 11 = 11\\) remainder \\(5\\), so \\(126\\) is not possible."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(153\\). Applied the rule for the difference, a multiple of \\(9\\), to the sum, since \\(153 = 9 × 17\\). The sum is \\(11(a + b)\\), and \\(153 ÷ 11 = 13\\) remainder \\(10\\), so \\(153\\) is not possible."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The sum is \\(10a + b + 10b + a = 11(a + b)\\), so it must be a multiple of \\(11\\). \\(165 = 11 × 15\\) works with \\(a + b = 15\\), for example \\(69 + 96 = 165\\), while \\(126\\), \\(153\\) and \\(170\\) are not multiples of \\(11\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(170\\). Treated the sum as \\(10(a + b)\\) with \\(a + b = 17\\), so \\(10 × 17 = 170\\). The sum is \\(11(a + b)\\), and \\(170 ÷ 11 = 15\\) remainder \\(5\\), so \\(170\\) is not possible."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "C",
+      "stem": "A perfect square has \\(5\\) digits and ends in \\(6\\). Which describes its root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3\\) digits, ending in \\(6\\) only"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) digits, ending in \\(4\\) or \\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\) digits, ending in \\(4\\) or \\(6\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) digits, ending in \\(6\\) only"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(3\\) digits, ending in \\(6\\) only. Took the last digit of the square as the last digit of the root, but \\(4 × 4 = 16\\) also ends in \\(6\\), as in \\(104 × 104 = 10\\,816\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The smallest \\(5\\)-digit square is \\(100 × 100 = 10\\,000\\), so the root has \\(3\\) digits. The last digit of the root is \\(4\\) or \\(6\\), since \\(4 × 4 = 16\\) and \\(6 × 6 = 36\\) both end in \\(6\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\) digits, ending in \\(4\\) or \\(6\\). Halved \\(5\\) digits and rounded down to \\(2\\), but even \\(99 × 99 = 9\\,801\\) has only \\(4\\) digits, so the root needs \\(3\\) digits."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) digits, ending in \\(6\\) only. Halved the \\(5\\) digits and also took the last digit of the square as the root's, but \\(99 × 99 = 9\\,801\\) is only \\(4\\) digits and \\(4 × 4 = 16\\) ends in \\(6\\) too."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "T",
+      "stem": "Share \\(5\\,938\\) sweets equally among \\(4\\) children. How many sweets are left over?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) sweets"
+        },
+        {
+          "label": "B",
+          "text": "\\(0\\) sweets"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\) sweet"
+        },
+        {
+          "label": "D",
+          "text": "\\(3\\) sweets"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(100\\) is a multiple of \\(4\\), so only the last two digits matter: \\(38 = 4 × 9 + 2\\), so \\(2\\) sweets are left over; check \\(5\\,938 = 4 × 1\\,484 + 2\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(0\\) sweets. Took the last digit \\(8\\) and divided it by \\(4\\), \\(8 = 4 × 2\\), so nothing was left; the last two digits are needed, and \\(38 = 4 × 9 + 2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\) sweet. Added the digits, \\(5 + 9 + 3 + 8 = 25\\), and divided by \\(4\\), \\(25 = 4 × 6 + 1\\); the digit sum is the test for \\(9\\), not for \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(3\\) sweets. Added the last two digits, \\(3 + 8 = 11\\), and divided by \\(4\\), \\(11 = 4 × 2 + 3\\); the two digits must be read as the number \\(38\\), not added."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "Use the last digit and the groups of three to find \\(\\sqrt[3]{17\\,576}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(26\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(36\\). Matched the leading group \\(17\\) with \\(3 × 3 × 3 = 27\\), a cube above \\(17\\), instead of the largest cube not above \\(17\\), which is \\(2 × 2 × 2 = 8\\). That makes the tens digit \\(2\\), not \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\). Subtracted \\(10 − 6 = 4\\) for the last digit, a swap that works only for some digits. Here \\(6 × 6 × 6 = 216\\) ends in \\(6\\), so the root ends in \\(6\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Took the first digit \\(1\\) of the group \\(17\\) as the tens digit, instead of the root of the largest cube not above \\(17\\). That cube is \\(2 × 2 × 2 = 8\\), so the tens digit is \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6 × 6 × 6 = 216\\) ends in \\(6\\), so the root ends in \\(6\\). The groups are \\(17\\) and \\(576\\), and \\(2 × 2 × 2 = 8\\) is the largest cube not above \\(17\\), so the tens digit is \\(2\\): \\(26\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "H",
+      "stem": "Find the smallest number to multiply \\(7\\) by to make a cube divisible by \\(35\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(245\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(125\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\,125\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,715\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(245\\). Multiplied by \\(7 × 7 = 49\\) to cube the \\(7\\), then by \\(5\\) once: \\(49 × 5 = 245\\). But \\(7 × 245 = 1\\,715 = 5 × 7 × 7 × 7\\) has only one \\(5\\), so it is not a cube."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(125\\). Brought in \\(5 × 5 × 5 = 125\\) for the divisibility and left the \\(7\\) alone. \\(7 × 125 = 875 = 5 × 5 × 5 × 7\\) has only one \\(7\\), so it is not a cube."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(7\\) needs two more 7s: \\(7 × 7 = 49\\). Divisibility by \\(35 = 5 × 7\\) needs \\(5 × 5 × 5 = 125\\) in the cube. So \\(49 × 125 = 6\\,125\\), and \\(7 × 6\\,125 = 42\\,875 = 35 × 35 × 35\\). (bw: 8Ni.03 covers prime factors; making a cube divisible by a number is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\,715\\). Multiplied by \\(5\\) once and by \\(7 × 7 × 7 = 343\\), giving \\(5 × 343 = 1\\,715\\). But \\(7 × 1\\,715 = 12\\,005\\) has four 7s and one \\(5\\), so it is not a cube."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "T",
+      "stem": "Find the smallest number to multiply \\(1\\,452\\) by to make a perfect square.",
+      "options": [
+        {
+          "label": "A",
+          "text": "multiply by \\(12\\)"
+        },
+        {
+          "label": "B",
+          "text": "multiply by \\(1\\,452\\)"
+        },
+        {
+          "label": "C",
+          "text": "multiply by \\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "multiply by \\(66\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose multiply by \\(12\\). Multiplied by \\(2 × 2 × 3 = 12\\), adding a pair of 2s as well as the \\(3\\). \\(1\\,452 × 12 = 17\\,424 = 132 × 132\\) is a square, but the \\(3\\) alone is enough."
+        },
+        {
+          "label": "B",
+          "text": "Chose multiply by \\(1\\,452\\). Multiplied the number by itself. That always gives a square, but \\(1\\,452\\) is far larger than the multiplier \\(3\\) that already works."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(2 × 2 × 3 × 11 × 11 = 1\\,452\\). The 2s and the 11s are already paired; only the \\(3\\) is single, so multiply by \\(3\\). Then \\(1\\,452 × 3 = 4\\,356 = 66 × 66\\). (bw: prime factors, from Stage 8, 8Ni.03; making a perfect square from them is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose multiply by \\(66\\). Multiplied by every prime, \\(2 × 3 × 11 = 66\\), including the 2s and 11s that are already paired. Only the single \\(3\\) needs a partner, so multiply by \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "C",
+      "stem": "A two-digit number is \\(36\\) more than its reverse. Which of these could it be?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(51\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(63\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(74\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A number minus its reverse is \\(9(a − b)\\), so \\(9(a − b) = 36\\) and \\(a − b = 36 ÷ 9 = 4\\). Only \\(51\\) has digits that differ by \\(4\\), and \\(51 − 15 = 36\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(63\\). Reversed the \\(36\\) and used \\(63\\) as the number, mixing up the difference with the number itself. But \\(63 − 36 = 27\\), not \\(36\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(31\\). Solved for the digits' sum instead of their difference, matching \\(3 + 1 = 4\\) to \\(36 ÷ 9 = 4\\). But \\(31 − 13 = 18\\), not \\(36\\); it is \\(a − b\\) that must be \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(74\\). Divided \\(36\\) by \\(11\\) and kept the whole part, \\(36 ÷ 11 = 3\\) remainder \\(3\\), treating the difference as \\(11(a − b)\\), then picked digits differing by \\(3\\). But \\(74 − 47 = 27\\), not \\(36\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "T",
+      "stem": "Subtract \\(3\\), \\(5\\), \\(7\\), ... from \\(399\\) until \\(0\\). How many subtractions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(39\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\). Took the nearest root, about \\(20\\), as if the odd numbers began at \\(1\\), but \\(20\\) odd numbers starting at \\(3\\) add up to \\(20 × 22 = 440\\), which is more than \\(399\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(18\\). Stopped one subtraction early: \\(18\\) odd numbers from \\(3\\) add up to \\(18 × 20 = 360\\), and \\(399 − 360 = 39\\) is still left."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(39\\). Gave the last odd number used instead of the count. The 19th odd number from \\(3\\) is \\(39\\), so there were \\(19\\) subtractions."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(20\\) odd numbers starting at \\(1\\) add up to \\(20 × 20 = 400\\). Without the \\(1\\), the total is \\(400 − 1 = 399\\), so the run has \\(20 − 1 = 19\\) subtractions. (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "H",
+      "stem": "Why does the digit sum decide divisibility by \\(9\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every power of \\(10\\) is a multiple of \\(9\\), so only the digits matter"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\), \\(100\\) and \\(1\\,000\\) each leave remainder \\(1\\) on division by \\(9\\), so a number and its digit sum leave the same remainder"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\) is odd, so adding the digits in any order gives a multiple of \\(9\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) leaves remainder \\(9\\) on division by \\(9\\), so each digit counts nine times"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Every power of \\(10\\) is a multiple of \\(9\\), so only the digits matter. Read \\(10 = 9 + 1\\) as if \\(9\\) divided every power of \\(10\\); but \\(10\\) leaves remainder \\(1\\), and \\(9\\) does not divide \\(10\\), \\(100\\) or \\(1\\,000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(10 = 9 + 1\\), \\(100 = 99 + 1\\) and \\(1\\,000 = 999 + 1\\), so each place value leaves remainder \\(1\\); \\(4\\,326 = 4 × 1\\,000 + 3 × 100 + 2 × 10 + 6\\) therefore leaves the same remainder as \\(4 + 3 + 2 + 6 = 15\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\) is odd, so adding the digits in any order gives a multiple of \\(9\\). Used the oddness of \\(9\\) as the reason; but \\(12\\) has digit sum \\(1 + 2 = 3\\), which is not a multiple of \\(9\\), and oddness says nothing about remainders."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) leaves remainder \\(9\\) on division by \\(9\\), so each digit counts nine times. Mixed up the remainder with the divisor; \\(10 = 9 + 1\\) leaves remainder \\(1\\), not \\(9\\), so each digit counts once."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "By what smallest number must \\(756\\) be multiplied to give a perfect cube?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(98\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(756 = 2 × 2 × 3 × 3 × 3 × 7\\). The 2s need one more and the \\(7\\) needs two more, so \\(2 × 7 × 7 = 98\\), and \\(756 × 98 = 74\\,088\\). (bw: 8Ni.03, prime factorisation; making a perfect cube is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(49\\). Multiplied \\(7 × 7 = 49\\), completing the 7s but leaving the 2s alone. Then \\(756 × 49 = 37\\,044\\) has only two 2s, so it is not a cube."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21\\). Multiplied \\(3 × 7 = 21\\), making each odd power even, which gives a square: \\(756 × 21 = 15\\,876 = 126 × 126\\). A cube needs each prime in a multiple of three."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14\\). Multiplied \\(2 × 7 = 14\\), adding one of each short prime. The \\(7\\) is two short, so \\(756 × 14 = 10\\,584\\) has only two 7s."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "Squares that are cubes leave remainder \\(1\\) when divided by \\(3\\). Which number disproves this?",
+      "options": [
+        {
+          "label": "A",
+          "text": "the number \\(27\\)"
+        },
+        {
+          "label": "B",
+          "text": "the number \\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "the number \\(729\\)"
+        },
+        {
+          "label": "D",
+          "text": "the number \\(4\\,096\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the number \\(27\\). \\(3 × 3 × 3 = 27\\) is a cube with remainder \\(0\\), but it is not a square, since \\(5 × 5 = 25\\) and \\(6 × 6 = 36\\), so it fails the claim's own condition."
+        },
+        {
+          "label": "B",
+          "text": "Chose the number \\(36\\). \\(6 × 6 = 36\\) is a square with remainder \\(0\\), but it is not a cube, since \\(3 × 3 × 3 = 27\\) and \\(4 × 4 × 4 = 64\\), so it fails the claim's own condition."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(27 × 27 = 729\\) and \\(9 × 9 × 9 = 729\\), so it is both a square and a cube. \\(729 = 3 × 243\\), so it leaves remainder \\(0\\), not \\(1\\), and the claim breaks. (bw: 8Ni.06 and 8Ni.07 cover squares and cubes of numbers; a counterexample to a claim is extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose the number \\(4\\,096\\). \\(64 × 64 = 4\\,096\\) and \\(16 × 16 × 16 = 4\\,096\\), so it is both. But \\(3 × 1\\,365 = 4\\,095\\), so it leaves remainder \\(1\\) and fits the claim."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "Which whole number is nearest to \\(\\sqrt{97\\,900}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(312\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(310\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\,950\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(313\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(312\\). Gave the lower of the two neighbouring whole numbers, \\(312 × 312 = 97\\,344\\), but \\(97\\,900\\) is only \\(69\\) below \\(313 × 313 = 97\\,969\\), so \\(313\\) is nearer."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(310\\). Matched the last digits \\(00\\) of \\(97\\,900\\) with a root ending in \\(0\\), but \\(310 × 310 = 96\\,100\\) is \\(1\\,800\\) below \\(97\\,900\\), while \\(313 × 313 = 97\\,969\\) is only \\(69\\) above it."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\,950\\). Halved \\(97\\,900\\) and called that the root, but a root is far smaller than half: \\(313 × 313 = 97\\,969\\) is already near \\(97\\,900\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(312 × 312 = 97\\,344\\) and \\(313 × 313 = 97\\,969\\), so \\(\\sqrt{97\\,900}\\) lies between \\(312\\) and \\(313\\). \\(97\\,900 − 97\\,344 = 556\\) and \\(97\\,969 − 97\\,900 = 69\\), so it is nearer \\(313\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 6.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "Writing a three-digit number twice gives a multiple of \\(17\\). What must be true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The three-digit number is even"
+        },
+        {
+          "label": "B",
+          "text": "The three-digit number is a multiple of \\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "The three-digit number is a multiple of \\(34\\)"
+        },
+        {
+          "label": "D",
+          "text": "The three-digit number is a multiple of \\(7\\), \\(11\\) and \\(13\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The three-digit number is even. Generalised from one example, \\(102 = 17 × 6\\) written twice, which is even; but \\(119 = 17 × 7\\) written twice is also a multiple of \\(17\\), and \\(119\\) is odd."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The new number is the three-digit number × \\(1\\,001\\), and \\(1\\,001 = 7 × 11 × 13\\) has no factor \\(17\\), since \\(1\\,001 = 17 × 58 + 15\\); \\(17\\) is prime, so it must divide the three-digit number, as with \\(17 × 7 = 119\\). (bw: extended here beyond Stage 8; Telangana Class VIII Chapter 15.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The three-digit number is a multiple of \\(34\\). Doubled \\(17\\) because the number is written twice; \\(119 = 17 × 7\\) written twice is a multiple of \\(17\\), and \\(119\\) is not a multiple of \\(34\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose The three-digit number is a multiple of \\(7\\), \\(11\\) and \\(13\\). Pulled the factors of \\(1\\,001 = 7 × 11 × 13\\) into the three-digit number; those factors come from the \\(1\\,001\\), and \\(17\\) is not one of them, so \\(17\\) must come from the number itself."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Two-digit number plus its reverse is a multiple of \\(9\\) under \\(150\\). Find the sum.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(110\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(81\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(99\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(198\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(110\\). Matched a multiple of \\(11\\) and ignored the condition about \\(9\\), since \\(110 = 11 × 10\\). But \\(110 ÷ 9 = 12\\) remainder \\(2\\), so \\(110\\) is not a multiple of \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(81\\). Took \\(81\\) as the largest value of \\(9(a − b)\\), using the difference's rule on the sum. The sum is \\(11(a + b)\\), and \\(81 ÷ 11 = 7\\) remainder \\(4\\), so \\(81\\) is not a sum."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The sum is \\(11(a + b)\\), a multiple of \\(11\\), and it is also a multiple of \\(9\\), so it is a multiple of \\(99\\). Under \\(150\\) only \\(99\\) fits, with \\(a + b = 9\\); for example \\(36 + 63 = 99\\). (bw: earlier in this chapter the same skill was used for deciding which values can be the sum of a two-digit number and its reverse, using \\(11(a + b)\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(198\\). Took \\(a + b = 18\\) as the multiple of \\(9\\) and ignored the limit under \\(150\\), so \\(11 × 18 = 198\\). The sum is \\(11(a + b)\\), and under \\(150\\) only \\(a + b = 9\\) fits, giving \\(11 × 9 = 99\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "\\(24\\,516\\) books are packed \\(8\\) to a box. How many are left over?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(64\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) books"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) books. Read the first three digits, \\(245 = 8 × 30 + 5\\), instead of the last three; the places at the right-hand end decide what is left, and those are \\(516\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(64\\) books. Divided the last three digits, \\(516 = 8 × 64 + 4\\), and gave the quotient \\(64\\) instead of the remainder \\(4\\); \\(64\\) counts boxes, not books left over."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) books. Took the last digit \\(6\\) as the number left over; \\(8 × 64 = 512\\) and \\(516 − 512 = 4\\), so \\(4\\) books are left."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(1\\,000\\) is a multiple of \\(8\\), so only the last three digits matter: \\(516 = 8 × 64 + 4\\), so \\(4\\) books are left over; check \\(24\\,516 = 8 × 3\\,064 + 4\\). (bw: earlier in this chapter the same skill was used for finding a remainder on division by \\(4\\) from the last two digits of a number.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Find the smallest number to multiply \\(28 × 45\\) by to make a perfect square.",
+      "options": [
+        {
+          "label": "A",
+          "text": "multiply by \\(35\\)"
+        },
+        {
+          "label": "B",
+          "text": "multiply by \\(210\\)"
+        },
+        {
+          "label": "C",
+          "text": "multiply by \\(5\\)"
+        },
+        {
+          "label": "D",
+          "text": "multiply by \\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(28 = 2 × 2 × 7\\) and \\(45 = 3 × 3 × 5\\), so \\(28 × 45 = 2 × 2 × 3 × 3 × 5 × 7\\). Only the \\(5\\) and the \\(7\\) are single, so multiply by \\(5 × 7 = 35\\). Then \\(28 × 45 × 35 = 44\\,100 = 210 × 210\\). (bw: earlier in this chapter the same skill was used for finding the smallest multiplier that makes \\(1\\,452\\) a perfect square by pairing only its single prime.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose multiply by \\(210\\). Multiplied by every prime, \\(2 × 3 × 5 × 7 = 210\\), including the 2s and 3s that are already paired. Only the \\(5\\) and the \\(7\\) are single, so the multiplier is \\(35\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose multiply by \\(5\\). Multiplied by \\(5\\) only, pairing the \\(5\\) in \\(45\\) but not the \\(7\\) in \\(28\\). Then \\(28 × 45 × 5 = 6\\,300\\), which lies between \\(79 × 79 = 6\\,241\\) and \\(80 × 80 = 6\\,400\\), so it is not a square."
+        },
+        {
+          "label": "D",
+          "text": "Chose multiply by \\(7\\). Multiplied by \\(7\\) only, pairing the \\(7\\) in \\(28\\) but not the \\(5\\) in \\(45\\). Then \\(28 × 45 × 7 = 8\\,820\\), which lies between \\(93 × 93 = 8\\,649\\) and \\(94 × 94 = 8\\,836\\), so it is not a square."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A counter shows \\(143\\) and loses \\(3\\), \\(5\\), \\(7\\), ... to reach \\(0\\). How many subtractions?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) subtractions"
+        },
+        {
+          "label": "B",
+          "text": "\\(11\\) subtractions"
+        },
+        {
+          "label": "C",
+          "text": "\\(47\\) subtractions"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\) subtractions"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) subtractions. Used \\(12 × 12 = 144\\) as if the odd numbers began at \\(1\\), but the run starts at \\(3\\), so the \\(1\\) is missing and there is one fewer."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Adding the missing \\(1\\) gives \\(12\\) odd numbers with sum \\(12 × 12 = 144\\). Without the \\(1\\) the total is \\(144 − 1 = 143\\), so there are \\(12 − 1 = 11\\) subtractions. (bw: earlier in this chapter the same skill was used for counting how many successive odd numbers are subtracted when the run starts at \\(3\\), not \\(1\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(47\\) subtractions. Divided \\(143\\) by the first number \\(3\\) and kept about \\(47\\) as the count, but the numbers grow, so far fewer subtractions are needed."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(13\\) subtractions. Read \\(143 = 11 × 13\\) and took the larger factor, but the count \\(k\\) has \\(12 × 12 = 144\\), so \\(k + 1 = 12\\) and \\(k = 11\\), not \\(13\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A cube ending in \\(7\\) is a multiple of \\(529\\). Which could be its root?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(33\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(46\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(23\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(33\\). Used only the ending: \\(33 × 33 × 33 = 35\\,937\\) ends in \\(7\\), but \\(529 × 67 = 35\\,443\\) and \\(529 × 68 = 35\\,972\\), so \\(529\\) does not divide it."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17\\). Copied the \\(7\\) into the root, but \\(17 × 17 × 17 = 4\\,913\\) ends in \\(3\\), not \\(7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(46\\). Used only the multiple: \\(46 = 2 × 23\\), but \\(46 × 46 × 46 = 97\\,336\\) ends in \\(6\\), not \\(7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A cube ends in \\(7\\) only if its root ends in \\(3\\), and \\(529 = 23 × 23\\) divides a cube only if \\(23\\) divides the root. The root ends in \\(3\\) and is a multiple of \\(23\\): \\(23\\). Check: \\(23 × 23 × 23 = 12\\,167 = 529 × 23\\). (bw: earlier in this chapter the same skill was used for working back from a cube with a given last digit and a divisor to its cube root.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "Find the smallest multiplier that turns \\(7 × 7\\) into a cube divisible by \\(25\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(175\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(875\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\,125\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(175\\). Multiplied by \\(7\\) and by the divisor \\(25\\) once, \\(7 × 25 = 175\\). But \\(49 × 175 = 8\\,575 = 5 × 5 × 7 × 7 × 7\\) has only two 5s, so it is not a cube."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(49 = 7 × 7\\) needs one more \\(7\\). Divisibility by \\(25 = 5 × 5\\) needs \\(5 × 5 × 5 = 125\\) in the cube. So \\(7 × 125 = 875\\), and \\(49 × 875 = 42\\,875 = 35 × 35 × 35\\). (bw: earlier in this chapter the same skill was used for finding the multiplier that turns a product of repeated primes into a cube divisible by a given number.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\). Made \\(7 × 7\\) into \\(7 × 7 × 7 = 343\\) only. But \\(25 × 13 = 325\\) and \\(25 × 14 = 350\\), so \\(343\\) is not divisible by \\(25\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\,125\\). Brought in \\(5 × 5 × 5\\) together with \\(7 × 7\\), \\(49 × 125 = 6\\,125\\). Then the product has four 7s and three 5s, so it is not a cube."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "Which fact about \\(1\\,000\\) helps explain the alternating-sum test for \\(11\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,000\\) is one less than \\(1\\,001\\), a multiple of \\(11\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\,000\\) is a multiple of \\(11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\,000\\) leaves remainder \\(1\\) on division by \\(11\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,000\\) is one less than \\(1\\,001\\), a multiple of \\(9\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\,001 = 11 × 91\\), so \\(1\\,000\\) is one less than a multiple of \\(11\\); with \\(10\\) one less and \\(100 = 99 + 1\\) one more than a multiple of \\(11\\), the place values alternate, which is why the digits are added and subtracted in turn. (bw: earlier in this chapter the same skill was used for explaining why a digit-sum test works from the remainders of \\(10\\), \\(100\\) and \\(1\\,000\\).)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\,000\\) is a multiple of \\(11\\). Treated \\(1\\,000\\) as a multiple of \\(11\\), as it is of \\(8\\); but \\(11 × 91 = 1\\,001\\), so \\(1\\,000\\) is \\(1\\) less than a multiple of \\(11\\) and is not one itself."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\,000\\) leaves remainder \\(1\\) on division by \\(11\\). Copied the fact used for \\(9\\) over to \\(11\\); but \\(11 × 90 = 990\\) and \\(1\\,000 − 990 = 10\\), so \\(1\\,000\\) leaves remainder \\(10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\,000\\) is one less than \\(1\\,001\\), a multiple of \\(9\\). Used the right idea about \\(1\\,001\\) with the wrong divisor; \\(9 × 111 = 999\\) and \\(9 × 112 = 1\\,008\\), so \\(1\\,001\\) is not a multiple of \\(9\\), and \\(1\\,001 = 11 × 91\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Which smallest whole number multiplies \\(32 × 11\\) into a perfect cube?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(44\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(160\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(242\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(44\\). Multiplied \\(2 × 2 × 11 = 44\\), adding two more 2s, though one more \\(2\\) is enough, and only one more \\(11\\), though two more are needed. Then \\(352 × 44 = 15\\,488\\) has seven 2s and two 11s, so it is not a cube."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(160\\). Subtracted \\(512 − 352 = 160\\), the gap up to the next cube \\(8 × 8 × 8\\), though a multiplier is asked for. And \\(352 × 160\\) is not a cube."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(32 × 11 = 2 × 2 × 2 × 2 × 2 × 11 = 352\\). One more \\(2\\) completes six 2s, and the \\(11\\) needs two more: \\(2 × 11 × 11 = 242\\), and \\(352 × 242 = 85\\,184 = 44 × 44 × 44\\). (bw: earlier in this chapter the same skill was used for finding the smallest multiplier that makes a perfect cube when two different primes are short by different amounts.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(22\\). Multiplied \\(2 × 11 = 22\\), one more of each prime, forgetting that the \\(11\\) is two short. Then \\(352 × 22 = 7\\,744\\) has only two 11s, so it is not a cube."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Find the whole number nearest to \\(\\sqrt{17\\,700}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(134\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(133\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(130\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(177\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(134\\). Rounded the root up because \\(17\\,700\\) is above \\(17\\,689\\), but \\(134 × 134 = 17\\,956\\) is \\(256\\) away from \\(17\\,700\\) while \\(133 × 133 = 17\\,689\\) is only \\(11\\) away."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(133 × 133 = 17\\,689\\) and \\(134 × 134 = 17\\,956\\), so \\(\\sqrt{17\\,700}\\) lies between \\(133\\) and \\(134\\). \\(17\\,700 − 17\\,689 = 11\\) and \\(17\\,956 − 17\\,700 = 256\\), so it is nearer \\(133\\). (bw: earlier in this chapter the same skill was used for choosing the whole number nearest to a root by comparing the distances to the two neighbouring squares.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(130\\). Rounded the root to the nearest ten, but \\(130 × 130 = 16\\,900\\) is \\(800\\) below \\(17\\,700\\), much further than \\(133 × 133 = 17\\,689\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(177\\). Took the first three digits of \\(17\\,700\\) as the root, but \\(177 × 177 = 31\\,329\\) is far above \\(17\\,700\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Writing which three-digit number twice gives a multiple of \\(19\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(182\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(586\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(304\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(119\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(182\\). Picked a number built from factors of \\(1\\,001\\), \\(182 = 2 × 7 × 13\\), hoping the doubled number shares them; but \\(182 = 19 × 9 + 11\\) and \\(1\\,001 = 19 × 52 + 13\\), so neither is a multiple of \\(19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(586\\). Added the digits, \\(5 + 8 + 6 = 19\\), and took a digit sum of \\(19\\) as the test; but \\(586 = 19 × 30 + 16\\), so \\(586\\) is not a multiple of \\(19\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The doubled number is the three-digit number × \\(1\\,001\\), and \\(1\\,001 = 7 × 11 × 13\\) has no factor \\(19\\), so \\(19\\), which is prime, must divide the three-digit number; \\(304 = 19 × 16\\) does. (bw: earlier in this chapter the same skill was used for deciding that a prime other than \\(7\\), \\(11\\) or \\(13\\) must divide a three-digit number that is written twice to give its multiple.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(119\\). Saw the digits \\(1\\) and \\(9\\) at the end and took the number as a multiple of \\(19\\); but \\(119 = 19 × 6 + 5\\), so it is not."
+        }
+      ]
+    }
+  ]
+}

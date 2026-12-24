@@ -1,0 +1,1630 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Rule of product"
+    },
+    {
+      "id": "C2",
+      "name": "Arrangements"
+    },
+    {
+      "id": "C3",
+      "name": "Selections"
+    },
+    {
+      "id": "C4",
+      "name": "Casework and complement"
+    },
+    {
+      "id": "C5",
+      "name": "Inclusion-exclusion and pigeonhole"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> The first 16 diagnostic questions are timed: you have 25 minutes for them. Some are quick; others take two or three steps, so plan your time. Some look routine but hide a common pitfall: read each question carefully before you answer. You will also meet working back from a count to the number of objects. The last 4 diagnostic questions are challenge questions and are not timed. The re-check questions after the diagnostic are not timed either. If a question is eating your time, make your best choice and move on. The timed block is a stretch: finishing every question in the time is not expected. n! means n × (n − 1) × ... × 1; nPr is the number of ways to arrange r of n objects in order; nCr is the number of ways to choose r of n objects when order does not matter. A box ☐ is the unknown number. Numbers of four digits or more have commas, for example 5,040. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. The clock starts when you continue, and it stops after question 16.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "tier": "H",
+      "stem": "A door code has \\(3\\) digits from \\(0\\) to \\(6\\), a digit may repeat, and the first digit is not \\(0\\). How many codes are divisible by \\(2\\) or by \\(5\\), or by both?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(210\\) codes"
+        },
+        {
+          "label": "B",
+          "text": "\\(168\\) codes"
+        },
+        {
+          "label": "C",
+          "text": "\\(294\\) codes"
+        },
+        {
+          "label": "D",
+          "text": "\\(252\\) codes"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Even: \\(6 × 7 × 4 = 168\\). Multiples of \\(5\\): \\(6 × 7 × 2 = 84\\). Ending in \\(0\\) is in both: \\(6 × 7 × 1 = 42\\). So \\(168 + 84 − 42\\), which is \\(210\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(168\\) codes. Counted only the even codes, \\(6 × 7 × 4 = 168\\), and left out the multiples of \\(5\\) that end in \\(5\\). The count is \\(168 + 84 − 42\\), which is \\(210\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(294\\) codes. Counted every code, \\(6 × 7 × 7 = 294\\), and ignored both tests. Only the last digits \\(0\\), \\(2\\), \\(4\\), \\(5\\) and \\(6\\) qualify, so \\(6 × 7 × 5 = 210\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(252\\) codes. Added \\(168 + 84\\), which is \\(252\\), and did not take away the \\(42\\) codes ending in \\(0\\) that were counted twice. The count is \\(168 + 84 − 42\\), which is \\(210\\)."
+        }
+      ],
+      "retry_hint": "Work out how many codes are even, how many are multiples of \\(5\\), and how many are both, then combine the three counts."
+    },
+    {
+      "id": "W2",
+      "tier": "H",
+      "stem": "Passwords of length \\(3\\) use the digits \\(1\\) to \\(4\\) and the letters P and Q. Kind one is two different digits then P or Q. Kind two is P or Q then two digits that may repeat. Find the total number of passwords.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) passwords"
+        },
+        {
+          "label": "B",
+          "text": "\\(56\\) passwords"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) passwords"
+        },
+        {
+          "label": "D",
+          "text": "\\(28\\) passwords"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\) passwords. Found \\(4 × 3 × 2 = 24\\) for kind one and left out kind two. Kind two adds \\(2 × 4 × 4 = 32\\), so \\(24 + 32\\), which is \\(56\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Two different digits then a letter give \\(4 × 3 × 2 = 24\\). A letter then two digits that may repeat give \\(2 × 4 × 4 = 32\\). The kinds are separate, so \\(24 + 32\\), which is \\(56\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) passwords. Made the digits differ in kind two, \\(2 × 4 × 3 = 24\\), which gives \\(24 + 24\\), which is \\(48\\). In kind two the digits may repeat, so \\(2 × 4 × 4 = 32\\) and \\(24 + 32\\), which is \\(56\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28\\) passwords. Left the letter out of each kind, \\(4 × 3 = 12\\) and \\(4 × 4 = 16\\), so \\(12 + 16\\), which is \\(28\\). Each kind has a letter place with \\(2\\) choices, so \\(24 + 32\\), which is \\(56\\)."
+        }
+      ],
+      "retry_hint": "Take each kind of password on its own, fill its three places one at a time, and watch which places may repeat."
+    },
+    {
+      "id": "W3",
+      "tier": "H",
+      "stem": "\\(5\\) different flags hang on a pole. A hanging is framed if the red and blue flags take the top and bottom places, in either order. How many hangings are NOT framed?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(114\\) sequences"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) sequences"
+        },
+        {
+          "label": "C",
+          "text": "\\(108\\) sequences"
+        },
+        {
+          "label": "D",
+          "text": "\\(118\\) sequences"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(114\\) sequences. Subtracted \\(6\\) from \\(120\\) to get \\(114\\), counting only red on top and blue at the bottom, but blue on top and red at the bottom is framed too. There are \\(2 × 6 = 12\\) framed hangings."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) sequences. Found \\(2 × 3\\)! = \\(12\\), the framed hangings, but the question asks for the hangings that are NOT framed, so \\(12\\) must be taken away from \\(120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. All hangings: \\(5\\)! = \\(120\\). Framed: red and blue take the top and bottom in \\(2\\) ways and the other \\(3\\) flags fill the middle in \\(3\\)! = \\(6\\) ways, so \\(2 × 6 = 12\\). Subtracting \\(12\\) from \\(120\\) leaves \\(108\\), which gives \\(108\\) sequences."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(118\\) sequences. Subtracted \\(2\\) from \\(120\\) to get \\(118\\), taking away just \\(2\\) for the two named flags, but each way of placing them leaves \\(3\\) other flags to order."
+        }
+      ],
+      "retry_hint": "Count every hanging first, then count the framed ones, remembering that red and blue can take the two ends in two orders."
+    },
+    {
+      "id": "W4",
+      "tier": "H",
+      "stem": "A group of \\(53\\) pupils may play chess, draughts or darts. \\(10\\) play only chess, \\(8\\) only draughts, \\(5\\) only darts, \\(6\\) chess and draughts only, \\(3\\) chess and darts only and \\(2\\) draughts and darts only. Darts has \\(14\\) players in all. How many pupils play none of the three?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(38\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(15\\) pupils"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\) pupils. Counted the pupils who play all three as \\(0\\) when finding the union, \\(10 + 8 + 5 + 6 + 3 + 2 = 34\\) and \\(53 − 34 = 19\\); darts has \\(14\\) players, and \\(5 + 3 + 2 + 4 = 14\\), so \\(4\\) pupils play all three."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) pupils. Found the pupils who play all three, \\(14 − 10 = 4\\), and stopped; they are only one region of the union, and the pupils who play none are \\(53 − 38 = 15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(38\\) pupils. Found the union, \\(34 + 4 = 38\\) pupils, and gave it as the answer; the question asks for the pupils who play none, so take the union from the \\(53\\): \\(53 − 38 = 15\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Darts holds \\(5 + 3 + 2 = 10\\) players outside the all-three group, so \\(14 − 10 = 4\\) play all three. The union is \\(34 + 4 = 38\\), so \\(53 − 38 = 15\\) pupils play none. (bw: Stage 9 Chapter 12, reading a Venn display; extended here beyond Stage 9 to three sets and a hidden region.)"
+        }
+      ],
+      "retry_hint": "List the seven regions of three overlapping circles with the number in each, then find which region is still unknown."
+    },
+    {
+      "id": "W5",
+      "tier": "H",
+      "stem": "A drawer holds \\(6\\) different scarves, \\(2\\) wool and \\(4\\) cotton. A subset is any selection of the scarves, and the empty selection counts as a subset. How many subsets contain at least one wool scarf and at least one cotton scarf?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(44\\) subsets"
+        },
+        {
+          "label": "B",
+          "text": "\\(60\\) subsets"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) subsets"
+        },
+        {
+          "label": "D",
+          "text": "\\(45\\) subsets"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(44\\) subsets. Took \\(64\\) subsets in all and removed the \\(16\\) with no wool and the \\(4\\) with no cotton to get \\(44\\), but the empty subset is in both groups and was removed twice. One must be put back, so \\(44\\) and \\(1\\) make \\(45\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(60\\) subsets. Removed only the \\(4\\) subsets with no cotton, \\(64 − 4\\) gives \\(60\\). The \\(16\\) subsets with no wool also lack a colour and must be taken out too."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) subsets. Removed only the \\(16\\) subsets with no wool, \\(64 − 16\\) gives \\(48\\). The subsets with no cotton, \\(4\\) of them, lack a colour as well and must also be taken out."
+        },
+        {
+          "label": "D",
+          "text": "Correct. There are \\(2 × 2 × 2 × 2 × 2 × 2 = 64\\) subsets in all, \\(2 × 2 × 2 × 2 = 16\\) with no wool and \\(2 × 2 = 4\\) with no cotton. The empty subset is in both groups, so \\(64 − 16 − 4\\) gives \\(44\\) and \\(44 + 1\\) gives \\(45\\)."
+        }
+      ],
+      "retry_hint": "Count all the subsets first, then the subsets that lack one colour, and ask what happens to the empty subset."
+    },
+    {
+      "id": "W6",
+      "tier": "H",
+      "stem": "Three different digits from \\(0\\), \\(2\\), \\(3\\), \\(4\\) and \\(5\\) make a \\(3\\)-digit number whose leading digit is not \\(0\\). How many of these numbers are even or a multiple of \\(5\\), or both?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(51\\) integers"
+        },
+        {
+          "label": "B",
+          "text": "\\(39\\) integers"
+        },
+        {
+          "label": "C",
+          "text": "\\(27\\) integers"
+        },
+        {
+          "label": "D",
+          "text": "\\(36\\) integers"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(51\\) integers. Added the even numbers and the multiples of \\(5\\), \\(30\\) plus \\(21\\) is \\(51\\), so the numbers that are both were counted twice. Take the overlap away once: \\(51\\) minus \\(12\\) is \\(39\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Even numbers end in \\(0\\), \\(2\\) or \\(4\\): \\(4 × 3 = 12\\), then \\(3 × 3 = 9\\), then \\(3 × 3 = 9\\), so \\(12\\) plus \\(9\\) plus \\(9\\) is \\(30\\). Multiples of \\(5\\) end in \\(0\\) or \\(5\\): \\(12\\) plus \\(9\\) is \\(21\\). Both end in \\(0\\): \\(12\\). Then \\(30\\) plus \\(21\\) minus \\(12\\) is \\(39\\), so \\(39\\) integers. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(27\\) integers. Took the overlap away twice, \\(51\\) minus \\(12\\) minus \\(12\\) is \\(27\\), instead of once. Take it away once: \\(51\\) minus \\(12\\) is \\(39\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(36\\) integers. Tested the first digit instead of the last, \\(3 × 4 × 3 = 36\\) for a first digit of \\(2\\), \\(4\\) or \\(5\\). Evenness and multiples of \\(5\\) depend on the last digit."
+        }
+      ],
+      "retry_hint": "Sort the numbers by their last digit, and count each last digit separately."
+    },
+    {
+      "id": "W7",
+      "tier": "H",
+      "stem": "A \\(4\\)-letter code uses letters from A to G, and no letter is used twice. How many codes have A and B next to each other?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) codes"
+        },
+        {
+          "label": "B",
+          "text": "\\(840\\) codes"
+        },
+        {
+          "label": "C",
+          "text": "\\(60\\) codes"
+        },
+        {
+          "label": "D",
+          "text": "\\(294\\) codes"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The pair can start in \\(3\\) places and be ordered \\(2\\) ways. The other two places take \\(5 × 4 = 20\\) choices, so \\(3 × 2 × 20 = 120\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(840\\) codes. Ignored the condition and counted every code, \\(7 × 6 × 5 × 4 = 840\\). Only those with A and B together count, which is \\(3 × 2 × 20 = 120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(60\\) codes. Counted the pair in one order only, \\(3 × 20 = 60\\), and forgot that it can be AB or BA. With \\(2\\) orders the count is \\(3 × 2 × 20 = 120\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(294\\) codes. Let the other two letters repeat, \\(3 × 2 × 7 × 7 = 294\\), though no letter is used twice. They take \\(5 × 4 = 20\\) choices, so \\(3 × 2 × 20 = 120\\)."
+        }
+      ],
+      "retry_hint": "Count the places the pair can start, the orders of the pair, and the letters for the other two places."
+    },
+    {
+      "id": "W8",
+      "tier": "H",
+      "stem": "A panel of \\(5\\) is chosen from \\(5\\) boys and \\(5\\) girls. It must have at least \\(2\\) girls. How many panels are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(227\\) panels"
+        },
+        {
+          "label": "B",
+          "text": "\\(251\\) panels"
+        },
+        {
+          "label": "C",
+          "text": "\\(226\\) panels"
+        },
+        {
+          "label": "D",
+          "text": "\\(560\\) panels"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(227\\) panels. Took away only the panels with exactly \\(1\\) girl, \\(252\\) minus \\(25\\) is \\(227\\), and forgot the panel with no girl. Take away both: \\(252\\) minus \\(1\\) minus \\(25\\) is \\(226\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(251\\) panels. Took away only the panel with no girl, \\(252\\) minus \\(1\\) is \\(251\\), and forgot the panels with exactly \\(1\\) girl. Take away both: \\(252\\) minus \\(1\\) minus \\(25\\) is \\(226\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. All the panels: \\(10C5\\) = \\(252\\). No girl: \\(5C5\\) = \\(1\\). Exactly \\(1\\) girl: \\(5C1\\) = \\(5\\) and \\(5C4\\) = \\(5\\), so \\(5 × 5 = 25\\). At least \\(2\\) girls is everything else: \\(252\\) minus \\(1\\) minus \\(25\\) is \\(226\\), so \\(226\\) panels. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(560\\) panels. Chose \\(2\\) girls in \\(5C2\\) = \\(10\\) ways and then any \\(3\\) of the other \\(8\\) people, \\(8C3\\) = \\(56\\), so \\(10 × 56 = 560\\). A panel with more girls is counted more than once. The complement gives \\(252\\) minus \\(1\\) minus \\(25\\) is \\(226\\)."
+        }
+      ],
+      "retry_hint": "Count all the teams, then count the teams with no girl and with exactly \\(1\\) girl."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "tier": "S",
+      "stem": "A PIN has \\(4\\) digits chosen from \\(1\\) to \\(8\\), and no digit is used twice. How many different \\(4\\)-digit numbers are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\) numbers"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\,096\\) numbers"
+        },
+        {
+          "label": "C",
+          "text": "\\(336\\) numbers"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,680\\) numbers"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\) numbers. Added \\(8 + 7 + 6 + 5\\), which is \\(26\\), instead of multiplying the four stages. The stages multiply, so \\(8 × 7 × 6 × 5 = 1\\,680\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\,096\\) numbers. Let the digits repeat, \\(8 × 8 × 8 × 8 = 4\\,096\\), though no digit may be used twice. Each later place has one fewer choice, so \\(8 × 7 × 6 × 5 = 1\\,680\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(336\\) numbers. Multiplied \\(8 × 7 × 6 = 336\\) and left out the fourth place. All four places count, so \\(8 × 7 × 6 × 5 = 1\\,680\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each place has one fewer choice: \\(8 × 7 × 6 × 5 = 1\\,680\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "tier": "C",
+      "stem": "A weekly plan gives each of \\(4\\) days one of \\(5\\) activities, and an activity may repeat. How many plans include activity A on at least one day?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(369\\) plans"
+        },
+        {
+          "label": "B",
+          "text": "\\(256\\) plans"
+        },
+        {
+          "label": "C",
+          "text": "\\(624\\) plans"
+        },
+        {
+          "label": "D",
+          "text": "\\(500\\) plans"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. All plans number \\(5 × 5 × 5 × 5 = 625\\) and the plans with no A number \\(4 × 4 × 4 × 4 = 256\\), so at least one A gives \\(625 − 256\\), which is \\(369\\). (bw: Stage 9 Chapter 12 covers 'not' as an outcome; counting the not-case is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(256\\) plans. Multiplied \\(4 × 4 × 4 × 4 = 256\\), the plans with no activity A, and stopped there. Those are removed from all \\(625\\), so \\(625 − 256\\), which is \\(369\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(624\\) plans. Subtracted \\(1\\) from all \\(625\\) plans, \\(625 − 1\\), which is \\(624\\), as if only one plan had no A. The plans with no A number \\(256\\), so \\(625 − 256\\), which is \\(369\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(500\\) plans. Counted the plans with A on one given day, \\(5 × 5 × 5 = 125\\), and added over the \\(4\\) days, \\(4 × 125 = 500\\), which counts plans with several A's more than once. All minus none gives \\(625 − 256\\), which is \\(369\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "tier": "S",
+      "stem": "\\(6\\) different cards are laid in a row. How many orders are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) orders"
+        },
+        {
+          "label": "B",
+          "text": "\\(720\\) orders"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) orders"
+        },
+        {
+          "label": "D",
+          "text": "\\(21\\) orders"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(120\\) orders. Multiplied three terms, \\(6 × 5 × 4 = 120\\), and stopped, but all \\(6\\) places are filled. The right working is \\(6 × 5 × 4 × 3 × 2 × 1 = 720\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The places have \\(6\\), then \\(5\\), then \\(4\\), then \\(3\\), then \\(2\\), then \\(1\\) cards to choose from, so \\(6\\)! = \\(720\\) because \\(6 × 5 × 4 × 3 × 2 × 1 = 720\\), which gives \\(720\\) orders. (bw: Grade \\(6\\) Chapter 3 covers a product of consecutive whole numbers; counting arrangements with \\(n\\)! is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\) orders. Multiplied \\(6 × 6 = 36\\), as if every place could use all \\(6\\) cards, but a card already laid cannot be used again. Each place has one fewer choice."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(21\\) orders. Added \\(6\\), \\(5\\), \\(4\\), \\(3\\), \\(2\\) and \\(1\\) to get \\(21\\) instead of multiplying, but the choices for the places multiply."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "tier": "S",
+      "stem": "A language club has \\(90\\) pupils. Each pupil studies French, Spanish, both or neither. How many pupils study both? Venn: only French \\(34\\), both ☐, only Spanish \\(29\\), neither \\(9\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(27\\) pupils"
+        },
+        {
+          "label": "B",
+          "text": "\\(63\\) pupils"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) pupils"
+        },
+        {
+          "label": "D",
+          "text": "\\(72\\) pupils"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(27\\) pupils. Subtracted only the two 'only' cells from \\(90\\), \\(90 − 34 − 29 = 27\\), and left the \\(9\\) 'neither' pupils in the count; they are outside the overlap as well, so \\(27 − 9 = 18\\) pupils."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(63\\) pupils. Added the two 'only' cells, \\(34 + 29 = 63\\), and gave that sum as the overlap; the overlap is what remains of the \\(90\\) after every other cell, \\(90 − 72 = 18\\) pupils."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The known cells hold \\(34 + 29 + 9 = 72\\) pupils, so the overlap is \\(90 − 72 = 18\\) pupils. (bw: Stage 9 Chapter 12, reading a Venn display; extended here beyond Stage 9 to find a missing region by counting.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(72\\) pupils. Added the three known cells, \\(34 + 29 + 9 = 72\\), and stopped; those pupils are outside the overlap, so the overlap is \\(90 − 72 = 18\\) pupils."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "tier": "C",
+      "stem": "A committee of \\(4\\) is chosen from \\(10\\) people, and then one of the \\(4\\) is made chair. Two results differ if the committee or the chair is different. How many different results are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(210\\) choices"
+        },
+        {
+          "label": "B",
+          "text": "\\(840\\) choices"
+        },
+        {
+          "label": "C",
+          "text": "\\(214\\) choices"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\,040\\) choices"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(210\\) choices. Found the committees, \\(10C4\\) = \\(210\\), and stopped before the chair. Each committee has \\(4\\) possible chairs, so the results are \\(210 × 4 = 840\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The committees number \\(10C4\\) = \\(210\\), from \\(10 × 9 × 8 × 7 = 5\\,040\\) and \\(5\\,040 ÷ 24 = 210\\). Each committee has \\(4\\) possible chairs, so \\(210 × 4 = 840\\). (bw: earlier in this chapter order was divided out of ordered picks; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(214\\) choices. Added \\(210\\) and \\(4\\) to reach \\(214\\), when each of the \\(210\\) committees has its own \\(4\\) chairs. The counts are multiplied, so \\(210 × 4 = 840\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\,040\\) choices. Multiplied \\(10 × 9 × 8 × 7 = 5\\,040\\), which counts the same \\(4\\) people in every order as different results. Only the chair matters, not the order of the others, so the committees are \\(5\\,040 ÷ 24 = 210\\) and the results \\(210 × 4 = 840\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "tier": "H",
+      "stem": "Every ticket shows a word that uses the letters X, Y and Z once each, and no word begins with X. How many tickets must be drawn to be sure that \\(4\\) of them show the same word?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12\\) draws"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\) draws"
+        },
+        {
+          "label": "C",
+          "text": "\\(19\\) draws"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\) draws"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12\\) draws. Allowed \\(3\\) tickets for each of the \\(4\\) words, \\(3 × 4 = 12\\), and stopped. With \\(12\\) tickets there can still be exactly \\(3\\) of each word, so one more draw is needed: \\(12\\) plus \\(1\\) is \\(13\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17\\) draws. Allowed \\(4\\) tickets for each word before the next draw, \\(4 × 4 = 16\\), and \\(16\\) plus \\(1\\) is \\(17\\), but only \\(3\\) of a word can be avoided if \\(4\\) of a word is to be forced. Use \\(3 × 4 = 12\\), and \\(12\\) plus \\(1\\) is \\(13\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(19\\) draws. Counted all \\(6\\) words instead of the \\(4\\) allowed, \\(3 × 6 = 18\\), and \\(18\\) plus \\(1\\) is \\(19\\), and so ignored the rule that no word begins with X. The allowed words are \\(6\\) minus \\(2\\) is \\(4\\), so \\(3 × 4 = 12\\), and \\(12\\) plus \\(1\\) is \\(13\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The words are the \\(3 × 2 × 1 = 6\\) arrangements minus the \\(2 × 1 = 2\\) that begin with X: \\(6\\) minus \\(2\\) is \\(4\\) words. To avoid \\(4\\) of one word, draw at most \\(3\\) of each: \\(3 × 4 = 12\\) tickets. The next ticket forces \\(4\\) of a word: \\(12\\) plus \\(1\\) is \\(13\\), so \\(13\\) draws. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "tier": "C",
+      "stem": "A frog starts on the ground, stair \\(0\\), and climbs \\(7\\) stairs, jumping \\(1\\) or \\(2\\) stairs at a time. In how many ways can it reach stair \\(7\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(21\\) ways"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) ways"
+        },
+        {
+          "label": "C",
+          "text": "\\(7\\) ways"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\) ways"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Each stair is reached from one stair back or from two stairs back, so add the two earlier counts: \\(1\\), \\(2\\), \\(3\\), \\(5\\), \\(8\\), \\(13\\), \\(21\\). Stair \\(7\\) gives \\(21\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(34\\) ways. Went one stair too far and gave the count for stair \\(8\\), which is \\(34\\). Stair \\(7\\) is \\(8 + 13\\), which is \\(21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7\\) ways. Added only one earlier count plus \\(1\\) at each stair, so the table grew \\(1\\), \\(2\\), \\(3\\), \\(4\\), \\(5\\), \\(6\\), \\(7\\). Each stair adds the two earlier counts, so stair \\(7\\) gives \\(8 + 13\\), which is \\(21\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(13\\) ways. Stopped the table one stair early and gave the count for stair \\(6\\), which is \\(13\\). Stair \\(7\\) adds the counts for stairs \\(5\\) and \\(6\\), so \\(8 + 13\\), which is \\(21\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "tier": "H",
+      "stem": "A \\(1\\) by \\(7\\) strip is tiled with identical \\(1\\) by \\(1\\) tiles and identical \\(1\\) by \\(2\\) tiles. Tilings differ if the arrangement differs. How many tilings use at least two \\(1\\) by \\(2\\) tiles?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) tilings"
+        },
+        {
+          "label": "B",
+          "text": "\\(21\\) tilings"
+        },
+        {
+          "label": "C",
+          "text": "\\(14\\) tilings"
+        },
+        {
+          "label": "D",
+          "text": "\\(10\\) tilings"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) tilings. Subtracted only the \\(1\\) tiling with no \\(1\\) by \\(2\\) tile from all \\(21\\), \\(21 − 1\\), which is \\(20\\), so it keeps the \\(6\\) tilings with exactly one \\(1\\) by \\(2\\) tile. Fewer than two means \\(1 + 6\\), which is \\(7\\), tilings, so \\(21 − 7\\), which is \\(14\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21\\) tilings. Counted all tilings of the \\(1\\) by \\(7\\) strip, \\(8 + 13\\), which is \\(21\\), and did not remove those with fewer than two \\(1\\) by \\(2\\) tiles. Those are \\(1 + 6\\), which is \\(7\\), tilings, so \\(21 − 7\\), which is \\(14\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Strips of \\(1\\) to \\(7\\) cells have \\(1\\), \\(2\\), \\(3\\), \\(5\\), \\(8\\), \\(13\\), \\(21\\) tilings, each the sum of the two before it, so \\(8 + 13\\), which is \\(21\\), tilings in all. With no \\(1\\) by \\(2\\) tile there is \\(1\\) tiling, and with exactly one that tile has \\(6\\) places, so \\(6\\) tilings. At least two gives \\(21 − 1 − 6\\), which is \\(14\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10\\) tilings. Counted only the tilings with exactly two \\(1\\) by \\(2\\) tiles, \\(5C2\\) = \\(10\\), and left out those with three, \\(4C3\\) = \\(4\\). At least two means \\(10 + 4\\), which is \\(14\\)."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "tier": "C",
+      "stem": "\\(7\\) different flags hang in a row. In \\(1\\,440\\) of the hangings the red and blue flags are next to each other. How many hangings have them NOT next to each other?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,440\\) arrangements"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\,600\\) arrangements"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\,520\\) arrangements"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\,040\\) arrangements"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\,440\\) arrangements. Gave the number from the question, the hangings where red and blue ARE next to each other, but the question asks for the other hangings."
+        },
+        {
+          "label": "B",
+          "text": "Correct. All hangings: \\(7\\)! = \\(5\\,040\\). Subtracting the \\(1\\,440\\) hangings with red and blue together leaves \\(3\\,600\\), which gives \\(3\\,600\\) arrangements. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\,520\\) arrangements. Halved \\(5\\,040\\) to get \\(2\\,520\\), assuming half of the hangings keep the two flags apart, but the together count is \\(1\\,440\\), not \\(2\\,520\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\,040\\) arrangements. Gave \\(7\\)! = \\(5\\,040\\), all the hangings, and ignored the \\(1\\,440\\) in which red and blue are next to each other."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "tier": "C",
+      "stem": "A shelf holds many books written in \\(5\\) languages. Books are taken without looking at the language. What is the fewest number of books that must be taken to be sure that \\(4\\) of them are in the same language?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) books"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) books"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\) books"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\) books"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The worst case takes \\(4 − 1 = 3\\) books in each of the \\(5\\) languages, \\(3 × 5 = 15\\) books, with no language reaching \\(4\\); the next book makes \\(4\\) of one language, so \\(15 + 1 = 16\\) books. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) books. Found the worst case, \\(3\\) of each of the \\(5\\) languages, \\(3 × 5 = 15\\) books, and stopped; the \\(15\\) can still avoid \\(4\\) of a kind, so one more book gives \\(15 + 1 = 16\\) books."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\) books. Multiplied the languages by the number wanted, \\(5 × 4 = 20\\), as if \\(4\\) of every language were needed; the worst case has only \\(3\\) of each, \\(3 × 5 = 15\\) books, and one more gives \\(16\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(19\\) books. Added the number wanted to the worst case, \\(3 × 5 + 4 = 19\\), instead of adding one book; the 16th book already makes \\(4\\) of a language, so \\(15 + 1 = 16\\) books."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "tier": "C",
+      "stem": "A committee of \\(5\\) is chosen from \\(11\\) people. Person P must be on the committee and person Q must not be on it. How many different committees are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(462\\) committees"
+        },
+        {
+          "label": "B",
+          "text": "\\(210\\) committees"
+        },
+        {
+          "label": "C",
+          "text": "\\(252\\) committees"
+        },
+        {
+          "label": "D",
+          "text": "\\(126\\) committees"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(462\\) committees. Chose any \\(5\\) of the \\(11\\) people, \\(11C5\\) = \\(462\\), and ignored both rules. Person P is fixed in and person Q is out, which changes both the people available and the places left."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(210\\) committees. Fixed person P in and chose \\(4\\) more from the other \\(10\\), \\(10C4\\) = \\(210\\), but left person Q among them. Person Q is out too, so the \\(4\\) more come from \\(9\\) people."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(252\\) committees. Left person Q out and chose \\(5\\) of the other \\(10\\), \\(10C5\\) = \\(252\\), but never fixed person P in. Person P fills one place, so only \\(4\\) places remain."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Person P fills one of the \\(5\\) places and person Q is out, so \\(4\\) more are chosen from the other \\(9\\) people. There are \\(9 × 8 × 7 × 6 = 3\\,024\\) ordered picks, and \\(3\\,024 ÷ 24 = 126\\). (bw: earlier in this chapter the same skill was used for a team with one named player fixed in.)"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "tier": "H",
+      "stem": "Two different objects are taken from a box and given first place and second place. This can be done in \\(30\\) ways. How many objects are in the box?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) objects"
+        },
+        {
+          "label": "B",
+          "text": "\\(30\\) objects"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) objects"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) objects"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) objects. Found \\(6 × 5 = 30\\) and took the last factor, \\(5\\), as the number of objects. The first place can go to any object, so the first factor \\(6\\) is the number of objects, and the second place has \\(6\\) minus \\(1\\) is \\(5\\) choices."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(30\\) objects. Took the number of ways as the number of objects. \\(30\\) is the count of outcomes, and \\(6 × 5 = 30\\) shows that \\(6\\) objects are in the box."
+        },
+        {
+          "label": "C",
+          "text": "Correct. With \\(n\\) objects the first place has \\(n\\) choices and the second has one fewer, so the count is \\(n\\) times one fewer than \\(n\\), and it must be \\(30\\). The two consecutive numbers with product \\(30\\) are \\(6\\) and \\(5\\), so the larger one is the number of objects: \\(6P2\\) = \\(30\\). There are \\(6\\) objects. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) objects. Found \\(6 × 5 = 30\\) and read the \\(6\\) as the choices for the second place, so added \\(1\\) to get \\(7\\). The second place has one fewer choice than the first, so \\(6\\) is the choices for the first place, and the second place has \\(5\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "tier": "T",
+      "stem": "A code is a letter, then a digit, then a symbol. The letter is one of A, B, C, D, E. After A or E the digit has \\(4\\) choices; after any other letter it has \\(2\\) choices. The symbol has \\(3\\) choices. How many codes are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\) codes"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) codes"
+        },
+        {
+          "label": "C",
+          "text": "\\(42\\) codes"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) codes"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\) codes. Counted only the cases after A or E, \\(2 × 4 × 3 = 24\\), and left out B, C and D. Those add \\(3 × 2 × 3 = 18\\), so \\(24 + 18\\), which is \\(42\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) codes. Added \\(5 + 4 + 3\\), which is \\(12\\), instead of multiplying the stages. The stages multiply within each case, so \\(24 + 18\\), which is \\(42\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Letters A and E give \\(2 × 4 × 3 = 24\\). Letters B, C and D give \\(3 × 2 × 3 = 18\\). Then \\(24 + 18\\), which is \\(42\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) codes. Gave every letter the \\(4\\) digit choices, \\(5 × 4 × 3 = 60\\), as if the digit stage were the same size after every letter. After B, C or D it is \\(2\\), so \\(24 + 18\\), which is \\(42\\)."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "tier": "T",
+      "stem": "Put \\(8\\) identical coins into \\(3\\) identical purses, where a purse may stay empty. How many partitions are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\) partitions"
+        },
+        {
+          "label": "B",
+          "text": "\\(45\\) partitions"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) partitions"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\) partitions"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. One purse used has sizes (\\(8\\), \\(0\\), \\(0\\)), which is \\(1\\) partition. Two purses used have sizes (\\(7\\), \\(1\\)), (\\(6\\), \\(2\\)), (\\(5\\), \\(3\\)) and (\\(4\\), \\(4\\)), which is \\(4\\). Three purses used have sizes (\\(6\\), \\(1\\), \\(1\\)), (\\(5\\), \\(2\\), \\(1\\)), (\\(4\\), \\(3\\), \\(1\\)), (\\(4\\), \\(2\\), \\(2\\)) and (\\(3\\), \\(3\\), \\(2\\)), which is \\(5\\). The cases are separate, so \\(1 + 4 + 5\\), which is \\(10\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(45\\) partitions. Counted each order of the purse sizes as a different partition, \\(3 + 6 + 6 + 6 + 3 + 3 + 6 + 6 + 3 + 3\\), which is \\(45\\), but the purses are identical. Only the set of sizes matters, so \\(1 + 4 + 5\\), which is \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) partitions. Counted only the partitions that use all three purses and left out those with an empty purse. Those add \\(1 + 4\\), which is \\(5\\), more, so \\(5 + 5\\), which is \\(10\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\) partitions. Counted the splits that use two or three purses, \\(4 + 5\\), which is \\(9\\), and left out all \\(8\\) coins in one purse. That case adds \\(1\\), so \\(9 + 1\\), which is \\(10\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "tier": "T",
+      "stem": "How many different arrangements are there of the letters of the word CLASSES?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,680\\) arrangements"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\,520\\) arrangements"
+        },
+        {
+          "label": "C",
+          "text": "\\(140\\) arrangements"
+        },
+        {
+          "label": "D",
+          "text": "\\(840\\) arrangements"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\,680\\) arrangements. Divided \\(5\\,040\\) by \\(3\\) to get \\(1\\,680\\), using the number of S's, but swapping the \\(3\\) S's can be done in \\(3\\)! = \\(6\\) ways, so the division is by \\(6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\,520\\) arrangements. Divided \\(5\\,040\\) by \\(2\\) to get \\(2\\,520\\), counting only two S's, but CLASSES has an S in the 4th, 5th and 7th places, which is three S's."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(140\\) arrangements. Divided \\(5\\,040\\) by \\(36\\) to get \\(140\\), using \\(3\\)! twice, but only the S's repeat; the letters C, L, A and E are all different."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7\\) letters give \\(7\\)! = \\(5\\,040\\) arrangements if all were different. The \\(3\\) S's can swap in \\(3\\)! = \\(6\\) ways without changing the word, so \\(5\\,040 ÷ 6 = 840\\), which gives \\(840\\) arrangements. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "tier": "T",
+      "stem": "Clubs A, B and C have \\(20\\), \\(17\\) and \\(15\\) members. The Venn shows the people in exactly two clubs and the people in all three. How many people are in at least one club? Venn: A+B \\(5\\), A+C \\(4\\), B+C \\(3\\), all three \\(2\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(42\\) people"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\) people"
+        },
+        {
+          "label": "C",
+          "text": "\\(34\\) people"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\) people"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(42\\) people. Subtracted the three printed cells as the overlaps, \\(52 − 12 = 40\\), and then added \\(2\\); those cells leave out the \\(2\\) people in all three clubs, so A and B share \\(7\\), not \\(5\\), the overlaps total \\(18\\) and \\(52 − 18 + 2 = 36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The clubs add up to \\(20 + 17 + 15 = 52\\). A and B share \\(5 + 2 = 7\\), A and C share \\(4 + 2 = 6\\) and B and C share \\(3 + 2 = 5\\), which is \\(18\\) in all. The \\(2\\) people in all three clubs were counted three times and removed three times, so add them back: \\(52 − 18 + 2 = 36\\) people. (bw: Stage 9 Chapter 12, reading a Venn display; extended here beyond Stage 9 to the union of three sets.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(34\\) people. Subtracted the three overlaps, \\(52 − 18 = 34\\), and never added back the \\(2\\) people in all three clubs; they were removed three times after being counted three times, so \\(34 + 2 = 36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(32\\) people. Subtracted the people in all three clubs as well, \\(52 − 18 − 2 = 32\\), as if they were one more overlap; they have to be put back once, so \\(34 + 2 = 36\\) people."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "tier": "H",
+      "stem": "A set has \\(8\\) different objects, and one of them is a pen. How many subsets contain the pen and at least \\(2\\) other objects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(120\\) subsets"
+        },
+        {
+          "label": "B",
+          "text": "\\(127\\) subsets"
+        },
+        {
+          "label": "C",
+          "text": "\\(247\\) subsets"
+        },
+        {
+          "label": "D",
+          "text": "\\(128\\) subsets"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The pen is in, and each of the \\(7\\) other objects is in or out, so \\(2 × 2 × 2 × 2 × 2 × 2 × 2 = 128\\) subsets contain the pen. One has no other object and \\(7\\) have exactly one, so \\(128 − 1 − 7\\) gives \\(120\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(127\\) subsets. Took \\(1\\) from \\(128\\) to remove the subset holding the pen alone, but the \\(7\\) subsets with the pen and exactly one other object also have fewer than \\(2\\) others. Those \\(7\\) must go too, and \\(128 − 1 − 7\\) gives \\(120\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(247\\) subsets. Found \\(256 − 1 − 8\\) gives \\(247\\), the subsets of all \\(8\\) objects with at least \\(2\\) objects, and never fixed the pen in. The pen must be in the subset, so only the \\(7\\) other objects are free."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(128\\) subsets. Counted the \\(2 × 2 × 2 × 2 × 2 × 2 × 2 = 128\\) subsets that contain the pen, using the \\(7\\) other objects as in or out, and stopped. Some of those have no other object or only one, so they must be removed."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "tier": "H",
+      "stem": "For how many whole numbers \\(n\\) from \\(1\\) to \\(20\\) does \\(n\\)! end in exactly \\(3\\) zeros?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\) integers"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\) integers"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) integers"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\) integers"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\) integers. Counted every \\(n\\) from \\(15\\) to \\(20\\), but \\(20\\)! includes the multiples \\(5\\), \\(10\\), \\(15\\), \\(20\\), so it ends in \\(4\\) zeros, not \\(3\\). Only \\(15\\) to \\(19\\) count: \\(5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\) integers. Gave the smallest \\(n\\), \\(15\\), instead of counting the values of \\(n\\). The values are \\(15\\), \\(16\\), \\(17\\), \\(18\\) and \\(19\\), which is \\(5\\) values."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Zeros are limited by the factors \\(5\\), one from each multiple of \\(5\\) in \\(n\\)!. Exactly \\(3\\) zeros needs exactly \\(3\\) multiples of \\(5\\), which are \\(5\\), \\(10\\), \\(15\\). That holds from \\(n = 15\\) until the next multiple, \\(20\\), arrives. So \\(n = 15\\), \\(16\\), \\(17\\), \\(18\\), \\(19\\), which is \\(5\\) integers. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting the prime factors of \\(n\\)!.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\) integers. Counted only \\(16\\), \\(17\\), \\(18\\) and \\(19\\), and left out \\(n = 15\\) because it is itself a multiple of \\(5\\). But \\(15\\)! already holds the multiples \\(5\\), \\(10\\), \\(15\\) and ends in \\(3\\) zeros. Include \\(15\\): \\(5\\) values."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "tier": "H",
+      "stem": "\\(7\\) runners stand in a row. A, B and C must stand together, in any order, and D and E must stand together, in any order. F and G can stand anywhere. How many line-ups are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(144\\) line-ups"
+        },
+        {
+          "label": "B",
+          "text": "\\(720\\) line-ups"
+        },
+        {
+          "label": "C",
+          "text": "\\(48\\) line-ups"
+        },
+        {
+          "label": "D",
+          "text": "\\(288\\) line-ups"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(144\\) line-ups. Multiplied \\(24 × 6 = 144\\), the block arrangements and the orders inside A, B, C, but forgot that D and E can swap inside their pair, which doubles the count."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(720\\) line-ups. Glued only A, B, C and arranged \\(5\\) objects, \\(5\\)! = \\(120\\), then \\(120 × 6 = 720\\), but D and E must be glued too, which leaves \\(4\\) objects."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(48\\) line-ups. Multiplied \\(24 × 2 = 48\\) for the swap of D and E, but forgot the \\(3\\)! = \\(6\\) orders inside the block A, B, C."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Glue A, B, C into one block and D, E into another. The \\(2\\) blocks and F, G make \\(4\\) objects, arranged in \\(4 × 3 × 2 × 1 = 24\\) ways. Inside, A, B, C have \\(3 × 2 × 1 = 6\\) orders and D, E have \\(2\\) orders, so \\(24 × 6 × 2 = 288\\), which gives \\(288\\) line-ups. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "tier": "H",
+      "stem": "\\(29\\) players are put into \\(4\\) teams, and no two teams have the same number of players. What is the largest possible number of players in the smallest team?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(7\\) players"
+        },
+        {
+          "label": "B",
+          "text": "\\(5\\) players"
+        },
+        {
+          "label": "C",
+          "text": "\\(6\\) players"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) players"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(7\\) players. Divided \\(29\\) by \\(4\\) and rounded down, \\(4 × 7 + 1 = 29\\), which ignores that the team sizes must differ; four different sizes starting at \\(7\\) need \\(7 + 8 + 9 + 10 = 34\\) players, more than \\(29\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. With \\(5\\) players in the smallest team, four different sizes need at least \\(5 + 6 + 7 + 8 = 26\\) players, which fits in \\(29\\); with \\(6\\) players they need at least \\(6 + 7 + 8 + 9 = 30\\), which is more than \\(29\\). So the largest possible smallest team has \\(5\\) players, for example \\(5\\), \\(6\\), \\(7\\) and \\(11\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6\\) players. Tried \\(6\\) as the smallest team and added only three teams, \\(6 + 7 + 8 = 21\\), which fits in \\(29\\); there are four teams, so the least total is \\(6 + 7 + 8 + 9 = 30\\), which is more than \\(29\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) players. Divided \\(29\\) by \\(4\\) and rounded up, \\(4 × 7 + 1 = 29\\), giving \\(8\\); the smallest team cannot be that large, since four different sizes starting at \\(8\\) need \\(8 + 9 + 10 + 11 = 38\\) players."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A meal is a main, then a side, then a drink. There are \\(6\\) mains: \\(2\\) pasta and \\(4\\) salad. After a pasta main there are \\(5\\) sides; after a salad main there are \\(2\\) sides. There are \\(3\\) drinks. How many meals are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) meals"
+        },
+        {
+          "label": "B",
+          "text": "\\(720\\) meals"
+        },
+        {
+          "label": "C",
+          "text": "\\(54\\) meals"
+        },
+        {
+          "label": "D",
+          "text": "\\(126\\) meals"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) meals. Left out the drink stage in both cases, \\(2 × 5 + 4 × 2\\), which is \\(18\\). The \\(3\\) drinks multiply each case, so \\(30 + 24\\), which is \\(54\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(720\\) meals. Multiplied the two case counts, \\(30 × 24 = 720\\), instead of adding them. A main is pasta or salad, never both, so \\(30 + 24\\), which is \\(54\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Pasta mains give \\(2 × 5 × 3 = 30\\). Salad mains give \\(4 × 2 × 3 = 24\\). Then \\(30 + 24\\), which is \\(54\\). (bw: earlier in this chapter the same skill was used for counting a stage whose size depends on the earlier choice as cases.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(126\\) meals. Added the two side counts, \\(5 + 2\\), which is \\(7\\), and used it for every main, \\(6 × 7 × 3 = 126\\). The side count depends on the main, so \\(30 + 24\\), which is \\(54\\)."
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "A shelf holds \\(6\\) books in a row: \\(4\\) identical copies of one novel and \\(2\\) different books. How many different rows are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(720\\) rows"
+        },
+        {
+          "label": "B",
+          "text": "\\(90\\) rows"
+        },
+        {
+          "label": "C",
+          "text": "\\(696\\) rows"
+        },
+        {
+          "label": "D",
+          "text": "\\(30\\) rows"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(720\\) rows. Gave \\(6\\)! = \\(720\\), treating all \\(6\\) books as different, but the \\(4\\) copies look the same, so swapping them does not make a new row."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90\\) rows. Divided \\(720\\) by \\(4 × 2 = 8\\) to get \\(90\\), using the number of copies times the number of other books, but the copies swap in \\(4\\)! = \\(24\\) ways, so the division is by \\(24\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(696\\) rows. Subtracted \\(24\\) from \\(720\\) to get \\(696\\), taking the swaps away instead of dividing by them, but every row is counted \\(24\\) times, so \\(720\\) must be divided by \\(24\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(6\\) books give \\(6\\)! = \\(720\\) rows if all were different. The \\(4\\) identical copies can swap in \\(4\\)! = \\(24\\) ways without changing the row, so \\(720 ÷ 24 = 30\\), which gives \\(30\\) rows. (bw: earlier in this chapter the same skill was used for arranging counters when some are identical.)"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A baker has \\(7\\) identical rolls and \\(3\\) identical trays, and any tray may be left empty. Find the number of different splits of the rolls.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\) splits"
+        },
+        {
+          "label": "B",
+          "text": "\\(6\\) splits"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) splits"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) splits"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. One tray used has sizes (\\(7\\), \\(0\\), \\(0\\)), which is \\(1\\) split. Two trays used have sizes (\\(6\\), \\(1\\)), (\\(5\\), \\(2\\)) and (\\(4\\), \\(3\\)), which is \\(3\\). Three trays used have sizes (\\(5\\), \\(1\\), \\(1\\)), (\\(4\\), \\(2\\), \\(1\\)), (\\(3\\), \\(3\\), \\(1\\)) and (\\(3\\), \\(2\\), \\(2\\)), which is \\(4\\). The cases are separate, so \\(1 + 3 + 4\\), which is \\(8\\). (bw: earlier in this chapter the same skill was used for counting splits of identical objects into identical groups by casework on the number of groups.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(6\\) splits. Divided the \\(36\\) ordered lists by \\(6\\), \\(36 ÷ 6 = 6\\), as if every list had \\(6\\) orders. Lists with a repeated size have fewer orders, so counting sets of sizes directly gives \\(1 + 3 + 4\\), which is \\(8\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\) splits. Counted each order of the tray sizes as a different split, \\(3 + 6 + 6 + 6 + 3 + 6 + 3 + 3\\), which is \\(36\\), but the trays are identical. Only the set of sizes matters, so \\(1 + 3 + 4\\), which is \\(8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) splits. Kept only the sets whose sizes are all different, \\((7)\\), (\\(6\\), \\(1\\)), (\\(5\\), \\(2\\)), (\\(4\\), \\(3\\)) and (\\(4\\), \\(2\\), \\(1\\)), which is \\(5\\). Trays may hold equal amounts, so (\\(5\\), \\(1\\), \\(1\\)), (\\(3\\), \\(3\\), \\(1\\)) and (\\(3\\), \\(2\\), \\(2\\)) count too, and \\(5 + 3\\), which is \\(8\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Sports A, B and C have \\(30\\), \\(26\\) and \\(22\\) people signed up. The Venn lists those who signed up for exactly two sports, and for all three. Find the number of people who signed up for at least one sport. Venn: A+B \\(6\\), A+C \\(4\\), B+C \\(3\\), all three \\(2\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\) people"
+        },
+        {
+          "label": "B",
+          "text": "\\(61\\) people"
+        },
+        {
+          "label": "C",
+          "text": "\\(76\\) people"
+        },
+        {
+          "label": "D",
+          "text": "\\(65\\) people"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\) people. Added only the cells in the Venn, \\(6 + 4 + 3 + 2 = 15\\), and left out the people who signed up for one sport alone; the sports together have \\(30 + 26 + 22 = 78\\) sign-ups, so \\(78 − 19 + 2 = 61\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The sports add up to \\(30 + 26 + 22 = 78\\). A and B share \\(6 + 2 = 8\\), A and C share \\(4 + 2 = 6\\) and B and C share \\(3 + 2 = 5\\), which is \\(19\\) in all. The \\(2\\) people in all three were counted three times and removed three times, so add them back once: \\(78 − 19 + 2 = 61\\) people. (bw: earlier in this chapter the same skill was used for the union of three clubs where a pair overlap includes the all-three region.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(76\\) people. Subtracted only the people in all three sports, \\(78 − 2 = 76\\), and ignored the people in two sports; they are counted twice in \\(78\\), so the overlaps \\(19\\) must come off: \\(78 − 19 + 2 = 61\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(65\\) people. Added the people in all three sports back once for each pair, \\(78 − 19 + 6 = 65\\), instead of once; they were removed three times after being counted three times, so one copy goes back: \\(78 − 19 + 2 = 61\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "\\(6\\) dancers stand in a row for a photo. A and B must stand together, and C and D must stand together, each pair in either order. E and F can stand anywhere. How many photos are possible?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,880\\) photos"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) photos"
+        },
+        {
+          "label": "C",
+          "text": "\\(240\\) photos"
+        },
+        {
+          "label": "D",
+          "text": "\\(96\\) photos"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,880\\) photos. Multiplied \\(6\\)! = \\(720\\) by \\(2\\) and by \\(2\\) to get \\(2\\,880\\), using all \\(6\\) dancers as separate objects, but each pair is glued, so only \\(4\\) objects are arranged."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) photos. Found \\(4\\)! = \\(24\\) for the \\(4\\) objects and stopped, but each pair can swap inside, so there are \\(2 × 2\\) more orders."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(240\\) photos. Glued only A and B, arranging \\(5\\) objects, \\(5\\)! = \\(120\\), then \\(120 × 2 = 240\\), but C and D must be glued too, which leaves \\(4\\) objects."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Glue A, B into one block and C, D into another. The \\(2\\) blocks and E, F make \\(4\\) objects, arranged in \\(4 × 3 × 2 × 1 = 24\\) ways. Each pair can swap in \\(2\\) ways, so \\(24 × 2 × 2 = 96\\), which gives \\(96\\) photos. (bw: earlier in this chapter the same skill was used for gluing a block and a pair together in a row.)"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A set has \\(8\\) different objects, two of them a pen and a ruler. How many subsets contain both the pen and the ruler and at least \\(2\\) other objects?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(58\\) subsets"
+        },
+        {
+          "label": "B",
+          "text": "\\(57\\) subsets"
+        },
+        {
+          "label": "C",
+          "text": "\\(36\\) subsets"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\) subsets"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(58\\) subsets. Took the \\(6\\) subsets with exactly one other object from \\(64\\) to reach \\(58\\), and forgot the \\(1\\) subset with no other object. That subset also has fewer than \\(2\\) others, so \\(64 − 1 − 6\\) gives \\(57\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The pen and the ruler are in, and each of the \\(6\\) other objects is in or out, so \\(2 × 2 × 2 × 2 × 2 × 2 = 64\\) subsets hold both. One has no other object and \\(6\\) have exactly one, so \\(64 − 1 − 6\\) gives \\(57\\). (bw: earlier in this chapter the same skill was used for subsets that contain a given object.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36\\) subsets. Multiplied \\(6 × 6 = 36\\), squaring the number of free objects instead of giving each a choice of in or out. The count is \\(2 × 2 × 2 × 2 × 2 × 2 = 64\\), and then \\(1\\) and \\(6\\) are removed."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\) subsets. Multiplied \\(2 × 6 = 12\\), the number of objects times \\(2\\), as if each free object could be in only one way. Each of the \\(6\\) free objects is in or out, so \\(2 × 2 × 2 × 2 × 2 × 2 = 64\\) subsets hold the pen and the ruler."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A shelf \\(8\\) units long is covered end to end with identical blocks that are \\(1\\) unit or \\(2\\) units wide. Tilings differ if the arrangement differs. How many tilings use more \\(1\\)-unit blocks than \\(2\\)-unit blocks?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(23\\) tilings"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\) tilings"
+        },
+        {
+          "label": "C",
+          "text": "\\(22\\) tilings"
+        },
+        {
+          "label": "D",
+          "text": "\\(33\\) tilings"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. With no \\(2\\)-unit block there are \\(8\\) blocks of \\(1\\) unit, which is \\(1\\) tiling. With one \\(2\\)-unit block there are \\(6\\) blocks of \\(1\\) unit and \\(7\\) blocks in a row, so \\(7C1\\) = \\(7\\). With two there are \\(4\\) blocks of \\(1\\) unit and \\(6\\) blocks in a row, so \\(6C2\\) = \\(15\\). With three there are only \\(2\\) blocks of \\(1\\) unit, which is fewer, so stop. So \\(1 + 7 + 15\\), which is \\(23\\). (bw: earlier in this chapter the same skill was used for counting tilings by the number of \\(2\\)-wide pieces.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(34\\) tilings. Counted every tiling of the \\(8\\)-unit shelf, \\(13 + 21\\), which is \\(34\\), and ignored the condition on the block counts. Only tilings with \\(0\\), \\(1\\) or \\(2\\) blocks of \\(2\\) units qualify, so \\(1 + 7 + 15\\), which is \\(23\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(22\\) tilings. Counted the tilings with one or two \\(2\\)-unit blocks, \\(7 + 15\\), which is \\(22\\), and left out the tiling made of eight \\(1\\)-unit blocks. It also has more \\(1\\)-unit blocks than \\(2\\)-unit blocks, so \\(1 + 7 + 15\\), which is \\(23\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(33\\) tilings. Also counted the \\(10\\) tilings with three \\(2\\)-unit blocks, \\(23 + 10\\), which is \\(33\\), though they have only \\(2\\) blocks of \\(1\\) unit, which is fewer than \\(3\\). Stop at two \\(2\\)-unit blocks, so \\(1 + 7 + 15\\), which is \\(23\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "\\(29\\) cards are put into \\(5\\) boxes, each box holds at least \\(1\\) card, and no two boxes hold the same number of cards. What is the largest possible number of cards in the smallest box?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) cards"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\) cards"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) cards"
+        },
+        {
+          "label": "D",
+          "text": "\\(8\\) cards"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\) cards. Took \\(29 − 10 = 19\\) cards after the \\(0 + 1 + 2 + 3 + 4 = 10\\) extra cards and divided the \\(19\\) by \\(4\\) boxes instead of \\(5\\), \\(4 × 4 + 3 = 19\\); there are \\(5\\) boxes, and \\(5 × 3 + 4 = 19\\), so the smallest box has \\(3\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\) cards. Allowed the extra cards above the smallest box to total \\(1 + 2 + 3 + 4 + 5 = 15\\), one step too many; five different sizes need only \\(0 + 1 + 2 + 3 + 4 = 10\\) extra, and \\(3 + 4 + 5 + 6 + 7 = 25\\) fits in \\(29\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. With \\(3\\) cards in the smallest box, five different sizes need at least \\(3 + 4 + 5 + 6 + 7 = 25\\) cards, which fits in \\(29\\); with \\(4\\) cards they need at least \\(4 + 5 + 6 + 7 + 8 = 30\\), which is more than \\(29\\). So the largest possible smallest box has \\(3\\) cards, for example \\(3\\), \\(4\\), \\(5\\), \\(6\\) and \\(11\\). (bw: earlier in this chapter the same skill was used for the extreme size of a group when the sizes must all differ.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8\\) cards. Read off the largest size of the run \\(4\\), \\(5\\), \\(6\\), \\(7\\), \\(8\\), which is the fullest box, instead of the smallest; the question asks for the smallest box, and \\(3 + 4 + 5 + 6 + 7 = 25\\) fits in \\(29\\) while \\(4 + 5 + 6 + 7 + 8 = 30\\) does not, so the answer is \\(3\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "In a set of objects, each object sends one message to every other object. In all, \\(56\\) messages are sent. How many objects are in the set?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(56\\) objects"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\) objects"
+        },
+        {
+          "label": "C",
+          "text": "\\(28\\) objects"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\) objects"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(56\\) objects. Took the number of messages as the number of objects. \\(56\\) is the count of messages, and \\(8 × 7 = 56\\) shows that the set has \\(8\\) objects."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Each object sends to every other, so the count is \\(n\\) times one fewer than \\(n\\), and it must be \\(56\\). The two consecutive numbers with product \\(56\\) are \\(8\\) and \\(7\\), so the larger one is the number of objects: \\(8P2\\) = \\(56\\). There are \\(8\\) objects. (bw: earlier in this chapter the same skill was used for working back from a count of ordered pairs to the number of objects.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(28\\) objects. Halved the \\(56\\) messages to \\(28\\), as if each pair of objects sent only one message between them. Both directions count, so the \\(56\\) stands, and \\(8 × 7 = 56\\) gives \\(8\\) objects."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\) objects. Treated the count as \\(n\\) times \\(n\\) and took the square root of \\(56\\), which is a little under \\(8\\), rounding down to \\(7\\). Each object sends to the others only, one fewer than \\(n\\), so \\(8 × 7 = 56\\) gives \\(8\\) objects."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "Each integer \\(n\\) in the list is a possible value. For how many of them does \\(n\\)! end in exactly \\(3\\) zeros? List: \\(12\\), \\(14\\), \\(15\\), \\(17\\), \\(19\\), \\(20\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) integers"
+        },
+        {
+          "label": "B",
+          "text": "\\(4\\) integers"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\) integers"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\) integers"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) integers. Counted only the multiples of \\(5\\) in the list, \\(15\\) and \\(20\\), but \\(17\\)! and \\(19\\)! also hold the multiples \\(5\\), \\(10\\), \\(15\\) and end in \\(3\\) zeros. The values are \\(15\\), \\(17\\) and \\(19\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4\\) integers. Counted \\(15\\), \\(17\\), \\(19\\) and \\(20\\), but \\(20\\)! includes the multiples \\(5\\), \\(10\\), \\(15\\), \\(20\\), so it ends in \\(4\\) zeros. Without \\(20\\) the count is \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(n\\)! ends in as many zeros as the multiples of \\(5\\) up to \\(n\\). For \\(12\\) and \\(14\\) these are \\(5\\), \\(10\\): \\(2\\) zeros. For \\(15\\), \\(17\\) and \\(19\\) they are \\(5\\), \\(10\\), \\(15\\): \\(3\\) zeros. For \\(20\\) they are \\(5\\), \\(10\\), \\(15\\), \\(20\\): \\(4\\) zeros. Exactly \\(3\\) zeros for \\(15\\), \\(17\\), \\(19\\), so \\(3\\) integers. (bw: earlier in this chapter the same skill was used for counting the values of \\(n\\) whose factorial ends in a given number of zeros.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\) integers. Counted every entry in the list, \\(6\\) integers, without checking the zeros of each factorial. The entries \\(12\\) and \\(14\\) give \\(2\\) zeros and \\(20\\) gives \\(4\\) zeros, so only \\(3\\) entries count."
+        }
+      ]
+    }
+  ]
+}

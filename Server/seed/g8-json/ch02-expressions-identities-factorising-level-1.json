@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Terms and monomial products"
+    },
+    {
+      "id": "C2",
+      "name": "Expanding and the three identities"
+    },
+    {
+      "id": "C3",
+      "name": "Identities on numbers"
+    },
+    {
+      "id": "C4",
+      "name": "Factorising I"
+    },
+    {
+      "id": "C5",
+      "name": "Factorising II and division"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: terms and products of terms, expanding and the three identities, using identities on numbers, factorising by common factors, factorising with the identities and with trinomials, and problems that need two of these at once. Write your working on paper before you choose. ≡ means identically equal: true for every value of the letters. Powers are written with ² and ³. A box ☐ is the unknown number. Numbers of four digits or more have commas, for example 10,201. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Simplify \\(7y − 3y + 2y\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(12y\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2y\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6y\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8y\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(12y\\). Added all three coefficients and so ignored the minus sign in front of \\(3y\\). Working from the left, \\(7y − 3y = 4y\\) and then \\(4y + 2y = 6y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2y\\). Subtracted both \\(3y\\) and \\(2y\\) from \\(7y\\), but only \\(3y\\) has a minus sign in front of it. Working from the left, \\(7y − 3y = 4y\\) and then \\(4y + 2y = 6y\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The letters match, so only the coefficients are combined: \\(7y − 3y + 2y = 4y + 2y = 6y\\). (bw: Stage 9 Chapter 2, collecting like terms.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8y\\). Added \\(3y\\) to \\(7y\\) and then took \\(2y\\) away, which swaps the signs of the last two terms. The signs are \\(7y − 3y + 2y\\), so \\(7y − 3y = 4y\\) and then \\(4y + 2y = 6y\\)."
+        }
+      ],
+      "retry_hint": "Work from the left one coefficient at a time, and keep each sign with the number that comes after it."
+    },
+    {
+      "id": "W2",
+      "stem": "A rectangle has sides \\(x + 1\\) and \\(x + 6\\). Write its area without brackets.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 7x + 6\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 7x + 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2x + 7\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 6\\). Multiplied the first terms and the last terms only, leaving out the two middle products \\(x × 6\\) and \\(1 × x\\). All four products count: \\((x + 1)(x + 6) = x^{2} + 6x + x + 6 = x^{2} + 7x + 6\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((x + 1)(x + 6) = x^{2} + 6x + x + 6 = x^{2} + 7x + 6\\). (bw: Stage 9 Chapter 2, expanding the product of two linear expressions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} + 7x + 7\\). Added the constants \\(1\\) and \\(6\\) to make \\(7\\) instead of multiplying them. The constant is \\(1 × 6 = 6\\), so the area is \\(x^{2} + 7x + 6\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2x + 7\\). Added the two sides \\(x + 1\\) and \\(x + 6\\) instead of multiplying them. An area is a product, so it is \\((x + 1)(x + 6) = x^{2} + 7x + 6\\)."
+        }
+      ],
+      "retry_hint": "List all four products first, then collect the middle terms."
+    },
+    {
+      "id": "W3",
+      "stem": "Work out \\(40 × 40 + 40 × 3 + 3 × 40 + 3 × 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,849\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(1\\,729\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\,609\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(1\\,633\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(40 × 40 = 1\\,600\\), \\(40 × 3 = 120\\) and \\(3 × 40 = 120\\), \\(3 × 3 = 9\\), so the total is \\(1\\,600 + 120 + 120 + 9 = 1\\,849\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(1\\,729\\). Added just one of the two middle products, \\(1\\,600 + 120 + 9 = 1\\,729\\), and missed the second \\(120\\). Both are needed: \\(1\\,600 + 120 + 120 + 9 = 1\\,849\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\,609\\). Added only the first and last products, \\(1\\,600 + 9 = 1\\,609\\), and skipped the two products \\(40 × 3\\) and \\(3 × 40\\). All four are added: \\(1\\,600 + 120 + 120 + 9 = 1\\,849\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(1\\,633\\). Wrote each \\(40 × 3\\) as \\(12\\), ignoring the zero in \\(40\\), so the sum was \\(1\\,600 + 12 + 12 + 9 = 1\\,633\\). Each of those products is \\(120\\): \\(1\\,600 + 120 + 120 + 9 = 1\\,849\\)."
+        }
+      ],
+      "retry_hint": "Work out each of the four products on its own, then add the four results."
+    },
+    {
+      "id": "W4",
+      "stem": "Which of these divides \\(15p\\) exactly, with no remainder?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(30p\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(4p\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(5p\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(30p\\). Doubled \\(15p\\) to reach \\(30p\\), which is a multiple of \\(15p\\), not a divisor of it. A divisor must go into \\(15p\\) with nothing left over, as \\(15p ÷ 5p = 3\\) does."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(4p\\). Kept the letter and tried \\(4\\) as the number part, but \\(4\\) does not divide \\(15\\) exactly, so \\(4p\\) leaves a remainder."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(p^{2}\\). Squared the letter because \\(p\\) divides \\(15p\\), but \\(15p\\) has only one \\(p\\), so \\(p^{2}\\) cannot go into it. A higher power of the letter is a multiple, not a divisor."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(15p ÷ 5p = 3\\) with nothing left over, so \\(5p\\) divides \\(15p\\) exactly. (bw: Stage 8 8Ae.03, taking out a common factor.)"
+        }
+      ],
+      "retry_hint": "Divide \\(15p\\) by each option and look for an answer that is a whole number with no letter left underneath."
+    },
+    {
+      "id": "W5",
+      "stem": "Expand \\((q + 6)(q − 6)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(q^{2} + 36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(q^{2} − 36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(q^{2} − 12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(q^{2} + 6q − 36\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(q^{2} + 36\\). Multiplied the last terms as if \\(6\\) and \\(−6\\) gave a positive product, but \\(6 × (−6) = −36\\). The two \\(q\\) terms cancel, so the result is \\(q^{2} − 36\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((q + 6)(q − 6) = q^{2} − 6q + 6q − 36 = q^{2} − 36\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(q^{2} − 12\\). Added the two 6s instead of multiplying them, since \\(6 + 6 = 12\\). The last term needs the product \\(6 × (−6) = −36\\), so the answer is \\(q^{2} − 36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(q^{2} + 6q − 36\\). Kept the cross term \\(6q\\) but lost the cross term \\(−6q\\), which cancels it. Both are needed: \\((q + 6)(q − 6) = q^{2} − 6q + 6q − 36 = q^{2} − 36\\)."
+        }
+      ],
+      "retry_hint": "Multiply each term in the first bracket by each term in the second bracket, then collect the like terms."
+    },
+    {
+      "id": "W6",
+      "stem": "Expand \\((x + 9)(x + 2)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 11x + 11\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 11x + 18\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 7x + 18\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 18\\). Multiplied the first terms and the last terms only, leaving out the two cross terms \\(2x\\) and \\(9x\\). All four products are needed: \\((x + 9)(x + 2) = x^{2} + 2x + 9x + 18 = x^{2} + 11x + 18\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 11x + 11\\). Added the numbers \\(9\\) and \\(2\\) to make the constant \\(11\\), when the last terms must be multiplied: \\(9 × 2 = 18\\), so the constant is \\(18\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\((x + 9)(x + 2) = x^{2} + 2x + 9x + 18 = x^{2} + 11x + 18\\), since \\(2x + 9x = 11x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} + 7x + 18\\). Subtracted \\(9 − 2\\) to make the middle coefficient \\(7\\), when both cross terms are added: \\(2x + 9x = 11x\\)."
+        }
+      ],
+      "retry_hint": "Multiply every term in the first bracket by every term in the second bracket, then collect the like terms."
+    },
+    {
+      "id": "W7",
+      "stem": "Write \\(3 × 2y × 5\\) as a single term.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10y\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15y\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6y\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(30y\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10y\\). Added the numbers \\(3\\), \\(2\\) and \\(5\\) instead of multiplying them. Multiplying gives \\(3 × 2 × 5 = 30\\), so the term is \\(30y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15y\\). Multiplied \\(3\\) by \\(5\\) and left out the \\(2\\) that sits beside \\(y\\). All three numbers multiply: \\(3 × 5 = 15\\) and \\(15 × 2 = 30\\), so the term is \\(30y\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6y\\). Multiplied \\(3\\) by \\(2\\) and then left out the \\(5\\). All three numbers multiply: \\(3 × 2 = 6\\) and \\(6 × 5 = 30\\), so the term is \\(30y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The numbers multiply and the letter stays: \\(3 × 2y × 5 = 3 × 2 × 5 × y = 30y\\). (bw: Stage 9 Chapter 2, products with indices.)"
+        }
+      ],
+      "retry_hint": "Multiply every number in the product together, then write the letter once beside the result."
+    },
+    {
+      "id": "W8",
+      "stem": "Expand \\(7(2x + 3)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(14x + 21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2x + 10\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(21x + 14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(14x + 3\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(7 × 2x = 14x\\) and \\(7 × 3 = 21\\), so \\(7(2x + 3) = 14x + 21\\). (bw: Stage 8 8Ae.03, the distributive law with a single term.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2x + 10\\). Added \\(7\\) to the \\(3\\) and left \\(2x\\) alone, as though the \\(7\\) were a sum with the bracket. The \\(7\\) is a multiplier: \\(7 × 2x = 14x\\) and \\(7 × 3 = 21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(21x + 14\\). Swapped the two products, so \\(7 × 3 = 21\\) went with \\(x\\) and \\(7 × 2 = 14\\) went with the number. Each product stays with its own term."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(14x + 3\\). Multiplied only the first term by \\(7\\) and left the \\(3\\) alone, but the \\(7\\) multiplies every term in the bracket, and \\(7 × 3 = 21\\)."
+        }
+      ],
+      "retry_hint": "Multiply the \\(7\\) by each term inside the bracket in turn, keeping each answer with its own letter or number."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "In the list \\(7x\\), \\(12y\\), \\(−x\\), \\(x^{2}\\), \\(8x\\), how many terms are like \\(9x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\) terms"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) terms"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\) terms"
+        },
+        {
+          "label": "D",
+          "text": "\\(5\\) terms"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\) terms. Left out \\(−x\\) because of its minus sign, as if a sign made it a different kind of term. A sign does not change the kind: \\(−x\\) is \\(−1\\) times \\(x\\), so \\(7x\\), \\(−x\\) and \\(8x\\) are all like \\(9x\\), which is \\(3\\) terms."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Like terms have the same letter to the same power, whatever the coefficient or sign. So \\(7x\\), \\(−x\\) and \\(8x\\) are like \\(9x\\), while \\(12y\\) has another letter and \\(x^{2}\\) has another power, which gives \\(3\\) terms. (bw: Stage 9 Chapter 2, collecting like terms.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\) terms. Counted \\(x^{2}\\) as well because it contains the letter \\(x\\). But \\(x^{2}\\) is \\(x\\) times \\(x\\), a different power, so it is not like \\(9x\\). Only \\(7x\\), \\(−x\\) and \\(8x\\) are like \\(9x\\), which is \\(3\\) terms."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(5\\) terms. Counted every term in the list because each one has a letter. Like terms need the same letter to the same power as \\(9x\\), and \\(12y\\) and \\(x^{2}\\) fail that test, so the count is \\(3\\) terms."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Expand \\((x + 4)(x − 1)\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 3x + 4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} − x + 4\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} − 3x − 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 3x − 4\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 3x + 4\\). Multiplied \\(4\\) by \\(−1\\) and gave the product a plus sign, forgetting that \\(4 × (−1) = −4\\). The constant is \\(−4\\), so \\((x + 4)(x − 1) = x^{2} − x + 4x − 4 = x^{2} + 3x − 4\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} − x + 4\\). Multiplied the second bracket by \\(x\\) only and then added the \\(4\\) unchanged, so the \\(4\\) never met the \\(−1\\). Every term of one bracket multiplies every term of the other: \\((x + 4)(x − 1) = x^{2} − x + 4x − 4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x^{2} − 3x − 4\\). Combined the middle terms \\(−x\\) and \\(4x\\) with the wrong sign on the \\(4x\\). They give \\(−x + 4x = 3x\\), so the middle term is +\\(3x\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\((x + 4)(x − 1) = x^{2} − x + 4x − 4 = x^{2} + 3x − 4\\). (bw: Stage 9 Chapter 2, expanding the product of two linear expressions.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Work out \\(52^{2}\\) without a calculator.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,504\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\,604\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\,704\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\,696\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,504\\). Squared \\(50\\) and \\(2\\) separately and added them, \\(50^{2} + 2^{2} = 2\\,500 + 4 = 2\\,504\\), so the middle term \\(2 × 50 × 2 = 200\\) was left out. The full working is \\(2\\,500 + 200 + 4 = 2\\,704\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\,604\\). Added the middle term once, \\(50 × 2 = 100\\), so the sum was \\(2\\,500 + 100 + 4 = 2\\,604\\), instead of doubling it. The middle term is \\(2 × 50 × 2 = 200\\), which gives \\(2\\,500 + 200 + 4 = 2\\,704\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(52 = 50 + 2\\), so \\(52^{2} = (50 + 2)^{2} = 50^{2} + 2 × 50 × 2 + 2^{2} = 2\\,500 + 200 + 4 = 2\\,704\\). (bw: Grade \\(8\\) Chapter N1 covered squares of numbers; using the square of a sum on a number such as \\(52\\) is extended here beyond Stage 9, as no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\,696\\). Subtracted the last square, \\(2\\,500 + 200 − 4 = 2\\,696\\), as if \\(52\\) were \\(50 − 2\\). But \\(52\\) is \\(50 + 2\\), so the last term \\(2^{2}\\) is added: \\(2\\,500 + 200 + 4 = 2\\,704\\)."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Which of these is a factor of \\(6x^{2}y\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(3xy\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12x^{2}y\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4xy\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{3}y\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(6x^{2}y ÷ 3xy = 2x\\) with nothing left over, so \\(3xy\\) is a factor of \\(6x^{2}y\\). (bw: Stage 8 8Ae.03, taking out a common factor.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12x^{2}y\\). Doubled \\(6x^{2}y\\) to reach \\(12x^{2}y\\), which is a multiple of it, and a factor cannot be bigger than the expression. \\(12x^{2}y\\) does not divide \\(6x^{2}y\\) exactly."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4xy\\). Tried \\(4\\) as the number part, keeping the letters \\(x\\) and \\(y\\), but \\(4\\) does not divide \\(6\\) exactly, so \\(4xy\\) does not divide \\(6x^{2}y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{3}y\\). Raised the power of \\(x\\) from \\(2\\) to \\(3\\), mixing up a factor with a multiple, since \\(x^{3}\\) is a multiple of \\(x^{2}\\). Because \\(6x^{2}y\\) has only two \\(x\\)'s multiplied together, \\(x^{3}y\\) cannot divide it."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Factorise \\(x^{2} − 49\\). Write your answer as a product.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 7)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 49)(x − 49)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x(x − 49)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 7)(x − 7)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x − 7)^{2}\\). Wrote the answer as a square of one bracket, but \\((x − 7)^{2} = x^{2} − 14x + 49\\) has a middle term. The two brackets need opposite signs, so \\(x^{2} − 49 = (x + 7)(x − 7)\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 49)(x − 49)\\). Put \\(49\\) itself in the brackets instead of the number that multiplies by itself to give \\(49\\). Since \\(49 × 49 = 2\\,401\\), the brackets give \\((x + 49)(x − 49) = x^{2} − 2\\,401\\). The number needed is \\(7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x(x − 49)\\). Took \\(x\\) out of \\(x^{2}\\) and left the \\(49\\) alone, but \\(x(x − 49) = x^{2} − 49x\\). The number \\(49\\) has no factor \\(x\\), so nothing can be taken out; use \\(x^{2} − 49 = (x + 7)(x − 7)\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7 × 7 = 49\\), so \\(x^{2} − 49 = x^{2} − 7^{2} = (x + 7)(x − 7)\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "Expand \\((x + 4)(x + 2)\\), then find its value when \\(x = 3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(23\\). Substituted \\(x = 3\\) into the term \\(6x\\) as just \\(6\\), without multiplying, so \\(9 + 6 + 8 = 23\\). The term \\(6x\\) is worth \\(6 × 3 = 18\\), so the value is \\(9 + 18 + 8 = 35\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((x + 4)(x + 2) = x^{2} + 2x + 4x + 8 = x^{2} + 6x + 8\\), and at \\(x = 3\\) this is \\(3^{2} + 6 × 3 + 8 = 9 + 18 + 8 = 35\\). (bw: Stage 9 Chapter 2, expanding the product of two linear expressions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(17\\). Expanded as \\(x^{2} + 8\\), leaving out the middle term \\(6x\\), so the value came to \\(3^{2} + 8 = 9 + 8 = 17\\). The cross terms \\(2x\\) and \\(4x\\) are needed: \\((x + 4)(x + 2) = x^{2} + 6x + 8\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27\\). Expanded to \\(x^{2} + 6x\\) and left out the constant \\(4 × 2 = 8\\), so the value came to \\(9 + 18 = 27\\). Adding the constant gives \\(9 + 18 + 8 = 35\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Simplify \\(9x + 4 − 3x − 11\\) by collecting like terms.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6x − 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12x − 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(6x + 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6x + 15\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The \\(x\\) terms give \\(9x − 3x = 6x\\) and the constants give \\(4 − 11 = −7\\), so \\(9x + 4 − 3x − 11 = 6x − 7\\). (bw: Stage 9 Chapter 2, collecting like terms.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12x − 7\\). Added \\(3x\\) to \\(9x\\) although the sign in front of \\(3x\\) is minus. The \\(x\\) terms are \\(9x − 3x = 6x\\), so the result is \\(6x − 7\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(6x + 7\\). Subtracted \\(4\\) from \\(11\\) and wrote the answer as positive, but the constants are +\\(4\\) and \\(−11\\). They combine as \\(4 − 11 = −7\\), so the result is \\(6x − 7\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6x + 15\\). Dropped the minus sign in front of \\(11\\) and added \\(4\\) and \\(11\\). The constants are \\(4 − 11 = −7\\), so the result is \\(6x − 7\\)."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "Write \\((x + 7)(x − 3)\\) as \\(x^{2}\\) plus a middle term plus a constant. Which expression is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x^{2} + 10x − 21\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x^{2} + 4x + 21\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x^{2} + 4x − 21\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x^{2} + 4x + 4\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x^{2} + 10x − 21\\). Added \\(7\\) and \\(3\\) for the middle term and dropped the minus sign of \\(−3\\). The numbers to add are \\(7\\) and \\(−3\\): \\(7 + (−3) = 4\\), so the middle term is \\(4x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x^{2} + 4x + 21\\). Multiplied \\(7\\) by \\(3\\) and ignored the minus sign on the \\(3\\), giving +\\(21\\). The constant is \\(7 × (−3) = −21\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The middle coefficient is \\(7 + (−3) = 4\\) and the constant is \\(7 × (−3) = −21\\), so \\((x + 7)(x − 3) = x^{2} + 4x − 21\\). (bw: Stage 9 Chapter 2, expanding the product of two linear expressions.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(x^{2} + 4x + 4\\). Used the sum \\(4\\) for the constant as well as for the middle term. The constant is the product, \\(7 × (−3) = −21\\), not the sum."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Work out \\(48 × 52\\) without a calculator.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(2\\,500\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\,504\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\,496\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\,498\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(2\\,500\\). Squared the number halfway between, \\(50 × 50 = 2\\,500\\), and stopped, as if \\(48 × 52\\) were \\(50 × 50\\). The gap of \\(2\\) on each side takes \\(2^{2} = 4\\) off: \\(2\\,500 − 4 = 2\\,496\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\,504\\). Added the square of the gap, \\(2\\,500 + 4 = 2\\,504\\), where it must be taken away. \\((50 − 2)(50 + 2) = 50^{2} − 2^{2} = 2\\,500 − 4 = 2\\,496\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(48 = 50 − 2\\) and \\(52 = 50 + 2\\), so \\(48 × 52 = (50 − 2)(50 + 2) = 50^{2} − 2^{2} = 2\\,500 − 4 = 2\\,496\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\,498\\). Subtracted the gap \\(2\\) itself instead of its square, \\(2\\,500 − 2 = 2\\,498\\). The gap is squared first, \\(2^{2} = 4\\), so \\(2\\,500 − 4 = 2\\,496\\)."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "Find the highest common factor of \\(12x\\) and \\(18x^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(36x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6x\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(6\\). Found the highest common factor of \\(12\\) and \\(18\\) only and ignored the letter, but both terms contain \\(x\\). Since \\(12x = 6x × 2\\) and \\(18x^{2} = 6x × 3x\\), the shared factor is \\(6x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x\\). Took the letter that both terms share and left out the number, but \\(6\\) divides \\(12\\) and \\(18\\) as well. Since \\(12x = 6x × 2\\), the number \\(6\\) belongs in the answer."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(36x^{2}\\). Worked out the lowest common multiple of \\(12\\) and \\(18\\), which is \\(36\\), and used the higher power \\(x^{2}\\), but a common factor must divide both terms. \\(36x^{2} ÷ 12x = 3x\\) shows it is a multiple of \\(12x\\) instead."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The largest number dividing \\(12\\) and \\(18\\) is \\(6\\), and the most \\(x\\) that both terms share is \\(x\\), so the factor is \\(6x\\): \\(12x ÷ 6x = 2\\) and \\(18x^{2} ÷ 6x = 3x\\). (bw: Stage 8 8Ae.03, the highest common factor.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "Factorise \\(y^{2} + 10y + 25\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((y − 5)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((y + 5)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((y + 25)(y + 1)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((y + 10)^{2}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((y − 5)^{2}\\). Put a minus sign inside the square although the middle term \\(10y\\) is positive. Since \\((y − 5)^{2} = y^{2} − 10y + 25\\), the sign is wrong; the square needs a plus."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(5 × 5 = 25\\) and \\(5 + 5 = 10\\), so \\(y^{2} + 10y + 25 = (y + 5)(y + 5) = (y + 5)^{2}\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((y + 25)(y + 1)\\). Picked two numbers that multiply to \\(25\\) but add to \\(26\\), not \\(10\\). Indeed \\((y + 25)(y + 1) = y^{2} + 26y + 25\\), so the middle term does not match."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((y + 10)^{2}\\). Used the whole middle coefficient \\(10\\) in the bracket instead of half of it. Since \\((y + 10)^{2} = y^{2} + 20y + 100\\), the middle term and the last term are both too big."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Work out \\(52^{2} − 48^{2}\\) without a calculator.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(400\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(52^{2} − 48^{2} = (52 + 48)(52 − 48) = 100 × 4 = 400\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(100\\). Found the sum \\(52 + 48 = 100\\) and stopped, leaving out the second factor \\(52 − 48\\). Multiplying both factors gives \\(100 × 4 = 400\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Squared the difference \\(52 − 48 = 4\\) to get \\(4^{2} = 16\\), but the difference of two squares is not the square of the difference. The two factors must be multiplied: \\((52 + 48)(52 − 48) = 100 × 4 = 400\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\). Found the difference \\(52 − 48 = 4\\) and stopped, leaving out the first factor \\(52 + 48\\). Multiplying both factors gives \\(4 × 100 = 400\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Multiply \\(7x\\) by \\(3x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(21x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(10x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(21x^{2}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10x\\). Added the coefficients \\(7\\) and \\(3\\) and kept a single \\(x\\). The coefficients multiply, \\(7 × 3 = 21\\), and \\(x × x = x^{2}\\), so the product is \\(21x^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(21x\\). Multiplied \\(7\\) by \\(3\\) correctly but left the letter as \\(x\\). Since \\(x × x = x^{2}\\), the product is \\(21x^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(10x^{2}\\). Added the coefficients \\(7\\) and \\(3\\) and then wrote the letter as \\(x^{2}\\). The coefficients multiply, so \\(7 × 3 = 21\\) and the product is \\(21x^{2}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The coefficients multiply and equal letters add their powers: \\(7x × 3x = 7 × 3 × x × x = 21x^{2}\\). (bw: Stage 9 Chapter 2, products with indices.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Expand \\((p + 7)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p^{2} + 49\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(p^{2} + 14p + 49\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p^{2} + 14p + 14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(p^{2} + 7p + 49\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(p^{2} + 49\\). Squared each term separately and left out the middle term. Squaring a bracket multiplies it by itself: \\((p + 7)^{2} = (p + 7)(p + 7) = p^{2} + 7p + 7p + 49 = p^{2} + 14p + 49\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\((p + 7)^{2} = (p + 7)(p + 7) = p^{2} + 7p + 7p + 49 = p^{2} + 14p + 49\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(p^{2} + 14p + 14\\). Doubled the \\(7\\) to get the constant \\(14\\) instead of squaring it. The constant is \\(7^{2} = 49\\), so the expansion is \\(p^{2} + 14p + 49\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(p^{2} + 7p + 49\\). Counted the middle product \\(p × 7\\) once, forgetting that it appears twice, as \\(p × 7\\) and \\(7 × p\\). Together they make \\(7p + 7p = 14p\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "Work out \\(1\\,002^{2} − 998^{2}\\) without a calculator.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8\\,000\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(2\\,000\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\,000\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(1\\,002^{2} − 998^{2} = (1\\,002 + 998)(1\\,002 − 998) = 2\\,000 × 4 = 8\\,000\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(16\\). Found the gap between the numbers, \\(1\\,002 − 998 = 4\\), and squared it, \\(4^{2} = 16\\), as if the difference of the squares were the square of the difference. The value is \\(2\\,000 × 4 = 8\\,000\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(2\\,000\\). Added the two numbers, \\(1\\,002 + 998 = 2\\,000\\), and forgot to multiply by their difference \\(4\\). The value is \\(2\\,000 × 4 = 8\\,000\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\,000\\). Used the number halfway between, \\(1\\,000\\), in place of the sum \\(2\\,000\\), so \\(1\\,000 × 4 = 4\\,000\\). The factor is the whole sum \\(1\\,002 + 998 = 2\\,000\\), and \\(2\\,000 × 4 = 8\\,000\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "Factorise \\(10x^{2} + 15x\\). Write your answer as a product.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5x(2x + 15)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(5x(x + 3)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5x(2x + 3)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(10x(x + 15)\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5x(2x + 15)\\). Divided \\(10x^{2}\\) by \\(5x\\) to get \\(2x\\) and left the \\(15\\) as it was, but \\(15x ÷ 5x = 3\\). Expanding this answer gives \\(5x(2x + 15) = 10x^{2} + 75x\\), not \\(10x^{2} + 15x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(5x(x + 3)\\). Divided \\(10x^{2}\\) by \\(10x\\) instead of by \\(5x\\), so only \\(x\\) was left in the first place. Expanding it gives \\(5x(x + 3) = 5x^{2} + 15x\\), which loses half of the first term."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The highest common factor of \\(10x^{2}\\) and \\(15x\\) is \\(5x\\), with \\(10x^{2} ÷ 5x = 2x\\) and \\(15x ÷ 5x = 3\\), so \\(5x(2x + 3)\\). Check: \\(5x(2x + 3) = 10x^{2} + 15x\\). (bw: Stage 8 8Ae.03, factorising by the highest common factor.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(10x(x + 15)\\). Took out \\(10x\\), the number and letter of the first term, and left the \\(15\\) as it was in the second. Expanding it gives \\(10x(x + 15) = 10x^{2} + 150x\\), so it does not match."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Factorise \\(x^{2} + 9x + 20\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x + 2)(x + 10)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 3)(x + 6)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 4)(x − 5)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x + 4)(x + 5)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((x + 2)(x + 10)\\). Tested \\(2\\) and \\(10\\) because they multiply to \\(20\\), then forgot to check the sum; it is \\(12\\), not \\(9\\). Indeed \\((x + 2)(x + 10) = x^{2} + 12x + 20\\), so the middle term is wrong."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 3)(x + 6)\\). Picked two numbers that add to \\(9\\) but multiply to \\(18\\), not \\(20\\). Indeed \\((x + 3)(x + 6) = x^{2} + 9x + 18\\), so the last term is wrong."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 4)(x − 5)\\). Gave both numbers a minus sign although \\(9x\\) is positive. Indeed \\((x − 4)(x − 5) = x^{2} − 9x + 20\\), so the middle sign is wrong."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(4 × 5 = 20\\) and \\(4 + 5 = 9\\), so \\(x^{2} + 9x + 20 = (x + 4)(x + 5)\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers factorising beyond the highest common factor.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "For which positive value of ☐ is \\(x^{2}\\) + ☐\\(x + 64\\) a perfect square?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(64\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(32\\). Halved the constant \\(64\\) to get \\(32\\) for the coefficient, but the coefficient comes from the square root of \\(64\\), which is \\(8\\), doubled: \\(2 × 8 = 16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8\\). Took the square root of \\(64\\) and used \\(8\\) as the coefficient, leaving out the doubling. The square \\((x + 8)^{2} = x^{2} + 16x + 64\\) has coefficient \\(16\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(64 = 8^{2}\\), so the bracket is \\((x + 8)^{2} = x^{2} + 16x + 64\\), and ☐ = \\(16\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(64\\). Copied the constant \\(64\\) into the place of the coefficient, but the coefficient is twice the square root: \\(2 × 8 = 16\\), and \\((x + 8)^{2} = x^{2} + 16x + 64\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Simplify \\(28xy ÷ 4x\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24y\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7y\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(7xy\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7x\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24y\\). Subtracted the coefficients, \\(28 − 4\\), instead of dividing them. Division gives \\(28 ÷ 4 = 7\\) and the \\(x\\) cancels, so the answer is \\(7y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Divide the coefficients and cancel the shared letter: \\(28xy ÷ 4x = (28 ÷ 4) × (x ÷ x) × y = 7y\\), because \\(x ÷ x = 1\\). (bw: Stage 9 Chapter 2, products with indices.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(7xy\\). Divided \\(28\\) by \\(4\\) but left the letters alone, so the \\(x\\) stayed. The \\(x\\) in \\(28xy\\) cancels the \\(x\\) in \\(4x\\), which leaves \\(7y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7x\\). Cancelled the \\(y\\) instead of the \\(x\\). The divisor \\(4x\\) contains \\(x\\) and not \\(y\\), so \\(x\\) cancels and \\(y\\) stays, which gives \\(7y\\)."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Expand \\((q − 6)^{2}\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(q^{2} − 12q + 36\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(q^{2} + 12q + 36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(q^{2} − 12q − 36\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(q^{2} − 36\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\((q − 6)^{2} = (q − 6)(q − 6) = q^{2} − 6q − 6q + 36 = q^{2} − 12q + 36\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(q^{2} + 12q + 36\\). Gave the middle term a plus sign, as if the bracket were \\((q + 6)^{2}\\). With the minus sign, \\(q × (−6)\\) twice gives \\(−6q − 6q = −12q\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(q^{2} − 12q − 36\\). Gave the constant a minus sign by taking the square of \\(−6\\) as negative. In fact \\((−6) × (−6) = 36\\), so the constant is +\\(36\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(q^{2} − 36\\). Treated \\((q − 6)^{2}\\) as \\(q^{2} − 6^{2}\\), the difference of two squares, and left out the middle term. The square multiplies out as \\((q − 6)(q − 6) = q^{2} − 6q − 6q + 36 = q^{2} − 12q + 36\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Which calculation gives the same value as \\(73^{2} − 27^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((73 − 27)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((73 + 27)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((73 + 27) × (73 − 27)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(73^{2} + 27^{2}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((73 − 27)^{2}\\). Subtracted the numbers first and then squared the difference, \\(46^{2} = 2\\,116\\). The value of \\(73^{2} − 27^{2}\\) is \\(5\\,329 − 729 = 4\\,600\\), and \\(2\\,116\\) is not \\(4\\,600\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((73 + 27)^{2}\\). Added the numbers and squared the sum, \\(100^{2} = 10\\,000\\), which has no subtraction in it. Subtracting the squares gives \\(5\\,329 − 729 = 4\\,600\\), not \\(10\\,000\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(73^{2} − 27^{2} = (73 + 27)(73 − 27) = 100 × 46 = 4\\,600\\), so \\((73 + 27) × (73 − 27)\\) has the same value. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(73^{2} + 27^{2}\\). Added the squares where a subtraction is needed, \\(5\\,329 + 729 = 6\\,058\\). The difference of the squares is \\(5\\,329 − 729 = 4\\,600\\), so the plus sign changes the value."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "Factorise \\(−6x − 15\\) by taking out \\(−3\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−3(2x − 5)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3(2x + 5)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−3(2x + 15)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3(2x + 5)\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−3(2x − 5)\\). Divided \\(−15\\) by \\(−3\\) and wrote \\(−5\\), forgetting that a negative divided by a negative is positive. Expanding it gives \\(−3(2x − 5) = −6x + 15\\), which has the wrong sign on \\(15\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3(2x + 5)\\). Dropped the negative sign and took out +\\(3\\) instead of \\(−3\\). Expanding it gives \\(3(2x + 5) = 6x + 15\\), the opposite of \\(−6x − 15\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−3(2x + 15)\\). Divided only \\(−6x\\) by \\(−3\\) and left the \\(15\\) unchanged, but \\(−15 ÷ (−3) = 5\\). Expanding it gives \\(−3(2x + 15) = −6x − 45\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(−6x ÷ (−3) = 2x\\) and \\(−15 ÷ (−3) = 5\\), so \\(−3(2x + 5)\\). Check: \\(−3(2x + 5) = −6x − 15\\). (bw: Stage 8 8Ae.03 covers taking out a common factor; extended here beyond Stage 9, as no Stage 8 or \\(9\\) objective covers taking out a negative factor.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "Factorise \\(x^{2} − 2x − 24\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((x − 6)(x + 4)\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((x + 6)(x − 4)\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((x − 8)(x + 3)\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((x − 6)(x − 4)\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The constant \\(−24\\) needs one plus and one minus, and \\(−6 + 4 = −2\\) and \\(−6 × 4 = −24\\), so \\(x^{2} − 2x − 24 = (x − 6)(x + 4)\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers factorising beyond the highest common factor.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\((x + 6)(x − 4)\\). Put the plus and minus signs on the wrong numbers. Indeed \\((x + 6)(x − 4) = x^{2} + 2x − 24\\), so the middle sign is wrong; the larger number takes the minus."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((x − 8)(x + 3)\\). Looked only for a product of \\(−24\\) and stopped at \\(−8\\) and \\(3\\), so the \\(x\\) term comes out as \\(−5x\\) rather than \\(−2x\\). Indeed \\((x − 8)(x + 3) = x^{2} − 5x − 24\\), so the middle term is wrong."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((x − 6)(x − 4)\\). Ignored the minus sign of the \\(24\\), so both numbers came out negative. Indeed \\((x − 6)(x − 4) = x^{2} − 10x + 24\\), which has the wrong last term."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "\\(p\\) and \\(q\\) are two numbers with \\(p + q = 10\\) and \\(pq = 21\\). What is the value of \\(p^{2} + q^{2}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(58\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(79\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(142\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100\\). Squared the sum, \\(10^{2} = 100\\), and used it as \\(p^{2} + q^{2}\\), but \\((p + q)^{2} = p^{2} + 2pq + q^{2}\\) also holds the term \\(2pq\\). Twice \\(pq\\) is \\(2 × 21 = 42\\), so \\(p^{2} + q^{2}\\) is \\(100 − 42 = 58\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Since \\((p + q)^{2} = p^{2} + 2pq + q^{2}\\), we get \\(p^{2} + q^{2} = (p + q)^{2} − 2pq\\). Then \\(10^{2} − 2 × 21 = 100 − 42 = 58\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the named identities.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(79\\). Subtracted \\(pq\\) only once, so \\(100 − 21 = 79\\), but \\((p + q)^{2}\\) holds \\(2pq\\). Twice \\(pq\\) is \\(2 × 21 = 42\\), and \\(100 − 42 = 58\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(142\\). Added \\(2pq\\) to \\(100\\) instead of subtracting it, so \\(100 + 42 = 142\\). Since \\((p + q)^{2} = p^{2} + 2pq + q^{2}\\), the \\(2pq\\) has to come off: \\(100 − 42 = 58\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Write \\(8x + 3y − 5x − y\\) with as few terms as possible.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5xy\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(13x + 2y\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3x + 3y\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(3x + 2y\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5xy\\). Combined \\(3x\\) and \\(2y\\) into one term, although \\(x\\) and \\(y\\) are different letters. Unlike terms cannot merge, so the answer stays \\(3x + 2y\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(13x + 2y\\). Added \\(5x\\) to \\(8x\\) although the sign in front of \\(5x\\) is minus. The \\(x\\) terms are \\(8x − 5x = 3x\\), so the answer is \\(3x + 2y\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3x + 3y\\). Left out the term \\(−y\\) when collecting the \\(y\\) terms, so \\(3y\\) stayed. The term \\(−y\\) has coefficient \\(−1\\), so \\(3y − y = 2y\\) and the answer is \\(3x + 2y\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Collect each letter separately: \\(8x − 5x = 3x\\) and \\(3y − y = 2y\\), so \\(8x + 3y − 5x − y = 3x + 2y\\). (bw: earlier in this chapter the same skill was used for collecting like terms.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "Expanding \\((x − 8)(x − 3)\\) gives \\(x^{2}\\) + ☐ + \\(24\\). Which expression is the missing term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(11x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(−11x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(−5x\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(−3x\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(11x\\). Added \\(8\\) and \\(3\\) as positive numbers, dropping the minus sign of both. The numbers to add are \\(−8\\) and \\(−3\\): \\((−8) + (−3) = −11\\), so the term is \\(−11x\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The middle coefficient is \\((−8) + (−3) = −11\\), and the constant \\((−8) × (−3) = 24\\) agrees with the stem, so the missing term is \\(−11x\\). (bw: earlier in this chapter the same skill was used for reading the middle term and constant of a product of two brackets.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(−5x\\). Took the difference of \\(8\\) and \\(3\\) instead of adding \\(−8\\) and \\(−3\\). Both numbers are negative, so they add to \\((−8) + (−3) = −11\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(−3x\\). Multiplied \\(x\\) by \\(−3\\) only and left out the product \\(x × (−8)\\), so one middle product went missing. Both count: \\(x × (−8) + x × (−3) = −8x − 3x = −11x\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "A hall floor has \\(97\\) rows of tiles with \\(103\\) tiles in each row. How many tiles are there altogether?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(9\\,991\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(10\\,000\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(9\\,994\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\,703\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(97 = 100 − 3\\) and \\(103 = 100 + 3\\), so \\(97 × 103 = (100 − 3)(100 + 3) = 100^{2} − 3^{2} = 10\\,000 − 9 = 9\\,991\\). (bw: earlier in this chapter the same skill was used for a product of two numbers settled by the difference of two squares.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(10\\,000\\). Squared the middle number, \\(100^{2} = 10\\,000\\), and stopped, as if \\(97 × 103\\) were \\(100 × 100\\). The gap of \\(3\\) on each side takes \\(3^{2} = 9\\) off: \\(10\\,000 − 9 = 9\\,991\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(9\\,994\\). Doubled the gap instead of squaring it, \\(2 × 3 = 6\\), and took that off, \\(10\\,000 − 6 = 9\\,994\\). The square of \\(3\\) is \\(9\\), so \\(10\\,000 − 9 = 9\\,991\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9\\,703\\). Multiplied \\(97 × 100 = 9\\,700\\) and added the gap \\(3\\) instead of \\(3 × 97 = 291\\). The total is \\(9\\,700 + 291 = 9\\,991\\), which the identity gives directly."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Which pair of terms has highest common factor \\(4x\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8x\\), \\(16x^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(12x\\), \\(18x\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8x\\), \\(12x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(4\\), \\(12x\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8x\\), \\(16x^{2}\\). Saw that \\(8\\) divides \\(16\\) and took \\(8\\) as the number part, so the shared factor is \\(8x\\), not \\(4x\\). Here \\(16x^{2} ÷ 8x = 2x\\), so \\(8x\\) divides both terms."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12x\\), \\(18x\\). Found the number \\(6\\) shared by \\(12\\) and \\(18\\), so their highest common factor is \\(6x\\), not \\(4x\\). Here \\(12x ÷ 6x = 2\\) and \\(18x ÷ 6x = 3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The largest number dividing \\(8\\) and \\(12\\) is \\(4\\), and \\(x\\) is in both terms, so the factor is \\(4x\\): \\(8x ÷ 4x = 2\\) and \\(12x^{2} ÷ 4x = 3x\\). (bw: earlier in this chapter the same skill was used for the highest common factor of terms.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(4\\), \\(12x\\). Matched the number \\(4\\) and ignored the letters, but \\(4\\) has no \\(x\\), so the shared factor is just \\(4\\) and not \\(4x\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A rectangle has area \\(q^{2} + 16q + 64\\). Write the area as a product.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\((q + 32)^{2}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\((q + 8)^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\((q + 64)^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\((q − 8)^{2}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\((q + 32)^{2}\\). Halved the \\(64\\) instead of taking its square root, since \\(64 ÷ 2 = 32\\). Indeed \\((q + 32)^{2} = q^{2} + 64q + 1\\,024\\), which is not the area."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(8 × 8 = 64\\) and \\(2 × 8 = 16\\), so \\(q^{2} + 16q + 64 = (q + 8)(q + 8) = (q + 8)^{2}\\). (bw: earlier in this chapter the same skill was used for factorising a perfect square trinomial.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\((q + 64)^{2}\\). Copied the constant \\(64\\) into the bracket as the number. Indeed \\((q + 64)^{2} = q^{2} + 128q + 4\\,096\\), which is not the area."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\((q − 8)^{2}\\). Put a minus sign inside the bracket although \\(16q\\) is positive. Indeed \\((q − 8)^{2} = q^{2} − 16q + 64\\), so the middle sign is wrong."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A square courtyard has side \\(55\\) m, and a square bed of side \\(51\\) m lies inside it. What area of the courtyard is not covered by the bed, in square metres?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(106\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(220\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\,626\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(424\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(106\\). Found the sum \\(55 + 51 = 106\\) and stopped, forgetting to multiply by the difference \\(55 − 51 = 4\\). Both factors are needed: \\(106 × 4 = 424\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(220\\). Multiplied the larger side by the difference, \\(55 × 4 = 220\\), instead of using the sum of the two sides as the other factor. The factors are \\(55 + 51 = 106\\) and \\(55 − 51 = 4\\), and \\(106 × 4 = 424\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\,626\\). Added the two areas, \\(55^{2} + 51^{2} = 3\\,025 + 2\\,601 = 5\\,626\\), instead of taking the bed away from the courtyard. The area left is the difference: \\(3\\,025 − 2\\,601 = 424\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The area left is \\(55^{2} − 51^{2} = (55 + 51)(55 − 51) = 106 × 4 = 424\\). (bw: earlier in this chapter the same skill was used for working out a difference of two squares of numbers by factorising.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A rectangle has area \\(72x^{3}y\\) and one side \\(9xy\\). What is the other side?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(8x\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(8x^{3}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(8x^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(8x^{2}y\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(8x\\). Took two \\(x\\) away instead of one, as if \\(x^{3} ÷ x\\) gave \\(x\\). Dividing by \\(9xy\\) removes one \\(x\\), since \\(x^{3} ÷ x = x^{2}\\), so the other side is \\(72x^{3}y ÷ 9xy = 8x^{2}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(8x^{3}\\). Divided \\(72\\) by \\(9\\) and cancelled \\(y\\), but left \\(x^{3}\\) as it was. Dividing by \\(9xy\\) also removes one \\(x\\), since \\(x^{3} ÷ x = x^{2}\\), so the other side is \\(8x^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The other side is the area divided by the known side: \\(72x^{3}y ÷ 9xy = (72 ÷ 9) × (x^{3} ÷ x) × (y ÷ y) = 8x^{2}\\). Check: \\(9xy × 8x^{2} = 72x^{3}y\\). (bw: earlier in this chapter the same skill was used for dividing one monomial by another.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(8x^{2}y\\). Lowered \\(x^{3}\\) to \\(x^{2}\\) but kept the \\(y\\). The \\(y\\) in \\(9xy\\) cancels the \\(y\\) in \\(72x^{3}y\\), because \\(y ÷ y = 1\\), so the other side is \\(8x^{2}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "A square has side \\(9 − p\\). Which expression gives its area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(p^{2} − 18p + 81\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(81 − 18p − p^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(p^{2} + 18p + 81\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(p^{2} − 9p + 81\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\((9 − p)^{2} = (9 − p)(9 − p) = 81 − 9p − 9p + p^{2} = p^{2} − 18p + 81\\). (bw: earlier in this chapter the same skill was used for squaring a difference.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(81 − 18p − p^{2}\\). Took the square of \\(−p\\) to be \\(−p^{2}\\). The square of \\(−p\\) is positive: \\((−p) × (−p) = p^{2}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(p^{2} + 18p + 81\\). Gave the middle term a plus sign, as if the side were \\(9 + p\\). Each middle product is negative, \\(9 × (−p) = −9p\\), so together they give \\(−18p\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(p^{2} − 9p + 81\\). Found the middle term by counting \\(9 × p\\) once. It appears twice: \\((9 − p)(9 − p) = 81 − 9p − 9p + p^{2} = p^{2} − 18p + 81\\)."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Which of these differences of squares is equal to \\(100 × 70\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(85^{2} − 15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(100^{2} − 70^{2}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(85^{2} − 15^{2}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(85^{2} − 2 × 15\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(85^{2} − 15\\). Squared only the \\(85\\) and took away \\(15\\) without squaring it, \\(7\\,225 − 15 = 7\\,210\\). Both numbers are squared: \\(85^{2} − 15^{2} = 7\\,225 − 225 = 7\\,000\\), which equals \\(100 × 70 = 7\\,000\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(100^{2} − 70^{2}\\). Squared the two factors \\(100\\) and \\(70\\) instead of multiplying them, \\(10\\,000 − 4\\,900 = 5\\,100\\). The product is \\(100 × 70 = 7\\,000\\), and \\(85^{2} − 15^{2} = 7\\,225 − 225 = 7\\,000\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(100 × 70 = 7\\,000\\). The numbers \\(100\\) and \\(70\\) sit \\(15\\) either side of \\(85\\), so \\(100 × 70 = (85 + 15)(85 − 15) = 85^{2} − 15^{2} = 7\\,225 − 225 = 7\\,000\\). (bw: earlier in this chapter the same skill was used for matching a calculation with a difference of two squares.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(85^{2} − 2 × 15\\). Doubled the \\(15\\) instead of squaring it, \\(7\\,225 − 30 = 7\\,195\\). Squaring means \\(15^{2} = 225\\), so \\(85^{2} − 15^{2} = 7\\,225 − 225 = 7\\,000\\), the value of \\(100 × 70\\)."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "When \\(−6\\) is taken out of \\(−18x − 42\\), what is left in the bracket?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(−3x − 7\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3x + 7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3x + 14\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6x + 14\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(−3x − 7\\). Divided each term by +\\(6\\) instead of \\(−6\\), so the signs stayed negative. But \\(−18x ÷ (−6) = 3x\\) and \\(−42 ÷ (−6) = 7\\), both positive."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(−18x ÷ (−6) = 3x\\) and \\(−42 ÷ (−6) = 7\\), so what is left is \\(3x + 7\\). Check: \\(−6(3x + 7) = −18x − 42\\). (bw: earlier in this chapter the same skill was used for taking out a negative common factor.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3x + 14\\). Divided \\(−18x\\) by \\(−6\\) correctly but divided \\(−42\\) by \\(−3\\), mixing two different divisors. Since \\(−42 ÷ (−6) = 7\\), the number left is \\(7\\) and not \\(14\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6x + 14\\). Divided each term by \\(−3\\) instead of \\(−6\\), so the bracket came out twice as big as it should be. Here \\(−18x ÷ (−3) = 6x\\), but the factor named is \\(−6\\), and \\(−18x ÷ (−6) = 3x\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A rectangle has area \\(x^{2} + x − 42\\) and length \\(x + 7\\). Which expression is its width?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(x + 6\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(x − 35\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(x − 7\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(x − 6\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(x + 6\\). Swapped the sign of the second number, pairing the \\(7\\) with +\\(6\\). Indeed \\((x + 7)(x + 6) = x^{2} + 13x + 42\\), which is not the area; the \\(6\\) must be negative."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(x − 35\\). Added \\(−42\\) and \\(7\\) instead of dividing by \\(7\\), since \\(−42 + 7 = −35\\). Indeed \\((x + 7)(x − 35) = x^{2} − 28x − 245\\), which is not the area."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(x − 7\\). Copied the \\(7\\) from the length and changed its sign. Indeed \\((x + 7)(x − 7) = x^{2} − 49\\), which is not the area."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(7 × (−6) = −42\\) and \\(7 + (−6) = 1\\), so \\(x^{2} + x − 42 = (x + 7)(x − 6)\\), and the width is \\(x − 6\\). (bw: earlier in this chapter the same skill was used for factorising with a negative constant.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "Two square plots have side lengths \\(p\\) and \\(q\\), with \\(p + q = 9\\) and \\(pq = 20\\). What is their total area?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(29\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The total area is \\(p^{2} + q^{2}\\), and \\((p + q)^{2} = p^{2} + 2pq + q^{2}\\), so \\(p^{2} + q^{2} = (p + q)^{2} − 2pq\\). Then \\(9^{2} − 2 × 20 = 81 − 40 = 41\\). (bw: earlier in this chapter the same skill was used for finding \\(p^{2} + q^{2}\\) from a sum and a product.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(29\\). Added the sum \\(9\\) and the product \\(20\\) to get \\(29\\), as if the total area were \\(p + q + pq\\), but the areas are squares: \\(9^{2} − 2 × 20 = 81 − 40 = 41\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\). Gave the area of the rectangle with sides \\(p\\) and \\(q\\), which is \\(pq\\), instead of the areas of the two squares. The squares have total area \\(9^{2} − 2 × 20 = 81 − 40 = 41\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(40\\). Found twice the product, \\(2 × 20 = 40\\), and stopped, leaving out the square of the sum, \\(9^{2} = 81\\). Taking \\(40\\) from \\(81\\) gives \\(81 − 40 = 41\\)."
+        }
+      ]
+    }
+  ]
+}

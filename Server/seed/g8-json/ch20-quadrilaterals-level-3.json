@@ -1,0 +1,1871 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Family and hierarchy"
+    },
+    {
+      "id": "C2",
+      "name": "Angles and sides"
+    },
+    {
+      "id": "C3",
+      "name": "Diagonals"
+    },
+    {
+      "id": "C4",
+      "name": "How many measurements fix a quadrilateral"
+    },
+    {
+      "id": "C5",
+      "name": "Constructions, described"
+    },
+    {
+      "id": "C6",
+      "name": "Congruent, similar and symmetric quadrilaterals"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> This level joins ideas together, including finding the first mistake in a worked solution and deciding which statement about quadrilaterals is always, or not always, true. Many questions join two ideas, so write your working before you choose. It is untimed. A quadrilateral has four sides. Its corners are named in order, so ABCD has sides AB, BC, CD and DA and diagonals AC and BD. ∠ABC is the angle at B. AB ∥ CD means AB is parallel to CD. A trapezium here is a quadrilateral with at least one pair of parallel sides. You do not need a calculator, and you may not use one. Unless a question says otherwise, a quadrilateral ABCD has its corners in order round it and its diagonals inside it, and a shape counts as a special case of every family that contains it (a square is a rectangle and a rhombus, and a rhombus is a parallelogram and a kite). Some questions show a figure: read it carefully. A figure is drawn exactly unless the question says it is not drawn to scale. Some questions show a figure: read it carefully; it is drawn exactly unless the question says it is not to scale.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {
+    "D2_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 317.297 305.635\" width=\"317.297\" height=\"305.635\" role=\"img\" aria-label=\"A quadrilateral ABCD; AB and BC and CD and DA each marked with one tick; dashed diagonals AC and BD.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; AB and BC and CD and DA each marked with one tick; dashed diagonals AC and BD.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"86.09,230.628 242.09,230.628 231.208,75.008 75.208,75.008\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"tick\" x1=\"164.09\" y1=\"226.468\" x2=\"164.09\" y2=\"234.788\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"232.499\" y1=\"153.108\" x2=\"240.798\" y2=\"152.527\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"153.208\" y1=\"79.168\" x2=\"153.208\" y2=\"70.848\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"84.798\" y1=\"152.527\" x2=\"76.499\" y2=\"153.108\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"diagonal\" x1=\"86.09\" y1=\"230.628\" x2=\"231.208\" y2=\"75.008\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"diagonal\" x1=\"242.09\" y1=\"230.628\" x2=\"75.208\" y2=\"75.008\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"77.224\" y=\"240.135\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"251.597\" y=\"239.494\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"240.074\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"65.7\" y=\"66.142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D3_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 351.88 301.56\" width=\"351.88\" height=\"301.56\" role=\"img\" aria-label=\"A quadrilateral ABCD; dashed diagonals AC and BD; a right-angle square where the diagonals cross.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; dashed diagonals AC and BD; a right-angle square where the diagonals cross.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"76.1,225.66 232.1,225.66 275.78,75.9 119.78,75.9\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"76.1\" y1=\"225.66\" x2=\"275.78\" y2=\"75.9\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"diagonal\" x1=\"232.1\" y1=\"225.66\" x2=\"119.78\" y2=\"75.9\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"right-angle\" d=\"M 166.372 157.956 L 173.548 167.524 L 183.116 160.348\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"vertex\" x=\"65.7\" y=\"233.46\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"239.9\" y=\"236.06\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"286.18\" y=\"68.1\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"111.98\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D6_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314.339 238.973\" width=\"314.339\" height=\"238.973\" role=\"img\" aria-label=\"A polygon ABCD with four sides; a dot at the centre marked O, with a dashed line from O to A and another to C and an arc between them marked 180°.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A polygon ABCD with four sides; a dot at the centre marked O, with a dashed line from O to A and another to C and an arc between them marked 180°.</title>\n<polygon class=\"shape\" data-names=\"ABCD\" points=\"75.285,163.888 231.285,163.888 239.054,75.085 83.054,75.085\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"rot-ray\" x1=\"157.169\" y1=\"119.486\" x2=\"75.285\" y2=\"163.888\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"rot-ray\" x1=\"157.169\" y1=\"119.486\" x2=\"239.054\" y2=\"75.085\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"rot-arc\" d=\"M 143.456 126.923 A 15.6 15.6 0 0 0 170.883 112.05\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2.4\"/>\n<circle class=\"rot-centre\" cx=\"157.169\" cy=\"119.486\" r=\"3.5\" fill=\"#1f2937\"/>\n<text class=\"rot-label\" x=\"174.132\" y=\"150.769\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">180°</text>\n<text class=\"vertex\" x=\"150.972\" y=\"108.058\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text>\n<text class=\"vertex\" x=\"65.7\" y=\"172.671\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"240.067\" y=\"173.473\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"248.639\" y=\"66.302\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"74.271\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D8_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355.449 259.177\" width=\"355.449\" height=\"259.177\" role=\"img\" aria-label=\"A quadrilateral ABCD; sides labelled: AB is 6 cm; BC is 4 cm.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; sides labelled: AB is 6 cm; BC is 4 cm.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"76.349,173.877 232.349,173.877 267.919,76.149 111.919,76.149\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text class=\"side-label\" x=\"154.349\" y=\"193.677\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6 cm</text>\n<text class=\"side-label\" x=\"279.459\" y=\"135.686\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4 cm</text>\n<text class=\"vertex\" x=\"65.7\" y=\"181.334\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"239.805\" y=\"184.526\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"278.568\" y=\"68.692\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"104.463\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D9_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305.785 243.119\" width=\"305.785\" height=\"243.119\" role=\"img\" aria-label=\"A quadrilateral ABCD; dashed diagonals AC and BD.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; dashed diagonals AC and BD.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"74.892,168.427 230.892,168.427 230.892,74.692 74.892,74.692\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"74.892\" y1=\"168.427\" x2=\"230.892\" y2=\"74.692\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"diagonal\" x1=\"230.892\" y1=\"168.427\" x2=\"74.892\" y2=\"74.692\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"65.7\" y=\"177.619\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"240.085\" y=\"177.619\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"240.085\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"65.7\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D20_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 309.917 232.752\" width=\"309.917\" height=\"232.752\" role=\"img\" aria-label=\"A quadrilateral ABCD; angles marked: 120° at D; DA and BC each marked with one tick; AB and CD each marked with one arrow; a dashed diagonal BD.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; angles marked: 120° at D; DA and BC each marked with one tick; AB and CD each marked with one arrow; a dashed diagonal BD.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"76.958,160.752 232.958,160.752 184.465,76.758 125.452,76.758\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"tick\" x1=\"104.808\" y1=\"120.835\" x2=\"97.602\" y2=\"116.675\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"205.109\" y1=\"120.835\" x2=\"212.314\" y2=\"116.675\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<path class=\"par-mark\" d=\"M 148.344 156.619 L 154.958 160.752 L 148.344 164.885\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<path class=\"par-mark\" d=\"M 148.344 72.625 L 154.958 76.758 L 148.344 80.892\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"232.958\" y1=\"160.752\" x2=\"125.452\" y2=\"76.758\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 111.802 100.401 A 27.3 27.3 0 0 0 152.752 76.758\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" class=\"angle-label\" x=\"149.258\" y=\"117.992\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">120°</text>\n<text class=\"vertex\" x=\"65.7\" y=\"167.252\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"244.217\" y=\"167.252\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"190.965\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"118.952\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D21_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305.785 292.385\" width=\"305.785\" height=\"292.385\" role=\"img\" aria-label=\"A quadrilateral ABCD.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"74.892,217.692 230.892,217.692 230.892,74.692 74.892,74.692\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<text class=\"vertex\" x=\"65.7\" y=\"226.885\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"240.085\" y=\"226.885\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"240.085\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"65.7\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "D24_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 387.917 288.617\" width=\"387.917\" height=\"288.617\" role=\"img\" aria-label=\"A quadrilateral ABCD; angles marked: 60° at A; a dashed diagonal BD.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; angles marked: 60° at A; a dashed diagonal BD.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"76.958,211.858 232.958,211.858 310.958,76.758 154.958,76.758\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"232.958\" y1=\"211.858\" x2=\"154.958\" y2=\"76.758\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 104.258 211.858 A 27.3 27.3 0 0 0 90.608 188.216\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" class=\"angle-label\" x=\"118.72\" y=\"187.747\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">60°</text>\n<text class=\"vertex\" x=\"65.7\" y=\"218.358\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"239.458\" y=\"223.117\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"322.217\" y=\"70.258\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"148.458\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "R2_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 351.164 301.721\" width=\"351.164\" height=\"301.721\" role=\"img\" aria-label=\"A quadrilateral PQRS; PQ and QR and RS and SP each marked with one tick; dashed diagonals PR and QS.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral PQRS; PQ and QR and RS and SP each marked with one tick; dashed diagonals PR and QS.</title>\n<polygon class=\"quad\" data-names=\"PQRS\" points=\"119.082,225.839 275.082,225.839 232.082,75.882 76.082,75.882\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"tick\" x1=\"197.082\" y1=\"221.679\" x2=\"197.082\" y2=\"229.999\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"249.583\" y1=\"152.007\" x2=\"257.581\" y2=\"149.714\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"154.082\" y1=\"80.042\" x2=\"154.082\" y2=\"71.722\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"tick\" x1=\"101.581\" y1=\"149.714\" x2=\"93.583\" y2=\"152.007\" stroke=\"#4b3317\" stroke-width=\"2\"/>\n<line class=\"diagonal\" x1=\"119.082\" y1=\"225.839\" x2=\"232.082\" y2=\"75.882\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"diagonal\" x1=\"275.082\" y1=\"225.839\" x2=\"76.082\" y2=\"75.882\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<text class=\"vertex\" x=\"111.258\" y=\"236.221\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text>\n<text class=\"vertex\" x=\"285.464\" y=\"233.663\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">Q</text>\n<text class=\"vertex\" x=\"239.906\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R</text>\n<text class=\"vertex\" x=\"65.7\" y=\"68.059\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">S</text>\n</svg>",
+    "R3_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 421.246 265.769\" width=\"421.246\" height=\"265.769\" role=\"img\" aria-label=\"A quadrilateral ABCD; dashed diagonals AC and BD; a right-angle square where the diagonals cross.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral ABCD; dashed diagonals AC and BD; a right-angle square where the diagonals cross.</title>\n<polygon class=\"quad\" data-names=\"ABCD\" points=\"77.7,188.269 233.7,188.269 343.546,77.5 187.546,77.5\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"77.7\" y1=\"188.269\" x2=\"343.546\" y2=\"77.5\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<line class=\"diagonal\" x1=\"233.7\" y1=\"188.269\" x2=\"187.546\" y2=\"77.5\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"right-angle\" d=\"M 199.583 137.485 L 204.183 148.525 L 215.223 143.925\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text class=\"vertex\" x=\"65.7\" y=\"193.269\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text>\n<text class=\"vertex\" x=\"238.7\" y=\"200.269\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text>\n<text class=\"vertex\" x=\"355.546\" y=\"72.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text>\n<text class=\"vertex\" x=\"182.546\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text>\n</svg>",
+    "R12_shapeFigure": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 387.917 288.617\" width=\"387.917\" height=\"288.617\" role=\"img\" aria-label=\"A quadrilateral PQRS; angles marked: 60° at P; a dashed diagonal QS.\" font-family=\"Helvetica, Arial, sans-serif\">\n<title>A quadrilateral PQRS; angles marked: 60° at P; a dashed diagonal QS.</title>\n<polygon class=\"quad\" data-names=\"PQRS\" points=\"76.958,211.858 232.958,211.858 310.958,76.758 154.958,76.758\" fill=\"none\" stroke=\"#4b3317\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<line class=\"diagonal\" x1=\"232.958\" y1=\"211.858\" x2=\"154.958\" y2=\"76.758\" stroke=\"#bb7125\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/>\n<path class=\"angle-arc\" d=\"M 104.258 211.858 A 27.3 27.3 0 0 0 90.608 188.216\" fill=\"none\" stroke=\"#bb7125\" stroke-width=\"2\"/>\n<text stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" class=\"angle-label\" x=\"118.72\" y=\"187.747\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\">60°</text>\n<text class=\"vertex\" x=\"65.7\" y=\"218.358\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text>\n<text class=\"vertex\" x=\"239.458\" y=\"223.117\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">Q</text>\n<text class=\"vertex\" x=\"322.217\" y=\"70.258\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">R</text>\n<text class=\"vertex\" x=\"148.458\" y=\"65.5\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"15\" fill=\"#1f2937\" font-style=\"italic\" stroke=\"#ffffff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">S</text>\n</svg>"
+  },
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Which line contains the first mistake? Working: Task: Arjun names quadrilateral JKLM, which has two pairs of parallel sides and four right angles Line \\(1\\): Two pairs of parallel sides make JKLM a parallelogram Line \\(2\\): A parallelogram with four right angles is a rhombus Line \\(3\\): A rhombus has four equal sides, so JKLM has four equal sides Line \\(4\\): So JKLM is also a kite, because a rhombus is a kite",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (Two pairs of parallel sides make JKLM a parallelogram)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(3\\) (A rhombus has four equal sides, so JKLM has four equal sides)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(2\\) (A parallelogram with four right angles is a rhombus)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (So JKLM is also a kite, because a rhombus is a kite)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (Two pairs of parallel sides make JKLM a parallelogram). Doubted the name because JKLM has right angles as well. Two pairs of parallel sides are what make a parallelogram, so line \\(1\\) is true."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(3\\) (A rhombus has four equal sides, so JKLM has four equal sides). Placed the mistake one line late. Line \\(3\\) follows from line \\(2\\) as printed, because a rhombus does have four equal sides."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A parallelogram with four right angles is a rectangle, and a rectangle \\(8\\) cm by \\(5\\) cm is not a rhombus. Line \\(2\\) is the first false line. (bw: Stage 8 8Gg.01, the hierarchy of quadrilaterals.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (So JKLM is also a kite, because a rhombus is a kite). Doubted that a rhombus is a kite. A rhombus has two pairs of equal adjacent sides, so it is a kite, and line \\(4\\) follows from line \\(3\\)."
+        }
+      ],
+      "retry_hint": "Read each line on its own against the family tree and decide whether the line is true before you look at the line after it."
+    },
+    {
+      "id": "W2",
+      "stem": "A kite ABCD has \\(AB = AD\\) and \\(CB = CD\\). \\(\\angle DAB = 74^{\\circ}\\) and \\(\\angle ABC = 120^{\\circ}\\). What is ∠BCD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(166^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(60^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(74^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(46^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(166^{\\circ}\\). Subtracted ∠DAB and ∠ABC from \\(360^{\\circ}\\), \\(360^{\\circ} − 74^{\\circ} − 120^{\\circ} = 166^{\\circ}\\), and left ∠CDA out. \\(\\angle CDA = 120^{\\circ}\\) is taken away as well: \\(166^{\\circ} − 120^{\\circ} = 46^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(60^{\\circ}\\). Subtracted ∠ABC from \\(180^{\\circ}\\), \\(180^{\\circ} − 120^{\\circ} = 60^{\\circ}\\), as if ∠ABC and ∠BCD were co-interior angles. A kite has no parallel sides, and its angles total \\(360^{\\circ}\\): \\(\\angle BCD = 360^{\\circ} − 74^{\\circ} − 120^{\\circ} − 120^{\\circ} = 46^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(74^{\\circ}\\). Took ∠BCD as equal to ∠DAB, the two angles where the equal sides meet. A kite's equal angles are ∠ABC and ∠CDA, so \\(\\angle BCD = 360^{\\circ} − 74^{\\circ} − 120^{\\circ} − 120^{\\circ} = 46^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A kite's equal angles are ∠ABC and ∠CDA, so \\(\\angle CDA = 120^{\\circ}\\), and \\(\\angle BCD = 360^{\\circ} − 74^{\\circ} − 120^{\\circ} − 120^{\\circ} = 46^{\\circ}\\). (bw: Stage 7 7Gg.11, the angle sum of a quadrilateral; a kite's equal angles are extended here beyond Stage 9, as no Stage 7, \\(8\\) or \\(9\\) objective covers them.)"
+        }
+      ],
+      "retry_hint": "Name the pair of equal angles in a kite, then use what the four angles of a quadrilateral add up to."
+    },
+    {
+      "id": "W3",
+      "stem": "Parallelogram EFGH is not a rectangle. Which ONE fact about diagonals is true for every rectangle but false for EFGH?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The diagonals are equal in length."
+        },
+        {
+          "label": "B",
+          "text": "The diagonals cross at right angles."
+        },
+        {
+          "label": "C",
+          "text": "The diagonals meet inside the shape."
+        },
+        {
+          "label": "D",
+          "text": "The diagonals bisect each other."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Every rectangle has equal diagonals, and a parallelogram that is not a rectangle does not, so this fact separates them. (bw: Stage 8 8Gg.01 covers which properties each family has.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose The diagonals cross at right angles. Took perpendicular diagonals as the mark of a rectangle, mixing it up with a rhombus. A rectangle's diagonals cross at right angles only if it is a square, so the fact is not true for every rectangle."
+        },
+        {
+          "label": "C",
+          "text": "Chose The diagonals meet inside the shape. Used a fact that holds for both a rectangle and a parallelogram, so it is true for EFGH as well. It cannot separate the two."
+        },
+        {
+          "label": "D",
+          "text": "Chose The diagonals bisect each other. Took bisecting diagonals as a rectangle mark, but every parallelogram has them, so the fact is true for EFGH as well. Equal diagonals are true for a rectangle only."
+        }
+      ],
+      "retry_hint": "Write down what is true of the diagonals of both figures, then choose the fact that only the rectangle always has."
+    },
+    {
+      "id": "W4",
+      "stem": "A carpenter measures a frame JKLM and finds \\(JK = 12\\) cm, \\(KL = 9\\) cm and \\(LM = 10\\) cm, with diagonals \\(JL = 15\\) cm and \\(KM = 14\\) cm. Do these five measurements fix one frame?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No, a frame needs all four sides measured before it is fixed"
+        },
+        {
+          "label": "B",
+          "text": "Yes, each diagonal closes a triangle with two sides, and the two triangles fix the frame"
+        },
+        {
+          "label": "C",
+          "text": "No, the diagonals give lengths but leave the corner angles free"
+        },
+        {
+          "label": "D",
+          "text": "Yes, because any five measurements are enough"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No, a frame needs all four sides measured before it is fixed. Took the fourth side as needed, but four sides alone leave the corners free to swing. Three sides and two diagonals build two triangles, which fix the frame."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Triangle JKL has sides \\(12\\), \\(9\\) and \\(15\\), and \\(12 + 9 = 21\\) is more than \\(15\\). Triangle KLM has sides \\(9\\), \\(10\\) and \\(14\\), and \\(9 + 10 = 19\\) is more than \\(14\\). Both exist and stand on KL, so the frame is fixed. (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers how many measurements fix a quadrilateral.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose No, the diagonals give lengths but leave the corner angles free. Treated a diagonal like a side of a swinging frame, but each diagonal closes a triangle, and a triangle's three lengths fix its angles."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes, because any five measurements are enough. Called any five measurements enough, but a set of five angles can never fix the size, so the count alone does not decide. Here it is the two triangles that fix the frame."
+        }
+      ],
+      "retry_hint": "Name the two triangles that the diagonals make with the side KL, and test each one with its three lengths."
+    },
+    {
+      "id": "W5",
+      "stem": "A kite ABCD with \\(AB = AD = 4\\) cm, \\(CB = CD = 6\\) cm and diagonal \\(AC = 7\\) cm is built in Steps \\(1\\), \\(2\\) and \\(4\\). What should Step 3 be? Step 1: Draw \\(AC = 7\\) cm. Step 2: With centre A and radius \\(4\\) cm and centre C and radius \\(6\\) cm draw arcs above AC meeting at B. Step 3: The missing step. Step 4: Join AB, BC, CD and DA.",
+      "options": [
+        {
+          "label": "A",
+          "text": "With centre A radius \\(6\\) cm and centre C radius \\(4\\) cm, draw arcs below AC meeting at D"
+        },
+        {
+          "label": "B",
+          "text": "With centre A radius \\(4\\) cm and centre C radius \\(4\\) cm, draw arcs below AC meeting at D"
+        },
+        {
+          "label": "C",
+          "text": "With centre A radius \\(4\\) cm and centre C radius \\(6\\) cm, draw arcs below AC meeting at D"
+        },
+        {
+          "label": "D",
+          "text": "With centre A radius \\(4\\) cm and centre C radius \\(6\\) cm, draw arcs above AC meeting again at B"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose With centre A radius \\(6\\) cm and centre C radius \\(4\\) cm, draw arcs below AC meeting at D. Swapped the two radii between the centres, so the arcs meet at a point \\(6\\) cm from A and \\(4\\) cm from C, which is not D."
+        },
+        {
+          "label": "B",
+          "text": "Chose With centre A radius \\(4\\) cm and centre C radius \\(4\\) cm, draw arcs below AC meeting at D. Gave both arcs the radius \\(4\\) cm, as in a rhombus, but CD is \\(6\\) cm in this kite, so the arc from C needs radius \\(6\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(AD = 4\\) cm and \\(CD = 6\\) cm, so D is \\(4\\) cm from A and \\(6\\) cm from C, and it lies on the other side of AC from B. (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers the construction of a kite from its sides and a diagonal.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose With centre A radius \\(4\\) cm and centre C radius \\(6\\) cm, draw arcs above AC meeting again at B. Drew the arcs on the same side of AC as before, so they meet at B again and give no new vertex."
+        }
+      ],
+      "retry_hint": "Match each centre to the side that joins it to D, then decide which side of AC the new arcs belong on."
+    },
+    {
+      "id": "W6",
+      "stem": "A notice board is a rectangle that is not a square. What are its order of rotational symmetry and its number of lines of symmetry?",
+      "options": [
+        {
+          "label": "A",
+          "text": "order \\(2\\) and \\(0\\) lines"
+        },
+        {
+          "label": "B",
+          "text": "order \\(4\\) and \\(4\\) lines"
+        },
+        {
+          "label": "C",
+          "text": "order \\(1\\) and \\(2\\) lines"
+        },
+        {
+          "label": "D",
+          "text": "order \\(2\\) and \\(2\\) lines"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose order \\(2\\) and \\(0\\) lines. Treated the rectangle like a slanted parallelogram, which has no line of symmetry. A rectangle folds along the \\(2\\) lines through midpoints of opposite sides, so the answer is order \\(2\\) and \\(2\\) lines."
+        },
+        {
+          "label": "B",
+          "text": "Chose order \\(4\\) and \\(4\\) lines. Took the rectangle as a square, which has order \\(4\\) and \\(4\\) lines. A rectangle that is not a square has order \\(2\\) and \\(2\\) lines."
+        },
+        {
+          "label": "C",
+          "text": "Chose order \\(1\\) and \\(2\\) lines. Took the rectangle as fitting onto itself only after a full turn. A half-turn also fits it, so the order is \\(2\\), with \\(2\\) lines."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A half-turn about the centre fits the rectangle onto itself, so the order is \\(2\\), and the \\(2\\) lines through midpoints of opposite sides are its lines of symmetry. (bw: Stage 7 7Gg.10 and Stage 8 8Gg.09, lines of symmetry and order of rotation.)"
+        }
+      ],
+      "retry_hint": "Turn a paper rectangle half-way round about its centre to see if it fits, then fold it to find the mirror lines."
+    },
+    {
+      "id": "W7",
+      "stem": "In kite PQRS, \\(PQ = PS\\) and \\(RQ = RS\\). The diagonal PR is drawn, \\(\\angle SPQ = 62^{\\circ}\\) and \\(\\angle PQR = 115^{\\circ}\\). Find ∠QRS.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(68^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(62^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(65^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(34^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. PR bisects ∠SPQ, so \\(\\angle QPR = 62^{\\circ} ÷ 2 = 31^{\\circ}\\). In triangle PQR, \\(\\angle QRP = 180^{\\circ} − 115^{\\circ} − 31^{\\circ} = 34^{\\circ}\\), and PR bisects ∠QRS, so \\(\\angle QRS = 34^{\\circ} × 2 = 68^{\\circ}\\). (bw: Stage 7 7Gg.11 covers the angle sum of a quadrilateral used to check this.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(62^{\\circ}\\). Took ∠QRS as equal to ∠SPQ, as if opposite angles of a kite were equal. In this kite \\(\\angle QRS = 360^{\\circ} − 62^{\\circ} − 115^{\\circ} − 115^{\\circ} = 68^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(65^{\\circ}\\). Took \\(180^{\\circ} − 115^{\\circ} = 65^{\\circ}\\) as ∠QRS, treating ∠R as the co-interior partner of ∠Q. A kite has no parallel sides, so \\(\\angle QRS = 360^{\\circ} − 62^{\\circ} − 115^{\\circ} − 115^{\\circ} = 68^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(34^{\\circ}\\). Found \\(\\angle QRP = 34^{\\circ}\\) in triangle PQR and gave that half-angle as ∠QRS without doubling it. PR splits ∠QRS into two equal angles, so \\(\\angle QRS = 34^{\\circ} × 2 = 68^{\\circ}\\)."
+        }
+      ],
+      "retry_hint": "Find the angle in the small triangle that the diagonal makes first, then use the kite's symmetry for the angle you want."
+    },
+    {
+      "id": "W8",
+      "stem": "Quadrilateral ABCD has sides \\(3\\) cm, \\(4\\) cm, \\(5\\) cm and \\(6\\) cm. PQRS is similar to it, and its longest side is \\(10\\) cm. What is the ratio of the perimeter of ABCD to the perimeter of PQRS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5 : 3\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(3 : 5\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1 : 4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9 : 25\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5 : 3\\). Wrote the larger perimeter first, but the ratio asked is ABCD to PQRS, so ABCD comes first. The perimeters are \\(18\\) cm and \\(30\\) cm, and \\(18 : 30 = 3 : 5\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The longest sides are \\(6\\) cm and \\(10\\) cm, so the sides are in the ratio \\(6 : 10 = 3 : 5\\). Perimeters of similar quadrilaterals are in the same ratio, so the ratio is \\(3 : 5\\). (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers similar quadrilaterals.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1 : 4\\). Took the difference of the longest sides, \\(10 − 6 = 4\\), and wrote \\(1 : 4\\), but similar figures are compared by a ratio and not by a difference. The ratio is \\(6 : 10 = 3 : 5\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(9 : 25\\). Squared the ratio of the longest sides, \\(3 : 5\\) becoming \\(9 : 25\\), but perimeters are in the same ratio as the sides. The ratio is \\(3 : 5\\)."
+        }
+      ],
+      "retry_hint": "Match the longest sides to get the ratio of the sides, then think about how a perimeter changes with the sides."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "Quadrilateral ABCD has four equal sides, and the diagonal AC makes \\(\\angle BAC = 33^{\\circ}\\). What is the size of ∠ABC?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(33^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(114^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(147^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(66^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(33^{\\circ}\\). Read the given ∠BAC as the angle asked for. ∠BAC is only part of the corner at A, and ∠ABC is a different corner, so it is not \\(33^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Four equal sides make ABCD a rhombus, so the diagonal AC halves the corner at A and \\(\\angle BAD = 2 × 33^{\\circ} = 66^{\\circ}\\). Adjacent angles of a parallelogram add to \\(180^{\\circ}\\), so \\(\\angle ABC = 180^{\\circ} − 66^{\\circ} = 114^{\\circ}\\). (bw: Stage 8 8Gg.01, the hierarchy of quadrilaterals; Stage 7 7Gg.13, co-interior angles between parallel lines add to \\(180^{\\circ}\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(147^{\\circ}\\). Subtracted \\(33^{\\circ}\\) from \\(180^{\\circ}\\), \\(180^{\\circ} − 33^{\\circ} = 147^{\\circ}\\), as if ∠BAC and ∠ABC were adjacent corners. ∠BAC is only half of the corner at A, so the working has to begin with the doubling to \\(66^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(66^{\\circ}\\). Doubled \\(33^{\\circ}\\) to get the corner at A, \\(2\\) × \\(33^{\\circ} = 66^{\\circ}\\), and stopped there. ∠ABC is the next corner, and adjacent corners add to \\(180^{\\circ}\\), so \\(\\angle ABC = 180^{\\circ} − 66^{\\circ} = 114^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "diagram": "D2_shapeFigure",
+      "stem": "In the figure, ABCD is a rhombus with diagonals AC and BD. ∠CAB = \\((x + 19)\\)° and ∠ABC = \\((3x + 2)\\)°. What is ∠CBD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(43^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(86^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(47^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(28^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A diagonal of a rhombus bisects the angle it passes through, so \\(\\angle DAB = 2\\) × \\((x + 19)\\). Adjacent angles add to \\(180^{\\circ}\\): \\(2x + 38 + 3x + 2 = 180\\), \\(5x + 40 = 180\\), \\(x = 28\\). Then \\(\\angle ABC = 3 × 28 + 2 = 86^{\\circ}\\), and BD bisects it, so \\(\\angle CBD = 86^{\\circ} ÷ 2 = 43^{\\circ}\\). (bw: Stage 7 7Gg.13 for the co-interior angles; Stage 8 8Gg.01 for the diagonals of a rhombus bisecting its angles.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(86^{\\circ}\\). Stopped at \\(\\angle ABC = 3 × 28 + 2 = 86^{\\circ}\\), without halving it. The diagonal BD bisects ∠ABC, so \\(\\angle CBD = 86^{\\circ} ÷ 2 = 43^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(47^{\\circ}\\). Gave \\(\\angle CAB = 28 + 19 = 47^{\\circ}\\), the half-angle at A, instead of the angle at B. ∠CBD is half of \\(\\angle ABC = 86^{\\circ}\\), so \\(\\angle CBD = 43^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(28^{\\circ}\\). Found \\(x = 28\\) correctly but gave \\(x\\) as the angle. ∠CBD is half of \\(\\angle ABC = 3 × 28 + 2 = 86^{\\circ}\\), so \\(\\angle CBD = 43^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "diagram": "D3_shapeFigure",
+      "stem": "In the figure, ABCD is a rhombus with diagonals \\(AC = 8\\) cm and \\(BD = 6\\) cm. A larger rhombus is similar to ABCD with scale factor \\(4\\). Find the length of one side of the larger rhombus.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(40\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) cm. Found the side of ABCD, \\(5\\) cm, and stopped, giving the side of the original rhombus. The larger rhombus has every length multiplied by the scale factor, so its side is \\(5 × 4 = 20\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\) cm. Added the half-diagonals, \\(3 + 4 = 7\\), as the side of ABCD and multiplied by the scale factor, \\(7 × 4 = 28\\) cm. The side of ABCD is the hypotenuse with legs \\(3\\) cm and \\(4\\) cm, so it is \\(5\\) cm and the larger side is \\(5 × 4 = 20\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(40\\) cm. Used the whole diagonals as the legs, which gives \\(10\\) cm for the side of ABCD, and then multiplied by the scale factor, \\(10 × 4 = 40\\) cm. The legs are the half-diagonals \\(3\\) cm and \\(4\\) cm, so the side is \\(5\\) cm and the larger side is \\(20\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The halves are \\(8 ÷ 2 = 4\\) cm and \\(6 ÷ 2 = 3\\) cm, so the side of ABCD is \\(5\\) cm \\((3^{2} + 4^{2} = 25 = 5^{2})\\). Lengths of a similar rhombus are multiplied by the scale factor, so the larger side is \\(5 × 4 = 20\\) cm. (bw: bridge to Stage 9 Chapter 5, Pythagoras' theorem with whole-number triples; Stage 7 7Gp.06 covers lengths multiplying by a whole-number scale factor.)"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "Kite ABCD has \\(AB = AD = 7\\) cm and a perimeter of \\(38\\) cm. What is the greatest whole-number length that the diagonal AC can have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(5\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(12\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(18\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(19\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(5\\) cm. Found \\(CB = CD = 12\\) cm but then gave the lower limit, \\(12 − 7 = 5\\), as the greatest length. The diagonal must be more than \\(5\\) cm, and it may be much longer than that."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(12\\) cm. Stopped after finding the unequal sides, \\(38 − 7 − 7 = 24\\) and \\(24 ÷ 2 = 12\\), and offered \\(12\\) as the diagonal. That is the length of CB and CD, not the most that AC can be."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A kite has two pairs of equal adjacent sides, so \\(CB = CD\\) = \\((38 − 7 − 7) ÷ 2 = 12\\) cm. The diagonal AC splits the kite into triangles ABC and ADC, which are the same, and in triangle ABC the side AC must be less than \\(7 + 12 = 19\\). The greatest whole length is \\(18\\) cm. (bw: Stage 8 8Gg.01, a kite has two pairs of equal adjacent sides; the perimeter step and the limit on a diagonal are extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers whether given data can form a quadrilateral.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(19\\) cm. Took the sum, \\(7 + 12 = 19\\), as the greatest length, but a diagonal of \\(19\\) cm would lie flat along AB and BC and make no triangle. It must be less than \\(19\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "Quadrilateral ABCD is drawn in the steps below, and \\(\\angle BCD = 80^{\\circ}\\). Find ∠CDA. Step 1: Draw \\(AB = 7\\) cm. Step 2: At A build two \\(60^{\\circ}\\) angles side by side on AB with arcs, and let AD lie along the outer ray. Step 3: At B draw a perpendicular to AB, and let BC lie along it. Step 4: Draw CD to meet AD at D.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(130^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(160^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(70^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(100^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(130^{\\circ}\\). Took the two \\(60^{\\circ}\\) angles at A as one \\(60^{\\circ}\\) angle, so \\(\\angle DAB = 60^{\\circ}\\), and then \\(360^{\\circ} − 60^{\\circ} − 90^{\\circ} − 80^{\\circ} = 130^{\\circ}\\). The two angles side by side make \\(\\angle DAB = 120^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(160^{\\circ}\\). Left out the right angle at B and used \\(360^{\\circ} − 120^{\\circ} − 80^{\\circ} = 160^{\\circ}\\). The four angles are \\(120^{\\circ}\\), \\(90^{\\circ}\\), \\(80^{\\circ}\\) and ∠CDA, and all four are needed."
+        },
+        {
+          "label": "C",
+          "text": "Correct. \\(\\angle DAB = 60^{\\circ} + 60^{\\circ} = 120^{\\circ}\\) and \\(\\angle ABC = 90^{\\circ}\\), so \\(\\angle CDA = 360^{\\circ} − 120^{\\circ} − 90^{\\circ} − 80^{\\circ} = 70^{\\circ}\\). (bw: Stage 9 Chapter 5 for the compass angles of \\(60^{\\circ}\\) and \\(90^{\\circ}\\); Stage 7 7Gg.11 for the angles of a quadrilateral summing to \\(360^{\\circ}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(100^{\\circ}\\). Took the perpendicular at B as built from a \\(60^{\\circ}\\) angle, so \\(\\angle ABC = 60^{\\circ}\\), and then \\(360^{\\circ} − 120^{\\circ} − 60^{\\circ} − 80^{\\circ} = 100^{\\circ}\\). A perpendicular makes \\(\\angle ABC = 90^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "diagram": "D6_shapeFigure",
+      "stem": "In the figure, a half-turn about O takes A onto C and B onto D. ∠BAD = \\((3x + 10)\\)° and ∠BCD = \\((5x − 40)\\)°. Find ∠ABC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(95^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(125^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(25^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(85^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The half-turn takes A onto C, so \\(\\angle BAD = \\angle BCD\\) and \\(3x + 10 = 5x − 40\\), so \\(50 = 2x\\) and \\(x = 25\\). Then \\(\\angle BAD = 3 × 25 + 10 = 85^{\\circ}\\) and \\(\\angle BCD = 85^{\\circ}\\). B and D also swap, so \\(\\angle ABC = \\angle CDA\\) and \\(360^{\\circ} − 85^{\\circ} − 85^{\\circ} = 190^{\\circ}\\), so \\(\\angle ABC = 190^{\\circ} ÷ 2 = 95^{\\circ}\\). (bw: Stage 7 7Gg.11, the angles of a quadrilateral sum to \\(360^{\\circ}\\); equal angles from a half-turn symmetry is extended here beyond Stage 9, as no Stage 7, \\(8\\) or \\(9\\) objective covers point symmetry.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(125^{\\circ}\\). Solved \\(3x + 10 = 5x − 40\\) by taking \\(40 − 10 = 30\\), which gives \\(x = 15\\), \\(\\angle BAD = 55^{\\circ}\\) and \\(180^{\\circ} − 55^{\\circ} = 125^{\\circ}\\). The terms add: \\(10 + 40 = 50\\), so \\(2x = 50\\), \\(x = 25\\) and \\(\\angle ABC = 95^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(25^{\\circ}\\). Solved the equation correctly, \\(2x = 50\\), and gave \\(x\\) as the angle. \\(x\\) is only the unknown. \\(\\angle BAD = 3 × 25 + 10 = 85^{\\circ}\\), so \\(\\angle ABC = 95^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(85^{\\circ}\\). Found \\(x = 25\\) and \\(\\angle BAD = 3 × 25 + 10 = 85^{\\circ}\\), and stopped there. ∠BAD is not the angle asked: ∠ABC = \\((360^{\\circ} − 85^{\\circ} − 85^{\\circ}) ÷ 2 = 95^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Which ONE of a rectangle KLMN, a rhombus PQRS, a kite TUVW and an isosceles trapezium XYZA can have angles, in order around it, of \\(70^{\\circ}\\), \\(70^{\\circ}\\), \\(110^{\\circ}\\) and \\(110^{\\circ}\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "kite TUVW"
+        },
+        {
+          "label": "B",
+          "text": "isosceles trapezium XYZA"
+        },
+        {
+          "label": "C",
+          "text": "rhombus PQRS"
+        },
+        {
+          "label": "D",
+          "text": "rectangle KLMN"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose kite TUVW. Took the two equal neighbouring angles as the equal pair of a kite. A kite's equal angles are opposite each other, and here the opposite angles are \\(70^{\\circ}\\) and \\(110^{\\circ}\\), so no kite fits."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The angles add up: \\(70^{\\circ} + 70^{\\circ} = 140^{\\circ}\\), \\(110^{\\circ} + 110^{\\circ} = 220^{\\circ}\\), and \\(140^{\\circ} + 220^{\\circ} = 360^{\\circ}\\). Opposite angles are \\(70^{\\circ}\\) and \\(110^{\\circ}\\), not equal, so the figure is not a rectangle, rhombus or kite. Neighbouring angles \\(70^{\\circ} + 110^{\\circ} = 180^{\\circ}\\), so one pair of sides is parallel, and the equal base angles fit an isosceles trapezium. (bw: Stage 8 8Gg.01, the hierarchy of quadrilaterals; Stage 7 7Gg.11, the angles of a quadrilateral add to \\(360^{\\circ}\\); Stage 7 7Gg.13, co-interior angles add to \\(180^{\\circ}\\).)"
+        },
+        {
+          "label": "C",
+          "text": "Chose rhombus PQRS. Matched the two pairs of equal angles to a rhombus. A rhombus has equal opposite angles, but here the opposite angles are \\(70^{\\circ}\\) and \\(110^{\\circ}\\), so a rhombus does not fit."
+        },
+        {
+          "label": "D",
+          "text": "Chose rectangle KLMN. Read the pairs of equal angles as right angles. The angles \\(70^{\\circ}\\) and \\(110^{\\circ}\\) are not \\(90^{\\circ}\\), and a rectangle needs all four angles to be \\(90^{\\circ}\\), so it does not fit."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "diagram": "D8_shapeFigure",
+      "stem": "PQRS is an enlargement of the parallelogram ABCD in the figure, with scale factor \\(2\\). What is the perimeter of PQRS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(20\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(20\\) cm. Found the perimeter of ABCD, \\(2 × (6 + 4) = 20\\) cm, and did not enlarge it. PQRS has every length doubled, so its perimeter is \\(2 × 20 = 40\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\) cm. Added the scale factor to each side, so \\(PQ = 8\\) cm and \\(QR = 6\\) cm, giving \\(2 × (8 + 6) = 28\\) cm. An enlargement multiplies lengths: \\(PQ = 12\\) cm, \\(QR = 8\\) cm, and the perimeter is \\(40\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(32\\) cm. Doubled only AB, so \\(PQ = 12\\) cm and \\(QR = 4\\) cm, and added \\(2 × (12 + 4) = 32\\) cm. Every side is doubled, \\(QR = 8\\) cm, and \\(2 × (12 + 8) = 40\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The sides of PQRS are \\(2 × 6 = 12\\) cm and \\(2 × 4 = 8\\) cm, and opposite sides are equal, so the perimeter is \\(2 × (12 + 8) = 40\\) cm. (bw: Stage 7 7Gp.06, enlargement by a whole-number scale factor; Stage 8 8Gg.01, a parallelogram has equal opposite sides.)"
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "diagram": "D9_shapeFigure",
+      "stem": "In the figure, ABCD is a rectangle whose diagonals meet at O, and \\(\\angle CAB = 31^{\\circ}\\). Find ∠BOC.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(31^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(90^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(118^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(62^{\\circ}\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(31^{\\circ}\\). Gave the angle in the question, \\(\\angle CAB = 31^{\\circ}\\), as ∠BOC. That angle is at A, and ∠BOC is where the diagonals cross, so it takes the working \\(\\angle BOC = 31^{\\circ} + 31^{\\circ} = 62^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(90^{\\circ}\\). Took a rectangle's diagonals as perpendicular, so \\(\\angle BOC = 90^{\\circ}\\). A rectangle's diagonals cross at right angles only if it is a square, and here \\(\\angle BOC = 62^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(118^{\\circ}\\). Found \\(\\angle AOB = 180^{\\circ} − 31^{\\circ} − 31^{\\circ} = 118^{\\circ}\\) and gave it as ∠BOC. The angle ∠BOC is on a straight line with ∠AOB, so \\(\\angle BOC = 180^{\\circ} − 118^{\\circ} = 62^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The diagonals of a rectangle are equal and bisect each other, so \\(OA = OB\\) and \\(\\angle OBA = \\angle OAB = 31^{\\circ}\\). In triangle AOB, \\(\\angle AOB = 180^{\\circ} − 31^{\\circ} − 31^{\\circ} = 118^{\\circ}\\), and \\(\\angle BOC = 180^{\\circ} − 118^{\\circ} = 62^{\\circ}\\). (bw: Stage 8 8Gg.01 covers the equal, bisecting diagonals of a rectangle; Stage 7 7Gg.13 covers angles on a straight line; extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers the equal base angles of an isosceles triangle.)"
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "A student will construct quadrilateral ABCD step by step, with arcs, from one of four sets of five measurements. Which set does NOT lead to exactly one quadrilateral?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(AB = 5\\) cm, \\(BC = 6\\) cm, \\(CD = 4\\) cm, \\(\\angle ABC = 90^{\\circ}\\) and \\(\\angle BCD = 100^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(CD = 5\\) cm, \\(AC = 9\\) cm and \\(BD = 10\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(AB = 8\\) cm, \\(BC = 5\\) cm, \\(CD = 6\\) cm, \\(DA = 4\\) cm and \\(AC = 14\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(\\angle DAB = 90^{\\circ}\\), \\(\\angle ABC = 100^{\\circ}\\) and \\(\\angle BCD = 80^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(AB = 5\\) cm, \\(BC = 6\\) cm, \\(CD = 4\\) cm, \\(\\angle ABC = 90^{\\circ}\\) and \\(\\angle BCD = 100^{\\circ}\\). Took three sides and two angles as too few to fix a figure. The two angles lie between the sides in turn, so B, C, A and D are drawn one after another, and the set fixes ABCD."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(CD = 5\\) cm, \\(AC = 9\\) cm and \\(BD = 10\\) cm. Took two diagonals as one too many. Triangle ABC has sides \\(6\\), \\(7\\) and \\(9\\) and triangle BCD has sides \\(7\\), \\(5\\) and \\(10\\), and \\(6 + 7 = 13\\) and \\(7 + 5 = 12\\) beat \\(9\\) and \\(10\\), so the set fixes ABCD."
+        },
+        {
+          "label": "C",
+          "text": "Correct. To build triangle ABC on \\(AC = 14\\) cm, the arcs of \\(8\\) cm about A and \\(5\\) cm about C must meet, but \\(8 + 5 = 13\\) is less than \\(14\\), so they miss and the construction fails. No quadrilateral exists, so the set does not give exactly one. The other sets build. (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers how many measurements fix a quadrilateral or its construction.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(AB = 6\\) cm, \\(BC = 7\\) cm, \\(\\angle DAB = 90^{\\circ}\\), \\(\\angle ABC = 100^{\\circ}\\) and \\(\\angle BCD = 80^{\\circ}\\). Took three angles as leaving the size free. Two adjacent sides are given as well, so the arcs and rays meet at one point D, and the set fixes ABCD."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "A quadrilateral ABCD is to have \\(AB = BC = 6\\) cm, \\(\\angle ABC = 60^{\\circ}\\), \\(CD = 4\\) cm and \\(DA = 11\\) cm. Steps \\(1\\) to \\(3\\) are done. Do the arcs of Step 4 meet, so that the construction fixes D? Step 1: Draw \\(AB = 6\\) cm. Step 2: At B build a \\(60^{\\circ}\\) angle with arcs and mark C with \\(BC = 6\\) cm. Step 3: Join AC. Step 4: With centre A radius \\(11\\) cm and centre C radius \\(4\\) cm draw arcs to meet at D.",
+      "options": [
+        {
+          "label": "A",
+          "text": "No: \\(AC = 6\\) cm, and \\(6\\) cm + \\(4\\) cm is less than \\(11\\) cm, so the arcs cannot meet"
+        },
+        {
+          "label": "B",
+          "text": "Yes: \\(AC = 12\\) cm, and \\(4\\) cm + \\(11\\) cm is more than \\(12\\) cm, so the arcs meet"
+        },
+        {
+          "label": "C",
+          "text": "No: a \\(60^{\\circ}\\) angle at B is not enough to fix the position of C"
+        },
+        {
+          "label": "D",
+          "text": "Yes: two arcs drawn from two points always meet"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(AB = BC\\) and \\(\\angle ABC = 60^{\\circ}\\), so the other two angles are \\((180^{\\circ} − 60^{\\circ}) ÷ 2 = 60^{\\circ}\\) each and triangle ABC is equilateral, giving \\(AC = 6\\) cm. The arcs for D meet only if \\(6\\) cm + \\(4\\) cm is more than \\(11\\) cm, and \\(10\\) is less than \\(11\\). (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers whether the arcs of a described construction meet.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Yes: \\(AC = 12\\) cm, and \\(4\\) cm + \\(11\\) cm is more than \\(12\\) cm, so the arcs meet. Added AB and BC to get AC, \\(6 + 6 = 12\\), but triangle ABC has equal sides AB and BC with a \\(60^{\\circ}\\) angle between them, so it is equilateral and \\(AC = 6\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose No: a \\(60^{\\circ}\\) angle at B is not enough to fix the position of C. Reached the right verdict from a false reason, because the angle at B and the length \\(BC = 6\\) cm fix C exactly, and the arcs fail for another reason."
+        },
+        {
+          "label": "D",
+          "text": "Chose Yes: two arcs drawn from two points always meet. Took any two arcs as certain to cross, but arcs meet only when the sum of the two radii is more than the distance between the centres, and here \\(4 + 6 = 10\\) is less than \\(11\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Rhombus ABCD, which is not a square, has side \\(4\\) cm. PQRS is similar to ABCD with scale factor \\(3\\). Which ONE of these statements about PQRS is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "PQRS has \\(2\\) lines of symmetry and a perimeter of \\(28\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "PQRS has \\(2\\) lines of symmetry and a perimeter of \\(48\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "PQRS has \\(2\\) lines of symmetry and a perimeter of \\(16\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "PQRS has \\(4\\) lines of symmetry and a perimeter of \\(48\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose PQRS has \\(2\\) lines of symmetry and a perimeter of \\(28\\) cm. Added the scale factor to each side: \\(4 + 3 = 7\\) and \\(4 × 7 = 28\\), but similar figures multiply the sides, so each side is \\(4 × 3 = 12\\) cm and the perimeter is \\(4 × 12 = 48\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A rhombus has four equal sides, so ABCD has perimeter \\(4 × 4 = 16\\) cm and PQRS has \\(16 × 3 = 48\\) cm. A rhombus that is not a square has \\(2\\) lines of symmetry, and an enlargement keeps them. (bw: Stage 7 7Gg.10, lines of symmetry; Stage 7 7Gp.06 and Stage 8 8Gp.06, lengths after an enlargement.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose PQRS has \\(2\\) lines of symmetry and a perimeter of \\(16\\) cm. Found the perimeter of ABCD and stopped: \\(4 × 4 = 16\\), but PQRS is \\(3\\) times as big, so its perimeter is \\(16 × 3 = 48\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose PQRS has \\(4\\) lines of symmetry and a perimeter of \\(48\\) cm. Gave the rhombus the lines of a square: only a square has \\(4\\), and a rhombus that is not a square has \\(2\\), which an enlargement keeps."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "Which ONE of these statements about quadrilaterals with a \\(70^{\\circ}\\) corner is NOT always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In every rhombus with a \\(70^{\\circ}\\) corner, one diagonal makes \\(35^{\\circ}\\) with a side."
+        },
+        {
+          "label": "B",
+          "text": "In every parallelogram with a \\(70^{\\circ}\\) corner, two corners are \\(110^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "In every kite with a \\(70^{\\circ}\\) corner, the opposite corner is also \\(70^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "In every isosceles trapezium with a \\(70^{\\circ}\\) corner, a second corner is also \\(70^{\\circ}\\)."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose In every rhombus with a \\(70^{\\circ}\\) corner, one diagonal makes \\(35^{\\circ}\\) with a side. Doubted that a diagonal halves the corner. A diagonal of a rhombus bisects the corner it joins, so the diagonal from the \\(70^{\\circ}\\) corner makes \\(70^{\\circ} ÷ 2 = 35^{\\circ}\\) with a side, and the statement is always true."
+        },
+        {
+          "label": "B",
+          "text": "Chose In every parallelogram with a \\(70^{\\circ}\\) corner, two corners are \\(110^{\\circ}\\). Forgot that neighbouring corners add to \\(180^{\\circ}\\). The two neighbours of the \\(70^{\\circ}\\) corner are \\(180^{\\circ} − 70^{\\circ} = 110^{\\circ}\\) each, so two corners are \\(110^{\\circ}\\) every time."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A kite's equal angles are the pair that is not between the equal sides. If the \\(70^{\\circ}\\) corner is in that pair, its opposite corner is \\(70^{\\circ}\\) too, but the \\(70^{\\circ}\\) corner may be the other kind. A kite with corners \\(70^{\\circ}\\), \\(100^{\\circ}\\), \\(90^{\\circ}\\) and \\(100^{\\circ}\\) has \\(70^{\\circ} + 100^{\\circ} = 170^{\\circ}\\), \\(170^{\\circ} + 90^{\\circ} = 260^{\\circ}\\) and \\(260^{\\circ} + 100^{\\circ} = 360^{\\circ}\\), and its corner opposite the \\(70^{\\circ}\\) corner is \\(90^{\\circ}\\). (bw: Stage 8 8Gg.01, the hierarchy of quadrilaterals; Stage 7 7Gg.11, the angles of a quadrilateral add to \\(360^{\\circ}\\).)"
+        },
+        {
+          "label": "D",
+          "text": "Chose In every isosceles trapezium with a \\(70^{\\circ}\\) corner, a second corner is also \\(70^{\\circ}\\). Doubted that the base angles are equal. The equal legs give equal base angles, so the \\(70^{\\circ}\\) corner has a partner of \\(70^{\\circ}\\) at the other end of its parallel side, and the statement is always true."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "In kite ABCD, \\(AB = AD\\) and \\(CB = CD\\), \\(\\angle DAB = 70^{\\circ}\\) and \\(\\angle BCD = 90^{\\circ}\\). A learner finds ∠ABC. Which line contains the first mistake? Line \\(1\\): \\(\\angle ABC = \\angle CDA\\) Line \\(2\\): \\(\\angle ABC + \\angle CDA = 180^{\\circ} − 70^{\\circ} − 90^{\\circ} = 20^{\\circ}\\) Line \\(3\\): \\(\\angle ABC = 20^{\\circ} ÷ 2 = 10^{\\circ}\\) Line \\(4\\): \\(10^{\\circ} + 10^{\\circ} + 70^{\\circ} + 90^{\\circ} = 180^{\\circ}\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (\\(\\angle ABC = \\angle CDA\\))"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) (\\(\\angle ABC + \\angle CDA = 180^{\\circ} − 70^{\\circ} − 90^{\\circ} = 20^{\\circ}\\))"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (\\(\\angle ABC = 20^{\\circ} ÷ 2 = 10^{\\circ}\\))"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (\\(10^{\\circ} + 10^{\\circ} + 70^{\\circ} + 90^{\\circ} = 180^{\\circ}\\))"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (\\(\\angle ABC = \\angle CDA\\)). Doubted the equal angles, expecting the equal pair to be at A and C. A kite's equal angles lie between the unequal sides, which are ∠ABC and ∠CDA, so Line \\(1\\) is correct."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Line \\(2\\) uses \\(180^{\\circ}\\), but the four angles of a quadrilateral total \\(360^{\\circ}\\): \\(\\angle ABC + \\angle CDA = 360^{\\circ} − 70^{\\circ} − 90^{\\circ} = 200^{\\circ}\\). Lines \\(3\\) and \\(4\\) follow from Line \\(2\\), so Line \\(2\\) is the first mistake, and \\(\\angle ABC = 200^{\\circ} ÷ 2 = 100^{\\circ}\\). (bw: Stage 7 7Gg.11, the angle sum of a quadrilateral; a kite's equal angles are extended here beyond Stage 9, as no Stage 7, \\(8\\) or \\(9\\) objective covers them.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\) (\\(\\angle ABC = 20^{\\circ} ÷ 2 = 10^{\\circ}\\)). Blamed the small angle \\(10^{\\circ}\\), but \\(20^{\\circ} ÷ 2 = 10^{\\circ}\\) is correct for the \\(20^{\\circ}\\) written in Line \\(2\\). The wrong total was already written in Line \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (\\(10^{\\circ} + 10^{\\circ} + 70^{\\circ} + 90^{\\circ} = 180^{\\circ}\\)). Blamed the check because a quadrilateral should total \\(360^{\\circ}\\), but \\(10^{\\circ} + 10^{\\circ} + 70^{\\circ} + 90^{\\circ} = 180^{\\circ}\\) is added correctly. The \\(180^{\\circ}\\) came from the wrong total in Line \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "A diagonal property is one of these: equal diagonals, diagonals that bisect each other, diagonals at right angles, or diagonals that bisect the angles. Which ONE statement is NOT always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A rectangle has every diagonal property that a rhombus has."
+        },
+        {
+          "label": "B",
+          "text": "A square has every diagonal property that a rhombus has."
+        },
+        {
+          "label": "C",
+          "text": "A rhombus has every diagonal property that a kite has."
+        },
+        {
+          "label": "D",
+          "text": "A square has every diagonal property that a rectangle has."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A rhombus's diagonals cross at right angles and bisect its angles, and a rectangle's diagonals do neither unless it is a square, so some rectangles lack a rhombus's properties. (bw: Stage 8 8Gg.01 covers the family tree and which properties each family has.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose A square has every diagonal property that a rhombus has. Doubted it because a square's diagonals are equal while a rhombus's are not, mixing up having a property with lacking one. A square is a rhombus, so it has all of a rhombus's diagonal properties."
+        },
+        {
+          "label": "C",
+          "text": "Chose A rhombus has every diagonal property that a kite has. Took the kite as a figure outside the rhombus family and doubted that they share a property. A rhombus is a kite, so it has the kite's perpendicular diagonals."
+        },
+        {
+          "label": "D",
+          "text": "Chose A square has every diagonal property that a rectangle has. Doubted it because a square's diagonals also cross at right angles, as if extra properties took the old ones away. A square is a rectangle, so it keeps all of a rectangle's diagonal properties."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A student argues that \\(AB = 6\\) cm, \\(BC = 8\\) cm, \\(\\angle ABC = 80^{\\circ}\\), \\(\\angle BCD = 100^{\\circ}\\) and \\(\\angle CDA = 70^{\\circ}\\) fix one quadrilateral ABCD. Which line contains the first mistake? Line \\(1\\): ∠DAB is the fourth angle of ABCD Line \\(2\\): \\(\\angle DAB = 360^{\\circ} − 80^{\\circ} − 100^{\\circ} − 70^{\\circ} = 100^{\\circ}\\) Line \\(3\\): AB, BC and the angles at A, B and C are now known Line \\(4\\): Two adjacent sides and three angles fix one quadrilateral, so ABCD is fixed",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (∠DAB is the fourth angle of ABCD)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(4\\) (Two adjacent sides and three angles fix one quadrilateral, so ABCD is fixed)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (AB, BC and the angles at A, B and C are now known)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(2\\) (\\(\\angle DAB = 360^{\\circ} − 80^{\\circ} − 100^{\\circ} − 70^{\\circ} = 100^{\\circ}\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (∠DAB is the fourth angle of ABCD). Doubted naming ∠DAB as the fourth angle, but the angles at B, C and D are given, so the one left is ∠DAB. The slip comes later, in the sum."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(4\\) (Two adjacent sides and three angles fix one quadrilateral, so ABCD is fixed). Doubted the rule, but two adjacent sides with three angles do fix a quadrilateral. The first mistake is the sum in Line \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\) (AB, BC and the angles at A, B and C are now known). Blamed saying the angles at A, B and C are known, but that follows from Line \\(2\\) as written. The first slip is the sum in Line \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The sum is the first mistake: \\(80^{\\circ} + 100^{\\circ} + 70^{\\circ} = 250^{\\circ}\\) and \\(360^{\\circ} − 250^{\\circ} = 110^{\\circ}\\), so \\(\\angle DAB = 110^{\\circ}\\), not \\(100^{\\circ}\\). Lines \\(3\\) and \\(4\\) follow from Line \\(2\\) as written, and two adjacent sides with three angles do fix a quadrilateral. (bw: Stage 7 7Gg.11 for the angle sum of a quadrilateral; that two adjacent sides and three angles fix one quadrilateral is extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers it.)"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "A rhombus ABCD with side \\(6\\) cm is built in the steps below. Which pair gives the length of diagonal AC and the size of ∠BAD? Step 1: Draw \\(BC = 6\\) cm. Step 2: With centres B and C and radius \\(6\\) cm draw arcs above BC meeting at A. Step 3: With centres A and C and radius \\(6\\) cm draw arcs meeting at D, on the other side of AC from B. Step 4: Join AB, CD and DA.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(AC = 6\\) cm and \\(\\angle BAD = 120^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(AC = 6\\) cm and \\(\\angle BAD = 90^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(AC = 12\\) cm and \\(\\angle BAD = 120^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(AC = 6\\) cm and \\(\\angle BAD = 60^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Triangle ABC has \\(AB = BC = AC = 6\\) cm, so \\(AC = 6\\) cm and \\(\\angle ABC = 60^{\\circ}\\). Adjacent angles of a rhombus sum to \\(180^{\\circ}\\), so \\(\\angle BAD = 180^{\\circ} − 60^{\\circ} = 120^{\\circ}\\). (bw: Stage 7 7Gg.13 for co-interior angles summing to \\(180^{\\circ}\\); extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers the construction of a rhombus from arcs.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(AC = 6\\) cm and \\(\\angle BAD = 90^{\\circ}\\). Took the \\(60^{\\circ}\\) angle of the equilateral triangle as a right angle, so that adjacent angles shared \\(180^{\\circ}\\) as \\(90^{\\circ}\\) each. \\(\\angle ABC = 60^{\\circ}\\) makes \\(\\angle BAD = 180^{\\circ} − 60^{\\circ} = 120^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(AC = 12\\) cm and \\(\\angle BAD = 120^{\\circ}\\). Added the two sides BC and CD to get the diagonal, \\(6 + 6 = 12\\), but AC is the third side of triangle ABC, which has equal sides. \\(AC = 6\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(AC = 6\\) cm and \\(\\angle BAD = 60^{\\circ}\\). Took the adjacent angle as equal to ∠ABC, but only opposite angles of a rhombus are equal. Adjacent angles sum to \\(180^{\\circ}\\), so \\(\\angle BAD = 180^{\\circ} − 60^{\\circ} = 120^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "Rhombus ABCD has side \\(14\\) cm, and its diagonals meet at O with \\(AO = 8\\) cm. Rhombus PQRS is similar to ABCD, with PR matching AC and \\(PR = 40\\) cm. What is the side of PQRS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(38\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(70\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(35\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(38\\) cm. Found that the diagonal grew by \\(40 − 16 = 24\\) and added that to the side, \\(14 + 24 = 38\\), but similar figures grow by a scale factor and not by a fixed amount. The side is \\(14 × 5 ÷ 2 = 35\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(28\\) cm. Read the ratio \\(2 : 5\\) and multiplied the side by the first number, \\(14 × 2 = 28\\), but the side must grow in the same ratio as the diagonal: \\(14 ÷ 2 × 5 = 35\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(70\\) cm. Took \\(AO = 8\\) cm as the whole diagonal, so the ratio was \\(8 : 40 = 1 : 5\\) and the side became \\(14 × 5 = 70\\). The diagonals bisect each other, so \\(AC = 2 × 8 = 16\\) cm and the ratio is \\(2 : 5\\), giving \\(35\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The diagonals of a rhombus bisect each other, so \\(AC = 2 × 8 = 16\\) cm. Then AC : \\(PR = 16\\) : \\(40 = 2 : 5\\), and the sides are in the same ratio, so the side is \\(14 ÷ 2 × 5 = 35\\) cm. (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers similar quadrilaterals.)"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "Which ONE of these statements about quadrilaterals is always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Sides of \\(3\\) cm, \\(4\\) cm, \\(5\\) cm and \\(13\\) cm can form a quadrilateral."
+        },
+        {
+          "label": "B",
+          "text": "A parallelogram with sides \\(8\\) cm and \\(5\\) cm and one angle of \\(70^{\\circ}\\) can be drawn in only one way, with corners \\(70^{\\circ}\\), \\(110^{\\circ}\\), \\(70^{\\circ}\\) and \\(110^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "A rectangle with a perimeter of \\(30\\) cm can be drawn in only one way."
+        },
+        {
+          "label": "D",
+          "text": "A square with a perimeter of \\(28\\) cm can be drawn in only one way, and its side is \\(14\\) cm."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Sides of \\(3\\) cm, \\(4\\) cm, \\(5\\) cm and \\(13\\) cm can form a quadrilateral. Compared \\(13\\) cm with each shorter side one at a time and never added them. The other three sides add to \\(12\\) cm, since \\(3 + 4 = 7\\) and \\(7 + 5 = 12\\), and \\(12\\) is less than \\(13\\), so the sides cannot close up."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Two sides and the angle between them are \\(3\\) measurements, which fix a parallelogram. Neighbouring corners add to \\(180^{\\circ}\\), so the neighbour of the \\(70^{\\circ}\\) corner is \\(180^{\\circ} − 70^{\\circ} = 110^{\\circ}\\), and opposite corners are equal, giving \\(70^{\\circ}\\), \\(110^{\\circ}\\), \\(70^{\\circ}\\) and \\(110^{\\circ}\\). (bw: Stage 8 8Gg.01, the hierarchy of quadrilaterals; extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers how many measurements fix a quadrilateral.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose A rectangle with a perimeter of \\(30\\) cm can be drawn in only one way. Counted the perimeter as enough, but it is one measurement and a rectangle needs two. A rectangle \\(10\\) cm by \\(5\\) cm has \\(10 + 5 = 15\\) and one \\(9\\) cm by \\(6\\) cm has \\(9 + 6 = 15\\), and both have a perimeter of \\(30\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Chose A square with a perimeter of \\(28\\) cm can be drawn in only one way, and its side is \\(14\\) cm. Divided the perimeter by \\(2\\), \\(28 ÷ 2 = 14\\), as if it were two sides. A square has four equal sides, so its side is \\(28 ÷ 4 = 7\\) cm, not \\(14\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "diagram": "D20_shapeFigure",
+      "stem": "In the figure, ABCD is an isosceles trapezium with AB ∥ DC and \\(AD = BC\\). \\(\\angle ADC = 120^{\\circ}\\) and \\(\\angle DBA = 38^{\\circ}\\). What is ∠ACB?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(22^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(98^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(82^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(142^{\\circ}\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(22^{\\circ}\\). Took ∠ABC as \\(120^{\\circ}\\), the same as ∠ADC, so \\(180^{\\circ} − 120^{\\circ} − 38^{\\circ} = 22^{\\circ}\\). The equal base angles of an isosceles trapezium are \\(\\angle ABC = \\angle DAB = 60^{\\circ}\\), so \\(\\angle ACB = 180^{\\circ} − 60^{\\circ} − 38^{\\circ} = 82^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(98^{\\circ}\\). Added ∠ABC and the \\(38^{\\circ}\\) angle, \\(60^{\\circ} + 38^{\\circ} = 98^{\\circ}\\), and stopped. That is the sum of two angles of triangle ABC, and the third angle is what is left of \\(180^{\\circ}\\): \\(180^{\\circ} − 98^{\\circ} = 82^{\\circ}\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. AB ∥ DC, so \\(\\angle DAB = 180^{\\circ} − 120^{\\circ} = 60^{\\circ}\\), and the base angles are equal, so \\(\\angle ABC = 60^{\\circ}\\). The trapezium is symmetrical, so the reflection swaps A with B and D with C, and \\(\\angle CAB = \\angle DBA = 38^{\\circ}\\). In triangle ABC, \\(\\angle ACB = 180^{\\circ} − 60^{\\circ} − 38^{\\circ} = 82^{\\circ}\\). (bw: Stage 7 7Gg.13 for the co-interior angles; Stage 9 Chapter 5, angle calculations, for the angles of a triangle; the equal base angles and the symmetry of an isosceles trapezium are extended here beyond Stage 9, as no Stage 7, \\(8\\) or \\(9\\) objective covers them.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(142^{\\circ}\\). Used only the \\(38^{\\circ}\\) angle, \\(180^{\\circ} − 38^{\\circ} = 142^{\\circ}\\), and ignored \\(\\angle ABC = 60^{\\circ}\\). Triangle ABC has three angles, so \\(\\angle ACB = 180^{\\circ} − 60^{\\circ} − 38^{\\circ} = 82^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "diagram": "D21_shapeFigure",
+      "stem": "In the figure, ABCD has exactly two lines of symmetry. Which ONE fact about its diagonals would show that ABCD is a rhombus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The diagonals are equal in length."
+        },
+        {
+          "label": "B",
+          "text": "A diagonal cuts the angles at its ends in half."
+        },
+        {
+          "label": "C",
+          "text": "The diagonals bisect each other."
+        },
+        {
+          "label": "D",
+          "text": "The diagonals divide ABCD into four triangles."
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose The diagonals are equal in length. Picked the fact that shows the rectangle instead of the rhombus. A figure with two lines of symmetry and equal diagonals is a rectangle, so this fact shows the other candidate."
+        },
+        {
+          "label": "B",
+          "text": "Correct. Exactly two lines of symmetry leave a rectangle or a rhombus (a kite has \\(1\\) line, a parallelogram \\(0\\) and a square \\(4\\)). A rhombus's diagonals cut its angles in half and a rectangle's do not, so this fact shows a rhombus. (bw: Stage 7 7Gg.10 covers counting lines of symmetry; Stage 8 8Gg.01 covers the diagonals of a rhombus.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose The diagonals bisect each other. Took bisecting diagonals as a rhombus mark, but both a rectangle and a rhombus have them, so the fact cannot show which one ABCD is."
+        },
+        {
+          "label": "D",
+          "text": "Chose The diagonals divide ABCD into four triangles. Used a fact that holds for any quadrilateral with straight sides and both diagonals inside, so a rectangle has it too and it cannot show a rhombus."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A quadrilateral has four equal sides and four equal angles. How many more measurements does a general quadrilateral need than this one?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\) measurements"
+        },
+        {
+          "label": "B",
+          "text": "\\(3\\) measurements"
+        },
+        {
+          "label": "C",
+          "text": "\\(5\\) measurements"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\) measurements"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Four equal angles add to \\(360^{\\circ}\\), so each is \\(90^{\\circ}\\), and with four equal sides it is a square. A square is fixed by its side, \\(1\\) measurement, and a general quadrilateral needs \\(5\\), so \\(5 − 1 = 4\\) more. (bw: Stage 8 8Gg.01 for naming a square from its properties; how many measurements fix it is extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers it.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(3\\) measurements. Named the quadrilateral a rhombus because of its four equal sides, which needs \\(2\\), and worked out \\(5 − 2 = 3\\). The four equal angles make it a square, which needs \\(1\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(5\\) measurements. Gave the number for a general quadrilateral, \\(5\\), and did not take away what the named quadrilateral needs. It needs some measurements too, so the difference is smaller."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\) measurements. Named the quadrilateral from its right angles as a rectangle and gave its own \\(2\\) measurements, instead of the difference. A square needs \\(1\\), and \\(5 − 1 = 4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "A learner builds quadrilateral ABCD with \\(AB = 4\\) cm, \\(BC = 6\\) cm, \\(\\angle ABC = 90^{\\circ}\\), \\(CD = 5\\) cm and \\(DA = 7\\) cm, with no corner pointing inwards. Which line contains the first mistake? Line \\(1\\): \\(BC = 6\\) cm is drawn, with a perpendicular at B. Line \\(2\\): A is marked on the perpendicular with \\(BA = 4\\) cm. Line \\(3\\): D is the meeting point of the arcs, \\(7\\) cm from A and \\(5\\) cm from C, on the same side of AC as B. Line \\(4\\): \\(AD = 7\\) cm and \\(CD = 5\\) cm, so ABCD is drawn.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(2\\) (A is marked on the perpendicular with \\(BA = 4\\) cm)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(4\\) (\\(AD = 7\\) cm and \\(CD = 5\\) cm, so ABCD is drawn)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (D is the meeting point of the arcs, \\(7\\) cm from A and \\(5\\) cm from C, on the same side of AC as B)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(1\\) (\\(BC = 6\\) cm is drawn, with a perpendicular at B)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(2\\) (A is marked on the perpendicular with \\(BA = 4\\) cm). Doubted the length BA, but \\(AB = 4\\) cm is given, so marking A at \\(4\\) cm from B along the perpendicular is correct."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(4\\) (\\(AD = 7\\) cm and \\(CD = 5\\) cm, so ABCD is drawn). Placed the fault one step late, because both lengths in Line \\(4\\) are true of either meeting point of the arcs. The wrong choice was made in Line \\(3\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The arcs meet at two points, and for a quadrilateral with no inward corner D must lie on the opposite side of AC from B. Line \\(3\\) takes the point on B's side. (bw: extended here beyond Stage 9; no Stage 7, \\(8\\) or \\(9\\) objective covers choosing between the two meeting points of a described construction.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(1\\) (\\(BC = 6\\) cm is drawn, with a perpendicular at B). Doubted starting with BC, but \\(BC = 6\\) cm and \\(\\angle ABC = 90^{\\circ}\\) are given, so Line \\(1\\) is a correct start."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "diagram": "D24_shapeFigure",
+      "stem": "In the figure, ABCD is a rhombus with \\(\\angle DAB = 60^{\\circ}\\) and diagonal \\(BD = 4\\) cm. An enlargement by scale factor \\(2\\) about O maps ABCD onto PQRS. What is the perimeter of PQRS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(16\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(24\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(64\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(32\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(16\\) cm. Found the side of ABCD, \\(4\\) cm, and its perimeter \\(4 × 4 = 16\\), and did not enlarge. The sides of PQRS are \\(4 × 2 = 8\\) cm, so its perimeter is \\(4 × 8 = 32\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(24\\) cm. Added the scale factor to the side, \\(4 + 2 = 6\\), and took \\(4 × 6 = 24\\), but an enlargement multiplies lengths. The side of PQRS is \\(4 × 2 = 8\\) cm and its perimeter is \\(32\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(64\\) cm. Found the perimeter of ABCD, \\(16\\) cm, and multiplied it by \\(2\\) twice, \\(16 × 2 × 2 = 64\\), using the square of the scale factor. The perimeter is enlarged once: \\(16 × 2 = 32\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. \\(AB = AD\\) and \\(\\angle DAB = 60^{\\circ}\\), so \\(\\angle ABD = \\angle ADB\\) = \\((180^{\\circ} − 60^{\\circ}) ÷ 2 = 60^{\\circ}\\), triangle ABD is equilateral and \\(AB = BD = 4\\) cm. The sides of PQRS are \\(4 × 2 = 8\\) cm, and the perimeter is \\(4 × 8 = 32\\) cm. (bw: Stage 7 7Gp.06 and Stage 8 8Gp.06, image lengths after an enlargement; the equilateral triangle in a \\(60^{\\circ}\\) rhombus is extended here beyond Stage 9, as no Stage 7, \\(8\\) or \\(9\\) objective covers it.)"
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "A pupil tests four claims about quadrilaterals that each have a side or a diagonal of a stated length. Which ONE claim is NOT always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "In every parallelogram with a side of \\(6\\) cm, another side is also \\(6\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Every rhombus with a side of \\(6\\) cm has a perimeter of \\(24\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "In every rectangle with a diagonal of \\(12\\) cm, the other diagonal is also \\(12\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "In every kite with a side of \\(6\\) cm, the opposite side is also \\(6\\) cm."
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose In every parallelogram with a side of \\(6\\) cm, another side is also \\(6\\) cm. Thought only a rhombus repeats a side length. A parallelogram has equal opposite sides, so the side opposite the \\(6\\) cm side is \\(6\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose Every rhombus with a side of \\(6\\) cm has a perimeter of \\(24\\) cm. Added the side to the number of sides, \\(6 + 4 = 10\\), and so judged \\(24\\) cm wrong. Four equal sides of \\(6\\) cm give \\(6 × 4 = 24\\), so the claim is always true."
+        },
+        {
+          "label": "C",
+          "text": "Chose In every rectangle with a diagonal of \\(12\\) cm, the other diagonal is also \\(12\\) cm. Mixed up equal diagonals with perpendicular diagonals and thought the other diagonal could differ. Every rectangle has equal diagonals, so the other is \\(12\\) cm too."
+        },
+        {
+          "label": "D",
+          "text": "Correct. In a kite the equal sides are next to each other. A kite with sides \\(6\\) cm, \\(9\\) cm, \\(9\\) cm and \\(6\\) cm has the side opposite a \\(6\\) cm side equal to \\(9\\) cm, so the claim fails; only the rhombus has opposite sides equal. (bw: earlier in this chapter the same skill was used for finding the statement that is not always true.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "diagram": "R2_shapeFigure",
+      "stem": "A tile PQRS in the figure is a rhombus. Its diagonal PR makes ∠QPR = \\((2x + 11)\\)°, and the opposite corner is ∠QRS = \\((5x + 1)\\)°. What is ∠RQS?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(106^{\\circ}\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(37^{\\circ}\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(53^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(148^{\\circ}\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(106^{\\circ}\\). Found \\(\\angle SPQ = 4 × 21 + 22 = 106^{\\circ}\\), the angle at P, instead of the angle at Q. \\(\\angle PQR = 180^{\\circ} − 106^{\\circ} = 74^{\\circ}\\), and \\(\\angle RQS = 74^{\\circ} ÷ 2 = 37^{\\circ}\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The diagonal PR bisects ∠SPQ, so \\(\\angle SPQ = 2\\) × \\((2x + 11) = 4x + 22\\), and opposite angles of a rhombus are equal, so \\(4x + 22 = 5x + 1\\) and \\(x = 21\\). Then \\(\\angle SPQ = 4 × 21 + 22 = 106^{\\circ}\\), the adjacent angle is \\(\\angle PQR = 180^{\\circ} − 106^{\\circ} = 74^{\\circ}\\), and QS bisects it, so \\(\\angle RQS = 74^{\\circ} ÷ 2 = 37^{\\circ}\\). (bw: earlier in this chapter the same skill was used for angles written in \\(x\\) on a rhombus.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(53^{\\circ}\\). Halved ∠SPQ, \\(106^{\\circ} ÷ 2 = 53^{\\circ}\\), on the wrong side of the rhombus. ∠RQS belongs to the angle at Q: \\(\\angle PQR = 180^{\\circ} − 106^{\\circ} = 74^{\\circ}\\), and QS bisects it, so \\(\\angle RQS = 74^{\\circ} ÷ 2 = 37^{\\circ}\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(148^{\\circ}\\). Doubled ∠PQR instead of halving it, \\(2\\) × \\(74^{\\circ} = 148^{\\circ}\\). A diagonal splits an angle into two equal parts, so \\(\\angle RQS = 74^{\\circ} ÷ 2 = 37^{\\circ}\\)."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "diagram": "R3_shapeFigure",
+      "stem": "A tile maker enlarges the rhombus tile in the figure by scale factor \\(5\\) for a floor design. The tile has diagonals \\(AC = 24\\) cm and \\(BD = 10\\) cm. How long is one side of the enlarged rhombus?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(65\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "\\(60\\) cm"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\) cm. Found the side of the tile, \\(13\\) cm, and then added the scale factor, \\(13 + 5 = 18\\) cm, instead of multiplying. Enlarging by a scale factor multiplies every length, so the side is \\(13 × 5 = 65\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\) cm. Joined the whole diagonals as the legs of a right triangle, \\(10^{2} + 24^{2} = 676 = 26^{2}\\), and never enlarged. The legs are the halves \\(5\\) cm and \\(12\\) cm, so the tile side is \\(13\\) cm and the enlarged side is \\(13 × 5 = 65\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The halves are \\(24 ÷ 2 = 12\\) cm and \\(10 ÷ 2 = 5\\) cm, so the tile side is \\(13\\) cm \\((5^{2} + 12^{2} = 169 = 13^{2})\\). Multiplying by the scale factor gives \\(13 × 5 = 65\\) cm. (bw: earlier in this chapter the same skill was used for linking half-diagonals and a side with a whole-number triple.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(60\\) cm. Read the longer half-diagonal, \\(12\\) cm, as the side of the tile and enlarged it, \\(12 × 5 = 60\\) cm. The side slants across from one half-diagonal to the other, so it is \\(13\\) cm and the enlarged side is \\(13 × 5 = 65\\) cm."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "Four pupils each plan to draw quadrilateral ABCD from five measurements, using a ruler, compasses and a protractor. Exactly one plan can never be completed. Which plan is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(AB = 9\\) cm, \\(BC = 12\\) cm, \\(CD = 8\\) cm, \\(AC = 15\\) cm and \\(BD = 21\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "\\(AB = 11\\) cm, \\(BC = 9\\) cm, \\(CD = 10\\) cm, \\(DA = 8\\) cm and \\(BD = 12\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "\\(AB = 6\\) cm, \\(BC = 9\\) cm, \\(CD = 7\\) cm, \\(\\angle ABC = 80^{\\circ}\\) and \\(\\angle BCD = 110^{\\circ}\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(AB = 7\\) cm, \\(BC = 10\\) cm, \\(\\angle DAB = 100^{\\circ}\\), \\(\\angle ABC = 85^{\\circ}\\) and \\(\\angle BCD = 90^{\\circ}\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The diagonals make triangle ABC with sides \\(9\\), \\(12\\) and \\(15\\), which can be built since \\(9 + 12 = 21\\) is more than \\(15\\), and triangle BCD with sides \\(12\\), \\(8\\) and \\(21\\), which cannot since \\(12 + 8 = 20\\) is less than \\(21\\). The arcs for D miss each other, so the drawing cannot be completed. (bw: earlier in this chapter the same skill was used for finding the set of five that does not fix a quadrilateral.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(AB = 11\\) cm, \\(BC = 9\\) cm, \\(CD = 10\\) cm, \\(DA = 8\\) cm and \\(BD = 12\\) cm. Took the diagonal BD as useless without the other diagonal. Triangle ABD has sides \\(11\\), \\(8\\) and \\(12\\) and triangle BCD has sides \\(9\\), \\(10\\) and \\(12\\), and \\(11 + 8 = 19\\) and \\(9 + 10 = 19\\) both beat \\(12\\), so BD alone is enough."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(AB = 6\\) cm, \\(BC = 9\\) cm, \\(CD = 7\\) cm, \\(\\angle ABC = 80^{\\circ}\\) and \\(\\angle BCD = 110^{\\circ}\\). Added the two angles, \\(80^{\\circ} + 110^{\\circ} = 190^{\\circ}\\), and took a total above \\(180^{\\circ}\\) as impossible. That limit belongs to angles on a straight line, and here the angles lie between the sides in turn, so the plan builds one quadrilateral."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(AB = 7\\) cm, \\(BC = 10\\) cm, \\(\\angle DAB = 100^{\\circ}\\), \\(\\angle ABC = 85^{\\circ}\\) and \\(\\angle BCD = 90^{\\circ}\\). Thought the fourth angle ∠CDA had to be given as well. The three angles add to \\(100^{\\circ} + 85^{\\circ} + 90^{\\circ} = 275^{\\circ}\\), so \\(\\angle CDA = 360^{\\circ} − 275^{\\circ} = 85^{\\circ}\\) follows, and two adjacent sides with three angles fix one quadrilateral."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A gate frame PQRS is to have \\(PQ = QR = 9\\) cm, \\(RS = 5\\) cm and \\(SP = 6\\) cm, with S on the side of PR away from Q. Steps \\(1\\) to \\(3\\) are done. Do the arcs of Step 4 meet, so that the construction fixes S? Step 1: Draw \\(PQ = 9\\) cm. Step 2: At P and at Q build \\(60^{\\circ}\\) angles above PQ with arcs, and let their arms meet at R. Step 3: Join PR and QR. Step 4: With centre P radius \\(6\\) cm and centre R radius \\(5\\) cm draw arcs to meet at S.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes: \\(PR = 9\\) cm, and \\(5\\) cm + \\(6\\) cm is more than \\(9\\) cm, so the arcs meet"
+        },
+        {
+          "label": "B",
+          "text": "No: \\(5\\) cm is less than \\(PR = 9\\) cm, so the arc from R cannot reach the arc from P"
+        },
+        {
+          "label": "C",
+          "text": "No: \\(5\\) cm + \\(6\\) cm is not equal to \\(PR = 9\\) cm, so the arcs cannot meet"
+        },
+        {
+          "label": "D",
+          "text": "No: two arcs from P and R meet at two points, so S is not fixed"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The angles at P and Q are \\(60^{\\circ}\\), so the angle at R is \\(180^{\\circ} − 60^{\\circ} − 60^{\\circ} = 60^{\\circ}\\) and triangle PQR is equilateral, giving \\(PR = 9\\) cm. Then \\(5\\) cm + \\(6\\) cm = \\(11\\) cm is more than \\(9\\) cm, so the arcs meet. (bw: earlier in this chapter the same skill was used for deciding whether the arcs of a construction meet.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose No: \\(5\\) cm is less than \\(PR = 9\\) cm, so the arc from R cannot reach the arc from P. Compared one radius with the distance between the centres, but the two radii add: \\(5 + 6 = 11\\) is more than \\(9\\), so the arcs overlap and meet."
+        },
+        {
+          "label": "C",
+          "text": "Chose No: \\(5\\) cm + \\(6\\) cm is not equal to \\(PR = 9\\) cm, so the arcs cannot meet. Tested for equality of the radii sum and the distance, \\(5 + 6 = 11\\), but arcs meet whenever the sum is more than the distance, and \\(11\\) is more than \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose No: two arcs from P and R meet at two points, so S is not fixed. Counted the two meeting points as a failure, but one lies on each side of PR and the frame takes the stated one, so S is fixed."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "A rectangle tile ABCD that is not a square measures \\(3\\) cm by \\(5\\) cm. A similar tile PQRS is made with scale factor \\(2\\). Which ONE statement about PQRS is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "PQRS has rotational order \\(2\\) and a perimeter of \\(64\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "PQRS has rotational order \\(2\\) and a perimeter of \\(32\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "PQRS has rotational order \\(4\\) and a perimeter of \\(32\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "PQRS has rotational order \\(1\\) and a perimeter of \\(32\\) cm"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose PQRS has rotational order \\(2\\) and a perimeter of \\(64\\) cm. Doubled twice for the perimeter: \\(16 × 2 × 2 = 64\\), but only the lengths are doubled once, so the perimeter is \\(16 × 2 = 32\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Correct. ABCD has perimeter \\(2 × (3 + 5) = 16\\) cm, so PQRS has \\(16 × 2 = 32\\) cm. A rectangle that is not a square has rotational order \\(2\\), and an enlargement keeps it. (bw: earlier in this chapter the same skill was used for the symmetry and perimeter of an enlarged rhombus.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose PQRS has rotational order \\(4\\) and a perimeter of \\(32\\) cm. Gave the rectangle the order of a square: only a square fits after each quarter-turn, and a rectangle that is not a square has order \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose PQRS has rotational order \\(1\\) and a perimeter of \\(32\\) cm. Took the rectangle for a shape with no turn symmetry: a half-turn about its centre fits it onto itself, so the order is \\(2\\) and the order stays \\(2\\) after enlarging."
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "A craftsman wants one exact frame from as few measurements as possible. Which of these claims about frames holds in every case?",
+      "options": [
+        {
+          "label": "A",
+          "text": "A rhombus with a diagonal of \\(10\\) cm makes exactly one frame."
+        },
+        {
+          "label": "B",
+          "text": "Corners of \\(60^{\\circ}\\), \\(80^{\\circ}\\), \\(100^{\\circ}\\) and \\(130^{\\circ}\\) can be the four corners of a frame."
+        },
+        {
+          "label": "C",
+          "text": "A rectangle with sides \\(8\\) cm and \\(6\\) cm makes exactly one frame, and its perimeter is \\(28\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "A kite with sides \\(5\\) cm and \\(8\\) cm makes exactly one frame."
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A rhombus with a diagonal of \\(10\\) cm makes exactly one frame. Used one diagonal and forgot that a rhombus needs a second measurement. A narrow rhombus and a wide one can share a diagonal of \\(10\\) cm, so the frame is not fixed."
+        },
+        {
+          "label": "B",
+          "text": "Chose Corners of \\(60^{\\circ}\\), \\(80^{\\circ}\\), \\(100^{\\circ}\\) and \\(130^{\\circ}\\) can be the four corners of a frame. Never added the corners. \\(60^{\\circ} + 80^{\\circ} = 140^{\\circ}\\), \\(140^{\\circ} + 100^{\\circ} = 240^{\\circ}\\) and \\(240^{\\circ} + 130^{\\circ} = 370^{\\circ}\\), but the four corners of a frame add to \\(360^{\\circ}\\), so they cannot fit."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A rectangle has four right angles and equal opposite sides, so its length \\(8\\) cm and breadth \\(6\\) cm, \\(2\\) measurements, fix every side and angle. Its perimeter is \\(8 + 6 = 14\\), then \\(14 × 2 = 28\\) cm. (bw: earlier in this chapter the same skill was used for the measurements that fix a quadrilateral.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose A kite with sides \\(5\\) cm and \\(8\\) cm makes exactly one frame. Used the two side lengths and left out the angle between the equal sides. The kite can open to different angles, so a third measurement is needed."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "In kite ABCD, \\(AB = AD\\) and \\(CB = CD\\), \\(\\angle ABC = 110^{\\circ}\\) and \\(\\angle BCD = 60^{\\circ}\\). A learner finds ∠DAB. Which line contains the first mistake? Line \\(1\\): \\(\\angle CDA = \\angle ABC = 110^{\\circ}\\) Line \\(2\\): \\(110^{\\circ} + 110^{\\circ} + 60^{\\circ} = 280^{\\circ}\\) Line \\(3\\): \\(\\angle DAB = 280^{\\circ} − 180^{\\circ} = 100^{\\circ}\\) Line \\(4\\): \\(100^{\\circ} − 60^{\\circ} = 40^{\\circ}\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (\\(\\angle CDA = \\angle ABC = 110^{\\circ}\\))"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) (\\(110^{\\circ} + 110^{\\circ} + 60^{\\circ} = 280^{\\circ}\\))"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(4\\) (\\(100^{\\circ} − 60^{\\circ} = 40^{\\circ}\\))"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(3\\) (\\(\\angle DAB = 280^{\\circ} − 180^{\\circ} = 100^{\\circ}\\))"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (\\(\\angle CDA = \\angle ABC = 110^{\\circ}\\)). Expected ∠CDA to match ∠DAB, as in a parallelogram. A kite's equal angles lie between the unequal sides, which are ∠ABC and ∠CDA, so Line \\(1\\) is correct."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\) (\\(110^{\\circ} + 110^{\\circ} + 60^{\\circ} = 280^{\\circ}\\)). Doubted that only three angles are added, expecting all four. ∠DAB is the unknown, so the three known angles add to \\(280^{\\circ}\\) and Line \\(2\\) is correct."
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(4\\) (\\(100^{\\circ} − 60^{\\circ} = 40^{\\circ}\\)). Blamed the last line because \\(40^{\\circ}\\) looks an odd result, but \\(100^{\\circ} − 60^{\\circ} = 40^{\\circ}\\) is subtracted correctly for the values above. The error began in Line \\(3\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The four angles of a quadrilateral total \\(360^{\\circ}\\), so Line \\(3\\) should read \\(\\angle DAB = 360^{\\circ} − 280^{\\circ} = 80^{\\circ}\\); it used \\(180^{\\circ}\\) and took the difference. Line \\(4\\) only subtracts the values written before it. (bw: earlier in this chapter the same skill was used for the first mistake in an angle chain.)"
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "A signboard maker lists four claims about diagonals. A claim is not always true if some figure of that kind makes it false. Which ONE claim is NOT always true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Every kite has diagonals that bisect its angles."
+        },
+        {
+          "label": "B",
+          "text": "Every square has diagonals that cross at right angles and are equal."
+        },
+        {
+          "label": "C",
+          "text": "Every rhombus has diagonals that bisect its angles."
+        },
+        {
+          "label": "D",
+          "text": "Every rectangle has diagonals that bisect each other and are equal."
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. In a kite only the diagonal through the corners where the equal sides meet bisects the angles at its ends, and the other diagonal bisects none, so a kite does not always have diagonals that bisect its angles. (bw: earlier in this chapter the same skill was used for finding which diagonal statement is not always true.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Every square has diagonals that cross at right angles and are equal. Took the two facts as belonging to different figures, perpendicular to the rhombus and equal to the rectangle. A square is both, so it has both and the claim is always true."
+        },
+        {
+          "label": "C",
+          "text": "Chose Every rhombus has diagonals that bisect its angles. Took angle-bisecting diagonals as a fact about squares only. Each diagonal of a rhombus cuts the angles at its ends in half, so the claim is always true."
+        },
+        {
+          "label": "D",
+          "text": "Chose Every rectangle has diagonals that bisect each other and are equal. Doubted that both facts hold together, as if equal diagonals could not bisect each other. A rectangle's diagonals are equal and bisect each other, so the claim is always true."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A student argues that \\(AB = 7\\) cm, \\(BC = 9\\) cm, \\(\\angle DAB = 95^{\\circ}\\), \\(\\angle ABC = 85^{\\circ}\\) and \\(\\angle BCD = 110^{\\circ}\\) fix one quadrilateral ABCD. Which line contains the first mistake? Line \\(1\\): ∠DAB, ∠ABC and ∠BCD are all known Line \\(2\\): They add to \\(95^{\\circ} + 85^{\\circ} + 110^{\\circ} = 290^{\\circ}\\) Line \\(3\\): So \\(\\angle CDA = 360^{\\circ} − 290^{\\circ} = 80^{\\circ}\\) Line \\(4\\): So AB, BC and these three angles fix one quadrilateral",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(1\\) (∠DAB, ∠ABC and ∠BCD are all known)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) (They add to \\(95^{\\circ} + 85^{\\circ} + 110^{\\circ} = 290^{\\circ}\\))"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (So \\(\\angle CDA = 360^{\\circ} − 290^{\\circ} = 80^{\\circ}\\))"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(4\\) (So AB, BC and these three angles fix one quadrilateral)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(1\\) (∠DAB, ∠ABC and ∠BCD are all known). Doubted that the three angles are known, but all three are given in the question, so Line \\(1\\) is true."
+        },
+        {
+          "label": "B",
+          "text": "Chose Line \\(2\\) (They add to \\(95^{\\circ} + 85^{\\circ} + 110^{\\circ} = 290^{\\circ}\\)). Suspected the addition, but \\(95^{\\circ} + 85^{\\circ} = 180^{\\circ}\\) and \\(180^{\\circ} + 110^{\\circ} = 290^{\\circ}\\), so Line \\(2\\) is true."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Line \\(3\\) is the first mistake: \\(360^{\\circ} − 290^{\\circ} = 70^{\\circ}\\), so \\(\\angle CDA = 70^{\\circ}\\), not \\(80^{\\circ}\\). Lines \\(1\\) and \\(2\\) are true, and Line \\(4\\) holds whatever the fourth angle is. (bw: earlier in this chapter the same skill was used for finding the first mistake in a uniqueness argument.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(4\\) (So AB, BC and these three angles fix one quadrilateral). Rejected the conclusion, but two adjacent sides with three angles fix one quadrilateral, so it is sound. The slip is the subtraction two lines earlier."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "A learner builds parallelogram ABCD with \\(BC = 7\\) cm, \\(AB = 5\\) cm and \\(\\angle ABC = 60^{\\circ}\\). Which line contains the first mistake? Line \\(1\\): \\(BC = 7\\) cm is drawn, and A is marked with \\(\\angle ABC = 60^{\\circ}\\) and \\(BA = 5\\) cm. Line \\(2\\): D is the meeting point of arcs \\(7\\) cm from A and \\(5\\) cm from C, on the same side of AC as B. Line \\(3\\): CD and DA are joined. Line \\(4\\): So \\(AD = 7\\) cm and \\(CD = 5\\) cm, equal to the opposite sides.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Line \\(4\\) (So \\(AD = 7\\) cm and \\(CD = 5\\) cm, equal to the opposite sides)"
+        },
+        {
+          "label": "B",
+          "text": "Line \\(2\\) (D is the meeting point of arcs \\(7\\) cm from A and \\(5\\) cm from C, on the same side of AC as B)"
+        },
+        {
+          "label": "C",
+          "text": "Line \\(3\\) (CD and DA are joined)"
+        },
+        {
+          "label": "D",
+          "text": "Line \\(1\\) (\\(BC = 7\\) cm is drawn, and A is marked with \\(\\angle ABC = 60^{\\circ}\\) and \\(BA = 5\\) cm)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Line \\(4\\) (So \\(AD = 7\\) cm and \\(CD = 5\\) cm, equal to the opposite sides). Doubted that opposite sides can be equal, but \\(AD = BC = 7\\) cm and \\(CD = AB = 5\\) cm are the equal opposite sides of a parallelogram, so Line \\(4\\) is correct."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The arcs meet at two points, and a parallelogram ABCD needs D on the opposite side of AC from B. Line \\(2\\) takes the point on B's side, so the quadrilateral does not close as a parallelogram. (bw: earlier in this chapter the same skill was used for choosing between the two meeting points of arcs.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Line \\(3\\) (CD and DA are joined). Blamed the joining of the sides, but joining CD and DA is the right last drawing step for either meeting point, so Line \\(3\\) is correct."
+        },
+        {
+          "label": "D",
+          "text": "Chose Line \\(1\\) (\\(BC = 7\\) cm is drawn, and A is marked with \\(\\angle ABC = 60^{\\circ}\\) and \\(BA = 5\\) cm). Doubted that arcs can give a \\(60^{\\circ}\\) angle, but an equilateral triangle on BC gives \\(60^{\\circ}\\), so Line \\(1\\) is correct."
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "diagram": "R12_shapeFigure",
+      "stem": "A rhombus tile ABCD with \\(\\angle DAB = 60^{\\circ}\\) is enlarged by scale factor \\(3\\) about O to the rhombus PQRS in the figure. The shorter diagonal QS is \\(15\\) cm. What is the perimeter of ABCD?",
+      "options": [
+        {
+          "label": "A",
+          "text": "perimeter \\(60\\) cm"
+        },
+        {
+          "label": "B",
+          "text": "perimeter \\(10\\) cm"
+        },
+        {
+          "label": "C",
+          "text": "perimeter \\(5\\) cm"
+        },
+        {
+          "label": "D",
+          "text": "perimeter \\(20\\) cm"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose perimeter \\(60\\) cm. Found the perimeter of PQRS, \\(4 × 15 = 60\\), and did not shrink back to ABCD. The perimeter of ABCD is \\(60 ÷ 3 = 20\\) cm."
+        },
+        {
+          "label": "B",
+          "text": "Chose perimeter \\(10\\) cm. Doubled the side of ABCD, \\(2 × 5 = 10\\), as though a rhombus had two sides. A rhombus has four equal sides, so the perimeter is \\(4 × 5 = 20\\) cm."
+        },
+        {
+          "label": "C",
+          "text": "Chose perimeter \\(5\\) cm. Found the side of ABCD, \\(15 ÷ 3 = 5\\), and gave it as the perimeter. The perimeter takes all four sides: \\(4 × 5 = 20\\) cm."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The enlargement leaves \\(\\angle SPQ = 60^{\\circ}\\), so triangle PQS is equilateral and \\(PQ = QS = 15\\) cm. Then \\(AB = 15 ÷ 3 = 5\\) cm and the perimeter of ABCD is \\(4 × 5 = 20\\) cm. (bw: earlier in this chapter the same skill was used for the perimeter of an enlarged rhombus.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1848 @@
+{
+  "clusterNames": [
+    {
+      "id": "C1",
+      "name": "Statement puzzles"
+    },
+    {
+      "id": "C2",
+      "name": "Conditionals and counterexamples"
+    },
+    {
+      "id": "C3",
+      "name": "Ordering, grids and tables"
+    },
+    {
+      "id": "C4",
+      "name": "Patterns and sequences"
+    },
+    {
+      "id": "C5",
+      "name": "Extremal and invariant reasoning"
+    },
+    {
+      "id": "C6",
+      "name": "Synthesis of deduction and patterns"
+    }
+  ],
+  "gateReviewHTML": "<p><strong>Warm-up done.</strong> Next comes the diagnostic. It is not a test and it is not timed, so there is no prize for speed. It checks how secure you already are with: statement puzzles, if-then statements and counterexamples, orderings, grids and tables, number patterns and sequences, extremal and invariant arguments, and problems that join two of these. Write your working on paper before you choose. A truth-teller always tells the truth and a liar always lies. \"Must be true\" means true in every case the facts allow, \"may be true\" means true in some cases and false in others, and \"cannot be true\" means false in every case. \"Exactly one\" means one and no more. For \"if P then Q\", the converse is \"if Q then P\" and the contrapositive is \"if not Q then not P\". A statement is \"always true\" for a group only if it holds for every member of the group and the group has members that meet its \"if\" part. A pattern rule is named in the question or fixed by at least four terms. You do not need a calculator, and you may not use one.</p><p>You will meet all six topics, mixed together. Take your time.</p>",
+  "diagrams": {},
+  "warmupQuestions": [
+    {
+      "id": "W1",
+      "stem": "Ana is a truth-teller. Ana says: Ben is a liar. Which of these is true?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ben is a truth-teller"
+        },
+        {
+          "label": "B",
+          "text": "We cannot tell whether Ben is a liar"
+        },
+        {
+          "label": "C",
+          "text": "Ben is a liar"
+        },
+        {
+          "label": "D",
+          "text": "Ana is a liar"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Ben is a truth-teller. Read \"Ben is a liar\" as if it said Ben is a truth-teller. Ana tells the truth, so what she says about Ben is true, and Ben is a liar."
+        },
+        {
+          "label": "B",
+          "text": "Chose We cannot tell whether Ben is a liar. Thought one sentence is not enough. But Ana is known to be a truth-teller, so her sentence is true, and it says Ben is a liar."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Ana tells the truth, so what she says about Ben is true. She says Ben is a liar, so Ben is a liar. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers knights and knaves.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Ana is a liar. Mixed up the speaker with the person named. The stem says Ana is a truth-teller, and Ben is the one called a liar."
+        }
+      ],
+      "retry_hint": "Say in your own words what a truth-teller does with every sentence, then read what Ana says about Ben."
+    },
+    {
+      "id": "W2",
+      "stem": "In the statement given, which words are the if part? Given: If it rains, then the match is stopped.",
+      "options": [
+        {
+          "label": "A",
+          "text": "the match is stopped"
+        },
+        {
+          "label": "B",
+          "text": "it rains"
+        },
+        {
+          "label": "C",
+          "text": "if it rains, then"
+        },
+        {
+          "label": "D",
+          "text": "the match"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose the match is stopped. Took the words after the word then, which are the then part; the if part is the words that follow the word if."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The if part is the group of words that follow the word if and come before then, which here is \"it rains\". (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers reading the parts of an if-then statement.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose if it rains, then. Included the words if and then themselves; the if part is only the statement that follows the word if, \"it rains\"."
+        },
+        {
+          "label": "D",
+          "text": "Chose the match. Took the first two words after then; the words after then are the then part, and the if part is \"it rains\"."
+        }
+      ],
+      "retry_hint": "Find the word if in the sentence and read the words that follow it, up to the word then."
+    },
+    {
+      "id": "W3",
+      "stem": "Four runners finish a race with no ties. Who finished second? Given: D finished before A. Given: A finished before C. Given: C finished before B.",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. D finished first, then A, then C, then B, so A finished second. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers putting people in order.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose B. Took B as second because B is named last in the facts. C finished before B, so B finished fourth, and A finished second."
+        },
+        {
+          "label": "C",
+          "text": "Chose C. Skipped over A while counting down from D, so C was taken as second. A finished between D and C, so A finished second."
+        },
+        {
+          "label": "D",
+          "text": "Chose D. Took D, the runner named first, as second place. D finished before A, so D finished first, and A finished second."
+        }
+      ],
+      "retry_hint": "Write the four runners in a row from first place, adding one runner at a time using one fact each."
+    },
+    {
+      "id": "W4",
+      "stem": "The terms of a pattern go up by the same step each time. What is the next term? Terms: \\(11\\), \\(15\\), \\(19\\), \\(23\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(31\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(23\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(4\\). Found the step, \\(15 − 11\\), which is \\(4\\), and gave the step as the answer. The next term is the last term plus the step, \\(23 + 4\\), which is \\(27\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(31\\). Added the step twice to the last term, \\(23 + 4 + 4\\), which is \\(31\\), which skips a term. The next term is one step on from \\(23\\), so \\(23 + 4\\), which is \\(27\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(23\\). Gave the last term listed, \\(23\\), as the next term. The next term is one step on from \\(23\\), so \\(23 + 4\\), which is \\(27\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Each term is \\(4\\) more than the one before: \\(15 − 11\\), which is \\(4\\), so the next term is \\(23 + 4\\), which is \\(27\\). (bw: Stage 9 Chapter 9 covers the nth term of a linear sequence and using it to find a term.)"
+        }
+      ],
+      "retry_hint": "Find the step between neighbouring terms, then add that step to the last term in the list."
+    },
+    {
+      "id": "W5",
+      "stem": "What is the value of \\(2 × 17\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(34\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(68\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(27\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\). Added \\(2\\) and \\(17\\) to get \\(19\\) instead of multiplying them. Multiplying means \\(17\\) taken twice, so \\(2 × 17 = 34\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(2 × 10 = 20\\) and \\(2 × 7 = 14\\), and \\(20 + 14\\) is \\(34\\), so \\(2 × 17 = 34\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers working backwards.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(68\\). Multiplied \\(17\\) by \\(4\\) to get \\(68\\), which doubles the number twice. Doubling once gives \\(2 × 17 = 34\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(27\\). Doubled only the \\(10\\) in \\(17\\) to get \\(20\\) and then added the \\(7\\) to get \\(27\\), which leaves the \\(7\\) undoubled. Both parts are doubled, so \\(2 × 17 = 34\\)."
+        }
+      ],
+      "retry_hint": "Split \\(17\\) into \\(10\\) and \\(7\\), find \\(2\\) times each part, and put the two answers together."
+    },
+    {
+      "id": "W6",
+      "stem": "What is the 3rd term of a pattern that starts at \\(35\\) and adds \\(36\\) each time?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(71\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(143\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(107\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(108\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(71\\). Added \\(36\\) only once, \\(35 + 36 = 71\\), which is the 2nd term. The 3rd term has two additions: \\(35 + 72 = 107\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(143\\). Added \\(36\\) three times, \\(35 + 3 × 36 = 143\\), which is the 4th term. The 3rd term has only two additions: \\(35 + 72 = 107\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The 3rd term has \\(2\\) additions of \\(36\\) after the first term: \\(35 + 2 × 36 = 107\\). (bw: Stage 9 Chapter 9 covers term-to-term rules and the nth term of a linear pattern.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(108\\). Multiplied the term number by the amount added, \\(3 × 36 = 108\\), and ignored the first term. The 3rd term is \\(35 + 2 × 36 = 107\\)."
+        }
+      ],
+      "retry_hint": "Count how many times \\(36\\) has been added by the 3rd term, then add that many 36s to the first term."
+    },
+    {
+      "id": "W7",
+      "stem": "Four pupils hold different cards: red, blue, green and yellow. A holds blue. B holds neither red nor green. Which card does B hold?",
+      "options": [
+        {
+          "label": "A",
+          "text": "red"
+        },
+        {
+          "label": "B",
+          "text": "blue"
+        },
+        {
+          "label": "C",
+          "text": "green"
+        },
+        {
+          "label": "D",
+          "text": "yellow"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose red. Gave B the red card although B holds neither red nor green. Taking away red, green and blue (A has it) leaves yellow for B."
+        },
+        {
+          "label": "B",
+          "text": "Chose blue. Gave B the blue card, which A already holds. Each card goes to one pupil, so blue is taken, and red and green are ruled out for B, which leaves yellow."
+        },
+        {
+          "label": "C",
+          "text": "Chose green. Gave B the green card although B holds neither red nor green. Taking away red, green and blue (A has it) leaves yellow for B."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Blue is A's card and B holds neither red nor green, so the only card left for B is yellow. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers elimination in a who-is-who puzzle.)"
+        }
+      ],
+      "retry_hint": "Cross out each card that A holds or that B is said not to hold, then see which card is left."
+    },
+    {
+      "id": "W8",
+      "stem": "The six whole numbers \\(6\\), \\(7\\), \\(8\\), \\(9\\), \\(10\\) and \\(11\\) are added. What is their total?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(51\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(102\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Adding in order, the running totals are \\(13\\), \\(21\\), \\(30\\), \\(40\\) and \\(51\\), so the total is \\(51\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers summing a run of numbers by pairing.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(40\\). Added \\(6 + 7 + 8 + 9 + 10\\), which is \\(40\\), and stopped before the number \\(11\\). All six numbers count, so \\(40 + 11\\), which is \\(51\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(17\\). Added only the first and last numbers, \\(6 + 11\\), which is \\(17\\), and left out the four numbers between them. All six numbers are added, \\(6 + 7 + 8 + 9 + 10 + 11\\), which is \\(51\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(102\\). Added the first and last numbers, \\(6 + 11\\), which is \\(17\\), and counted that pair total \\(6\\) times, \\(6 × 17 = 102\\), so every number was counted twice. The numbers add to \\(51\\)."
+        }
+      ],
+      "retry_hint": "Add the numbers one at a time from the smallest, writing the running total after each one."
+    }
+  ],
+  "diagnosticQuestions": [
+    {
+      "id": "D1",
+      "stem": "A and B are each a truth-teller or a liar. Who is a truth-teller? Given: A says: B and I are both liars. Given: B says: A is a liar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Only A"
+        },
+        {
+          "label": "B",
+          "text": "Only B"
+        },
+        {
+          "label": "C",
+          "text": "Both A and B"
+        },
+        {
+          "label": "D",
+          "text": "Neither A nor B"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Only A. Dropped the words \"and I\" from A's statement and read it as \"B is a liar\". But A's statement also calls A a liar, and a truth-teller cannot say that, so A lies and B tells the truth."
+        },
+        {
+          "label": "B",
+          "text": "Correct. If A told the truth, A's statement would call A a liar, which is impossible. So A is a liar and A's statement is false. B says A is a liar, which is true, so B is a truth-teller. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers knights and knaves.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Both A and B. Took the opposite of \"B and I are both liars\" to be \"B and I are both truth-tellers\". The opposite only says they are not both liars. A lies, and B's statement that A is a liar is true, so only B is a truth-teller."
+        },
+        {
+          "label": "D",
+          "text": "Chose Neither A nor B. Read A's statement as true, so that both are liars. A liar's statement is false, so A is a liar and not both are liars, and B, who says A is a liar, tells the truth."
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "stem": "Which statement is the converse of the statement given? Given: If a shape is a square, then it has four sides.",
+      "options": [
+        {
+          "label": "A",
+          "text": "If a shape does not have four sides, then it is not a square"
+        },
+        {
+          "label": "B",
+          "text": "If a shape has four sides, then it is not a square"
+        },
+        {
+          "label": "C",
+          "text": "If a shape is a square, then it does not have four sides"
+        },
+        {
+          "label": "D",
+          "text": "If a shape has four sides, then it is a square"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose If a shape does not have four sides, then it is not a square. Swapped the two parts and also made each part negative, which builds the contrapositive; the converse only swaps the parts and adds no negatives."
+        },
+        {
+          "label": "B",
+          "text": "Chose If a shape has four sides, then it is not a square. Swapped the two parts and then made the new then part negative; the converse swaps the parts and keeps both of them as they were."
+        },
+        {
+          "label": "C",
+          "text": "Chose If a shape is a square, then it does not have four sides. Kept both parts in their places and made only the then part negative; the converse swaps the two parts and adds no negatives."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Swapping the two parts of \"if a shape is a square, then it has four sides\" gives its converse: if a shape has four sides, then it is a square. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers the converse of an if-then statement.)"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "stem": "Four children stand in a line, and no two have the same height. Who is the shortest? Given: A is taller than C. Given: D is taller than A. Given: B is shorter than C.",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "C"
+        },
+        {
+          "label": "C",
+          "text": "B"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A. Took A, the lower person in \"D is taller than A\", as the shortest after one fact. C and B are both lower than A, so A is not the shortest."
+        },
+        {
+          "label": "B",
+          "text": "Chose C. Took C, the lower person in \"A is taller than C\", as the shortest after one fact. B is shorter than C, so C is not the shortest."
+        },
+        {
+          "label": "C",
+          "text": "Correct. D is taller than A, A is taller than C, and C is taller than B, so B is the shortest. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers putting people in order from comparisons.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose D. Read each \"taller\" as \"shorter\", which puts D at the bottom of the line. D is taller than A, so D is the tallest."
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "stem": "The numbers of seats in the first four rows of a hall go on in the same way. How many seats are in row \\(20\\)? Terms: \\(5\\), \\(9\\), \\(13\\), \\(17\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(81\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(76\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(80\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(85\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. From row \\(1\\) to row \\(20\\) there are \\(19\\) steps of \\(4\\), so \\(19 × 4 = 76\\) and \\(5 + 76\\), which is \\(81\\). (bw: Stage 9 Chapter 9 covers the nth term of a linear sequence and using it to find a term.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(76\\). Found \\(19\\) steps of \\(4\\), \\(19 × 4 = 76\\), and gave that as the answer without the \\(5\\) seats of row \\(1\\). Adding them, \\(5 + 76\\), which is \\(81\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(80\\). Multiplied the row number by the step, \\(20 × 4 = 80\\), and left out the seats in row \\(1\\). Row \\(1\\) has \\(5\\) seats, so \\(5 + 19 × 4\\), which is \\(81\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(85\\). Added \\(20\\) steps of \\(4\\) to the first row (\\(20 × 4 = 80\\), then \\(5 + 80\\), which is \\(85\\)), which is one step too many. Row \\(20\\) is \\(19\\) steps after row \\(1\\), so \\(5 + 19 × 4\\), which is \\(81\\)."
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "stem": "I think of a number, subtract \\(4\\), double the result and then add \\(6\\). My answer is \\(78\\). What number did I think of?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(36\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(40\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(35\\). Added \\(4\\) to \\(78\\) first, then halved and took away \\(6\\), which undoes the steps in the order they were done. The last step is undone first, so \\(78 − 6\\), which is \\(72\\), \\(72 ÷ 2 = 36\\) and \\(36 + 4\\), which is \\(40\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(36\\). Undid the adding and the doubling, \\(78 − 6\\), which is \\(72\\), and \\(72 ÷ 2 = 36\\), but never added back the \\(4\\) that was subtracted. The first step is undone last, so \\(36 + 4\\), which is \\(40\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(32\\). Took away \\(4\\) a second time at the end, \\(36 − 4\\), which is \\(32\\), instead of undoing the subtraction. Undoing subtracting \\(4\\) means adding \\(4\\), so \\(36 + 4\\), which is \\(40\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. Start from \\(78\\) and undo the last step first: \\(78 − 6\\), which is \\(72\\), then \\(72 ÷ 2 = 36\\), then \\(36 + 4\\), which is \\(40\\). (bw: Stage 9 Chapter 4, solving a linear equation by undoing operations; working back through a list of steps is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers working backwards.)"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "stem": "A, B and C each hold a different card from \\(8\\), \\(18\\) and \\(23\\). What is the total of the cards held by B and C? Given: A does not hold the largest card. Given: B holds more than C. Given: C does not hold the smallest card.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(49\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(31\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(26\\). Added the cards of A and C, \\(8 + 18 = 26\\), which is the wrong pair. The question asks for B and C, who hold \\(23\\) and \\(18\\), so \\(23 + 18 = 41\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. A is not \\(23\\) and C is not \\(8\\), and B holds more than C, so A holds \\(8\\), B holds \\(23\\) and C holds \\(18\\). The total for B and C is \\(23 + 18 = 41\\). (bw: earlier in this chapter a grid clue set and a total of two values were each met; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers grid deduction.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(49\\). Added all three cards, \\(8 + 18 + 23 = 49\\), instead of only the two people asked about. B and C hold \\(23\\) and \\(18\\), so \\(23 + 18 = 41\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(31\\). Ignored the clue that C does not hold the smallest card and gave C the \\(8\\), so \\(23 + 8 = 31\\). That clue puts the \\(18\\) with C, and \\(23 + 18 = 41\\)."
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "stem": "Four pupils A, B, C and D each have a different bag: red, blue, green or yellow. The three clues fix every bag. Who has the red bag? Given: D has the blue bag. Given: A and B do not have the green bag. Given: B and C do not have the yellow bag.",
+      "options": [
+        {
+          "label": "A",
+          "text": "B"
+        },
+        {
+          "label": "B",
+          "text": "A"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. D has the blue bag, so B does not. The clues also rule out green and yellow for B, so B has the red bag. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers elimination in a who-is-who puzzle.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose A. Gave the red bag to A, the first pupil that no clue rules out of red, without checking the others. B is ruled out of blue, green and yellow, so B has the red bag."
+        },
+        {
+          "label": "C",
+          "text": "Chose C. Read \"B and C do not have the yellow bag\" as if it said that C has the red bag. A \"do not have\" clue only rules a colour out. B is ruled out of blue, green and yellow, so B has the red bag."
+        },
+        {
+          "label": "D",
+          "text": "Chose D. Picked D because the first clue names D, but that clue gives D the blue bag, not red. B is ruled out of blue, green and yellow, so B has the red bag."
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "stem": "A teacher says that all \\(4\\) pens in a box write. Which statement is true in exactly the cases where the teacher is wrong?",
+      "options": [
+        {
+          "label": "A",
+          "text": "No pen in the box writes"
+        },
+        {
+          "label": "B",
+          "text": "Some pens in the box write"
+        },
+        {
+          "label": "C",
+          "text": "At least one pen in the box does not write"
+        },
+        {
+          "label": "D",
+          "text": "Exactly one pen in the box does not write"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose No pen in the box writes. Turned all into none, the opposite extreme; the teacher is wrong as soon as one pen does not write, even when the other \\(3\\) pens write, so this is not true in exactly those cases."
+        },
+        {
+          "label": "B",
+          "text": "Chose Some pens in the box write. Took some as the opposite of all; but when all \\(4\\) pens write, some pens write too, so this statement is true in a case where the teacher is right."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The teacher is wrong exactly when the claim fails for at least one pen, so the opposite is that at least one of the \\(4\\) pens does not write. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers negating a statement about all.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose Exactly one pen in the box does not write. Counted the case of one failing pen as the only case; \\(2\\) or \\(3\\) pens could fail and the teacher is wrong then too, so this is not true in exactly those cases."
+        }
+      ]
+    },
+    {
+      "id": "D9",
+      "stem": "Three friends each own one pet and wear one hat, and no two share a pet or a colour. Which statement is true? Given: A does not own the dog. Given: C owns the fish. Given: The cat owner wears the red hat. Given: The dog owner wears the blue hat.",
+      "options": [
+        {
+          "label": "A",
+          "text": "B wears the red hat"
+        },
+        {
+          "label": "B",
+          "text": "A wears the blue hat"
+        },
+        {
+          "label": "C",
+          "text": "A wears the red hat"
+        },
+        {
+          "label": "D",
+          "text": "B wears the green hat"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose B wears the red hat. Read \"A does not own the dog\" as \"A owns the dog\", which gives the cat to B and so the red hat to B. A does not own the dog, so the cat is A's, and A wears red."
+        },
+        {
+          "label": "B",
+          "text": "Chose A wears the blue hat. Swapped the colours of the cat and dog clues, so the cat owner got blue. The cat owner wears red, and A owns the cat, so A wears red."
+        },
+        {
+          "label": "C",
+          "text": "Correct. C owns the fish and A does not own the dog, so A owns the cat and B owns the dog. The cat owner wears red, so A wears the red hat. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers a grid of two attributes.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose B wears the green hat. Left the dog-owner clue unused, so B and C looked free to take blue or green and B was given green. The dog owner wears blue, and B owns the dog, so B wears blue."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "stem": "The codes on a row of lamps repeat the same block of \\(4\\) codes over and over. What is the code on lamp \\(40\\)? Terms: \\(4\\), \\(7\\), \\(2\\), \\(9\\), \\(4\\), \\(7\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(10\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(7\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(9\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(10\\). Divided \\(40 ÷ 4 = 10\\) and gave the quotient as the code. The quotient counts the blocks and is not a code, and the remainder \\(0\\) puts lamp \\(40\\) at the end of a block, which is \\(9\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(7\\). Used the quotient \\(10\\) as the lamp number and read lamp \\(10\\), which is the 2nd code of a block. The quotient counts whole blocks, and the remainder \\(0\\) puts lamp \\(40\\) at the end of a block, which is \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(4\\). Divided \\(40 ÷ 4 = 10\\) with remainder \\(0\\) and took remainder \\(0\\) to mean the first code of the block. Nothing left over means lamp \\(40\\) ends a block, so it is the 4th code, \\(9\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The block has \\(4\\) codes, and \\(40 ÷ 4 = 10\\) with nothing left over, so lamp \\(40\\) is the last code of a block, which is \\(9\\). (bw: Grade \\(8\\) Chapter N1 covered remainders on division, used here to place a term in a repeating block; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers repeating patterns.)"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "stem": "What is the smallest whole number that leaves remainder \\(3\\) when divided by \\(5\\) and remainder \\(4\\) when divided by \\(8\\)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(12\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(19\\). Matched the remainders to the wrong divisors, remainder \\(4\\) on division by \\(5\\) and remainder \\(3\\) on division by \\(8\\), which \\(19\\) meets. The question asks for remainder \\(3\\) on division by \\(5\\) and remainder \\(4\\) on division by \\(8\\), which \\(28\\) meets."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The numbers leaving remainder \\(3\\) on division by \\(5\\) are \\(3\\), \\(8\\), \\(13\\), \\(18\\), \\(23\\), \\(28\\). Only \\(28\\) also leaves remainder \\(4\\) on division by \\(8\\), because \\(8 × 3 = 24\\) and \\(28\\) is \\(4\\) more than \\(24\\). (bw: Grade \\(8\\) Chapter N1, multiples and remainders; the greatest or least number meeting remainder conditions is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers extremal divisibility.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(12\\). Read the remainder as the amount short of a full group, since \\(12\\) is \\(3\\) less than \\(15\\) and \\(4\\) less than \\(16\\). \\(12 ÷ 5\\) leaves remainder \\(2\\), not \\(3\\), so the number is \\(28\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\). Added the two remainders, \\(3 + 4\\), which is \\(7\\), instead of finding a number that leaves both. \\(7 ÷ 5\\) leaves remainder \\(2\\), so the smallest number that works is \\(28\\)."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "stem": "Each term of a pattern is twice the one before, plus \\(1\\). The 5th term is \\(287\\). What is the 2nd term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(143\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(71\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. Undo the rule three times, subtracting \\(1\\) and then halving each time: \\(287\\), then \\(143\\), then \\(71\\), then \\(35\\). The 2nd term is \\(35\\). (bw: Stage 9 Chapter 4 covers solving a linear equation by undoing operations; working back through a stated recurrence is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers working backwards through a recurrence.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(17\\). Undid the rule four times, reaching \\(17\\), which is the 1st term. The question asks for the 2nd term, so stop one step earlier at \\(35\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(143\\). Undid the rule only once, \\((287 − 1) ÷ 2 = 143\\), which is the 4th term. Two more undoing steps are needed to reach the 2nd term: \\(143\\), then \\(71\\), then \\(35\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(71\\). Undid the rule twice, \\((143 − 1) ÷ 2 = 71\\), which is the 3rd term. One more undoing step gives \\((71 − 1) ÷ 2 = 35\\)."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "stem": "One of four pupils A, B, C and D broke a window. Exactly one of the three statements is true. Who broke the window? Given: A says: It was B. Given: B says: It was not B. Given: C says: It was not C.",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "D"
+        },
+        {
+          "label": "D",
+          "text": "C"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A. Picked the pupil who makes the most statements true. If A broke it, B's and C's statements are both true, so two statements are true and not exactly one."
+        },
+        {
+          "label": "B",
+          "text": "Chose B. Took A's statement as the true one and stopped without checking the others. If B broke it, A's and C's statements are both true, so two statements are true."
+        },
+        {
+          "label": "C",
+          "text": "Chose D. Picked D because nobody names D, as if a pupil nobody names must be the one. If D broke it, B's and C's statements are both true, so two statements are true."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A's statement and B's statement contradict each other, so exactly one of them is true. That makes C's statement false, so C broke it. With C, only B's statement is true. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers puzzles with exactly one true statement.)"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "stem": "Being in the choir is sufficient for being in Class \\(8\\) if it is enough, and necessary if every Class \\(8\\) pupil must have it. Which describes it? Given: Every pupil in the choir is in Class \\(8\\). Given: Some pupils in Class \\(8\\) are not in the choir.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Both necessary and sufficient"
+        },
+        {
+          "label": "B",
+          "text": "Sufficient but not necessary"
+        },
+        {
+          "label": "C",
+          "text": "Neither necessary nor sufficient"
+        },
+        {
+          "label": "D",
+          "text": "Necessary but not sufficient"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Both necessary and sufficient. Believed that a condition which is enough must also be needed; the second fact gives Class \\(8\\) pupils who are outside the choir, so the choir is not needed."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The first fact says every choir pupil is in Class \\(8\\), so the choir is enough: sufficient. The second fact gives Class \\(8\\) pupils outside the choir, so the choir is not needed: not necessary. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers necessary and sufficient conditions.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Neither necessary nor sufficient. Let the Class \\(8\\) pupils outside the choir cancel the first fact too; they only show the choir is not needed, and every choir pupil is still in Class \\(8\\), so the choir is enough."
+        },
+        {
+          "label": "D",
+          "text": "Chose Necessary but not sufficient. Turned the one-way fact around, as if being in Class \\(8\\) were enough for the choir; the first fact only says that every choir pupil is in Class \\(8\\), so the choir is enough for Class \\(8\\), not needed for it."
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "stem": "At a party, \\(16\\) guests each shook hands with exactly \\(4\\) of the other guests. Every handshake was between two guests. How many handshakes were there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(32\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(64\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(120\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(20\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The guests made \\(16 × 4 = 64\\) handshake-ends, and each handshake has two ends, so \\(64 ÷ 2 = 32\\) handshakes. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers counting handshakes.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(64\\). Added up what each guest did, \\(16 × 4\\), which is \\(64\\), and gave that as the count. Each handshake was counted for both guests, so the count is \\(64 ÷ 2 = 32\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(120\\). Assumed every guest shook hands with every other guest, \\(16 × 15 ÷ 2 = 120\\). Each guest shook only \\(4\\) hands, so the count is \\(16 × 4 ÷ 2 = 32\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(20\\). Added the number of guests and the handshakes each made, \\(16 + 4\\), which is \\(20\\). Each of the \\(16\\) guests made \\(4\\) handshakes, so \\(16 × 4 = 64\\) handshake-ends, and halving gives \\(32\\)."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "stem": "A game gives out tokens each round, and the amounts go on in the same way. How many tokens are given out in round \\(6\\)? Terms: \\(3\\), \\(9\\), \\(27\\), \\(81\\)",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(243\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(33\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(729\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(2\\,187\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(243\\). Multiplied up to round \\(5\\) only, \\(81 × 3 = 243\\), so the list stopped one round early. One more times \\(3\\) gives \\(243 × 3 = 729\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(33\\). Added the first gap of \\(6\\) each time, \\(3 + 5 × 6\\), which is \\(33\\), but the amounts are multiplied by \\(3\\) each round and are not added to. After \\(81\\) comes \\(81 × 3 = 243\\), and then \\(243 × 3 = 729\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Each round is \\(3\\) times the one before: \\(81 × 3 = 243\\), and \\(243 × 3 = 729\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers geometric patterns.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(2\\,187\\). Multiplied once too often, \\(729 × 3 = 2\\,187\\), which is round \\(7\\). Round \\(6\\) is \\(243 × 3 = 729\\)."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "stem": "Five different positive whole numbers add up to \\(32\\). What is the greatest value that the largest of them can have?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(28\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(26\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(22\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(28\\). Let each of the other four numbers be \\(1\\), so \\(32 − 4\\), which is \\(28\\), but the numbers must be different. The smallest four different positive whole numbers are \\(1\\), \\(2\\), \\(3\\) and \\(4\\), so \\(32 − 10\\), which is \\(22\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(26\\). Let the other four numbers be \\(0\\), \\(1\\), \\(2\\) and \\(3\\), so \\(32 − 6\\), which is \\(26\\), but \\(0\\) is not a positive whole number. The smallest four are \\(1\\), \\(2\\), \\(3\\) and \\(4\\), so \\(32 − 10\\), which is \\(22\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(17\\). Took away \\(1 + 2 + 3 + 4 + 5\\), which is \\(15\\), so \\(32 − 15\\), which is \\(17\\). Only four numbers are left for the others, and their smallest total is \\(10\\), so \\(32 − 10\\), which is \\(22\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The largest is greatest when the other four are as small as possible. They must be different positive whole numbers, so the smallest are \\(1\\), \\(2\\), \\(3\\) and \\(4\\), which add to \\(10\\). Then \\(32 − 10\\), which is \\(22\\). (bw: Stage 9 Chapter 4, reading a bound on a value; the greatest or least value with different whole numbers is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers extremal reasoning.)"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "stem": "A pattern adds \\(6\\) each time and its first term is \\(6\\) or \\(11\\). B always tells the truth. What is the 4th term? Given: A says: The first term is \\(6\\). Given: B says: A is a liar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(24\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(35\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(29\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(23\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(24\\). Believed A and used the first term \\(6\\), so \\(6 + 3 × 6 = 24\\). B tells the truth, so A is a liar and the first term is \\(11\\), giving \\(11 + 3 × 6 = 29\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(35\\). Added \\(6\\) four times from \\(11\\), \\(11 + 4 × 6 = 35\\), which is the 5th term. The 4th term needs only three additions: \\(11 + 18 = 29\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. B tells the truth, so A is a liar and the first term is not \\(6\\). It is \\(11\\), and the 4th term is \\(11 + 3 × 6 = 29\\). (bw: earlier in this chapter statement puzzles and arithmetic patterns were each met; Stage 9 Chapter 9 covers term-to-term rules and the nth term of a linear pattern; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers deduction.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(23\\). Stopped one term early, \\(11 + 2 × 6 = 23\\), which is the 3rd term. The 4th term adds \\(6\\) once more: \\(23 + 6 = 29\\)."
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "stem": "A bag holds red and blue counters. Exactly one of the four statements is false. Which statement is false? Given: Statement P: There are \\(8\\) red counters. Given: Statement Q: There are \\(15\\) counters in all. Given: Statement R: There are \\(5\\) blue counters. Given: Statement S: There are \\(3\\) more red counters than blue counters.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Statement P"
+        },
+        {
+          "label": "B",
+          "text": "Statement Q"
+        },
+        {
+          "label": "C",
+          "text": "Statement R"
+        },
+        {
+          "label": "D",
+          "text": "Statement S"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose Statement P. Picked the statement that sounds most suspicious without testing it. With \\(8\\) red and \\(5\\) blue, statement S holds (\\(8\\) is \\(3\\) more than \\(5\\)), so P agrees with the other statements."
+        },
+        {
+          "label": "B",
+          "text": "Correct. P, R and S fit \\(8\\) red and \\(5\\) blue, because \\(8\\) is \\(3\\) more than \\(5\\). But \\(8\\) red and \\(5\\) blue are \\(13\\) counters, not \\(15\\), so Q is the false statement. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers puzzles with exactly one false statement.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose Statement R. Assumed P and Q were true, which gives \\(7\\) blue, so R looked false. Stopped there without checking S, which also fails when there are \\(7\\) blue. P, R and S agree, so Q is the false one."
+        },
+        {
+          "label": "D",
+          "text": "Chose Statement S. Read \"\\(3\\) more red counters than blue\" as \"\\(3\\) red counters\", which clashes with the \\(8\\) red. The statement means the red count is \\(3\\) above the blue count, and \\(8\\) is \\(3\\) above \\(5\\), so S is true and Q is false."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "stem": "Which number shows that the claim is false? Given: If a number is a multiple of \\(5\\), then it is even.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(25\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(12\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. \\(25 = 5 × 5\\) is a multiple of \\(5\\), and \\(25\\) is odd, so the if part holds and the then part fails. (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers a counterexample to a claim about numbers.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(9\\). Picked an odd number, which breaks the then part, but \\(9\\) is not a multiple of \\(5\\), so the if part fails and the claim says nothing about \\(9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\). Picked a multiple of \\(5\\) for which the claim holds, since \\(20\\) is also even; one number that agrees with a claim cannot show that it is false."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(12\\). Picked a number that is not a multiple of \\(5\\), so the if part fails; such a number cannot show that the claim is false."
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "stem": "Four pupils A, B, C and D each give one talk, at \\(9\\), \\(10\\), \\(11\\) or \\(12\\) o'clock, one talk at each time. Who talks at \\(10\\)? Given: A does not talk at \\(9\\) or \\(10\\). Given: A talks before C. Given: D does not talk at \\(9\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "D"
+        },
+        {
+          "label": "D",
+          "text": "C"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A. Left out the clue about A, so A looked free to take \\(10\\). A does not talk at \\(9\\) or \\(10\\), so A talks at \\(11\\) and C at \\(12\\), and D takes \\(10\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose B. Read \"D does not talk at \\(9\\)\" as \"D talks at \\(9\\)\", which leaves \\(10\\) for B. D does not talk at \\(9\\), and A and C use \\(11\\) and \\(12\\), so D talks at \\(10\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. A talks at \\(11\\) because A is not at \\(9\\) or \\(10\\) and is before C, and C talks at \\(12\\). D does not talk at \\(9\\), so D talks at \\(10\\) and B at \\(9\\). (bw: extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers scheduling by elimination.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose C. Read \"A talks before C\" the wrong way round, so C was placed at \\(10\\). A does not talk at \\(9\\) or \\(10\\), so A talks at \\(11\\) and C at \\(12\\)."
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "stem": "A monitor hands out \\(1\\) sheet on day \\(1\\), \\(2\\) sheets on day \\(2\\), and so on to \\(30\\) sheets on day \\(30\\). What is the total number of sheets?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(930\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(450\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(435\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(465\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(930\\). Multiplied \\(30 × 31 = 930\\), which is twice the total because it adds the list forwards and then backwards. Half of it is \\(15 × 31 = 465\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(450\\). Halved \\(30 × 30 = 900\\) to get \\(450\\), using \\(30\\) in place of the pair total. Each pair is \\(1 + 30\\), which is \\(31\\), so \\(15 × 31 = 465\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(435\\). Added the numbers from \\(1\\) to \\(29\\) only, \\(29 × 30 ÷ 2 = 435\\), which leaves out day \\(30\\). Day \\(30\\) adds \\(30\\) more, so \\(435 + 30\\), which is \\(465\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The first and last numbers make \\(1 + 30\\), which is \\(31\\), and the \\(30\\) numbers form \\(15\\) such pairs, so \\(15 × 31 = 465\\). (bw: Stage 9 Chapter 9 covers using the nth term to find the last number of a run; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers summing a run of numbers by pairing.)"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "stem": "A drawer holds \\(6\\) white, \\(5\\) black and \\(3\\) grey socks. How many socks must be taken in the dark to be sure of two of the same colour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(4\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(2\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(7\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The worst case takes one sock of each colour, which is \\(3\\) socks with no pair. The next sock must match one of them, so \\(3 + 1\\), which is \\(4\\). (bw: Grade \\(8\\) Chapter E1, listing a small case systematically; the fewest picks that guarantee a result is extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers worst-case reasoning.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(2\\). Counted the \\(2\\) socks that make the pair, but the first two taken can be different colours. The worst case is one of each colour, \\(3\\) socks, and one more makes \\(4\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(3\\). Counted one sock of each colour, \\(3\\) socks, and stopped, but those \\(3\\) can still all be different. One more sock must match, so \\(4\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(7\\). Took the largest colour, \\(6\\), and added \\(1\\), but only \\(3\\) colours exist, so \\(3\\) socks can all be different. One more makes \\(4\\)."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "stem": "Scores are whole numbers up to \\(20\\). B always tells the truth. What is the greatest score A could have? Given: A says: I scored at least \\(18\\). Given: B says: A is a liar.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(18\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(17\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(0\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(18\\). Gave the boundary of the false statement, \\(18\\). A liar did not score at least \\(18\\), so the scores \\(18\\) and above are out and the greatest score is \\(17\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. B tells the truth, so A is a liar and A did not score at least \\(18\\). A scored at most \\(17\\), so the greatest score is \\(17\\). (bw: earlier in this chapter statement puzzles and a greatest-value bound were each met; extended here beyond Stage 9; no Stage 8 or \\(9\\) objective covers deduction and bounds.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(16\\). Read the opposite of at least \\(18\\) as less than \\(17\\), which stops at \\(16\\). Not at least \\(18\\) means \\(17\\) or fewer, so the greatest score is \\(17\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(0\\). Gave the least score that fits, \\(0\\), instead of the greatest. B tells the truth that A is a liar, so A scored less than \\(18\\), and the greatest score is \\(17\\)."
+        }
+      ]
+    }
+  ],
+  "recheckBankOriginal": [
+    {
+      "id": "R1",
+      "stem": "Four pupils each say where a key is: in the desk, the bag, the shelf or the drawer. Exactly one pupil is lying. Which pupil is lying? Given: A says: The key is not in the desk. Given: B says: The key is in neither the shelf nor the drawer. Given: C says: The key is in the bag. Given: D says: The key is in the shelf.",
+      "options": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose A. Marked A as lying because A never names the place where the key is. A true statement may only rule a place out, and the key is in the bag, which is not the desk."
+        },
+        {
+          "label": "B",
+          "text": "Chose B. Found that B and D clash and picked B, the first of the pair, without deciding which of them is false. If D lies, the key is in the bag and B tells the truth."
+        },
+        {
+          "label": "C",
+          "text": "Chose C. Called C the liar because C names one exact place, the boldest claim. But A and B also point to the bag, so C's claim fits the others and D is the pupil who lies."
+        },
+        {
+          "label": "D",
+          "text": "Correct. A, B and C all fit the bag: it is not in the desk, and it is in neither the shelf nor the drawer. So the key is in the bag, and D, who says the shelf, is lying. (bw: earlier in this chapter the same skill was used for finding the one false statement among four.)"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "stem": "The number \\(21\\) shows that exactly one of these claims is false. Which claim is it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "If a number is not a multiple of \\(3\\), then it is not a multiple of \\(6\\)"
+        },
+        {
+          "label": "B",
+          "text": "If a number is a multiple of \\(3\\), then it is a multiple of \\(6\\)"
+        },
+        {
+          "label": "C",
+          "text": "If a number is a multiple of \\(6\\), then it is a multiple of \\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "If a number is a multiple of \\(21\\), then it is a multiple of \\(7\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose If a number is not a multiple of \\(3\\), then it is not a multiple of \\(6\\). Made both parts negative but left them in their places, which gives the inverse; \\(21\\) is a multiple of \\(3\\), so the if part of this claim fails and \\(21\\) does not disprove it."
+        },
+        {
+          "label": "B",
+          "text": "Correct. \\(21\\) is a multiple of \\(3\\), since \\(3 × 7 = 21\\), so the if part holds; \\(21\\) is not a multiple of \\(6\\), since \\(6 × 3 = 18\\) and \\(6 × 4 = 24\\), so the then part fails. (bw: earlier in this chapter the same skill was used for finding a counterexample to a claim about numbers.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose If a number is a multiple of \\(6\\), then it is a multiple of \\(3\\). Read the claim backwards and took its converse for the same claim; \\(21\\) is not a multiple of \\(6\\), so the if part of this claim fails and \\(21\\) says nothing about it."
+        },
+        {
+          "label": "D",
+          "text": "Chose If a number is a multiple of \\(21\\), then it is a multiple of \\(7\\). Tested a number that fits the claim, since \\(21\\) is a multiple of \\(21\\) and of \\(7\\); a number that agrees with a claim cannot disprove it."
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "stem": "Four vans A, B, C and D park in bays \\(1\\), \\(2\\), \\(3\\) and \\(4\\) along a wall, one van in each bay. Which bay does van D use? Given: B parks in an odd bay. Given: B does not park in bay \\(3\\). Given: D does not park in bay \\(4\\). Given: C does not park next to D.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bay \\(2\\)"
+        },
+        {
+          "label": "B",
+          "text": "Bay \\(1\\)"
+        },
+        {
+          "label": "C",
+          "text": "Bay \\(3\\)"
+        },
+        {
+          "label": "D",
+          "text": "Bay \\(4\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. B has bay \\(1\\), because it is odd and not \\(3\\). C and D are not next to each other, so they use bays \\(2\\) and \\(4\\), and D is not in \\(4\\), so D has bay \\(2\\). (bw: earlier in this chapter the same skill was used for scheduling by elimination.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Bay \\(1\\). Left out the clue that B parks in an odd bay, so D looked free to take bay \\(1\\). B parks in an odd bay other than \\(3\\), so B has bay \\(1\\) and D has bay \\(2\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose Bay \\(3\\). Read \"C does not park next to D\" as \"C parks somewhere before D\", which put D in bay \\(3\\). C and D cannot be neighbours, so they use bays \\(2\\) and \\(4\\), and D has bay \\(2\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose Bay \\(4\\). Read \"D does not park in bay \\(4\\)\" as \"D parks in bay \\(4\\)\". The clue rules bay \\(4\\) out for D, so with C in bay \\(4\\), D has bay \\(2\\)."
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "stem": "A path has \\(21\\) stones numbered from \\(5\\) to \\(25\\). Each stone gets as many painted dots as its number. How many dots are painted altogether?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(325\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(300\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(315\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(630\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(325\\). Added every number from \\(1\\) to \\(25\\), \\(25 × 26 ÷ 2 = 325\\), though the run starts at \\(5\\). Taking away \\(1 + 2 + 3 + 4\\), which is \\(10\\), leaves \\(325 − 10\\), which is \\(315\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(300\\). Counted \\(20\\) numbers \\((25 − 5)\\) instead of \\(21\\), so \\(20 × 30 ÷ 2 = 300\\). Both ends are included, which makes \\(21\\) numbers, and \\(21 × 30 ÷ 2 = 315\\)."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The first and last numbers make \\(5 + 25\\), which is \\(30\\), and \\(21\\) numbers give \\(21 × 30 ÷ 2 = 315\\). (bw: earlier in this chapter the same skill was used for adding a run of numbers by pairing the first and last.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(630\\). Multiplied the \\(21\\) numbers by the pair total, \\(21 × 30 = 630\\), and did not halve. Each pair total covers two numbers, so \\(21 × 30 ÷ 2 = 315\\)."
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "stem": "A bag holds \\(9\\) red, \\(8\\) blue, \\(7\\) green, \\(6\\) yellow and \\(5\\) white counters. How many must be taken, unseen, to be sure of four of one colour?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(16\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(13\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(15\\). Took \\(3\\) of each of the \\(5\\) colours, \\(3 × 5 = 15\\), and stopped, but those \\(15\\) still have no four of a colour. One more counter must make four, so \\(16\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The worst case takes \\(3\\) of each of the \\(5\\) colours, \\(3 × 5 = 15\\), with no four of a colour. The next counter must make four of one colour, so \\(15 + 1\\), which is \\(16\\). (bw: earlier in this chapter the same skill was used for finding the fewest picks that guarantee a result.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(20\\). Took \\(4\\) of each of the \\(5\\) colours, \\(4 × 5 = 20\\), but four of one colour is already the goal. The worst case has only \\(3\\) of each colour, so \\(15\\) counters, and one more makes \\(16\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(13\\). Counted only \\(4\\) colours, \\(3 × 4 = 12\\), and added \\(1\\) to get \\(13\\), but the bag has \\(5\\) colours. The worst case takes \\(3\\) of each of the \\(5\\), which is \\(15\\), and one more makes \\(16\\)."
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "stem": "B always lies. What is the least number of stickers A could have? Given: A says: I have fewer than \\(101\\) stickers. Given: B says: A tells the truth.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(100\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(102\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(0\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(101\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(100\\). Believed A and gave the greatest number A could have, \\(100\\). B always lies, so A is a liar and has at least \\(101\\), which makes the least \\(101\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(102\\). Read the opposite of fewer than \\(101\\) as more than \\(101\\), which starts at \\(102\\). Not fewer than \\(101\\) means \\(101\\) or more, so the least is \\(101\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(0\\). Took the words of B as true, so A tells the truth and has fewer than \\(101\\) stickers, and the least is \\(0\\). B always lies, so A is a liar and the least is \\(101\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. B always lies, so A does not tell the truth. A is a liar, so A does not have fewer than \\(101\\) stickers and has at least \\(101\\). The least is \\(101\\). (bw: earlier in this chapter the same skill was used for statements that fix a liar and then a bound on a count.)"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "stem": "One of four pupils A, B, C and D took the last biscuit. Exactly one of the three notes is true. Who took the biscuit? Given: Note \\(1\\): It was not B. Given: Note \\(2\\): It was B or C. Given: Note \\(3\\): It was neither A nor C.",
+      "options": [
+        {
+          "label": "A",
+          "text": "B"
+        },
+        {
+          "label": "B",
+          "text": "D"
+        },
+        {
+          "label": "C",
+          "text": "A"
+        },
+        {
+          "label": "D",
+          "text": "C"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose B. Read \"It was not B\" as a hint that B did it, using a statement for its opposite. If B took it, Notes \\(2\\) and \\(3\\) are both true, so two notes are true."
+        },
+        {
+          "label": "B",
+          "text": "Chose D. Took Notes \\(1\\) and \\(3\\) as both true, which leaves D. If D took it, Notes \\(1\\) and \\(3\\) are both true, so two notes are true and not exactly one."
+        },
+        {
+          "label": "C",
+          "text": "Correct. Tried each pupil against the three notes. If A took it, only Note \\(1\\) is true, because Note \\(2\\) and Note \\(3\\) are false for A. So exactly one note is true, and A took it. (bw: earlier in this chapter the same skill was used for puzzles with exactly one true statement.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose C. Checked Notes \\(2\\) and \\(3\\) only, where C makes exactly one true, and left out Note \\(1\\). If C took it, Notes \\(1\\) and \\(2\\) are both true, so two notes are true."
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "stem": "Which statement about passing the test and getting a badge is correct? Given: Every pupil with a badge passed the test. Given: Some pupils who passed the test have no badge.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Passing is needed for a badge but is not enough, because every pupil with a badge passed and some who passed have no badge"
+        },
+        {
+          "label": "B",
+          "text": "Passing is enough for a badge, because one pupil who passed has a badge"
+        },
+        {
+          "label": "C",
+          "text": "Passing is enough for a badge, because every pupil with a badge passed"
+        },
+        {
+          "label": "D",
+          "text": "Passing is not needed for a badge, because some pupils who passed have no badge"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. The first fact says every pupil with a badge passed, so passing is needed. The second fact gives pupils who passed without a badge, so passing is not enough. (bw: earlier in this chapter the same skill was used for necessary and sufficient conditions.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose Passing is enough for a badge, because one pupil who passed has a badge. Took one pupil who passed and has a badge as proof that passing is enough; the second fact gives pupils who passed and have no badge, so passing does not guarantee a badge."
+        },
+        {
+          "label": "C",
+          "text": "Chose Passing is enough for a badge, because every pupil with a badge passed. Read the first fact backwards, as if it said that every pupil who passed has a badge; it only says that every pupil with a badge passed."
+        },
+        {
+          "label": "D",
+          "text": "Chose Passing is not needed for a badge, because some pupils who passed have no badge. Used the pupils who passed without a badge to deny that passing is needed; they only show that passing is not enough, and the first fact still makes passing needed for a badge."
+        }
+      ]
+    },
+    {
+      "id": "R9",
+      "stem": "Seven friends shook hands, and every handshake was between two of them. The lists show how many hands each friend shook. How many handshakes were there? Given: A, B, C, D and E shook \\(6\\) hands each. Given: F and G shook \\(5\\) hands each.",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(40\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(19\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(20\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(6\\)"
+        }
+      ],
+      "correct": "C",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(40\\). Added up the hands shaken, \\(6 + 6 + 6 + 6 + 6 + 5 + 5\\), which is \\(40\\), and gave that as the count. Every handshake was counted twice, so the count is \\(40 ÷ 2 = 20\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(19\\). Halved each friend's number and dropped the half, so \\(6\\) became \\(3\\) and \\(5\\) became \\(2\\), giving \\(19\\). The total is \\(40\\) hands, and \\(40 ÷ 2 = 20\\) handshakes."
+        },
+        {
+          "label": "C",
+          "text": "Correct. The hands shaken add up to \\(6 + 6 + 6 + 6 + 6 + 5 + 5\\), which is \\(40\\). Each handshake uses two hands, so \\(40 ÷ 2 = 20\\) handshakes. (bw: earlier in this chapter the same skill was used for counting handshakes from what each person did.)"
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(6\\). Gave the number of hands one friend shook as the number of handshakes. All seven friends count, so \\(40\\) hands are shaken and \\(40 ÷ 2 = 20\\) handshakes."
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "stem": "A pattern multiplies by the same whole number each time. Its 2nd term is \\(15\\) and its 3rd term is \\(75\\). What is its 6th term?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(1\\,875\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(9\\,375\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(1\\,125\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(90\\)"
+        }
+      ],
+      "correct": "B",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(1\\,875\\). Stopped after the 5th term, \\(375 × 5 = 1\\,875\\), so the list was one term short. The 6th term is \\(1\\,875 × 5 = 9\\,375\\)."
+        },
+        {
+          "label": "B",
+          "text": "Correct. The multiplier is \\(75 ÷ 15 = 5\\). Then \\(75 × 5 = 375\\), \\(375 × 5 = 1\\,875\\) and \\(1\\,875 × 5 = 9\\,375\\). (bw: earlier in this chapter the same skill was used for finding a term of a geometric pattern by multiplying.)"
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(1\\,125\\). Multiplied the 3rd term by \\(5 × 3 = 15\\), \\(75 × 15 = 1\\,125\\), as if three steps of times \\(5\\) were one step of times \\(15\\). Three steps give \\(75 × 5 × 5 × 5 = 9\\,375\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(90\\). Added the multiplier \\(3\\) times, \\(75 + 3 × 5\\), which is \\(90\\), instead of multiplying. Each step multiplies by \\(5\\), so \\(75 × 5 × 5 × 5 = 9\\,375\\)."
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "stem": "Six different positive whole numbers have a largest of \\(31\\). What is the least that the six numbers can add up to?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(41\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(15\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(171\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(46\\)"
+        }
+      ],
+      "correct": "D",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Chose \\(41\\). Let the other five be \\(0\\), \\(1\\), \\(2\\), \\(3\\) and \\(4\\), which total \\(10\\), so \\(31 + 10\\), which is \\(41\\), but \\(0\\) is not a positive whole number. The smallest five are \\(1\\) to \\(5\\), giving \\(31 + 15\\), which is \\(46\\)."
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(15\\). Added only the five smallest numbers, \\(1 + 2 + 3 + 4 + 5\\), which is \\(15\\), and left out the largest. The total of all six is \\(31 + 15\\), which is \\(46\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(171\\). Added the six consecutive numbers from \\(26\\) to \\(31\\), which is \\(171\\), but that is the greatest total, not the least. For the least total the other five are \\(1\\) to \\(5\\), so the total is \\(46\\)."
+        },
+        {
+          "label": "D",
+          "text": "Correct. The other five must be different positive whole numbers, and their smallest total is \\(1 + 2 + 3 + 4 + 5\\), which is \\(15\\). Adding the largest, \\(31 + 15\\), which is \\(46\\). (bw: earlier in this chapter the same skill was used for finding a greatest or least value from the smallest allowed other numbers.)"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "stem": "A pattern starts at \\(5\\) or \\(9\\) and adds \\(16\\) or \\(18\\) each time. A always lies and B always tells the truth. Find the 7th term. Given: A says: It starts at \\(9\\). Given: B says: It does not add \\(16\\).",
+      "options": [
+        {
+          "label": "A",
+          "text": "\\(113\\)"
+        },
+        {
+          "label": "B",
+          "text": "\\(117\\)"
+        },
+        {
+          "label": "C",
+          "text": "\\(126\\)"
+        },
+        {
+          "label": "D",
+          "text": "\\(101\\)"
+        }
+      ],
+      "correct": "A",
+      "feedback": [
+        {
+          "label": "A",
+          "text": "Correct. A always lies, so the pattern does not start at \\(9\\) and it starts at \\(5\\). B tells the truth, so it does not add \\(16\\) and it adds \\(18\\). The 7th term is \\(5 + 6 × 18 = 113\\). (bw: earlier in this chapter the same skill was used for a liar puzzle that fixes a pattern.)"
+        },
+        {
+          "label": "B",
+          "text": "Chose \\(117\\). Believed A and started at \\(9\\), \\(9 + 6 × 18 = 117\\). A always lies, so the pattern starts at \\(5\\), and the 7th term is \\(5 + 6 × 18 = 113\\)."
+        },
+        {
+          "label": "C",
+          "text": "Chose \\(126\\). Multiplied the term number by the amount added, \\(7 × 18 = 126\\), and left out the first term. The 7th term is \\(5 + 6 × 18 = 113\\)."
+        },
+        {
+          "label": "D",
+          "text": "Chose \\(101\\). Added \\(16\\), the amount B said it does not add, \\(5 + 6 × 16 = 101\\). B tells the truth, so the pattern adds \\(18\\) and the 7th term is \\(5 + 6 × 18 = 113\\)."
+        }
+      ]
+    }
+  ]
+}
