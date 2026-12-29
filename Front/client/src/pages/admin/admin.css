@@ -363,6 +363,14 @@
 .adm-student-email { font-size: 0.72rem; color: #7c8aa5; }
 .adm-muted-cell { color: #7c8aa5; font-size: 0.75rem; font-weight: 400; }
 
+/* Recent Exam Activity (maths): a student's row opens to show their earlier attempts. */
+.adm-row-toggle { cursor: pointer; }
+.adm-row-toggle.is-open > td { background: #eef4ff; }
+.adm-row-older > td { background: #f8fafc; }
+.adm-row-older > td:first-child { padding-left: 2rem; }
+.adm-attempts-toggle { border: none; background: none; padding: 0.15rem 0 0; color: #1d4ed8; font-size: 0.74rem; font-weight: 600; white-space: nowrap; }
+.adm-last-done { margin-top: 0.2rem; font-size: 0.74rem; color: #166534; }
+
 .adm-score { font-weight: 600; }
 
 .adm-empty {

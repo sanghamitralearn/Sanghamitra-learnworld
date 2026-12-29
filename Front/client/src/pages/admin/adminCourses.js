@@ -73,13 +73,11 @@ export const studentUrl = (studentId, course = 'maths') =>
 const newestFirst = (a, b) => b - a;
 const lastActive = (entries) => Math.max(...entries.map((a) => +new Date(activityDate(a))));
 
-// Every attempt of every student, one row each, most recent activity first. One row per student
-// would hide an exam as soon as that student started another one.
-export function recentAttempts(students) {
-  return students
-    .flatMap((student) => student.entries.map((attempt, i) => ({
-      key: attempt._id || `${student.rowKey}-${i}`, student, attempt, activeAt: activityDate(attempt)
-    })))
+// One student's attempts, most recent activity first (an exam counts from when it was finished,
+// not from when its warm-up ended).
+export function recentAttempts(student) {
+  return student.entries
+    .map((attempt, i) => ({ key: attempt._id || `${student.rowKey}-${i}`, attempt, activeAt: activityDate(attempt) }))
     .sort((a, b) => newestFirst(+new Date(a.activeAt), +new Date(b.activeAt)));
 }
 

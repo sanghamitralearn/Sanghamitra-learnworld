@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { Fragment, useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { apiFetch } from '../../api/client';
 import {
@@ -13,8 +13,79 @@ export function ScoreText({ correct, total }) {
   return <span className={`adm-score tone-${scoreTone(percentOf(correct, total))}`}>{correct}/{total}</span>;
 }
 
-const PAGE_SIZE = 50;
+function StudentName({ student }) {
+  return (
+    <>
+      <div className="adm-student-name">{student.username}</div>
+      <div className="adm-student-email">{student.emailMasked}</div>
+    </>
+  );
+}
 
+function ViewButton({ student, onOpen }) {
+  if (!student.studentId) {
+    return <span className="adm-muted-cell" title="Scores exist but no login account matches them">No account</span>;
+  }
+  return (
+    <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={(e) => { e.stopPropagation(); onOpen(student.studentId); }}>
+      View &rarr;
+    </button>
+  );
+}
+
+function AttemptCells({ attempt, activeAt, note }) {
+  return (
+    <>
+      <td>
+        <div>{attempt.chapter_name}</div>
+        <div className="adm-muted-cell">Grade {gradeNumber(attempt.grade)} &middot; Level {attempt.level}</div>
+        {note}
+      </td>
+      <td><StatusChip status={attempt.status} /></td>
+      <td><PhaseCell attempt={attempt} phase="warmup" /></td>
+      <td><PhaseCell attempt={attempt} phase="diagnostic" /></td>
+      <td><PhaseCell attempt={attempt} phase="recheck" /></td>
+      <td className="adm-muted-cell">{formatDateTime(activeAt)}</td>
+    </>
+  );
+}
+
+// One student: their latest attempt, and on click all their earlier ones in the same columns.
+// If the latest is unfinished, the last completed exam is named too, so a finished exam is never
+// hidden just because the student has started another one.
+function MathStudentRows({ student, open, onToggle, onOpen }) {
+  const [latest, ...older] = recentAttempts(student);
+  const lastDone = isCompleted(latest.attempt) ? null : older.find((r) => isCompleted(r.attempt));
+  const count = older.length + 1;
+  return (
+    <Fragment>
+      <tr className={`${older.length ? 'adm-row-toggle' : ''} ${open ? 'is-open' : ''}`} onClick={older.length ? onToggle : undefined}>
+        <td>
+          <StudentName student={student} />
+          {older.length > 0 ? (
+            <button type="button" className="adm-attempts-toggle" aria-expanded={open}
+              onClick={(e) => { e.stopPropagation(); onToggle(); }}>
+              <i className={`bi bi-chevron-${open ? 'up' : 'down'}`} aria-hidden="true"></i> {open ? 'Hide' : 'Show all'} {count} attempts
+            </button>
+          ) : <div className="adm-muted-cell">1 attempt</div>}
+        </td>
+        <AttemptCells attempt={latest.attempt} activeAt={latest.activeAt} note={lastDone && !open && (
+          <div className="adm-last-done">
+            <i className="bi bi-check-circle-fill" aria-hidden="true"></i> Last completed: {lastDone.attempt.chapter_name} L{lastDone.attempt.level} &middot; {formatDateTime(lastDone.activeAt)}
+          </div>
+        )} />
+        <td><ViewButton student={student} onOpen={onOpen} /></td>
+      </tr>
+      {open && older.map((r) => (
+        <tr key={r.key} className="adm-row-older">
+          <td className="adm-muted-cell">{student.username}</td>
+          <AttemptCells attempt={r.attempt} activeAt={r.activeAt} />
+          <td></td>
+        </tr>
+      ))}
+    </Fragment>
+  );
+}
 const SUBTITLES = {
   maths: 'Monitor warmup, diagnostic & recheck performance'
 };
@@ -29,7 +100,7 @@ export default function AdminCourseDashboard() {
   const [sections, setSections] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [visible, setVisible] = useState(PAGE_SIZE);
+  const [openRows, setOpenRows] = useState(() => new Set());
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -68,11 +139,11 @@ export default function AdminCourseDashboard() {
   const scored = exam ? allEntries : allEntries.filter(isCompleted);
   const unfinished = exam ? 0 : allEntries.length - scored.length;
   const avg = scored.length ? Math.round(scored.reduce((sum, a) => sum + a.percent, 0) / scored.length) : null;
-  // Maths: one row per attempt, so every exam shows. Competitive exams: one row per student, with
-  // the latest score in each full test / module column.
-  const rows = exam
-    ? students.map((s) => ({ key: s.rowKey, student: s, attempt: s.entries[s.entries.length - 1], activeAt: s.entries[s.entries.length - 1].date }))
-    : recentAttempts(students);
+  const toggleRow = (rowKey) => setOpenRows((prev) => {
+    const next = new Set(prev);
+    if (!next.delete(rowKey)) next.add(rowKey);
+    return next;
+  });
   const openStudent = (studentId) => navigate(studentUrl(studentId, key));
 
   return (
@@ -148,45 +219,25 @@ export default function AdminCourseDashboard() {
                 </tr>
               </thead>
               <tbody>
-                {rows.slice(0, visible).map(({ key: rowKey, student: s, attempt: latest, activeAt }) => {
-                  const full = exam ? latestWhere(s.entries, (a) => a.scope === 'full') : null;
+                {exam ? students.map((s) => {
+                  const latest = s.entries[s.entries.length - 1];
+                  const full = latestWhere(s.entries, (a) => a.scope === 'full');
                   return (
-                    <tr key={rowKey}>
-                      <td>
-                        <div className="adm-student-name">{s.username}</div>
-                        <div className="adm-student-email">{s.emailMasked}</div>
-                      </td>
-                      {exam ? (
-                        <>
-                          <td>{full ? <ScoreText correct={full.correct} total={full.total} /> : <ScoreText />}</td>
-                          {sections.map((sec) => {
-                            const mod = latestWhere(s.entries, (a) => a.scope === 'module' && a.section === sec.code);
-                            return <td key={sec.code}>{mod ? <ScoreText correct={mod.correct} total={mod.total} /> : <ScoreText />}</td>;
-                          })}
-                        </>
-                      ) : (
-                        <>
-                          <td>
-                            <div>{latest.chapter_name}</div>
-                            <div className="adm-muted-cell">Grade {gradeNumber(latest.grade)} &middot; Level {latest.level}</div>
-                          </td>
-                          <td><StatusChip status={latest.status} /></td>
-                          <td><PhaseCell attempt={latest} phase="warmup" /></td>
-                          <td><PhaseCell attempt={latest} phase="diagnostic" /></td>
-                          <td><PhaseCell attempt={latest} phase="recheck" /></td>
-                        </>
-                      )}
-                      <td className="adm-muted-cell">{formatDateTime(activeAt)}</td>
-                      <td>
-                        {s.studentId ? (
-                          <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => openStudent(s.studentId)}>
-                            View &rarr;
-                          </button>
-                        ) : <span className="adm-muted-cell" title="Scores exist but no login account matches them">No account</span>}
-                      </td>
+                    <tr key={s.rowKey}>
+                      <td><StudentName student={s} /></td>
+                      <td>{full ? <ScoreText correct={full.correct} total={full.total} /> : <ScoreText />}</td>
+                      {sections.map((sec) => {
+                        const mod = latestWhere(s.entries, (a) => a.scope === 'module' && a.section === sec.code);
+                        return <td key={sec.code}>{mod ? <ScoreText correct={mod.correct} total={mod.total} /> : <ScoreText />}</td>;
+                      })}
+                      <td className="adm-muted-cell">{formatDateTime(latest.date)}</td>
+                      <td><ViewButton student={s} onOpen={openStudent} /></td>
                     </tr>
                   );
-                })}
+                }) : students.map((s) => (
+                  <MathStudentRows key={s.rowKey} student={s} open={openRows.has(s.rowKey)}
+                    onToggle={() => toggleRow(s.rowKey)} onOpen={openStudent} />
+                ))}
                 {!loading && students.length === 0 && (
                   <tr>
                     <td colSpan={20} className="adm-empty">
@@ -201,13 +252,6 @@ export default function AdminCourseDashboard() {
               </tbody>
             </table>
           </div>
-          {rows.length > visible && (
-            <div className="text-center p-3">
-              <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => setVisible((n) => n + PAGE_SIZE)}>
-                Show more ({rows.length - visible} older)
-              </button>
-            </div>
-          )}
         </div>
       </div>
     </section>
