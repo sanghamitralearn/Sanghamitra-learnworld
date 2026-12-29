@@ -97,11 +97,13 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
   const grades = useMemo(() => [...new Set(all.map((c) => c.grade))]
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true })), [all]);
   // Grades the student attempted but has no answers for in this phase (e.g. every attempt
-  // abandoned before the diagnostic). Shown as disabled tabs so a missing grade is explained.
+  // abandoned before the diagnostic). Shown as disabled options so a missing grade is explained.
   const emptyGrades = useMemo(() => [...new Set(entries.map((a) => a.grade))]
     .filter((g) => g && !grades.includes(g))
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true })), [entries, grades]);
-  const inGrade = useMemo(() => all.filter((c) => !grade || c.grade === grade), [all, grade]);
+  // A grade picked in one phase may have no answers in another; fall back to all grades then.
+  const gradeOn = grades.includes(grade) ? grade : '';
+  const inGrade = useMemo(() => all.filter((c) => !gradeOn || c.grade === gradeOn), [all, gradeOn]);
   const chapterOptions = useMemo(() => [...inGrade]
     .sort((a, b) => a.grade.localeCompare(b.grade, undefined, { numeric: true }) || chapterNo(a.key) - chapterNo(b.key)), [inGrade]);
   const chapterOn = chapter && inGrade.some((c) => c.key === chapter) ? chapter : '';
@@ -193,28 +195,22 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
             ))}
           </select>
         </label>
-        {/* Always shown, even for one grade, so it is clear which grade the chapters belong to. */}
+        {/* Always shown, even for one grade, so it is clear which grade the chapters belong to.
+            Grades the student attempted but has no answers for in this phase are listed as
+            disabled options, so a missing grade is explained. */}
         {(grades.length > 0 || emptyGrades.length > 0) && (
-          <div className="tb-field">
+          <label className="tb-field">
             <span>Grade</span>
-            <div className="dx-grade-tabs" role="tablist" aria-label="Grade">
-              {grades.length > 1 && (
-                <button type="button" role="tab" aria-selected={!grade} className={!grade ? 'is-active' : ''} onClick={() => setGrade('')}>All</button>
-              )}
-              {grades.map((g) => {
-                const active = grade === g || (grades.length === 1 && !grade);
-                return (
-                  <button key={g} type="button" role="tab" aria-selected={active} className={active ? 'is-active' : ''} onClick={() => setGrade(grades.length === 1 ? '' : g)}>{gradeLabel(g)}</button>
-                );
-              })}
+            <select className="adm-trend-select" aria-label="Grade"
+              value={gradeOn}
+              onChange={(e) => { setGrade(e.target.value); setChapter(''); setHover(null); }}>
+              <option value="">All grades ({grades.length})</option>
+              {grades.map((g) => <option key={g} value={g}>{gradeLabel(g)}</option>)}
               {emptyGrades.map((g) => (
-                <button key={g} type="button" role="tab" aria-selected={false} aria-disabled="true" disabled className="is-empty"
-                  title={`Attempted, but no ${phase === 'all' ? '' : `${PHASES[phase].label.toLowerCase()} `}answers yet (attempts unfinished)`}>
-                  {gradeLabel(g)} <small>· no answers</small>
-                </button>
+                <option key={g} value={g} disabled>{gradeLabel(g)} · no {phase === 'all' ? '' : `${PHASES[phase].label.toLowerCase()} `}answers</option>
               ))}
-            </div>
-          </div>
+            </select>
+          </label>
         )}
       </div>
 
@@ -229,7 +225,7 @@ export default function TopicBubbleMap({ entries, catalog, stats, incomplete, th
       </div>
 
       {!hasChart ? (
-        <p className="tb-empty">No {PHASES[phase].label.toLowerCase()} answers in the latest attempts{grade ? ` for ${gradeLabel(grade)}` : ''}.</p>
+        <p className="tb-empty">No {PHASES[phase].label.toLowerCase()} answers in the latest attempts{gradeOn ? ` for ${gradeLabel(gradeOn)}` : ''}.</p>
       ) : (
         <div className="tb-chart" ref={wrapRef} onMouseLeave={() => setHover(null)}>
           <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Topic risk map. ${summary}`}>
