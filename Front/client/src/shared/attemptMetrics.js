@@ -27,6 +27,12 @@ const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
 const round = (v) => Math.round(v);
 export const pct = (correct, total) => (total ? round((correct / total) * 100) : null);
 const mean = (list) => (list.length ? round(list.reduce((s, v) => s + v, 0) / list.length) : null);
+// When the student last worked on an attempt. `date` is set when the warm-up ends and never moves,
+// so an exam finished days later must be ordered by this, not by `date`. The server's
+// /recent-activity feed uses the same rule.
+export const activityDate = (a) => (
+  a.last_activity_at && new Date(a.last_activity_at) > new Date(a.date) ? a.last_activity_at : a.date
+);
 const byDate = (a, b) => new Date(a.date) - new Date(b.date);
 
 // Questions offered / answered / correct in one phase. Uses the counters stored on the attempt

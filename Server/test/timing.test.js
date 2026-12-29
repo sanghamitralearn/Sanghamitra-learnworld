@@ -92,6 +92,30 @@ describe('timing data on the attempt', () => {
         assert.equal(a.exit_reason, 'page_closed');
     });
 
+    test('an exam finished days after its warm-up, with another level started since, still shows as recent', async () => {
+        const old = new Date(Date.now() - 5 * 864e5);
+        await MathScore.updateOne(
+            { email: OTHER_STUDENT, 'attempts._id': attemptId },
+            { $set: { 'attempts.$.date': old, 'attempts.$.last_activity_at': null } }
+        );
+        const next = await call('POST', '/math/scores', 'ravi', {
+            attempt: { grade: 'grade-5', chapter_slug: 'ch-1-x', chapter_name: 'X', level: 4, warmup_total: 8, diagnostic_total: 24, diagnostic_unattempted: 24 }
+        });
+        assert.equal(next.status, 201);
+        const res = await call('PATCH', `/math/scores/${attemptId}`, 'ravi', { updates: { diagnostic_unattempted: 0, diagnostic_correct: 20, last_activity_at: '2001-01-01' } });
+        assert.equal(res.status, 200);
+
+        // The bell feed.
+        const feed = await (await call('GET', '/admin/recent-activity?limit=1', 'admin')).json();
+        assert.equal(feed[0].topic, 'X — Level 3');
+        assert.ok(Date.now() - new Date(feed[0].date) < 60e3, 'dated when finished, not when the warm-up ended');
+
+        // The Recent Exam Activity table: its list response, ordered by the frontend's own rule.
+        const { math } = await (await call('GET', '/admin/scores', 'admin')).json();
+        const rows = math.flatMap((d) => d.attempts).sort((a, b) => new Date(M.activityDate(b)) - new Date(M.activityDate(a)));
+        assert.deepEqual(rows.slice(0, 2).map((a) => a.level), [3, 4]);
+    });
+
     test('save errors from the browser are kept on the attempt', async () => {
         const res = await call('POST', '/math/client-log', 'ravi', { event: 'attempt_update_failed', status: 503, phase: 'results', attemptId, message: 'contact x@y.com' });
         assert.equal(res.status, 204);

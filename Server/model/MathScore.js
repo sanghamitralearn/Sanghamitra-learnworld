@@ -50,7 +50,7 @@ const attemptSchema = new mongoose.Schema({
   diagnostic_started_at: { type: Date, default: null },
   diagnostic_submitted_at: { type: Date, default: null },
   recheck_submitted_at: { type: Date, default: null },
-  last_activity_at: { type: Date, default: null },        // last autosave from the student's browser
+  last_activity_at: { type: Date, default: null },        // last autosave or submission (server time)
   last_question_reached: { type: Number, default: 0 },    // highest diagnostic question shown (1-based)
   diagnostic_answer_seconds: { type: [Number], default: undefined }, // per answered diagnostic question, kept even if never submitted
   exit_reason: { type: String, enum: EXIT_REASONS, default: '' },

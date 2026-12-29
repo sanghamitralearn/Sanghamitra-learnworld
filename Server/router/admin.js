@@ -386,7 +386,7 @@ router.get('/exam-performance', async (req, res) => {
 
 // Fields of each attempt that the activity feed reads (the status / accuracy rules in scoreStats
 // need only the counters, never the answers).
-const MATH_ACTIVITY_FIELDS = ['_id', 'date', 'chapter_name', 'level', 'warmup_correct', 'warmup_total',
+const MATH_ACTIVITY_FIELDS = ['_id', 'date', 'last_activity_at', 'chapter_name', 'level', 'warmup_correct', 'warmup_total',
     'diagnostic_correct', 'diagnostic_total', 'diagnostic_unattempted', 'recheck_correct', 'recheck_total'];
 const EXAM_ACTIVITY_FIELDS = ['_id', 'date', 'exam', 'exam_label', 'section_name', 'percent', 'correct', 'total'];
 const VOCAB_ACTIVITY_FIELDS = ['_id', 'date', 'questions.is_correct'];
@@ -394,16 +394,19 @@ const VOCAB_ACTIVITY_FIELDS = ['_id', 'date', 'questions.is_correct'];
 // The newest `limit` entries of one score collection's attempt array, newest first, as
 // [{ username, email, item }]. Sorting and limiting happen inside MongoDB, so only `limit` small
 // rows come back instead of every student's every attempt.
+// `activeAt` is the later of `date` and last_activity_at: a maths attempt's `date` is when its
+// warm-up ended, which can be days before the exam is finished ($max ignores missing values).
 async function latestEntries(Model, arrayField, fields, limit) {
     const project = { username: 1, email: 1 };
     fields.forEach((f) => { project[`${arrayField}.${f}`] = 1; });
     const rows = await Model.aggregate([
         { $project: project },
         { $unwind: `$${arrayField}` },
-        { $sort: { [`${arrayField}.date`]: -1 } },
+        { $addFields: { activeAt: { $max: [`$${arrayField}.date`, `$${arrayField}.last_activity_at`] } } },
+        { $sort: { activeAt: -1 } },
         { $limit: limit }
     ]);
-    return rows.map((r) => ({ username: r.username, email: r.email, item: r[arrayField] }));
+    return rows.map((r) => ({ username: r.username, email: r.email, item: r[arrayField], activeAt: r.activeAt }));
 }
 
 // { maths, english, exams } lists of { username, studentId, item, family? } for the activity feed.
@@ -446,7 +449,7 @@ router.get('/recent-activity', async (req, res) => {
             topic: `${row.item.chapter_name} — Level ${row.item.level}`,
             status: attemptStatus(row.item),
             percentage: Math.round(accuracyForAttempt(row.item)),
-            date: row.item.date
+            date: row.activeAt || row.item.date
         }));
         const vocabActivity = entries.english.map((row) => ({
             id: String(row.item._id),

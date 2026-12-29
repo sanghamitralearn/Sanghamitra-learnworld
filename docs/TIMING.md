@@ -20,7 +20,7 @@ review. It never changes a score or an attempt's status.
 | `last_question_reached` | The furthest diagnostic question shown (1-based). It never goes down. |
 | `exit_reason` | Why the student last left mid-attempt: `tab_hidden`, `page_closed`, `navigated_away`, `timeout` (Level 4 timer), `restarted` (pressed "Start over"). It is cleared when the student comes back to the tab or submits the diagnostic. |
 | `exits` | How many times the student left mid-attempt (approximate). |
-| `last_activity_at` | The last autosave received from the student's browser. |
+| `last_activity_at` | The last autosave or submission received from the student's browser (server time). The admin's recent activity is ordered by it. |
 | `client_errors[]` | Save failures seen by the browser: `attempt_create_failed`, `attempt_update_failed`, `progress_save_failed`, `diagnostic_started_without_attempt` (the warm-up save had failed). Each has an HTTP status (0 = network error). |
 
 Server logs: `[math/diagnostic] started …`, `[math/diagnostic] submitted … x/24 answered`, and

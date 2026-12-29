@@ -85,6 +85,8 @@ router.patch('/scores/:attemptId', authenticate, async (req, res) => {
     if (!attempt) return res.status(404).json({ message: 'Attempt not found' });
     const fields = pickAttemptFields(updates);
     Object.assign(attempt, fields);
+    // Submitting is activity too: the admin's recent activity is ordered by this, even if autosave failed.
+    attempt.last_activity_at = new Date();
     await userScores.save();
     if (fields.diagnostic_submitted_at) {
       const answered = attempt.diagnostic_total - attempt.diagnostic_unattempted;

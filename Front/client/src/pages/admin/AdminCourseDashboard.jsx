@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { apiFetch } from '../../api/client';
 import {
-  courseStudents, findCourse, formatDateTime, isExamCourse, latestWhere, loadSections, percentOf, scoreTone, studentUrl
+  courseStudents, findCourse, formatDateTime, gradeNumber, isExamCourse, latestWhere, loadSections, percentOf, recentAttempts, scoreTone, studentUrl
 } from './adminCourses';
 import { PhaseCell, StatusChip } from './attemptUi';
 import { isCompleted } from '../../shared/attemptMetrics';
@@ -12,6 +12,8 @@ export function ScoreText({ correct, total }) {
   if (total === undefined || total === null) return <span className="adm-score tone-muted">—</span>;
   return <span className={`adm-score tone-${scoreTone(percentOf(correct, total))}`}>{correct}/{total}</span>;
 }
+
+const PAGE_SIZE = 50;
 
 const SUBTITLES = {
   maths: 'Monitor warmup, diagnostic & recheck performance'
@@ -27,6 +29,7 @@ export default function AdminCourseDashboard() {
   const [sections, setSections] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [visible, setVisible] = useState(PAGE_SIZE);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -65,6 +68,11 @@ export default function AdminCourseDashboard() {
   const scored = exam ? allEntries : allEntries.filter(isCompleted);
   const unfinished = exam ? 0 : allEntries.length - scored.length;
   const avg = scored.length ? Math.round(scored.reduce((sum, a) => sum + a.percent, 0) / scored.length) : null;
+  // Maths: one row per attempt, so every exam shows. Competitive exams: one row per student, with
+  // the latest score in each full test / module column.
+  const rows = exam
+    ? students.map((s) => ({ key: s.rowKey, student: s, attempt: s.entries[s.entries.length - 1], activeAt: s.entries[s.entries.length - 1].date }))
+    : recentAttempts(students);
   const openStudent = (studentId) => navigate(studentUrl(studentId, key));
 
   return (
@@ -128,7 +136,8 @@ export default function AdminCourseDashboard() {
                     </>
                   ) : (
                     <>
-                      <th>Latest status</th>
+                      <th>Chapter</th>
+                      <th>Status</th>
                       <th>Warmup</th>
                       <th>Diagnostic</th>
                       <th>Recheck</th>
@@ -139,11 +148,10 @@ export default function AdminCourseDashboard() {
                 </tr>
               </thead>
               <tbody>
-                {students.map((s) => {
-                  const latest = s.entries[s.entries.length - 1];
+                {rows.slice(0, visible).map(({ key: rowKey, student: s, attempt: latest, activeAt }) => {
                   const full = exam ? latestWhere(s.entries, (a) => a.scope === 'full') : null;
                   return (
-                    <tr key={s.rowKey}>
+                    <tr key={rowKey}>
                       <td>
                         <div className="adm-student-name">{s.username}</div>
                         <div className="adm-student-email">{s.emailMasked}</div>
@@ -158,13 +166,17 @@ export default function AdminCourseDashboard() {
                         </>
                       ) : (
                         <>
+                          <td>
+                            <div>{latest.chapter_name}</div>
+                            <div className="adm-muted-cell">Grade {gradeNumber(latest.grade)} &middot; Level {latest.level}</div>
+                          </td>
                           <td><StatusChip status={latest.status} /></td>
                           <td><PhaseCell attempt={latest} phase="warmup" /></td>
                           <td><PhaseCell attempt={latest} phase="diagnostic" /></td>
                           <td><PhaseCell attempt={latest} phase="recheck" /></td>
                         </>
                       )}
-                      <td className="adm-muted-cell">{formatDateTime(latest.date)}</td>
+                      <td className="adm-muted-cell">{formatDateTime(activeAt)}</td>
                       <td>
                         {s.studentId ? (
                           <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => openStudent(s.studentId)}>
@@ -189,6 +201,13 @@ export default function AdminCourseDashboard() {
               </tbody>
             </table>
           </div>
+          {rows.length > visible && (
+            <div className="text-center p-3">
+              <button type="button" className="adm-btn adm-btn-blue adm-btn-sm" onClick={() => setVisible((n) => n + PAGE_SIZE)}>
+                Show more ({rows.length - visible} older)
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </section>

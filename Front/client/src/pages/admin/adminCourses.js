@@ -1,5 +1,5 @@
 import { apiFetch } from '../../api/client';
-import { enrichAttempt } from '../../shared/attemptMetrics';
+import { activityDate, enrichAttempt } from '../../shared/attemptMetrics';
 
 // Courses shown on the admin home, grouped the way the cards are laid out.
 export const COURSE_GROUPS = [
@@ -70,6 +70,19 @@ export function entriesFor(key, doc) {
 export const studentUrl = (studentId, course = 'maths') =>
   `/admin/user-detail?course=${encodeURIComponent(course)}&student=${encodeURIComponent(studentId)}`;
 
+const newestFirst = (a, b) => b - a;
+const lastActive = (entries) => Math.max(...entries.map((a) => +new Date(activityDate(a))));
+
+// Every attempt of every student, one row each, most recent activity first. One row per student
+// would hide an exam as soon as that student started another one.
+export function recentAttempts(students) {
+  return students
+    .flatMap((student) => student.entries.map((attempt, i) => ({
+      key: attempt._id || `${student.rowKey}-${i}`, student, attempt, activeAt: activityDate(attempt)
+    })))
+    .sort((a, b) => newestFirst(+new Date(a.activeAt), +new Date(b.activeAt)));
+}
+
 // Students who attempted the course (from /admin/scores), most recently active first.
 // The server sends only studentId + emailMasked; a student with no login account has studentId null.
 export function courseStudents(scores, key) {
@@ -83,7 +96,7 @@ export function courseStudents(scores, key) {
       entries: entriesFor(key, doc)
     }))
     .filter((r) => r.entries.length > 0)
-    .sort((a, b) => new Date(b.entries[b.entries.length - 1].date) - new Date(a.entries[a.entries.length - 1].date));
+    .sort((a, b) => newestFirst(lastActive(a.entries), lastActive(b.entries)));
 }
 
 // Sections of an exam family in paper order, e.g. [{ code: 'math', name: 'Math' }]. Sections that only
